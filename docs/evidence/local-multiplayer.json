@@ -1,0 +1,71 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsilocalds",
+  "checks": [
+    "real FTB Quests save, clean dedicated server shutdown",
+    "FTB reload, ordinary rejected without claim, collector claimed",
+    "non-OP shortcut, grants, catalogue edits and both basic recipe actions denied on server",
+    "OP level 2 shortcut + Mod Menu + direct collector grant",
+    "110 blocks out of range, one listener",
+    "disabled pattern not disclosed, enable and active edits push both custom crafting patterns to non-OP",
+    "OP command, overlapping editions, separate admin / player views",
+    "32 blocks late join + synchronized playback",
+    "two discrete OpenAL sources per client, attenuation and local preview",
+    "vanilla record volume zero closes both streams locally, unmute resumes at next sync",
+    "independent radius, eject and break stop the correct source",
+    "interactive custom recipe, policy edits, three independent FTB and creative entries",
+    "visible CloudVinyl creative tab contains only two tools and three collector items",
+    "operator command opens panel, loss of permission cancels pending grant",
+    "sneak opens panel, seek and bind for free, use blank, take standard drop",
+    "blacklist, preview-only, unavailable and invalid metadata preserve materials",
+    "independent engraving switch, whitelist + five requests cost one disc",
+    "stream failure handled, preview-only clip ends at grant boundary",
+    "walk away during validation and 20s timeout do not consume blanks",
+    "dimension change, chunk unload, resume from vanilla ticks and eject",
+    "delisting updates creative inventory, keeps awarded discs and removes recipe",
+    "no server audio files, both clients and dedicated server exited normally"
+  ],
+  "basicRecipes": {
+    "blankRecipe": [
+      "",
+      "",
+      "",
+      "minecraft:diamond_block",
+      "",
+      "minecraft:amethyst_block",
+      "",
+      "",
+      ""
+    ],
+    "engraverRecipe": [
+      "",
+      "",
+      "",
+      "minecraft:jukebox",
+      "minecraft:emerald",
+      "",
+      "",
+      "minecraft:redstone",
+      ""
+    ]
+  },
+  "lateJoinMs": 10500,
+  "clockSkewMs": 120,
+  "mixedOpenALGain": {
+    "cvsilocallead": [
+      1.0,
+      1.0
+    ],
+    "cvsilocalpeer": [
+      1.0,
+      1.0
+    ]
+  },
+  "halfRecordsGain": [
+    0.5,
+    0.5
+  ],
+  "chunkResumeMs": 24076,
+  "result": "pass"
+}

@@ -1,0 +1,549 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "platform": "Linux x86_64",
+  "cpu": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+  "shipped": [
+    "sse2",
+    "avx2"
+  ],
+  "scalarCompiler": "g++ (GCC) 16.2.1 20261122",
+  "scalarFlags": [
+    "-std=c++20",
+    "-O3",
+    "-ffp-contract=off",
+    "-fno-tree-vectorize",
+    "-fno-tree-slp-vectorize",
+    "-fPIC",
+    "-shared"
+  ],
+  "jdk": "openjdk 25.0.5.1.6 2026-11-17",
+  "method": "one sixth second PCM buffers, calling-thread CPU time including copy and JNI. Synthetic noise. Rotating order, median across JVMs.",
+  "repeats": 3,
+  "iterations": 90,
+  "warmup": 66,
+  "runs": [
+    {
+      "hz": 44100,
+      "voices": 1,
+      "moving": false,
+      "checked": 3439800,
+      "java": {
+        "medianMs": 0.570183,
+        "p95Ms": 0.635075,
+        "oneCorePercent": 0.34158,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.568123,
+          0.588548,
+          0.570183
+        ],
+        "speedup": 1.0
+      },
+      "scalar": {
+        "medianMs": 0.398364,
+        "p95Ms": 0.456909,
+        "oneCorePercent": 0.24134,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.398364,
+          0.403562,
+          0.396458
+        ],
+        "speedup": 1.431
+      },
+      "sse2": {
+        "medianMs": 0.300087,
+        "p95Ms": 0.337203,
+        "oneCorePercent": 0.18132,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.299794,
+          0.301635,
+          0.300087
+        ],
+        "speedup": 1.9
+      },
+      "avx2": {
+        "medianMs": 0.298162,
+        "p95Ms": 0.330987,
+        "oneCorePercent": 0.17585,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.298162,
+          0.301208,
+          0.29515
+        ],
+        "speedup": 1.912
+      }
+    },
+    {
+      "hz": 44100,
+      "voices": 7,
+      "moving": false,
+      "checked": 24078600,
+      "java": {
+        "medianMs": 3.951509,
+        "p95Ms": 4.415124,
+        "oneCorePercent": 2.34473,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          4.166035,
+          3.951509,
+          3.915597
+        ],
+        "speedup": 1.0
+      },
+      "scalar": {
+        "medianMs": 2.780592,
+        "p95Ms": 3.177509,
+        "oneCorePercent": 1.63229,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          2.957535,
+          2.780592,
+          2.7539
+        ],
+        "speedup": 1.421
+      },
+      "sse2": {
+        "medianMs": 2.112044,
+        "p95Ms": 2.36156,
+        "oneCorePercent": 1.22225,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          2.206615,
+          2.112044,
+          2.074889
+        ],
+        "speedup": 1.871
+      },
+      "avx2": {
+        "medianMs": 2.066757,
+        "p95Ms": 2.277356,
+        "oneCorePercent": 1.21081,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          2.152571,
+          2.066757,
+          2.055487
+        ],
+        "speedup": 1.912
+      }
+    },
+    {
+      "hz": 48000,
+      "voices": 1,
+      "moving": false,
+      "checked": 3744000,
+      "java": {
+        "medianMs": 0.61366,
+        "p95Ms": 0.691005,
+        "oneCorePercent": 0.35452,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.589557,
+          0.621773,
+          0.61366
+        ],
+        "speedup": 1.0
+      },
+      "scalar": {
+        "medianMs": 0.42402,
+        "p95Ms": 0.496474,
+        "oneCorePercent": 0.24937,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.417518,
+          0.43337,
+          0.42402
+        ],
+        "speedup": 1.447
+      },
+      "sse2": {
+        "medianMs": 0.324964,
+        "p95Ms": 0.362278,
+        "oneCorePercent": 0.19123,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.318181,
+          0.325784,
+          0.324964
+        ],
+        "speedup": 1.888
+      },
+      "avx2": {
+        "medianMs": 0.31561,
+        "p95Ms": 0.346373,
+        "oneCorePercent": 0.18243,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.307856,
+          0.323937,
+          0.31561
+        ],
+        "speedup": 1.944
+      }
+    },
+    {
+      "hz": 48000,
+      "voices": 7,
+      "moving": false,
+      "checked": 26208000,
+      "java": {
+        "medianMs": 4.490361,
+        "p95Ms": 4.962089,
+        "oneCorePercent": 2.66537,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          4.251928,
+          4.490361,
+          4.580091
+        ],
+        "speedup": 1.0
+      },
+      "scalar": {
+        "medianMs": 3.070512,
+        "p95Ms": 3.54099,
+        "oneCorePercent": 1.8554,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          3.067164,
+          3.070512,
+          3.17546
+        ],
+        "speedup": 1.462
+      },
+      "sse2": {
+        "medianMs": 2.331766,
+        "p95Ms": 2.643912,
+        "oneCorePercent": 1.35276,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          2.311508,
+          2.331766,
+          2.383737
+        ],
+        "speedup": 1.926
+      },
+      "avx2": {
+        "medianMs": 2.303851,
+        "p95Ms": 2.472244,
+        "oneCorePercent": 1.34679,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          2.249856,
+          2.303851,
+          2.32327
+        ],
+        "speedup": 1.949
+      }
+    },
+    {
+      "hz": 96000,
+      "voices": 1,
+      "moving": false,
+      "checked": 7488000,
+      "java": {
+        "medianMs": 1.240257,
+        "p95Ms": 1.38864,
+        "oneCorePercent": 0.72087,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          1.240257,
+          1.234321,
+          1.32213
+        ],
+        "speedup": 1.0
+      },
+      "scalar": {
+        "medianMs": 0.876992,
+        "p95Ms": 1.018935,
+        "oneCorePercent": 0.51636,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.876992,
+          0.860666,
+          0.912615
+        ],
+        "speedup": 1.414
+      },
+      "sse2": {
+        "medianMs": 0.659013,
+        "p95Ms": 0.730231,
+        "oneCorePercent": 0.37385,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.656667,
+          0.659013,
+          0.694138
+        ],
+        "speedup": 1.882
+      },
+      "avx2": {
+        "medianMs": 0.650252,
+        "p95Ms": 0.745426,
+        "oneCorePercent": 0.37292,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          0.641547,
+          0.650252,
+          0.672907
+        ],
+        "speedup": 1.907
+      }
+    },
+    {
+      "hz": 96000,
+      "voices": 7,
+      "moving": false,
+      "checked": 52416000,
+      "java": {
+        "medianMs": 8.899857,
+        "p95Ms": 9.876842,
+        "oneCorePercent": 5.26726,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          8.520618,
+          8.899857,
+          9.061353
+        ],
+        "speedup": 1.0
+      },
+      "scalar": {
+        "medianMs": 6.247291,
+        "p95Ms": 7.13803,
+        "oneCorePercent": 3.76355,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          6.344929,
+          6.086695,
+          6.247291
+        ],
+        "speedup": 1.425
+      },
+      "sse2": {
+        "medianMs": 4.692986,
+        "p95Ms": 5.237316,
+        "oneCorePercent": 2.74299,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          4.633686,
+          4.692986,
+          4.784754
+        ],
+        "speedup": 1.896
+      },
+      "avx2": {
+        "medianMs": 4.614461,
+        "p95Ms": 5.147332,
+        "oneCorePercent": 2.706,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          4.472525,
+          4.614461,
+          4.649853
+        ],
+        "speedup": 1.929
+      }
+    },
+    {
+      "hz": 192000,
+      "voices": 1,
+      "moving": false,
+      "checked": 14976000,
+      "java": {
+        "medianMs": 2.545216,
+        "p95Ms": 2.846678,
+        "oneCorePercent": 1.50792,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          2.545216,
+          2.473787,
+          2.605901
+        ],
+        "speedup": 1.0
+      },
+      "scalar": {
+        "medianMs": 1.794313,
+        "p95Ms": 2.091247,
+        "oneCorePercent": 1.07369,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          1.846226,
+          1.752327,
+          1.794313
+        ],
+        "speedup": 1.418
+      },
+      "sse2": {
+        "medianMs": 1.359975,
+        "p95Ms": 1.50954,
+        "oneCorePercent": 0.8096,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          1.349608,
+          1.359975,
+          1.362282
+        ],
+        "speedup": 1.872
+      },
+      "avx2": {
+        "medianMs": 1.321086,
+        "p95Ms": 1.482606,
+        "oneCorePercent": 0.77703,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          1.30604,
+          1.321086,
+          1.34461
+        ],
+        "speedup": 1.927
+      }
+    },
+    {
+      "hz": 192000,
+      "voices": 7,
+      "moving": false,
+      "checked": 104832000,
+      "java": {
+        "medianMs": 17.649483,
+        "p95Ms": 18.782046,
+        "oneCorePercent": 10.48696,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          16.005574,
+          17.649483,
+          18.037032
+        ],
+        "speedup": 1.0
+      },
+      "scalar": {
+        "medianMs": 12.220674,
+        "p95Ms": 13.763109,
+        "oneCorePercent": 7.33909,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          11.515436,
+          12.220674,
+          12.76552
+        ],
+        "speedup": 1.444
+      },
+      "sse2": {
+        "medianMs": 9.465423,
+        "p95Ms": 10.615443,
+        "oneCorePercent": 5.6335,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          8.665199,
+          9.465423,
+          9.670671
+        ],
+        "speedup": 1.865
+      },
+      "avx2": {
+        "medianMs": 9.26192,
+        "p95Ms": 9.935728,
+        "oneCorePercent": 5.42436,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          8.511767,
+          9.264429,
+          9.26192
+        ],
+        "speedup": 1.906
+      }
+    },
+    {
+      "hz": 48000,
+      "voices": 7,
+      "moving": true,
+      "checked": 26208000,
+      "java": {
+        "medianMs": 4.551965,
+        "p95Ms": 5.152626,
+        "oneCorePercent": 2.7146,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          4.381511,
+          4.561712,
+          4.551965
+        ],
+        "speedup": 1.0
+      },
+      "scalar": {
+        "medianMs": 3.223255,
+        "p95Ms": 3.75367,
+        "oneCorePercent": 1.93352,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          3.106217,
+          3.223255,
+          3.256402
+        ],
+        "speedup": 1.412
+      },
+      "sse2": {
+        "medianMs": 2.73361,
+        "p95Ms": 3.150643,
+        "oneCorePercent": 1.57804,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          2.654362,
+          2.746358,
+          2.73361
+        ],
+        "speedup": 1.665
+      },
+      "avx2": {
+        "medianMs": 2.679536,
+        "p95Ms": 3.125869,
+        "oneCorePercent": 1.56639,
+        "maxError": 0,
+        "different": 0,
+        "trialsMs": [
+          2.679536,
+          2.745021,
+          2.642289
+        ],
+        "speedup": 1.699
+      }
+    }
+  ],
+  "result": "pass"
+}

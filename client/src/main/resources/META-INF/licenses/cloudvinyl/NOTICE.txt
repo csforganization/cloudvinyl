@@ -1,0 +1,23 @@
+This mod bundles JLayer (com.googlecode.soundlibs:jlayer:1.0.1.4) as a
+separately replaceable nested JAR. JLayer is an MP3 decoder by JavaZoom.
+Soundlibs packaging by Patrik Dudits. JLayer is distributed under the GNU
+Lesser General Public License, version 2.1. See LGPL-2.1.txt in this directory.
+JLayer sources:
+https://repo.maven.apache.org/maven2/com/googlecode/soundlibs/jlayer/1.0.1.4/jlayer-1.0.1.4-sources.jar
+
+JAAD (com.tianscar.javasound:jaad:0.9.4) decodes MPEG-4 AAC.
+Distributed under the Apache License 2.0. See Apache-2.0.txt.
+JAAD sources:
+https://repo.maven.apache.org/maven2/com/tianscar/javasound/jaad/0.9.4/jaad-0.9.4-sources.jar
+
+jFLAC (org.jflac:jflac-codec:1.5.2) decodes FLAC.
+Copyright (C) 2000-2003 Josh Coalson and the jFLAC contributors.
+Distributed under the GNU Library General Public License, version 2 or
+later. See LGPL-2.1.txt. Libraries remain separately replaceable nested JARs.
+jFLAC sources:
+https://repo.maven.apache.org/maven2/org/jflac/jflac-codec/1.5.2/jflac-codec-1.5.2-sources.jar
+
+No music recordings are included.
+
+The editable acoustic coefficient table is adapted from Channel.
+Copyright (C) 2025 USS_Shenzhou. See Channel.txt and GPL-3.0.txt here.

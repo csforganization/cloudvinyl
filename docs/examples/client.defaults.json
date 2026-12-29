@@ -1,0 +1,14 @@
+{
+  "previewVolume": 0.65,
+  "listen": true,
+  "covers": true,
+  "recordHistory": true,
+  "collectorJukebox": true,
+  "collectorReverb": true,
+  "nativeAcceleration": true,
+  "bassCompensation": true,
+  "pathTracing": true,
+  "reverbStrength": 0.65,
+  "songFilter": "OFF",
+  "keepUnknown": true
+}

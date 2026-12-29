@@ -1,0 +1,284 @@
+[cvsiplainfocus]
+[04:12:31] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=false paused=false screen=none power=vanilla hovered=1
+[04:12:32] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=vanilla hovered=1
+[04:12:33] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=vanilla hovered=1
+[04:12:33] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:12:33] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:12:33] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
+[04:12:33] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:12:33] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
+[04:12:33] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
+[04:12:33] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=2 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[1, 2]
+[04:12:34] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:12:36] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=1
+[04:12:37] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:12:37] [Render thread/INFO]: CV_TEST clock id=900001 pos=3442 epoch=1798488757342 bytes=352800 pipe=1541601272 start=286 state=paused sample=6467
+[04:12:37] [Render thread/INFO]: CV_TEST clock id=900002 pos=3332 epoch=1798488757345 bytes=300824 pipe=1252560752 start=192 state=paused sample=2847
+[04:12:40] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=0
+[04:12:42] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:12:42] [Render thread/INFO]: CV_TEST clock id=900001 pos=3442 epoch=1798488762949 bytes=352800 pipe=1541601272 start=286 state=paused sample=6467
+[04:12:42] [Render thread/INFO]: CV_TEST clock id=900002 pos=3332 epoch=1798488762949 bytes=300824 pipe=1252560752 start=192 state=paused sample=2847
+[04:12:43] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=0
+[04:12:45] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:12:46] [Render thread/INFO]: CV_TEST clock id=900001 pos=3442 epoch=1798488766002 bytes=352800 pipe=1541601272 start=286 state=paused sample=6467
+[04:12:46] [Render thread/INFO]: CV_TEST clock id=900002 pos=3332 epoch=1798488766002 bytes=300824 pipe=1252560752 start=192 state=paused sample=2847
+[04:12:46] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=0
+[04:12:49] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:12:49] [Render thread/INFO]: CV_TEST clock id=900001 pos=3442 epoch=1798488769259 bytes=352800 pipe=1541601272 start=286 state=paused sample=6467
+[04:12:49] [Render thread/INFO]: CV_TEST clock id=900002 pos=3332 epoch=1798488769259 bytes=300824 pipe=1252560752 start=192 state=paused sample=2847
+[04:12:49] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=0
+[04:12:52] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:12:52] [Render thread/INFO]: CV_TEST clock id=900001 pos=3442 epoch=1798488772459 bytes=352800 pipe=1541601272 start=286 state=paused sample=6467
+[04:12:52] [Render thread/INFO]: CV_TEST clock id=900002 pos=3332 epoch=1798488772459 bytes=300824 pipe=1252560752 start=192 state=paused sample=2847
+[04:12:52] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=vanilla hovered=1
+[04:12:53] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:12:53] [Render thread/INFO]: CV_TEST clock id=900001 pos=3726 epoch=1798488773031 bytes=374850 pipe=1541601272 start=286 state=playing sample=8143
+[04:12:53] [Render thread/INFO]: CV_TEST clock id=900002 pos=3616 epoch=1798488773032 bytes=344920 pipe=1252560752 start=192 state=playing sample=585
+[04:12:55] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=false screen=none power=vanilla hovered=1
+[04:12:56] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=1
+[04:12:57] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:12:57] [Render thread/INFO]: CV_TEST clock id=900001 pos=7053 epoch=1798488777108 bytes=683550 pipe=1541601272 start=286 state=paused sample=557
+[04:12:57] [Render thread/INFO]: CV_TEST clock id=900002 pos=6943 epoch=1798488777109 bytes=628408 pipe=1252560752 start=192 state=paused sample=882
+[04:12:59] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=1
+[04:13:02] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:13:02] [Render thread/INFO]: CV_TEST clock id=900001 pos=7053 epoch=1798488782771 bytes=683550 pipe=1541601272 start=286 state=paused sample=557
+[04:13:02] [Render thread/INFO]: CV_TEST clock id=900002 pos=6943 epoch=1798488782771 bytes=628408 pipe=1252560752 start=192 state=paused sample=882
+[04:13:03] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=vanilla hovered=1
+[04:13:03] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:13:03] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:13:03] [Render thread/INFO]: CV_TEST clock id=900001 pos=7520 epoch=1798488783552 bytes=705600 pipe=1541601272 start=286 state=playing sample=10230
+[04:13:03] [Render thread/INFO]: CV_TEST clock id=900002 pos=7411 epoch=1798488783552 bytes=672504 pipe=1252560752 start=192 state=playing sample=4255
+[04:13:03] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:13:03] [Render thread/INFO]: CV_TEST clock id=900001 pos=7654 epoch=1798488783685 bytes=727650 pipe=1541601272 start=286 state=playing sample=4849
+[04:13:03] [Render thread/INFO]: CV_TEST clock id=900002 pos=7544 epoch=1798488783686 bytes=683528 pipe=1252560752 start=192 state=playing sample=4388
+[04:13:03] [Render thread/INFO]: CV_TEST stopped native voice 900001
+[04:13:06] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:13:06] [Render thread/INFO]: CV_TEST clock id=900001 pos=10471 epoch=1798488786505 bytes=308700 pipe=1734540787 start=7897 state=playing sample=3116
+[04:13:06] [Render thread/INFO]: CV_TEST clock id=900002 pos=10363 epoch=1798488786505 bytes=940236 pipe=1252560752 start=192 state=playing sample=690
+[04:13:06] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:13:06] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:13:07] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=1
+[04:13:07] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:13:07] [Render thread/INFO]: CV_TEST clock id=900001 pos=11211 epoch=1798488787531 bytes=374850 pipe=1734540787 start=7897 state=paused sample=2498
+[04:13:07] [Render thread/INFO]: CV_TEST clock id=900002 pos=11103 epoch=1798488787531 bytes=1006380 pipe=1252560752 start=192 state=paused sample=75
+[04:13:07] [Render thread/INFO]: CV_TEST stopped native voice 900002
+[04:13:08] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=0
+[04:13:11] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=0
+[04:13:11] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:13:11] [Render thread/INFO]: CV_TEST clock id=900001 pos=11211 epoch=1798488791926 bytes=374850 pipe=1734540787 start=7897 state=paused sample=2498
+[04:13:12] [Render thread/INFO]: CV_TEST clock id=900002 pos=11103 epoch=1798488792727 bytes=1050476 pipe=1252560752 start=192 state=none sample=0
+[04:13:13] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=vanilla hovered=1
+[04:13:13] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:13:13] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:13:13] [Render thread/INFO]: CV_TEST clock id=900001 pos=12124 epoch=1798488793888 bytes=441000 pipe=1734540787 start=7897 state=playing sample=9407
+[04:13:13] [Render thread/INFO]: CV_TEST clock id=900002 pos=12015 epoch=1798488793888 bytes=100800 pipe=1405678204 start=11107 state=playing sample=2183
+[04:13:14] [Render thread/INFO]: CV_TEST DO single stopother
+[04:13:14] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:13:14] [Render thread/INFO]: CV_TEST DO single stoprecords
+[04:13:14] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:13:17] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:13:18] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:13:21] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:13:21] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:13:21] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:13:22] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=1 voices=1
+[04:13:22] [Render thread/INFO]: CV_TEST clock id=900001 pos=1551 epoch=1798488802801 bytes=198450 pipe=1681735026 start=110 state=playing sample=8378
+[04:13:25] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[3]
+[04:13:25] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:13:26] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=vanilla hovered=1
+[04:13:26] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=0 voices=0
+
+[cvsifocus]
+	- dynamic_fps 3.11.11
+[04:18:13] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=false paused=false screen=none power=FOCUSED hovered=1
+[04:18:14] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:18:15] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:18:15] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:18:15] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:18:15] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
+[04:18:15] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
+[04:18:15] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:18:15] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=2 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[1, 2]
+[04:18:15] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
+[04:18:16] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:18:19] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:18:19] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:18:19] [Render thread/INFO]: CV_TEST clock id=900001 pos=3657 epoch=1798489099903 bytes=352800 pipe=2104747978 start=446 state=paused sample=8349
+[04:18:19] [Render thread/INFO]: CV_TEST clock id=900002 pos=3502 epoch=1798489099907 bytes=316572 pipe=1061687345 start=307 state=paused sample=1578
+[04:18:22] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:18:22] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:18:25] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:18:25] [Render thread/INFO]: CV_TEST clock id=900001 pos=3657 epoch=1798489105623 bytes=352800 pipe=2104747978 start=446 state=paused sample=8349
+[04:18:25] [Render thread/INFO]: CV_TEST clock id=900002 pos=3502 epoch=1798489105625 bytes=316572 pipe=1061687345 start=307 state=paused sample=1578
+[04:18:26] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:18:26] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:18:29] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:18:29] [Render thread/INFO]: CV_TEST clock id=900001 pos=3657 epoch=1798489109327 bytes=352800 pipe=2104747978 start=446 state=paused sample=8349
+[04:18:29] [Render thread/INFO]: CV_TEST clock id=900002 pos=3502 epoch=1798489109327 bytes=316572 pipe=1061687345 start=307 state=paused sample=1578
+[04:18:29] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:18:30] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:18:32] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:18:32] [Render thread/INFO]: CV_TEST clock id=900001 pos=3657 epoch=1798489112783 bytes=352800 pipe=2104747978 start=446 state=paused sample=8349
+[04:18:32] [Render thread/INFO]: CV_TEST clock id=900002 pos=3502 epoch=1798489112786 bytes=316572 pipe=1061687345 start=307 state=paused sample=1578
+[04:18:33] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:18:33] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:18:36] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:18:36] [Render thread/INFO]: CV_TEST clock id=900001 pos=3657 epoch=1798489116366 bytes=352800 pipe=2104747978 start=446 state=paused sample=8349
+[04:18:36] [Render thread/INFO]: CV_TEST clock id=900002 pos=3502 epoch=1798489116366 bytes=316572 pipe=1061687345 start=307 state=paused sample=1578
+[04:18:36] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:18:36] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:18:36] [Render thread/INFO]: CV_TEST clock id=900001 pos=3885 epoch=1798489116951 bytes=374850 pipe=2104747978 start=446 state=playing sample=7672
+[04:18:36] [Render thread/INFO]: CV_TEST clock id=900002 pos=3730 epoch=1798489116951 bytes=338620 pipe=1061687345 start=307 state=playing sample=3265
+[04:18:39] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=false screen=none power=HOVERED hovered=1
+[04:18:40] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=HOVERED hovered=1
+[04:18:41] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:18:41] [Render thread/INFO]: CV_TEST clock id=900001 pos=7328 epoch=1798489121211 bytes=683550 pipe=2104747978 start=446 state=paused sample=4791
+[04:18:41] [Render thread/INFO]: CV_TEST clock id=900002 pos=7173 epoch=1798489121213 bytes=639432 pipe=1061687345 start=307 state=paused sample=1965
+[04:18:44] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:18:45] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:18:47] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:18:47] [Render thread/INFO]: CV_TEST clock id=900001 pos=7328 epoch=1798489127675 bytes=683550 pipe=2104747978 start=446 state=paused sample=4791
+[04:18:47] [Render thread/INFO]: CV_TEST clock id=900002 pos=7173 epoch=1798489127675 bytes=639432 pipe=1061687345 start=307 state=paused sample=1965
+[04:18:48] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:18:48] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:18:48] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:18:48] [Render thread/INFO]: CV_TEST clock id=900001 pos=7765 epoch=1798489128502 bytes=727650 pipe=2104747978 start=446 state=playing sample=2027
+[04:18:48] [Render thread/INFO]: CV_TEST clock id=900002 pos=7611 epoch=1798489128504 bytes=683528 pipe=1061687345 start=307 state=playing sample=1566
+[04:18:48] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:18:48] [Render thread/INFO]: CV_TEST clock id=900001 pos=7941 epoch=1798489128679 bytes=727650 pipe=2104747978 start=446 state=playing sample=10024
+[04:18:48] [Render thread/INFO]: CV_TEST clock id=900002 pos=7786 epoch=1798489128679 bytes=694552 pipe=1061687345 start=307 state=playing sample=4050
+[04:18:48] [Render thread/INFO]: CV_TEST stopped native voice 900001
+[04:18:51] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:18:51] [Render thread/INFO]: CV_TEST clock id=900001 pos=10813 epoch=1798489131552 bytes=308700 pipe=1055924544 start=8122 state=playing sample=8760
+[04:18:51] [Render thread/INFO]: CV_TEST clock id=900002 pos=10659 epoch=1798489131552 bytes=935520 pipe=1061687345 start=307 state=playing sample=1126
+[04:18:51] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:18:51] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:18:52] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:18:52] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:18:52] [Render thread/INFO]: CV_TEST clock id=900001 pos=11748 epoch=1798489132827 bytes=396900 pipe=1055924544 start=8122 state=paused sample=5585
+[04:18:52] [Render thread/INFO]: CV_TEST clock id=900002 pos=11594 epoch=1798489132828 bytes=1031592 pipe=1061687345 start=307 state=paused sample=1101
+[04:18:53] [Render thread/INFO]: CV_TEST stopped native voice 900002
+[04:18:54] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:18:54] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:18:57] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:18:58] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:18:58] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:18:58] [Render thread/INFO]: CV_TEST clock id=900001 pos=11748 epoch=1798489138434 bytes=396900 pipe=1055924544 start=8122 state=paused sample=5585
+[04:18:59] [Render thread/INFO]: CV_TEST clock id=900002 pos=11594 epoch=1798489139234 bytes=1075688 pipe=1061687345 start=307 state=none sample=0
+[04:18:59] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:19:00] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:19:00] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:19:00] [Render thread/INFO]: CV_TEST clock id=900001 pos=12571 epoch=1798489140532 bytes=463050 pipe=1055924544 start=8122 state=playing sample=8731
+[04:19:00] [Render thread/INFO]: CV_TEST clock id=900002 pos=12416 epoch=1798489140532 bytes=94500 pipe=1096814443 start=11606 state=playing sample=629
+[04:19:00] [Render thread/INFO]: CV_TEST DO single stopother
+[04:19:01] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:19:01] [Render thread/INFO]: CV_TEST DO single stoprecords
+[04:19:01] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:19:04] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:19:05] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:19:08] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:19:08] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:19:08] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:19:09] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=1 voices=1
+[04:19:09] [Render thread/INFO]: CV_TEST clock id=900001 pos=1532 epoch=1798489149682 bytes=198450 pipe=1577360165 start=247 state=playing sample=1322
+[04:19:12] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[3]
+[04:19:12] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:19:13] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:19:13] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=0 voices=0
+
+[cvsipackfocus]
+	- dynamic_fps 3.11.11
+[04:46:16] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=false paused=false screen=none power=FOCUSED hovered=1
+[04:46:17] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:46:17] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:46:18] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:46:18] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:46:18] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:46:18] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
+[04:46:18] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
+[04:46:18] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
+[04:46:18] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 2/8 other=[] serials=[1, 2]
+[04:46:21] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:46:21] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:46:21] [Render thread/INFO]: CV_TEST clock id=900001 pos=3034 epoch=1798490781625 bytes=330750 pipe=861321510 start=211 state=paused sample=3380
+[04:46:21] [Render thread/INFO]: CV_TEST clock id=900002 pos=2855 epoch=1798490781627 bytes=269324 pipe=434855047 start=92 state=paused sample=2133
+[04:46:24] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:46:24] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:46:27] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:46:27] [Render thread/INFO]: CV_TEST clock id=900001 pos=3034 epoch=1798490787119 bytes=330750 pipe=861321510 start=211 state=paused sample=3380
+[04:46:27] [Render thread/INFO]: CV_TEST clock id=900002 pos=2855 epoch=1798490787119 bytes=269324 pipe=434855047 start=92 state=paused sample=2133
+[04:46:27] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:46:27] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:46:30] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:46:30] [Render thread/INFO]: CV_TEST clock id=900001 pos=3034 epoch=1798490790276 bytes=330750 pipe=861321510 start=211 state=paused sample=3380
+[04:46:30] [Render thread/INFO]: CV_TEST clock id=900002 pos=2855 epoch=1798490790276 bytes=269324 pipe=434855047 start=92 state=paused sample=2133
+[04:46:30] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:46:30] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:46:33] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:46:33] [Render thread/INFO]: CV_TEST clock id=900001 pos=3034 epoch=1798490793282 bytes=330750 pipe=861321510 start=211 state=paused sample=3380
+[04:46:33] [Render thread/INFO]: CV_TEST clock id=900002 pos=2855 epoch=1798490793282 bytes=269324 pipe=434855047 start=92 state=paused sample=2133
+[04:46:33] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:46:33] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:46:36] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:46:36] [Render thread/INFO]: CV_TEST clock id=900001 pos=3034 epoch=1798490796416 bytes=330750 pipe=861321510 start=211 state=paused sample=3380
+[04:46:36] [Render thread/INFO]: CV_TEST clock id=900002 pos=2855 epoch=1798490796416 bytes=269324 pipe=434855047 start=92 state=paused sample=2133
+[04:46:36] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:46:36] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:46:36] [Render thread/INFO]: CV_TEST clock id=900001 pos=3283 epoch=1798490796877 bytes=352800 pipe=861321510 start=211 state=playing sample=3645
+[04:46:36] [Render thread/INFO]: CV_TEST clock id=900002 pos=3104 epoch=1798490796877 bytes=288224 pipe=434855047 start=92 state=playing sample=3502
+[04:46:39] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=false screen=none power=HOVERED hovered=1
+[04:46:40] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=HOVERED hovered=1
+[04:46:40] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:46:40] [Render thread/INFO]: CV_TEST clock id=900001 pos=6488 epoch=1798490800610 bytes=639450 pipe=861321510 start=211 state=paused sample=1439
+[04:46:40] [Render thread/INFO]: CV_TEST clock id=900002 pos=6309 epoch=1798490800610 bytes=571724 pipe=434855047 start=92 state=paused sample=509
+[04:46:43] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:46:43] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:46:46] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:46:46] [Render thread/INFO]: CV_TEST clock id=900001 pos=6488 epoch=1798490806149 bytes=639450 pipe=861321510 start=211 state=paused sample=1439
+[04:46:46] [Render thread/INFO]: CV_TEST clock id=900002 pos=6309 epoch=1798490806149 bytes=571724 pipe=434855047 start=92 state=paused sample=509
+[04:46:46] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:46:46] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:46:46] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:46:46] [Render thread/INFO]: CV_TEST clock id=900001 pos=7004 epoch=1798490806863 bytes=683550 pipe=861321510 start=211 state=playing sample=1968
+[04:46:46] [Render thread/INFO]: CV_TEST clock id=900002 pos=6825 epoch=1798490806863 bytes=626844 pipe=434855047 start=92 state=playing sample=4977
+[04:46:47] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:46:47] [Render thread/INFO]: CV_TEST clock id=900001 pos=7158 epoch=1798490807017 bytes=683550 pipe=861321510 start=211 state=playing sample=8554
+[04:46:47] [Render thread/INFO]: CV_TEST clock id=900002 pos=6979 epoch=1798490807017 bytes=648892 pipe=434855047 start=92 state=playing sample=538
+[04:46:47] [Render thread/INFO]: CV_TEST stopped native voice 900001
+[04:46:49] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:46:49] [Render thread/INFO]: CV_TEST clock id=900001 pos=10059 epoch=1798490809919 bytes=308700 pipe=520321276 start=7397 state=playing sample=6879
+[04:46:49] [Render thread/INFO]: CV_TEST clock id=900002 pos=9881 epoch=1798490809919 bytes=883560 pipe=434855047 start=92 state=playing sample=1704
+[04:46:50] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:46:50] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:46:50] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:46:50] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:46:50] [Render thread/INFO]: CV_TEST clock id=900001 pos=10692 epoch=1798490810717 bytes=374850 pipe=520321276 start=7397 state=paused sample=2028
+[04:46:50] [Render thread/INFO]: CV_TEST clock id=900002 pos=10514 epoch=1798490810717 bytes=940260 pipe=434855047 start=92 state=paused sample=1578
+[04:46:50] [Render thread/INFO]: CV_TEST stopped native voice 900002
+[04:46:51] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:46:51] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0
+[04:46:54] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:46:54] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0
+[04:46:55] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[04:46:55] [Render thread/INFO]: CV_TEST clock id=900001 pos=10692 epoch=1798490815100 bytes=374850 pipe=520321276 start=7397 state=paused sample=2028
+[04:46:55] [Render thread/INFO]: CV_TEST clock id=900002 pos=10514 epoch=1798490815900 bytes=965460 pipe=434855047 start=92 state=none sample=0
+[04:46:56] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[04:46:56] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:46:56] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[04:46:56] [Render thread/INFO]: CV_TEST clock id=900001 pos=11523 epoch=1798490816930 bytes=441000 pipe=520321276 start=7397 state=playing sample=5644
+[04:46:56] [Render thread/INFO]: CV_TEST clock id=900002 pos=11344 epoch=1798490816930 bytes=94500 pipe=494700684 start=10516 state=playing sample=2041
+[04:46:57] [Render thread/INFO]: CV_TEST DO single stopother
+[04:46:57] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[04:46:57] [Render thread/INFO]: CV_TEST DO single stoprecords
+[04:46:57] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:47:00] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:47:01] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:47:04] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:47:04] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:47:04] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:47:05] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=1 voices=1
+[04:47:05] [Render thread/INFO]: CV_TEST clock id=900001 pos=1607 epoch=1798490825858 bytes=220500 pipe=506702530 start=95 state=playing sample=646
+[04:47:08] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[3]
+[04:47:08] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:47:09] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=1
+[04:47:09] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=0 voices=0

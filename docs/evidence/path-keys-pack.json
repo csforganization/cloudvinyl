@@ -1,0 +1,31 @@
+{
+  "instance": "cvsipathkeys",
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "input": "X11 XTest through GLFW",
+  "views": {
+    "before": "debug=false slot=2 lines=0 labels=0 overlay=false",
+    "on": "debug=true slot=2 lines=77 labels=1 overlay=false",
+    "off": "debug=false slot=2 lines=0 labels=0 overlay=false",
+    "hotbar": "debug=false slot=7 lines=0 labels=0 overlay=false"
+  },
+  "checks": [
+    "Held F3+8 toggles once. Second press hides paths without opening the debug HUD or switching slots.",
+    "Unmodified 8 still selects slot 8.",
+    "Changing visualization does not contact the audio service."
+  ],
+  "packMods": 130,
+  "mods": {
+    "betterf3": "19.0.1",
+    "meshelium": "1.6.2+mc26.2",
+    "sodium": "0.9.2+mc26.2"
+  },
+  "enabledNotice": "panel= hud=云胶唱片 · 声路显示已开启 · 绿直达 黄绕行 红穿透 紫反射 蓝流体 failed=false duration=0",
+  "disabledNotice": "panel= hud=云胶唱片 · 声路显示已关闭 failed=false duration=0",
+  "requests": {
+    "/api/v3/song/detail": 1,
+    "/api/song/enhance/player/url": 1,
+    "/signal/900031/lossless.flac": 1
+  },
+  "result": "pass"
+}

@@ -1,0 +1,9 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsibareds",
+  "checks": [
+    "dedicated server, only CloudVinyl + Fabric API, default configuration and reload"
+  ],
+  "result": "pass"
+}

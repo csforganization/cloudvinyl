@@ -1,0 +1,28 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsinetds",
+  "loader": "0.19.3",
+  "api": "0.154.0",
+  "trackId": "3472139655",
+  "metadataFields": [
+    "artist",
+    "durationMs",
+    "id",
+    "title"
+  ],
+  "ordinary": 1,
+  "collector": 1,
+  "blanksBefore": 5,
+  "blanksAfter": 4,
+  "checks": [
+    "public metadata lookup",
+    "OP grant",
+    "both lists persisted",
+    "reload",
+    "engraving",
+    "no playback",
+    "released cover textures on client disconnect and cleared session state"
+  ],
+  "result": "pass"
+}

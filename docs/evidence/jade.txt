@@ -1,0 +1,85 @@
+[cvsijadea]
+	- jade 26.2.11+fabric
+[04:37:26] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  未绑定 · 潜行右键选歌.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@5e19fe1d
+[04:37:29] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  已绑定 · 手持空白唱片右键.  松林夜航 · 青苔电台.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@76bae6d
+[04:37:32] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  已绑定 · 手持空白唱片右键.  琥珀色车站 · WINDMILL.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@2c6fcbf3
+[04:37:33] [Render thread/INFO]: CV_TEST jade length=100 seconds=5 progress=0.00999999 text=刻录机.  刻录中 · 还剩 5 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@19a6f2d3
+[04:37:35] [Render thread/INFO]: CV_TEST jade length=100 seconds=3 progress=0.39999998 text=刻录机.  刻录中 · 还剩 3 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@58f39735
+[04:37:35] [Render thread/INFO]: CV_TEST jade length=100 seconds=3 progress=0.52 text=刻录机.  刻录中 · 还剩 3 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@61f87f52
+[04:37:36] [Render thread/INFO]: CV_TEST jade length=100 seconds=2 progress=0.61 text=刻录机.  刻录中 · 还剩 2 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@5d2577d8
+[04:37:36] [Render thread/INFO]: CV_TEST jade length=100 seconds=2 progress=0.69 text=刻录机.  刻录中 · 还剩 2 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@47313e46
+[04:37:37] [Render thread/INFO]: CV_TEST jade length=100 seconds=2 progress=0.77 text=刻录机.  刻录中 · 还剩 2 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@4c3857c0
+[04:37:37] [Render thread/INFO]: CV_TEST jade length=100 seconds=1 progress=0.85 text=刻录机.  刻录中 · 还剩 1 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@4cfd7429
+[04:37:37] [Render thread/INFO]: CV_TEST jade length=100 seconds=1 progress=0.94 text=刻录机.  刻录中 · 还剩 1 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@67b5b200
+[04:37:38] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  刻录完成 · 右键取碟.  琥珀色车站 · WINDMILL.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@30a9ec52
+[04:37:49] [Render thread/INFO]: CV_TEST PASS pointer jadeSettings at 446,149
+[04:37:50] [Render thread/INFO]: CV_TEST engraver=true jukebox=true engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+[04:37:51] [Render thread/INFO]: CV_TEST engraver=true jukebox=true engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+[04:37:54] [Render thread/INFO]: CV_TEST engraver=false jukebox=true
+[04:37:55] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@2a10df39
+[04:37:56] [Render thread/INFO]: CV_TEST PASS pointer jadeSettings at 446,149
+[04:37:58] [Render thread/INFO]: CV_TEST engraver=false jukebox=true engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+[04:37:58] [Render thread/INFO]: CV_TEST engraver=false jukebox=true engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+[04:38:01] [Render thread/INFO]: CV_TEST engraver=true jukebox=false
+[04:38:01] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  刻录完成 · 右键取碟.  琥珀色车站 · WINDMILL.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@2b75124e
+[04:38:03] [Render thread/INFO]: CV_TEST PASS pointer jadeSettings at 446,149
+[04:38:04] [Render thread/INFO]: CV_TEST engraver=true jukebox=false engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+[04:38:04] [Render thread/INFO]: CV_TEST engraver=true jukebox=false engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+[04:38:06] [Render thread/INFO]: CV_TEST engraver=true jukebox=true
+[04:38:12] [Render thread/INFO]: CV_TEST PASS pointer jadeSettings at 446,149
+[04:38:13] [Render thread/INFO]: CV_TEST engraver=true jukebox=true engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+[04:38:14] [Render thread/INFO]: CV_TEST engraver=true jukebox=true engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+
+[cvsijadeb]
+	- jade 26.2.11+fabric
+[04:38:43] [Render thread/INFO]: CV_TEST engraver=true jukebox=false
+[04:38:44] [Render thread/INFO]: CV_TEST PASS pointer jadeSettings at 446,149
+[04:38:45] [Render thread/INFO]: CV_TEST engraver=true jukebox=false engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+[04:38:45] [Render thread/INFO]: CV_TEST engraver=true jukebox=false engraver@468,200 云胶唱片/刻录机状态 binder@468,226 云胶唱片/铭刻台状态 channel_station@468,252 云胶唱片/调谐台状态 jukebox@468,278 云胶唱片/唱片机播放信息 save@585,465
+[04:38:49] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  刻录完成 · 右键取碟.  琥珀色车站 · WINDMILL.  CloudVinyl · 云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@4d5f0eff
+[04:38:49] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  已绑定 · 手持空白唱片右键.  琥珀色车站 · WINDMILL.  CloudVinyl · 云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@48998878
+
+[cvsipackjadea]
+	- jade 26.2.11+fabric
+[04:42:11] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  未绑定 · 潜行右键选歌.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@c84aa03
+[04:42:13] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  已绑定 · 手持空白唱片右键.  松林夜航 · 青苔电台.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@2f9406b5
+[04:42:15] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  已绑定 · 手持空白唱片右键.  琥珀色车站 · WINDMILL.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@592e432d
+[04:42:16] [Render thread/INFO]: CV_TEST jade length=220 seconds=11 progress=0.013636351 text=刻录机.  刻录中 · 还剩 11 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@73abc68
+[04:42:17] [Render thread/INFO]: CV_TEST jade length=220 seconds=10 progress=0.16363639 text=刻录机.  刻录中 · 还剩 10 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@61faeb57
+[04:42:18] [Render thread/INFO]: CV_TEST jade length=220 seconds=9 progress=0.21818179 text=刻录机.  刻录中 · 还剩 9 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@7b81ad77
+[04:42:18] [Render thread/INFO]: CV_TEST jade length=220 seconds=9 progress=0.25454545 text=刻录机.  刻录中 · 还剩 9 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@4b88aabc
+[04:42:19] [Render thread/INFO]: CV_TEST jade length=220 seconds=8 progress=0.2909091 text=刻录机.  刻录中 · 还剩 8 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@2f621715
+[04:42:19] [Render thread/INFO]: CV_TEST jade length=220 seconds=8 progress=0.3272727 text=刻录机.  刻录中 · 还剩 8 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@1629999b
+[04:42:20] [Render thread/INFO]: CV_TEST jade length=220 seconds=7 progress=0.36363637 text=刻录机.  刻录中 · 还剩 7 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@75978a94
+[04:42:20] [Render thread/INFO]: CV_TEST jade length=220 seconds=7 progress=0.39999998 text=刻录机.  刻录中 · 还剩 7 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@46f70579
+[04:42:20] [Render thread/INFO]: CV_TEST jade length=220 seconds=7 progress=0.43636364 text=刻录机.  刻录中 · 还剩 7 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@7c78d9d5
+[04:42:21] [Render thread/INFO]: CV_TEST jade length=220 seconds=6 progress=0.47727275 text=刻录机.  刻录中 · 还剩 6 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@2a205f6d
+[04:42:21] [Render thread/INFO]: CV_TEST jade length=220 seconds=6 progress=0.51363635 text=刻录机.  刻录中 · 还剩 6 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@64bdb0f9
+[04:42:22] [Render thread/INFO]: CV_TEST jade length=220 seconds=5 progress=0.55 text=刻录机.  刻录中 · 还剩 5 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@341567e4
+[04:42:22] [Render thread/INFO]: CV_TEST jade length=220 seconds=5 progress=0.5863637 text=刻录机.  刻录中 · 还剩 5 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@74992c05
+[04:42:23] [Render thread/INFO]: CV_TEST jade length=220 seconds=5 progress=0.6272727 text=刻录机.  刻录中 · 还剩 5 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@e6dd339
+[04:42:23] [Render thread/INFO]: CV_TEST jade length=220 seconds=4 progress=0.6636363 text=刻录机.  刻录中 · 还剩 4 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@7e9a68aa
+[04:42:23] [Render thread/INFO]: CV_TEST jade length=220 seconds=4 progress=0.7 text=刻录机.  刻录中 · 还剩 4 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@38b39dc
+[04:42:24] [Render thread/INFO]: CV_TEST jade length=220 seconds=3 progress=0.7409091 text=刻录机.  刻录中 · 还剩 3 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@3b21de9f
+[04:42:24] [Render thread/INFO]: CV_TEST jade length=220 seconds=3 progress=0.78181815 text=刻录机.  刻录中 · 还剩 3 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@427903d5
+[04:42:25] [Render thread/INFO]: CV_TEST jade length=220 seconds=2 progress=0.8181818 text=刻录机.  刻录中 · 还剩 2 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@66436031
+[04:42:25] [Render thread/INFO]: CV_TEST jade length=220 seconds=2 progress=0.8590909 text=刻录机.  刻录中 · 还剩 2 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@2aec4340
+[04:42:26] [Render thread/INFO]: CV_TEST jade length=220 seconds=2 progress=0.8954545 text=刻录机.  刻录中 · 还剩 2 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@42fbd7df
+[04:42:26] [Render thread/INFO]: CV_TEST jade length=220 seconds=1 progress=0.9318182 text=刻录机.  刻录中 · 还剩 1 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@483474ef
+[04:42:26] [Render thread/INFO]: CV_TEST jade length=220 seconds=1 progress=0.96818185 text=刻录机.  刻录中 · 还剩 1 秒.  琥珀色车站 · WINDMILL.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@3df8f75e
+[04:42:27] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  刻录完成 · 右键取碟.  琥珀色车站 · WINDMILL.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@32d00d64
+[04:42:37] [Render thread/INFO]: CV_TEST PASS pointer jadeSettings at 446,109
+[04:42:38] [Render thread/INFO]: CV_TEST engraver=true jukebox=true engraver@468,160 云胶唱片/刻录机状态 binder@468,186 云胶唱片/铭刻台状态 channel_station@468,212 云胶唱片/调谐台状态 jukebox@468,238 云胶唱片/唱片机播放信息 save@585,385
+[04:42:38] [Render thread/INFO]: CV_TEST engraver=true jukebox=true engraver@468,160 云胶唱片/刻录机状态 binder@468,186 云胶唱片/铭刻台状态 channel_station@468,212 云胶唱片/调谐台状态 jukebox@468,238 云胶唱片/唱片机播放信息 save@585,385
+[04:42:41] [Render thread/INFO]: CV_TEST engraver=false jukebox=true
+[04:42:42] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@4042c14e
+[04:42:43] [Render thread/INFO]: CV_TEST PASS pointer jadeSettings at 446,109
+[04:42:44] [Render thread/INFO]: CV_TEST engraver=false jukebox=true engraver@468,160 云胶唱片/刻录机状态 binder@468,186 云胶唱片/铭刻台状态 channel_station@468,212 云胶唱片/调谐台状态 jukebox@468,238 云胶唱片/唱片机播放信息 save@585,385
+[04:42:44] [Render thread/INFO]: CV_TEST engraver=false jukebox=true engraver@468,160 云胶唱片/刻录机状态 binder@468,186 云胶唱片/铭刻台状态 channel_station@468,212 云胶唱片/调谐台状态 jukebox@468,238 云胶唱片/唱片机播放信息 save@585,385
+[04:42:47] [Render thread/INFO]: CV_TEST engraver=true jukebox=false
+[04:42:47] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  刻录完成 · 右键取碟.  琥珀色车站 · WINDMILL.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@7354ee8b
+[04:42:48] [Render thread/INFO]: CV_TEST PASS pointer jadeSettings at 446,109
+[04:42:49] [Render thread/INFO]: CV_TEST engraver=true jukebox=false engraver@468,160 云胶唱片/刻录机状态 binder@468,186 云胶唱片/铭刻台状态 channel_station@468,212 云胶唱片/调谐台状态 jukebox@468,238 云胶唱片/唱片机播放信息 save@585,385
+[04:42:50] [Render thread/INFO]: CV_TEST engraver=true jukebox=false engraver@468,160 云胶唱片/刻录机状态 binder@468,186 云胶唱片/铭刻台状态 channel_station@468,212 云胶唱片/调谐台状态 jukebox@468,238 云胶唱片/唱片机播放信息 save@585,385
+[04:42:52] [Render thread/INFO]: CV_TEST engraver=true jukebox=true
+[04:42:57] [Render thread/INFO]: CV_TEST jade length=0 seconds=0 progress=0.0 text=刻录机.  已绑定 · 手持空白唱片右键.  琥珀色车站 · WINDMILL.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@5ffb397e

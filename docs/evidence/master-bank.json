@@ -1,0 +1,717 @@
+{
+  "instance": "cvsifullband",
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "testSha256": "437fe1fa0628a14adb567384509c665cb1a76490cf8cca81c38886a75931badc",
+  "checks": [
+    "Full real tuning job, 33rd disc rejected, no partial release, single master in the first free slot",
+    "31 preloaded followers, both clients idle, zero song requests",
+    "All 32 clocks agree, one local signal per listener, far listener hears five followers outside master radius",
+    "Withdrawing the master stops all 31 followers and releases both client audio pools"
+  ],
+  "observations": {
+    "waiting": "deck=0 disc=empty playing=false ticks=0\ndeck=-16 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-15 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-14 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-13 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-12 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-11 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-10 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-9 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-8 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-7 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-6 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-5 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-4 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-3 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-2 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-1 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=1 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=3 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=5 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=6 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=7 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=8 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=9 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=10 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=11 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=12 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=13 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=14 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=15 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER",
+    "started": "deck=0 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=MASTER\ndeck=-16 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-15 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-14 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-13 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-12 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-11 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-10 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-9 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-8 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-7 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-6 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-5 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-4 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-3 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-2 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-1 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=1 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=3 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=4 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=5 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=6 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=7 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=8 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=9 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=10 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=11 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=12 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=13 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=14 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=15 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER",
+    "active": "deck=0 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=MASTER\ndeck=-16 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-15 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-14 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-13 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-12 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-11 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-10 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-9 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-8 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-7 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-6 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-5 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-4 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-3 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-2 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-1 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=1 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=3 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=4 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=5 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=6 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=7 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=8 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=9 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=10 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=11 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=12 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=13 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=14 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=15 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER",
+    "stopped": "deck=0 disc=empty playing=false ticks=0\ndeck=-16 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-15 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-14 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-13 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-12 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-11 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-10 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-9 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-8 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-7 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-6 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-5 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-4 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-3 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-2 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=-1 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=1 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=3 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=5 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=6 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=7 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=8 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=9 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=10 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=11 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=12 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=13 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=14 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER\ndeck=15 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER"
+  },
+  "listeners": {
+    "near": {
+      "mix": "mix tracked=32 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]",
+      "heads": [
+        {
+          "-3": {
+            "state": 4114,
+            "sample": 60269,
+            "silence": 0,
+            "cursor": 812686251,
+            "queued": 12600,
+            "offset": 2612,
+            "rate": 44100
+          },
+          "-2": {
+            "state": 4114,
+            "sample": 60269,
+            "silence": 0,
+            "cursor": 385266252,
+            "queued": 12600,
+            "offset": 2612,
+            "rate": 44100
+          },
+          "-1": {
+            "state": 4114,
+            "sample": 60269,
+            "silence": 0,
+            "cursor": 1459518465,
+            "queued": 12600,
+            "offset": 2612,
+            "rate": 44100
+          },
+          "0": {
+            "state": 4114,
+            "sample": 60269,
+            "silence": 0,
+            "cursor": 777837273,
+            "queued": 12600,
+            "offset": 2612,
+            "rate": 44100
+          },
+          "1": {
+            "state": 4114,
+            "sample": 60269,
+            "silence": 0,
+            "cursor": 449163642,
+            "queued": 12600,
+            "offset": 2612,
+            "rate": 44100
+          },
+          "2": {
+            "state": 4114,
+            "sample": 60269,
+            "silence": 0,
+            "cursor": 956433596,
+            "queued": 12600,
+            "offset": 2612,
+            "rate": 44100
+          },
+          "3": {
+            "state": 4114,
+            "sample": 60268,
+            "silence": 0,
+            "cursor": 481917417,
+            "queued": 12600,
+            "offset": 2611,
+            "rate": 44100
+          }
+        },
+        {
+          "-3": {
+            "state": 4114,
+            "sample": 74381,
+            "silence": 0,
+            "cursor": 812686251,
+            "queued": 12600,
+            "offset": 974,
+            "rate": 44100
+          },
+          "-2": {
+            "state": 4114,
+            "sample": 74381,
+            "silence": 0,
+            "cursor": 385266252,
+            "queued": 12600,
+            "offset": 974,
+            "rate": 44100
+          },
+          "-1": {
+            "state": 4114,
+            "sample": 74381,
+            "silence": 0,
+            "cursor": 1459518465,
+            "queued": 12600,
+            "offset": 974,
+            "rate": 44100
+          },
+          "0": {
+            "state": 4114,
+            "sample": 74381,
+            "silence": 0,
+            "cursor": 777837273,
+            "queued": 12600,
+            "offset": 974,
+            "rate": 44100
+          },
+          "1": {
+            "state": 4114,
+            "sample": 74381,
+            "silence": 0,
+            "cursor": 449163642,
+            "queued": 12600,
+            "offset": 974,
+            "rate": 44100
+          },
+          "2": {
+            "state": 4114,
+            "sample": 74381,
+            "silence": 0,
+            "cursor": 956433596,
+            "queued": 12600,
+            "offset": 974,
+            "rate": 44100
+          },
+          "3": {
+            "state": 4114,
+            "sample": 74380,
+            "silence": 0,
+            "cursor": 481917417,
+            "queued": 12600,
+            "offset": 973,
+            "rate": 44100
+          }
+        },
+        {
+          "-3": {
+            "state": 4114,
+            "sample": 89433,
+            "silence": 0,
+            "cursor": 812686251,
+            "queued": 12600,
+            "offset": 276,
+            "rate": 44100
+          },
+          "-2": {
+            "state": 4114,
+            "sample": 89433,
+            "silence": 0,
+            "cursor": 385266252,
+            "queued": 12600,
+            "offset": 276,
+            "rate": 44100
+          },
+          "-1": {
+            "state": 4114,
+            "sample": 89433,
+            "silence": 0,
+            "cursor": 1459518465,
+            "queued": 12600,
+            "offset": 276,
+            "rate": 44100
+          },
+          "0": {
+            "state": 4114,
+            "sample": 89433,
+            "silence": 0,
+            "cursor": 777837273,
+            "queued": 12600,
+            "offset": 276,
+            "rate": 44100
+          },
+          "1": {
+            "state": 4114,
+            "sample": 89433,
+            "silence": 0,
+            "cursor": 449163642,
+            "queued": 12600,
+            "offset": 276,
+            "rate": 44100
+          },
+          "2": {
+            "state": 4114,
+            "sample": 89433,
+            "silence": 0,
+            "cursor": 956433596,
+            "queued": 12600,
+            "offset": 276,
+            "rate": 44100
+          },
+          "3": {
+            "state": 4114,
+            "sample": 89433,
+            "silence": 0,
+            "cursor": 481917417,
+            "queued": 12600,
+            "offset": 276,
+            "rate": 44100
+          }
+        },
+        {
+          "-3": {
+            "state": 4114,
+            "sample": 103075,
+            "silence": 0,
+            "cursor": 812686251,
+            "queued": 12600,
+            "offset": 1318,
+            "rate": 44100
+          },
+          "-2": {
+            "state": 4114,
+            "sample": 103075,
+            "silence": 0,
+            "cursor": 385266252,
+            "queued": 12600,
+            "offset": 1318,
+            "rate": 44100
+          },
+          "-1": {
+            "state": 4114,
+            "sample": 103075,
+            "silence": 0,
+            "cursor": 1459518465,
+            "queued": 12600,
+            "offset": 1318,
+            "rate": 44100
+          },
+          "0": {
+            "state": 4114,
+            "sample": 103075,
+            "silence": 0,
+            "cursor": 777837273,
+            "queued": 12600,
+            "offset": 1318,
+            "rate": 44100
+          },
+          "1": {
+            "state": 4114,
+            "sample": 103075,
+            "silence": 0,
+            "cursor": 449163642,
+            "queued": 12600,
+            "offset": 1318,
+            "rate": 44100
+          },
+          "2": {
+            "state": 4114,
+            "sample": 103075,
+            "silence": 0,
+            "cursor": 956433596,
+            "queued": 12600,
+            "offset": 1318,
+            "rate": 44100
+          },
+          "3": {
+            "state": 4114,
+            "sample": 103075,
+            "silence": 0,
+            "cursor": 481917417,
+            "queued": 12600,
+            "offset": 1318,
+            "rate": 44100
+          }
+        },
+        {
+          "-3": {
+            "state": 4114,
+            "sample": 119069,
+            "silence": 0,
+            "cursor": 812686251,
+            "queued": 12600,
+            "offset": 1562,
+            "rate": 44100
+          },
+          "-2": {
+            "state": 4114,
+            "sample": 119069,
+            "silence": 0,
+            "cursor": 385266252,
+            "queued": 12600,
+            "offset": 1562,
+            "rate": 44100
+          },
+          "-1": {
+            "state": 4114,
+            "sample": 119069,
+            "silence": 0,
+            "cursor": 1459518465,
+            "queued": 12600,
+            "offset": 1562,
+            "rate": 44100
+          },
+          "0": {
+            "state": 4114,
+            "sample": 119069,
+            "silence": 0,
+            "cursor": 777837273,
+            "queued": 12600,
+            "offset": 1562,
+            "rate": 44100
+          },
+          "1": {
+            "state": 4114,
+            "sample": 119069,
+            "silence": 0,
+            "cursor": 449163642,
+            "queued": 12600,
+            "offset": 1562,
+            "rate": 44100
+          },
+          "2": {
+            "state": 4114,
+            "sample": 119069,
+            "silence": 0,
+            "cursor": 956433596,
+            "queued": 12600,
+            "offset": 1562,
+            "rate": 44100
+          },
+          "3": {
+            "state": 4114,
+            "sample": 119068,
+            "silence": 0,
+            "cursor": 481917417,
+            "queued": 12600,
+            "offset": 1561,
+            "rate": 44100
+          }
+        },
+        {
+          "-3": {
+            "state": 4114,
+            "sample": 135062,
+            "silence": 0,
+            "cursor": 812686251,
+            "queued": 12600,
+            "offset": 1805,
+            "rate": 44100
+          },
+          "-2": {
+            "state": 4114,
+            "sample": 135062,
+            "silence": 0,
+            "cursor": 385266252,
+            "queued": 12600,
+            "offset": 1805,
+            "rate": 44100
+          },
+          "-1": {
+            "state": 4114,
+            "sample": 135062,
+            "silence": 0,
+            "cursor": 1459518465,
+            "queued": 12600,
+            "offset": 1805,
+            "rate": 44100
+          },
+          "0": {
+            "state": 4114,
+            "sample": 135062,
+            "silence": 0,
+            "cursor": 777837273,
+            "queued": 12600,
+            "offset": 1805,
+            "rate": 44100
+          },
+          "1": {
+            "state": 4114,
+            "sample": 135062,
+            "silence": 0,
+            "cursor": 449163642,
+            "queued": 12600,
+            "offset": 1805,
+            "rate": 44100
+          },
+          "2": {
+            "state": 4114,
+            "sample": 135062,
+            "silence": 0,
+            "cursor": 956433596,
+            "queued": 12600,
+            "offset": 1805,
+            "rate": 44100
+          },
+          "3": {
+            "state": 4114,
+            "sample": 135062,
+            "silence": 0,
+            "cursor": 481917417,
+            "queued": 12600,
+            "offset": 1805,
+            "rate": 44100
+          }
+        }
+      ],
+      "spreadMs": 0.02268,
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      }
+    },
+    "far": {
+      "mix": "mix tracked=5 ready=5 channels=5 feeds=1 windows=1 pool=1 failed=0 counts={900001=5} device=Sounds: 0/247 + 6/8 other=[minecraft:music.game] serials=[28, 29, 30, 31, 32]",
+      "heads": [
+        {
+          "11": {
+            "rate": 44100,
+            "offset": 1368,
+            "queued": 12600,
+            "cursor": 514828441,
+            "silence": 0,
+            "sample": 198360,
+            "state": 4114
+          },
+          "12": {
+            "rate": 44100,
+            "offset": 1368,
+            "queued": 12600,
+            "cursor": 100742150,
+            "silence": 0,
+            "sample": 198360,
+            "state": 4114
+          },
+          "13": {
+            "rate": 44100,
+            "offset": 1368,
+            "queued": 12600,
+            "cursor": 95778359,
+            "silence": 0,
+            "sample": 198360,
+            "state": 4114
+          },
+          "14": {
+            "rate": 44100,
+            "offset": 1838,
+            "queued": 12600,
+            "cursor": 1065304929,
+            "silence": 0,
+            "sample": 198360,
+            "state": 4114
+          },
+          "15": {
+            "rate": 44100,
+            "offset": 1838,
+            "queued": 12600,
+            "cursor": 1559748471,
+            "silence": 0,
+            "sample": 198360,
+            "state": 4114
+          }
+        },
+        {
+          "11": {
+            "rate": 44100,
+            "offset": 1611,
+            "queued": 12600,
+            "cursor": 514828441,
+            "silence": 0,
+            "sample": 214353,
+            "state": 4114
+          },
+          "12": {
+            "rate": 44100,
+            "offset": 1612,
+            "queued": 12600,
+            "cursor": 100742150,
+            "silence": 0,
+            "sample": 214354,
+            "state": 4114
+          },
+          "13": {
+            "rate": 44100,
+            "offset": 1612,
+            "queued": 12600,
+            "cursor": 95778359,
+            "silence": 0,
+            "sample": 214354,
+            "state": 4114
+          },
+          "14": {
+            "rate": 44100,
+            "offset": 2082,
+            "queued": 12600,
+            "cursor": 1065304929,
+            "silence": 0,
+            "sample": 214354,
+            "state": 4114
+          },
+          "15": {
+            "rate": 44100,
+            "offset": 2082,
+            "queued": 12600,
+            "cursor": 1559748471,
+            "silence": 0,
+            "sample": 214354,
+            "state": 4114
+          }
+        },
+        {
+          "11": {
+            "rate": 44100,
+            "offset": 2653,
+            "queued": 12600,
+            "cursor": 514828441,
+            "silence": 0,
+            "sample": 227995,
+            "state": 4114
+          },
+          "12": {
+            "rate": 44100,
+            "offset": 2653,
+            "queued": 12600,
+            "cursor": 100742150,
+            "silence": 0,
+            "sample": 227995,
+            "state": 4114
+          },
+          "13": {
+            "rate": 44100,
+            "offset": 2653,
+            "queued": 12600,
+            "cursor": 95778359,
+            "silence": 0,
+            "sample": 227995,
+            "state": 4114
+          },
+          "14": {
+            "rate": 44100,
+            "offset": 3123,
+            "queued": 12600,
+            "cursor": 1065304929,
+            "silence": 0,
+            "sample": 227995,
+            "state": 4114
+          },
+          "15": {
+            "rate": 44100,
+            "offset": 3124,
+            "queued": 12600,
+            "cursor": 1559748471,
+            "silence": 0,
+            "sample": 227996,
+            "state": 4114
+          }
+        },
+        {
+          "11": {
+            "rate": 44100,
+            "offset": 1956,
+            "queued": 12600,
+            "cursor": 514828441,
+            "silence": 0,
+            "sample": 243048,
+            "state": 4114
+          },
+          "12": {
+            "rate": 44100,
+            "offset": 1956,
+            "queued": 12600,
+            "cursor": 100742150,
+            "silence": 0,
+            "sample": 243048,
+            "state": 4114
+          },
+          "13": {
+            "rate": 44100,
+            "offset": 1956,
+            "queued": 12600,
+            "cursor": 95778359,
+            "silence": 0,
+            "sample": 243048,
+            "state": 4114
+          },
+          "14": {
+            "rate": 44100,
+            "offset": 2426,
+            "queued": 12600,
+            "cursor": 1065304929,
+            "silence": 0,
+            "sample": 243048,
+            "state": 4114
+          },
+          "15": {
+            "rate": 44100,
+            "offset": 2426,
+            "queued": 12600,
+            "cursor": 1559748471,
+            "silence": 0,
+            "sample": 243048,
+            "state": 4114
+          }
+        },
+        {
+          "11": {
+            "rate": 44100,
+            "offset": 2199,
+            "queued": 12600,
+            "cursor": 514828441,
+            "silence": 0,
+            "sample": 259041,
+            "state": 4114
+          },
+          "12": {
+            "rate": 44100,
+            "offset": 2199,
+            "queued": 12600,
+            "cursor": 100742150,
+            "silence": 0,
+            "sample": 259041,
+            "state": 4114
+          },
+          "13": {
+            "rate": 44100,
+            "offset": 2199,
+            "queued": 12600,
+            "cursor": 95778359,
+            "silence": 0,
+            "sample": 259041,
+            "state": 4114
+          },
+          "14": {
+            "rate": 44100,
+            "offset": 2669,
+            "queued": 12600,
+            "cursor": 1065304929,
+            "silence": 0,
+            "sample": 259041,
+            "state": 4114
+          },
+          "15": {
+            "rate": 44100,
+            "offset": 2670,
+            "queued": 12600,
+            "cursor": 1559748471,
+            "silence": 0,
+            "sample": 259042,
+            "state": 4114
+          }
+        },
+        {
+          "11": {
+            "rate": 44100,
+            "offset": 1502,
+            "queued": 12600,
+            "cursor": 514828441,
+            "silence": 0,
+            "sample": 274094,
+            "state": 4114
+          },
+          "12": {
+            "rate": 44100,
+            "offset": 1502,
+            "queued": 12600,
+            "cursor": 100742150,
+            "silence": 0,
+            "sample": 274094,
+            "state": 4114
+          },
+          "13": {
+            "rate": 44100,
+            "offset": 1502,
+            "queued": 12600,
+            "cursor": 95778359,
+            "silence": 0,
+            "sample": 274094,
+            "state": 4114
+          },
+          "14": {
+            "rate": 44100,
+            "offset": 1972,
+            "queued": 12600,
+            "cursor": 1065304929,
+            "silence": 0,
+            "sample": 274094,
+            "state": 4114
+          },
+          "15": {
+            "rate": 44100,
+            "offset": 1973,
+            "queued": 12600,
+            "cursor": 1559748471,
+            "silence": 0,
+            "sample": 274095,
+            "state": 4114
+          }
+        }
+      ],
+      "spreadMs": 0.02268,
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      }
+    }
+  },
+  "durationTicks": 580,
+  "inventory": "slot=0 id=900001 edition=true owner= loop=false code=\nslot=1 id=900001 edition=true owner= loop=false code=B410AA5C role=MASTER\nslot=2 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=3 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=4 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=5 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=6 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=7 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=8 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=9 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=10 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=11 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=12 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=13 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=14 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=15 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=16 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=17 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=18 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=19 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=20 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=21 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=22 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=23 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=24 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=25 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=26 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=27 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=28 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=29 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=30 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=31 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\nslot=32 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER\ndiscs=33 hand=8",
+  "result": "pass"
+}

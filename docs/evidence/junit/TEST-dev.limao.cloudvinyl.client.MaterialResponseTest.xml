@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="dev.limao.cloudvinyl.client.MaterialResponseTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:42.624Z" time="0.016">
+  <properties />
+  <testcase name="aSlopedRayDoesNotPayForTheSameInterfaceTwice()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.001" />
+  <testcase name="flowHeightInterfacesAndBulkDistinguishAirWaterAndLava()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.002" />
+  <testcase name="optionalSketchPreservesTheResultAndAllPortalSegments()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.003" />
+  <testcase name="roughScatteringIsRepeatableAndSoftSurfacesAbsorbMore()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.002" />
+  <testcase name="nonOverlappingVoxelBoxesLeaveGapsForSound()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.001" />
+  <testcase name="fieldUsesAbsorptionOnceAtEachBounceAndWeightsTheHighBand()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.001" />
+  <testcase name="importedValuesSurvivePackedGeometryAndRetainCrystalGain()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.0" />
+  <testcase name="glassPanelAndWaterloggedSlabAreVolumesNotCubes()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.0" />
+  <testcase name="tracedAuditoriumPreservesTimberDecayWithoutMaskingMaterialAndOpenings()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.003" />
+  <testcase name="materialTransmissionIsOrderedAndIntegratesEveryLayer()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.001" />
+  <testcase name="raysCanReflectFromEitherSideOfAFluidSurface()" classname="dev.limao.cloudvinyl.client.MaterialResponseTest" time="0.001" />
+  <system-out />
+  <system-err />
+</testsuite>

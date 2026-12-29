@@ -1,0 +1,278 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsirepair",
+  "checks": [
+    "multiplayer Esc and a real window switch keep all three positions advancing with Dynamic FPS",
+    "three consecutive losses in one duplicate, only one voice replaced per loss and no additional audio requests",
+    "complete mixer loss restores the two copies and independent track using the two original streams",
+    "dropping a voice and immediately ejecting does not suppress a new insertion in the same block",
+    "all channels retire after ejection, no background attempt revives them or reaches the server",
+    "manual preview retry after a forced mixer stop restores measured output at the saved offset without opening a new stream"
+  ],
+  "states": {
+    "first": {
+      "rows": [
+        {
+          "id": 900002,
+          "pos": 1903,
+          "epoch": 1798489223374,
+          "pipe": "1008955249",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 1901,
+          "epoch": 1798489223378,
+          "pipe": "147492524",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 1895,
+          "epoch": 1798489223379,
+          "pipe": "47114237",
+          "state": "playing"
+        }
+      ],
+      "mix": "mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]"
+    },
+    "background": {
+      "rows": [
+        {
+          "id": 900002,
+          "pos": 6240,
+          "epoch": 1798489227711,
+          "pipe": "1008955249",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 6236,
+          "epoch": 1798489227712,
+          "pipe": "147492524",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 6230,
+          "epoch": 1798489227714,
+          "pipe": "47114237",
+          "state": "playing"
+        }
+      ],
+      "mix": "mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]"
+    },
+    "foreground": {
+      "rows": [
+        {
+          "id": 900002,
+          "pos": 11365,
+          "epoch": 1798489232836,
+          "pipe": "1008955249",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 11360,
+          "epoch": 1798489232836,
+          "pipe": "147492524",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 11352,
+          "epoch": 1798489232836,
+          "pipe": "47114237",
+          "state": "playing"
+        }
+      ],
+      "mix": "mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]"
+    },
+    "loss1": {
+      "rows": [
+        {
+          "id": 900002,
+          "pos": 13681,
+          "epoch": 1798489235152,
+          "pipe": "1008955249",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 13674,
+          "epoch": 1798489235153,
+          "pipe": "1867707429",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 13669,
+          "epoch": 1798489235153,
+          "pipe": "47114237",
+          "state": "playing"
+        }
+      ],
+      "mix": "mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]"
+    },
+    "loss2": {
+      "rows": [
+        {
+          "id": 900002,
+          "pos": 15266,
+          "epoch": 1798489236737,
+          "pipe": "1008955249",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 15258,
+          "epoch": 1798489236737,
+          "pipe": "1150854151",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 15255,
+          "epoch": 1798489236739,
+          "pipe": "47114237",
+          "state": "playing"
+        }
+      ],
+      "mix": "mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]"
+    },
+    "loss3": {
+      "rows": [
+        {
+          "id": 900002,
+          "pos": 16920,
+          "epoch": 1798489238391,
+          "pipe": "1008955249",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 16916,
+          "epoch": 1798489238397,
+          "pipe": "1183512952",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 16913,
+          "epoch": 1798489238397,
+          "pipe": "47114237",
+          "state": "playing"
+        }
+      ],
+      "mix": "mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]"
+    },
+    "all": {
+      "rows": [
+        {
+          "id": 900002,
+          "pos": 18874,
+          "epoch": 1798489240346,
+          "pipe": "1371624531",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 18864,
+          "epoch": 1798489240346,
+          "pipe": "327769850",
+          "state": "playing"
+        },
+        {
+          "id": 900001,
+          "pos": 18861,
+          "epoch": 1798489240346,
+          "pipe": "1828963755",
+          "state": "playing"
+        }
+      ],
+      "mix": "mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]"
+    },
+    "reinsert": {
+      "rows": [
+        {
+          "id": 900001,
+          "pos": 591,
+          "epoch": 1798489245238,
+          "pipe": "1788104340",
+          "state": "playing"
+        }
+      ],
+      "mix": "mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[5]"
+    }
+  },
+  "away": "focused=false pauseOnLostFocus=true paused=false screen=PauseScreen power=UNFOCUSED hovered=0",
+  "backgroundWave": {
+    "frames": 114688,
+    "rms": 15.1271,
+    "stereo": [
+      14.7001,
+      15.5424
+    ],
+    "minSectionRms": 12.7111,
+    "peak": 62
+  },
+  "recoveredWave": {
+    "frames": 116736,
+    "rms": 45.0694,
+    "stereo": [
+      45.325,
+      44.8124
+    ],
+    "minSectionRms": 39.1824,
+    "peak": 196
+  },
+  "reinsertWave": {
+    "frames": 116736,
+    "rms": 22.2365,
+    "stereo": [
+      22.2365,
+      22.2365
+    ],
+    "minSectionRms": 20.3431,
+    "peak": 84
+  },
+  "silence": {
+    "frames": 114688,
+    "rms": 0.0,
+    "stereo": [
+      0.0,
+      0.0
+    ],
+    "minSectionRms": 0.0,
+    "peak": 0
+  },
+  "previewRetry": {
+    "stopped": 1192,
+    "resumed": 2335,
+    "requestsBefore": {
+      "900001": 4,
+      "900002": 1
+    },
+    "requestsAfter": {
+      "900001": 4,
+      "900002": 1
+    }
+  },
+  "previewWave": {
+    "frames": 114688,
+    "rms": 26.7214,
+    "stereo": [
+      26.7214,
+      26.7214
+    ],
+    "minSectionRms": 23.484,
+    "peak": 119
+  },
+  "requests": {
+    "900001": 4,
+    "900002": 1
+  },
+  "grants": 5,
+  "result": "pass"
+}

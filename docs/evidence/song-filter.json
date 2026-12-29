@@ -1,0 +1,76 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "instance": "cvsifilter",
+  "checks": [
+    "default off, clip included only in playable, no-grant hidden, unknown optional, unchanged song order and no extra requests or cover attempts",
+    "hiding the selected clip leaves its playback and original twelve-song queue intact, including back navigation",
+    "single ineligible song has one-click show-all with no fetch, back restores complete search",
+    "one manually selected unknown becomes denied and disappears, without probing the next row",
+    "playlist directory unaffected, playlist supports filtering, small GUI, stored preference and reset to disabled"
+  ],
+  "states": {
+    "before": "filtered=OFF keep=true raw=12 rows=[900001, 900009, 900010, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0",
+    "preview": "filtered=PREVIEW keep=true raw=12 rows=[900001, 900009, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0",
+    "record": "filtered=RECORD keep=true raw=12 rows=[900001, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0",
+    "strict": "filtered=RECORD keep=false raw=12 rows=[900001, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0",
+    "strictPreview": "filtered=PREVIEW keep=false raw=12 rows=[900001, 900009, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0",
+    "restored": "filtered=OFF keep=false raw=12 rows=[900001, 900009, 900010, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0",
+    "previewing": "filtered=OFF keep=false raw=12 rows=[900001, 900009, 900010, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0",
+    "hideSelected": "filtered=RECORD keep=false raw=12 rows=[900001, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0",
+    "resolved": "filtered=RECORD keep=true raw=12 rows=[900001, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=11 pendingArt=0"
+  },
+  "requests": {
+    "before": {
+      "/api/v6/playlist/detail": 1,
+      "/api/v3/song/detail": 1,
+      "/api/search/get/web": 1
+    },
+    "preview": {
+      "/api/v6/playlist/detail": 1,
+      "/api/v3/song/detail": 1,
+      "/api/search/get/web": 1
+    },
+    "record": {
+      "/api/v6/playlist/detail": 1,
+      "/api/v3/song/detail": 1,
+      "/api/search/get/web": 1
+    },
+    "strict": {
+      "/api/v6/playlist/detail": 1,
+      "/api/v3/song/detail": 1,
+      "/api/search/get/web": 1
+    },
+    "strictPreview": {
+      "/api/v6/playlist/detail": 1,
+      "/api/v3/song/detail": 1,
+      "/api/search/get/web": 1
+    },
+    "restored": {
+      "/api/v6/playlist/detail": 1,
+      "/api/v3/song/detail": 1,
+      "/api/search/get/web": 1
+    },
+    "previewing": {
+      "/api/v6/playlist/detail": 1,
+      "/api/v3/song/detail": 2,
+      "/api/search/get/web": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900009": 1
+    },
+    "hideSelected": {
+      "/api/v6/playlist/detail": 1,
+      "/api/v3/song/detail": 2,
+      "/api/search/get/web": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900009": 1
+    },
+    "resolved": {
+      "/api/v6/playlist/detail": 1,
+      "/api/v3/song/detail": 4,
+      "/api/search/get/web": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900009": 1
+    }
+  },
+  "result": "pass"
+}

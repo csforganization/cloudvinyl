@@ -1,0 +1,26 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsipress",
+  "checks": [
+    "unbound hint, sneak with item, server binding without cost and stale simultaneous bind rejected",
+    "confirmed clear, replace and five rapid requests update both open panels",
+    "one blank, working lock, no auto-grant, one physical standard drop and repeat-use guard",
+    "breaking returns input, legacy block recovers and revoking permissions returns the blank",
+    "server restart retains the running job, breaking a completed machine returns its one correct disc"
+  ],
+  "times": [
+    117,
+    198,
+    98,
+    236
+  ],
+  "states": {
+    "EMPTY0": "machine phase=EMPTY bound=0 remaining=0 phaseState=EMPTY",
+    "BOUND900001": "machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND",
+    "BOUND900002": "machine phase=BOUND bound=900002 remaining=0 phaseState=BOUND",
+    "WORKING900001": "machine phase=WORKING bound=900001 remaining=236 phaseState=WORKING",
+    "READY900001": "machine phase=READY bound=900001 remaining=0 phaseState=READY"
+  },
+  "result": "pass"
+}

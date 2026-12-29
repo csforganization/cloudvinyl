@@ -1,0 +1,65 @@
+[cvsiremote-first]
+[04:22:01] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:01] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:01] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:21] [Server thread/INFO]: [Not Secure] [Server] CV_MASTER_BEGIN
+[04:22:22] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=2 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:22] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=2 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:22] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:23] [Server thread/INFO]: 448, 128, 448 has the following block data: 29L
+[04:22:23] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=34 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:23] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=34 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:23] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:24] [Server thread/INFO]: [Not Secure] [Server] CV_MASTER_GONE
+[04:22:24] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:24] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:24] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:24] [Server thread/INFO]: [Not Secure] [Server] CV_MASTER_RETURN
+[04:22:25] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=68 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:25] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=68 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:25] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:26] [Server thread/INFO]: 448, 128, 448 has the following block data: 86L
+[04:22:26] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=91 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:26] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=91 loop=false owner= code=00000000 role=FOLLOWER
+[04:22:26] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+
+[cvsiremote]
+[04:23:40] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=485 loop=false owner= code=00000000 role=FOLLOWER
+[04:23:40] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=485 loop=false owner= code=00000000 role=FOLLOWER
+[04:23:40] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:23:41] [Server thread/INFO]: 448, 128, 448 has the following block data: 496L
+[04:23:41] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=498 loop=false owner= code=00000000 role=FOLLOWER
+[04:23:41] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=498 loop=false owner= code=00000000 role=FOLLOWER
+[04:23:41] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:23:42] [Server thread/INFO]: [Not Secure] [Server] CV_MASTER_STOP
+[04:23:42] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:23:42] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+[04:23:42] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER
+
+[cvsiremotea]
+[04:22:01] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[04:22:21] [Render thread/INFO]: [System] [CHAT] [Server] CV_MASTER_BEGIN
+[04:22:22] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:22:22] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[2, 3]
+[04:22:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:22:22] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:22:22] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[2, 3]
+[04:22:23] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[2, 3]
+[04:22:23] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[2, 3]
+[04:22:24] [Render thread/INFO]: [System] [CHAT] [Server] CV_MASTER_GONE
+[04:22:24] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[04:22:25] [Render thread/INFO]: [System] [CHAT] [Server] CV_MASTER_RETURN
+[04:22:25] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:22:25] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:22:25] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[5, 6]
+[04:22:26] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[5, 6]
+[04:22:26] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[5, 6]
+
+[cvsiremoteb]
+[04:23:37] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:23:37] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:23:38] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:23:41] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[2, 3]
+[04:23:41] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[2, 3]
+[04:23:42] [Render thread/INFO]: [System] [CHAT] [Server] CV_MASTER_STOP
+[04:23:42] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]

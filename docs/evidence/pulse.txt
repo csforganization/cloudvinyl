@@ -1,0 +1,37 @@
+[cvsipulse]
+[04:29:23] [Server thread/INFO]: CV_TEST ticksToPulse=16
+[04:29:32] [Server thread/INFO]: CV_TEST ticksToPulse=28
+[04:29:37] [Server thread/INFO]: CV_TEST ticksToPulse=30
+
+[cvsipulseear]
+[04:29:21] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:29:21] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
+[04:29:21] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003
+[04:29:21] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[04:29:21] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:29:21] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
+[04:29:21] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
+[04:29:21] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:29:21] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
+[04:29:21] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
+[04:29:21] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=3, 900002=2, 900003=2} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[04:29:22] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:29:22] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:29:22] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:29:22] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:29:22] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:29:22] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:29:22] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:29:28] [Render thread/INFO]: CV_TEST pulse={"voices":{"-3":{"bytes":598500,"offset":3000,"pos":7032,"sync":144530810,"cursor":898012941},"-2":{"bytes":598500,"offset":3000,"pos":7025,"sync":144530810,"cursor":1527612009},"-1":{"bytes":598500,"offset":3000,"pos":7039,"sync":144530810,"cursor":249744154},"0":{"bytes":598500,"offset":3000,"pos":7042,"sync":144530810,"cursor":2024121734},"1":{"bytes":598500,"offset":3000,"pos":7035,"sync":144530810,"cursor":1359829593},"2":{"bytes":598500,"offset":3000,"pos":7034,"sync":144530810,"cursor":1238689314},"3":{"bytes":598500,"offset":3000,"pos":7030,"sync":144530810,"cursor":1312227528}},"time":144534984}
+[04:29:28] [Render thread/INFO]: CV_TEST stallBegin=144535382
+[04:29:31] [Render thread/INFO]: CV_TEST stallEnd=144537982
+[04:29:32] [Render thread/INFO]: CV_TEST pulse={"voices":{"-3":{"bytes":984344,"offset":8000,"pos":11307,"sync":144535808,"cursor":898012941},"-2":{"bytes":995368,"offset":8000,"pos":11300,"sync":144535808,"cursor":1527612009},"-1":{"bytes":984344,"offset":8000,"pos":11314,"sync":144535808,"cursor":249744154},"0":{"bytes":984344,"offset":8000,"pos":11317,"sync":144535808,"cursor":2024121734},"1":{"bytes":995368,"offset":8000,"pos":11310,"sync":144535808,"cursor":1359829593},"2":{"bytes":984344,"offset":8000,"pos":11309,"sync":144535808,"cursor":1238689314},"3":{"bytes":984344,"offset":8000,"pos":11305,"sync":144535808,"cursor":1312227528}},"time":144539259}
+[04:29:33] [Render thread/INFO]: CV_TEST pulse={"voices":{"-3":{"bytes":1036316,"offset":8000,"pos":11956,"sync":144535808,"cursor":898012941},"-2":{"bytes":1036316,"offset":8000,"pos":11949,"sync":144535808,"cursor":1527612009},"-1":{"bytes":1036316,"offset":8000,"pos":11963,"sync":144535808,"cursor":249744154},"0":{"bytes":1036316,"offset":8000,"pos":11966,"sync":144535808,"cursor":2024121734},"1":{"bytes":1036316,"offset":8000,"pos":11959,"sync":144535808,"cursor":1359829593},"2":{"bytes":1036316,"offset":8000,"pos":11958,"sync":144535808,"cursor":1238689314},"3":{"bytes":1036316,"offset":8000,"pos":11954,"sync":144535808,"cursor":1312227528}},"time":144539908}
+[04:29:33] [Render thread/INFO]: CV_TEST stallBegin=144540306
+[04:29:36] [Render thread/INFO]: CV_TEST stallEnd=144542906
+[04:29:37] [Render thread/INFO]: CV_TEST pulse={"voices":{"-3":{"bytes":1422160,"offset":13000,"pos":16190,"sync":144540851,"cursor":898012941},"-2":{"bytes":1426884,"offset":13000,"pos":16183,"sync":144540851,"cursor":1527612009},"-1":{"bytes":1422160,"offset":13000,"pos":16197,"sync":144540851,"cursor":249744154},"0":{"bytes":1422160,"offset":13000,"pos":16200,"sync":144540851,"cursor":2024121734},"1":{"bytes":1426884,"offset":13000,"pos":16193,"sync":144540851,"cursor":1359829593},"2":{"bytes":1415860,"offset":13000,"pos":16192,"sync":144540851,"cursor":1238689314},"3":{"bytes":1422160,"offset":13000,"pos":16188,"sync":144540851,"cursor":1312227528}},"time":144544142}
+[04:29:38] [Render thread/INFO]: CV_TEST pulse={"voices":{"-3":{"bytes":1475708,"offset":13000,"pos":16977,"sync":144540851,"cursor":898012941},"-2":{"bytes":1474132,"offset":13000,"pos":16970,"sync":144540851,"cursor":1527612009},"-1":{"bytes":1475708,"offset":13000,"pos":16984,"sync":144540851,"cursor":249744154},"0":{"bytes":1469408,"offset":13000,"pos":16987,"sync":144540851,"cursor":2024121734},"1":{"bytes":1474132,"offset":13000,"pos":16980,"sync":144540851,"cursor":1359829593},"2":{"bytes":1474132,"offset":13000,"pos":16979,"sync":144540851,"cursor":1238689314},"3":{"bytes":1475708,"offset":13000,"pos":16975,"sync":144540851,"cursor":1312227528}},"time":144544929}
+[04:29:38] [Render thread/INFO]: CV_TEST stallBegin=144545294
+[04:29:41] [Render thread/INFO]: CV_TEST stallEnd=144547895
+[04:29:42] [Render thread/INFO]: CV_TEST pulse={"voices":{"-3":{"bytes":1872576,"offset":18000,"pos":21210,"sync":144545808,"cursor":898012941},"-2":{"bytes":1859976,"offset":18000,"pos":21203,"sync":144545808,"cursor":1527612009},"-1":{"bytes":1861552,"offset":18000,"pos":21217,"sync":144545808,"cursor":249744154},"0":{"bytes":1872576,"offset":18000,"pos":21220,"sync":144545808,"cursor":2024121734},"1":{"bytes":1859976,"offset":18000,"pos":21213,"sync":144545808,"cursor":1359829593},"2":{"bytes":1871000,"offset":18000,"pos":21212,"sync":144545808,"cursor":1238689314},"3":{"bytes":1861552,"offset":18000,"pos":21208,"sync":144545808,"cursor":1312227528}},"time":144549162}
+[04:29:42] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]

@@ -1,0 +1,1000 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsiexamples",
+  "sourceSha256": "d875d727dd08e3df9d96b1a310e9edb919bd90e8f740b8c5d8df0dd07b8245f2",
+  "strength": 0.65,
+  "sampleRate": 48000,
+  "clips": {
+    "open": {
+      "sha256": "13f83e4bf0121d847f060de0c11688c8f0387b72a2305f3b7214d2fadec96283",
+      "stereo": [
+        179.7733,
+        179.7733
+      ],
+      "peak": 7655,
+      "panDb": 0.0,
+      "scene": "open",
+      "route": "DIRECT",
+      "tracing": true,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": 0.0,
+      "backend": "AVX2"
+    },
+    "openHrtf": {
+      "sha256": "263103450e7cb5d2229a89d53c0bb9be6eca6c105594427cb6df7d7caebdcb0b",
+      "stereo": [
+        174.3565,
+        174.3565
+      ],
+      "peak": 8504,
+      "panDb": 0.0,
+      "scene": "open",
+      "route": "DIRECT",
+      "tracing": true,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": 0.0,
+      "backend": "AVX2"
+    },
+    "closed": {
+      "sha256": "8142d694728a67bbd1ae4a9fcbc2c692a4a89c9a83c2a16354a911728b14c2b6",
+      "stereo": [
+        114.2155,
+        114.2155
+      ],
+      "peak": 5275,
+      "panDb": 0.0,
+      "scene": "closed",
+      "route": "TRANSMITTED",
+      "tracing": true,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": 0.0,
+      "backend": "AVX2"
+    },
+    "closedHrtf": {
+      "sha256": "620cb6ec0b2af531183c5dc681b378d749cae85022670857550be20b1ee98e96",
+      "stereo": [
+        111.493,
+        111.493
+      ],
+      "peak": 5192,
+      "panDb": 0.0,
+      "scene": "closed",
+      "route": "TRANSMITTED",
+      "tracing": true,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": 0.0,
+      "backend": "AVX2"
+    },
+    "solid": {
+      "sha256": "6cf36dd2cacbbcd0ba930c18d67db27cc95130d693a69f92e95ff497b33f22d9",
+      "stereo": [
+        40.3966,
+        40.3966
+      ],
+      "peak": 1883,
+      "panDb": 0.0,
+      "scene": "solid",
+      "route": "TRANSMITTED",
+      "tracing": true,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": 0.0,
+      "backend": "AVX2"
+    },
+    "solidHrtf": {
+      "sha256": "88351845c1653c90a90db4f16cdcb58f0a5eaa0b1fad85daabd522312eb7890b",
+      "stereo": [
+        40.207,
+        40.207
+      ],
+      "peak": 1747,
+      "panDb": 0.0,
+      "scene": "solid",
+      "route": "TRANSMITTED",
+      "tracing": true,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": 0.0,
+      "backend": "AVX2"
+    },
+    "over": {
+      "sha256": "81c3aa4f5f75de5165d53296ec555f633cbb5f448a210bd4f2e051afd3c143ae",
+      "stereo": [
+        63.3045,
+        63.3045
+      ],
+      "peak": 2530,
+      "panDb": 0.0,
+      "scene": "over",
+      "route": "REFLECTED",
+      "tracing": true,
+      "hrtf": false,
+      "turn": [
+        0.5,
+        -52.002,
+        -1.2824207505789618
+      ],
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -58.413491190779624,
+        2.58895465435194
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.0890337665758345,
+      "extraMs": 24.653654,
+      "backend": "AVX2"
+    },
+    "overHrtf": {
+      "sha256": "de2a0f3b371d905d5404793715767d701620fef99a21f40bd62ffd90ae93593b",
+      "stereo": [
+        61.8771,
+        61.8771
+      ],
+      "peak": 2238,
+      "panDb": 0.0,
+      "scene": "over",
+      "route": "REFLECTED",
+      "tracing": true,
+      "hrtf": true,
+      "turn": [
+        0.5,
+        -52.002,
+        -1.2824207505789618
+      ],
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -58.413491190779624,
+        2.58895465435194
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.0890337665758345,
+      "extraMs": 24.653654,
+      "backend": "AVX2"
+    },
+    "east": {
+      "sha256": "625335e9e4bd5c51cba89066e1219574e6d845fd46f6af63a05d965bec654575",
+      "stereo": [
+        140.5171,
+        42.4038
+      ],
+      "peak": 6394,
+      "panDb": -10.406,
+      "scene": "east",
+      "route": "EDGE",
+      "tracing": true,
+      "hrtf": false,
+      "turn": [
+        3.5,
+        -59.16,
+        -0.015000000000000013
+      ],
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        3.5371678417273063,
+        -59.45355119901942,
+        1.8148633646049834
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.0890337665758345,
+      "extraMs": 8.039496,
+      "backend": "AVX2"
+    },
+    "eastHrtf": {
+      "sha256": "93b7fc7e694de1afc949c8758c5bb9de9084de3cb871bf3f0420013fad584197",
+      "stereo": [
+        118.7887,
+        66.1265
+      ],
+      "peak": 6562,
+      "panDb": -5.088,
+      "scene": "east",
+      "route": "EDGE",
+      "tracing": true,
+      "hrtf": true,
+      "turn": [
+        3.5,
+        -59.16,
+        -0.015000000000000013
+      ],
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        3.5371678417273063,
+        -59.45355119901942,
+        1.8148633646049834
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.0890337665758345,
+      "extraMs": 8.039496,
+      "backend": "AVX2"
+    },
+    "west": {
+      "sha256": "3e72bdbaca4780de172792b27560f10feb298f09155d8d1f9e73c8c4bacff0d8",
+      "stereo": [
+        42.3945,
+        140.4865
+      ],
+      "peak": 6394,
+      "panDb": 10.407,
+      "scene": "west",
+      "route": "EDGE",
+      "tracing": true,
+      "hrtf": false,
+      "turn": [
+        -2.5,
+        -59.16,
+        -0.015000000000000013
+      ],
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        -2.5371678417273063,
+        -59.45355119901942,
+        1.8148633646049834
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.0890337665758345,
+      "extraMs": 8.039496,
+      "backend": "AVX2"
+    },
+    "westHrtf": {
+      "sha256": "1743fc03dd39eb290a07b8d91fbde38110e6265bd10a9b8e06d9dc41788d39ad",
+      "stereo": [
+        66.1111,
+        118.7632
+      ],
+      "peak": 6562,
+      "panDb": 5.088,
+      "scene": "west",
+      "route": "EDGE",
+      "tracing": true,
+      "hrtf": true,
+      "turn": [
+        -2.5,
+        -59.16,
+        -0.015000000000000013
+      ],
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        -2.5371678417273063,
+        -59.45355119901942,
+        1.8148633646049834
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.0890337665758345,
+      "extraMs": 8.039496,
+      "backend": "AVX2"
+    },
+    "corner": {
+      "sha256": "50d5e4e1c1536e2eea2ed93ce1244aa4b2975bccd08f07563c9433d8a81f6a1b",
+      "stereo": [
+        133.3661,
+        71.5493
+      ],
+      "peak": 6079,
+      "panDb": -5.409,
+      "scene": "corner",
+      "route": "EDGE",
+      "tracing": true,
+      "hrtf": false,
+      "turn": [
+        -3.015,
+        -58.71599999666214,
+        1.5
+      ],
+      "listener": [
+        -4.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        -2.4183785607118886,
+        -58.85099111477888,
+        3.908294678753185
+      ],
+      "cursor": 370413240,
+      "physical": 8.674929379750152,
+      "radius": 8.674929379750154,
+      "extraMs": 3.89583,
+      "backend": "AVX2"
+    },
+    "cornerHrtf": {
+      "sha256": "ed89c07eb5c4245820995c3e51bf1fb45a10311a1e853a7ba87c16b0ea30a1ec",
+      "stereo": [
+        118.2137,
+        80.2851
+      ],
+      "peak": 5997,
+      "panDb": -3.361,
+      "scene": "corner",
+      "route": "EDGE",
+      "tracing": true,
+      "hrtf": true,
+      "turn": [
+        -3.015,
+        -58.71599999666214,
+        1.5
+      ],
+      "listener": [
+        -4.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        -2.4183785607118886,
+        -58.85099111477888,
+        3.908294678753185
+      ],
+      "cursor": 66730915,
+      "physical": 8.674929379750152,
+      "radius": 8.674929379750154,
+      "extraMs": 3.89583,
+      "backend": "AVX2"
+    },
+    "blockedCorner": {
+      "sha256": "bde739cfcf6906c5eff1b97b972287d56a3602d350e474dc83c1f83a9a87ce2d",
+      "stereo": [
+        3.2506,
+        0.5437
+      ],
+      "peak": 101,
+      "panDb": -15.531,
+      "scene": "blockedCorner",
+      "route": "TRANSMITTED",
+      "tracing": true,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        -4.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 8.674929379750152,
+      "radius": 8.674929379750152,
+      "extraMs": 0.0,
+      "backend": "AVX2"
+    },
+    "blockedCornerHrtf": {
+      "sha256": "e7fd82fb715dbd89ed046316c21e0a552445282a13cdc7a1adbb3a4d055b9dbb",
+      "stereo": [
+        2.4614,
+        1.7749
+      ],
+      "peak": 78,
+      "panDb": -2.84,
+      "scene": "blockedCorner",
+      "route": "TRANSMITTED",
+      "tracing": true,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        -4.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 8.674929379750152,
+      "radius": 8.674929379750152,
+      "extraMs": 0.0,
+      "backend": "AVX2"
+    },
+    "openLight": {
+      "sha256": "775397795bd8d9446b68b485f358ec306a16918056e735cadbbf04495f74f739",
+      "stereo": [
+        180.6534,
+        180.6534
+      ],
+      "peak": 7655,
+      "panDb": 0.0,
+      "scene": "open",
+      "route": null,
+      "tracing": false,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "openLightHrtf": {
+      "sha256": "2e50f27e38150bdd216654dd2082931821a2569167e0d862539ebd84d809f733",
+      "stereo": [
+        175.1969,
+        175.1969
+      ],
+      "peak": 8504,
+      "panDb": 0.0,
+      "scene": "open",
+      "route": null,
+      "tracing": false,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "closedLight": {
+      "sha256": "775397795bd8d9446b68b485f358ec306a16918056e735cadbbf04495f74f739",
+      "stereo": [
+        180.6534,
+        180.6534
+      ],
+      "peak": 7655,
+      "panDb": 0.0,
+      "scene": "closed",
+      "route": null,
+      "tracing": false,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "closedLightHrtf": {
+      "sha256": "2e50f27e38150bdd216654dd2082931821a2569167e0d862539ebd84d809f733",
+      "stereo": [
+        175.1969,
+        175.1969
+      ],
+      "peak": 8504,
+      "panDb": 0.0,
+      "scene": "closed",
+      "route": null,
+      "tracing": false,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "solidLight": {
+      "sha256": "c916e3de84d85a987b35acdaa12b6bd7b96bb8bee6d1a590a867ec9a321c7aa9",
+      "stereo": [
+        180.7321,
+        180.7321
+      ],
+      "peak": 7655,
+      "panDb": 0.0,
+      "scene": "solid",
+      "route": null,
+      "tracing": false,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "solidLightHrtf": {
+      "sha256": "7bb86ae7ded7bb54f40065400e1b0e40cb3a14ff07d64b4467c5bd7c78859bdf",
+      "stereo": [
+        175.2853,
+        175.2853
+      ],
+      "peak": 8504,
+      "panDb": 0.0,
+      "scene": "solid",
+      "route": null,
+      "tracing": false,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "overLight": {
+      "sha256": "34843550c1cc30aad1799d6dae5c573ad3fb3bb493e4040b8206e24a099bab6c",
+      "stereo": [
+        180.6841,
+        180.6841
+      ],
+      "peak": 7655,
+      "panDb": 0.0,
+      "scene": "over",
+      "route": null,
+      "tracing": false,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "overLightHrtf": {
+      "sha256": "965e0744458962a73fccbc5d977523dc76549bd374f5bca039377d6a74bd7481",
+      "stereo": [
+        175.2337,
+        175.2337
+      ],
+      "peak": 8504,
+      "panDb": 0.0,
+      "scene": "over",
+      "route": null,
+      "tracing": false,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "eastLight": {
+      "sha256": "c916e3de84d85a987b35acdaa12b6bd7b96bb8bee6d1a590a867ec9a321c7aa9",
+      "stereo": [
+        180.7321,
+        180.7321
+      ],
+      "peak": 7655,
+      "panDb": 0.0,
+      "scene": "east",
+      "route": null,
+      "tracing": false,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "eastLightHrtf": {
+      "sha256": "7bb86ae7ded7bb54f40065400e1b0e40cb3a14ff07d64b4467c5bd7c78859bdf",
+      "stereo": [
+        175.2853,
+        175.2853
+      ],
+      "peak": 8504,
+      "panDb": 0.0,
+      "scene": "east",
+      "route": null,
+      "tracing": false,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "westLight": {
+      "sha256": "c916e3de84d85a987b35acdaa12b6bd7b96bb8bee6d1a590a867ec9a321c7aa9",
+      "stereo": [
+        180.7321,
+        180.7321
+      ],
+      "peak": 7655,
+      "panDb": 0.0,
+      "scene": "west",
+      "route": null,
+      "tracing": false,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "westLightHrtf": {
+      "sha256": "7bb86ae7ded7bb54f40065400e1b0e40cb3a14ff07d64b4467c5bd7c78859bdf",
+      "stereo": [
+        175.2853,
+        175.2853
+      ],
+      "peak": 8504,
+      "panDb": 0.0,
+      "scene": "west",
+      "route": null,
+      "tracing": false,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        0.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 7.089033766575834,
+      "radius": 7.089033766575834,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "cornerLight": {
+      "sha256": "c21c906ff0820bf139b8539444bf6561dfd75500af2c88efac929bd949bc7925",
+      "stereo": [
+        282.6652,
+        47.1335
+      ],
+      "peak": 11946,
+      "panDb": -15.559,
+      "scene": "corner",
+      "route": null,
+      "tracing": false,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        -4.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 8.674929379750152,
+      "radius": 8.674929379750152,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "cornerLightHrtf": {
+      "sha256": "6ecf6004f94835b8fca625a81a58c2acec088040d30256e37935af71d3c7b946",
+      "stereo": [
+        220.9604,
+        94.4386
+      ],
+      "peak": 11582,
+      "panDb": -7.383,
+      "scene": "corner",
+      "route": null,
+      "tracing": false,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        -4.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 8.674929379750152,
+      "radius": 8.674929379750152,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "blockedCornerLight": {
+      "sha256": "28e376a9d52f5870ad7db9dd2cbe0cd456163a9b42e91ca3b6911d048ee640cd",
+      "stereo": [
+        281.2026,
+        46.8891
+      ],
+      "peak": 11946,
+      "panDb": -15.559,
+      "scene": "blockedCorner",
+      "route": null,
+      "tracing": false,
+      "hrtf": false,
+      "turn": null,
+      "listener": [
+        -4.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 370413240,
+      "physical": 8.674929379750152,
+      "radius": 8.674929379750152,
+      "extraMs": null,
+      "backend": "AVX2"
+    },
+    "blockedCornerLightHrtf": {
+      "sha256": "f70685b35a07a2f3caf5b812f03aa15351ebba154cf6f14d402795ad0152933c",
+      "stereo": [
+        219.6083,
+        93.5693
+      ],
+      "peak": 11582,
+      "panDb": -7.41,
+      "scene": "blockedCorner",
+      "route": null,
+      "tracing": false,
+      "hrtf": true,
+      "turn": null,
+      "listener": [
+        -4.5,
+        -58.38000011444092,
+        -4.5
+      ],
+      "located": [
+        0.5,
+        -59.5,
+        2.5
+      ],
+      "cursor": 66730915,
+      "physical": 8.674929379750152,
+      "radius": 8.674929379750152,
+      "extraMs": null,
+      "backend": "AVX2"
+    }
+  },
+  "requests": {
+    "plain": {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900033/pulse.flac": 1
+    },
+    "hrtf": {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900033/pulse.flac": 1
+    }
+  },
+  "checks": [
+    "One collector, one loopback FLAC transfer per listener",
+    "Tracked stereo and HRTF for eight geometries",
+    "Light stereo and HRTF for eight geometries",
+    "One cursor per player across door, ceiling, openings, L-bend and setting changes"
+  ],
+  "geometry": {
+    "floor": -60,
+    "ceiling": -52,
+    "wallTop": -57,
+    "source": [
+      0.5,
+      -59.5,
+      2.5
+    ]
+  },
+  "method": "Two co-located players, one vanilla stereo and one vanilla HRTF. Same dry tap, unmodified stereo samples from OpenAL Soft. Same scenes with and without tracing.",
+  "result": "pass"
+}

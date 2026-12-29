@@ -1,0 +1,12 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "trackId": "3472139655",
+  "permission": "FULL",
+  "format": "mp3",
+  "standard": {"codec":"M4A","bitrate":64039},
+  "collector": {"codec":"MP3","bitrate":320000},
+  "status": 200,
+  "mediaRequests": 0,
+  "checks": ["public metadata","production quality selection","ID and format","no trial flag","allowed host"],
+  "result": "pass"
+}

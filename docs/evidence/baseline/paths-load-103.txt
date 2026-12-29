@@ -1,0 +1,7 @@
+1.0.3 sha256 50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa
+[cvsipathsear] concurrent runs
+Timing {'ticks': 54, 'meanUs': 30.661, 'p95Us': 22.463, 'p99Us': 723.854, 'maxUs': 1479.181, 'idle': 51, 'maxReads': 82, 'sumReads': 206, 'deferred': 0, 'sources': 0, 'fields': 0, 'maxTickGapMs': 163}
+Timing {'ticks': 111, 'meanUs': 100.587, 'p95Us': 194.546, 'p99Us': 1092.749, 'maxUs': 3019.086, 'idle': 64, 'maxReads': 582, 'sumReads': 13697, 'deferred': 3, 'sources': 61, 'fields': 2, 'maxTickGapMs': 202}
+Timing {'ticks': 126, 'meanUs': 206.434, 'p95Us': 676.207, 'p99Us': 2519.928, 'maxUs': 2685.182, 'idle': 12, 'maxReads': 559, 'sumReads': 37596, 'deferred': 7, 'sources': 191, 'fields': 9, 'maxTickGapMs': 269}
+assert moving['p95Us']<600 and still['p95Us']<500
+AssertionError

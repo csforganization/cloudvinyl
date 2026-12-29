@@ -1,0 +1,57 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsistations",
+  "checks": [
+    "Sneak-use locks one disc for 15–30 seconds and a second non-OP cannot collect it",
+    "Empty-hand cancellation returns the exact input and a different song is refused",
+    "Two same-song records return together, with independent binding, loop, and a shared channel",
+    "Non-owner, creative break, explosion and a hopper fail to remove the locked record",
+    "Late join aligns, two repeat boundaries match, each client reuses one grant and one synthetic stream",
+    "OP withdrawal stops both clients immediately and leaves the follower inserted and waiting",
+    "Regular use binds a standard disc with loop off, owner retrieves it and the cabinet can be broken"
+  ],
+  "readings": {
+    "binding": "tray 1 WORKING count=1 remaining=336 total=340 loop=true user=VinylTest code=",
+    "grouping": "tray 1 WORKING count=2 remaining=477 total=480 loop=false user=VinylTest code=",
+    "output": "slot=0 id=900001 edition=true owner=VinylTest loop=true code=3EBABE2E role=MASTER\nslot=1 id=900001 edition=true owner= loop=false code=3EBABE2E role=FOLLOWER\nslot=2 id=900002 edition=false owner= loop=false code=\ndiscs=3 hand=5",
+    "joinedTicks": 71,
+    "loops": [
+      [
+        208,
+        1
+      ],
+      [
+        215,
+        8
+      ]
+    ],
+    "withdrawal": "deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=3EBABE2E role=FOLLOWER"
+  },
+  "jade": {
+    "binder-empty": "jade station=1 count=0 length=0 name= loop=false text=铭刻台.  右键绑定 · 潜行右键同时开启循环.  仅限典藏版唱片.  云胶唱片. ",
+    "binder-working": "jade station=1 count=1 length=340 name=VinylTest loop=true text=铭刻台.  绑定并开启循环 · 还剩 17 秒.  松林夜航 · 青苔电台.  VinylTest · 1 张唱片.   云胶唱片. ",
+    "binder-ready": "jade station=1 count=1 length=0 name=VinylTest loop=true text=铭刻台.  已完成 · 右键取回 1 张.  松林夜航 · 青苔电台.  VinylTest · 1 张唱片.  云胶唱片. ",
+    "tuner-empty": "jade station=1 count=0 length=0 name= loop=false text=调谐台.  潜行右键逐张放入同曲唱片.  仅限典藏版唱片.  第一张为主控，控制全组播放和停止.  云胶唱片. ",
+    "tuner-loaded": "jade station=1 count=2 length=0 name=VinylTest loop=false text=调谐台.  已装入 2 张 · 空手右键开始.  支持标准版和典藏版唱片.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  VinylTest · 2 张唱片.  潜行空手右键取消并退回.  云胶唱片. ",
+    "tuner-working": "jade station=1 count=2 length=480 name=VinylTest loop=false text=调谐台.  编组中 · 还剩 24 秒.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  VinylTest · 2 张唱片.   云胶唱片. ",
+    "tuner-ready": "jade station=1 count=2 length=0 name=VinylTest loop=false text=调谐台.  已完成 · 右键取回 2 张.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  VinylTest · 2 张唱片.  同步频道 · 3EBABE2E.  云胶唱片. ",
+    "locked": "jade box=0 text=唱片机.  已绑定 · VinylTest.  循环播放.  同步频道 · 3EBABE2E · 主控.  典藏版   00:00 / 00:11.  松林夜航 · 青苔电台.  山壁混响 65% · AVX2 · 直达.   Minecraft. ",
+    "linked": "jade box=2 text=唱片机.  同步频道 · 3EBABE2E · 跟随.  典藏版   00:04 / 00:11.  松林夜航 · 青苔电台.  山壁混响 65% · AVX2 · 直达.   Minecraft. ",
+    "waiting": "jade box=2 text=唱片机.  同步频道 · 3EBABE2E · 跟随.  典藏版   00:11.  松林夜航 · 青苔电台.  等待主控播放.  Minecraft. ",
+    "standard": "jade box=0 text=唱片机.  已绑定 · VinylTest.  标准版   00:00 / 02:42.  琥珀色车站 · WINDMILL.  正在播放.   Minecraft. "
+  },
+  "requests": [
+    {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900001": 1
+    },
+    {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900001": 1
+    }
+  ],
+  "result": "pass"
+}

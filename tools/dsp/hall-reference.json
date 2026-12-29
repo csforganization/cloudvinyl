@@ -1,0 +1,312 @@
+{
+  "version": "1.0.1+mc26.2 (pre-split playtest)",
+  "jarSha256": "3235e0ae60a88d99b469be6e7cfd6605906eb5d20359014cc782c8aac981dfbf",
+  "method": "Pre-split playtest profiles from the same scenes at 65%, also a 100% hall reference. All use matching synthetic input and verified WAV hashes.",
+  "hallOutput65": {
+    "peak": 15591,
+    "tailPeak": 805,
+    "tailEnergy": 4819058.0,
+    "pulses": 3,
+    "lateEnergy": 185524.0,
+    "after40ms": 2281170.0
+  },
+  "profiles": {
+    "hallOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "HALL",
+        "wet": 0.18801622,
+        "decaySec": 1.95415,
+        "cutoffHz": 5163.0,
+        "toneHz": 7768.0,
+        "immersion": 0.0,
+        "warmth": 0.19,
+        "pattern": {
+          "a": 28.0,
+          "b": 35.3075,
+          "c": 44.195,
+          "d": 56.14375,
+          "e": 70.56125,
+          "pre": 32.9375,
+          "g1": 0.43,
+          "g2": 0.36,
+          "g3": -0.27,
+          "g4": 0.24,
+          "g5": -0.19,
+          "tail": 1.03
+        }
+      },
+      "wavSha256": "d41f90c7fb38713ff7e9c75342d354ea0a9220409cdc95dd081e2968d8ac6f66"
+    },
+    "hallOldFull": {
+      "strength": 1,
+      "room": {
+        "space": "HALL",
+        "wet": 0.2892557,
+        "decaySec": 1.95415,
+        "cutoffHz": 5163.0,
+        "toneHz": 7768.0,
+        "immersion": 0.0,
+        "warmth": 0.19,
+        "pattern": {
+          "a": 28.0,
+          "b": 35.3075,
+          "c": 44.195,
+          "d": 56.14375,
+          "e": 70.56125,
+          "pre": 32.9375,
+          "g1": 0.43,
+          "g2": 0.36,
+          "g3": -0.27,
+          "g4": 0.24,
+          "g5": -0.19,
+          "tail": 1.03
+        }
+      },
+      "wavSha256": "376e154e74da6aa1bed07cb48fd656ac2d34457e6bf88c684d146d6f10a7ad99"
+    },
+    "outsideOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "FIELD",
+        "wet": 0.021889672,
+        "decaySec": 0.23,
+        "cutoffHz": 5500.0,
+        "toneHz": 6969.0,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 133.0,
+          "c": 160.93999,
+          "d": 179.91,
+          "e": 198.54,
+          "pre": 73.15,
+          "g1": 0.38910002,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.0
+        }
+      },
+      "wavSha256": "49f30cdb7de5cc4caaeacd07109dc93f35e3ac21e48949169957ea05fceaeb5b"
+    },
+    "forestOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "FOREST",
+        "wet": 0.06302084,
+        "decaySec": 0.43,
+        "cutoffHz": 3250.0,
+        "toneHz": 3800.0,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 16.0,
+          "c": 22.88,
+          "d": 31.32,
+          "e": 37.08,
+          "pre": 8.8,
+          "g1": 0.38910002,
+          "g2": 0.27359998,
+          "g3": -0.12479999,
+          "g4": 0.091199994,
+          "g5": -0.062399995,
+          "tail": 0.2304
+        }
+      },
+      "wavSha256": "0579fd535f4b1ee62cb708e1b436d01db6a1e375052a25514d2ee16e5df5d38e"
+    },
+    "cliffOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "CLIFF",
+        "wet": 0.06359837,
+        "decaySec": 0.561875,
+        "cutoffHz": 5500.0,
+        "toneHz": 9078.0,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 62.847404,
+          "c": 78.159935,
+          "d": 90.8162,
+          "e": 101.729416,
+          "pre": 34.566074,
+          "g1": 0.38910002,
+          "g2": 0.320625,
+          "g3": -0.14625,
+          "g4": 0.106875,
+          "g5": -0.073125,
+          "tail": 0.26999998
+        }
+      },
+      "wavSha256": "6c06062c8047be5eb96444d060ce0f7a3c87801f11345a68f3851cc958f9ae4f"
+    },
+    "woolOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "ROOM",
+        "wet": 0.05589332,
+        "decaySec": 0.31165004,
+        "cutoffHz": 3272.0,
+        "toneHz": 4572.0,
+        "immersion": 0.0,
+        "warmth": 0.04,
+        "pattern": {
+          "a": 14.95,
+          "b": 20.73,
+          "c": 25.122799,
+          "d": 32.001,
+          "e": 39.3994,
+          "pre": 9.4185,
+          "g1": 0.48,
+          "g2": -0.32,
+          "g3": 0.3,
+          "g4": 0.21,
+          "g5": -0.14,
+          "tail": 0.74
+        }
+      },
+      "wavSha256": "81b4f38857a261f4519c10623a08b4ee0d4cc342c13ddee53a6c2513cfd2feac"
+    },
+    "woodOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "ROOM",
+        "wet": 0.1297604,
+        "decaySec": 0.5884147,
+        "cutoffHz": 5848.0,
+        "toneHz": 8298.0,
+        "immersion": 0.0,
+        "warmth": 0.04,
+        "pattern": {
+          "a": 14.95,
+          "b": 20.73,
+          "c": 25.122799,
+          "d": 32.001,
+          "e": 39.3994,
+          "pre": 9.4185,
+          "g1": 0.48,
+          "g2": -0.32,
+          "g3": 0.3,
+          "g4": 0.21,
+          "g5": -0.14,
+          "tail": 0.74
+        }
+      },
+      "wavSha256": "75748dca6da747c67fb6cd0729f5b539c43b369e8601a82c4ce53ebf4d65ce01"
+    },
+    "stoneOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "ROOM",
+        "wet": 0.18756944,
+        "decaySec": 0.80501336,
+        "cutoffHz": 7864.0005,
+        "toneHz": 11214.0,
+        "immersion": 0.0,
+        "warmth": 0.04,
+        "pattern": {
+          "a": 14.95,
+          "b": 20.73,
+          "c": 25.122799,
+          "d": 32.001,
+          "e": 39.3994,
+          "pre": 9.4185,
+          "g1": 0.48,
+          "g2": -0.32,
+          "g3": 0.3,
+          "g4": 0.21,
+          "g5": -0.14,
+          "tail": 0.74
+        }
+      },
+      "wavSha256": "5e96662006f85bea0617283d8d79c86091255dd746e0040011eb1195959cdbea"
+    },
+    "caveOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "CAVE",
+        "wet": 0.20490462,
+        "decaySec": 3.10485,
+        "cutoffHz": 5163.0,
+        "toneHz": 10272.0,
+        "immersion": 0.0,
+        "warmth": 0.12,
+        "pattern": {
+          "a": 48.0,
+          "b": 87.1875,
+          "c": 109.524376,
+          "d": 157.33313,
+          "e": 206.70938,
+          "pre": 82.093124,
+          "g1": 0.39,
+          "g2": -0.43,
+          "g3": 0.3,
+          "g4": 0.26,
+          "g5": -0.19,
+          "tail": 0.85
+        }
+      },
+      "wavSha256": "f33ca14db7d74ebb26d4203c0caf9b23fdfc62a60a6b14cec9049922cce542bd"
+    },
+    "tunnelOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "TUNNEL",
+        "wet": 0.21007027,
+        "decaySec": 1.4660401,
+        "cutoffHz": 6196.0,
+        "toneHz": 9994.0,
+        "immersion": 0.0,
+        "warmth": 0.06,
+        "pattern": {
+          "a": 6.971186,
+          "b": 12.269287,
+          "c": 87.0,
+          "d": 97.17793,
+          "e": 178.34999,
+          "pre": 13.971186,
+          "g1": 0.38,
+          "g2": -0.28,
+          "g3": 0.55,
+          "g4": -0.22,
+          "g5": 0.31,
+          "tail": 0.58
+        }
+      },
+      "wavSha256": "10fcd6ae524bec87f0daeda71d645afb822d6600d1a9d1de4efcfa4d675f49f9"
+    },
+    "diveOld": {
+      "strength": 0.65,
+      "room": {
+        "space": "WATER",
+        "wet": 0.16362222,
+        "decaySec": 1.0699999,
+        "cutoffHz": 1750.0,
+        "toneHz": 1450.0,
+        "immersion": 0.8645,
+        "warmth": 0.11,
+        "pattern": {
+          "a": 3.3,
+          "b": 8.7,
+          "c": 14.3,
+          "d": 27.9,
+          "e": 46.7,
+          "pre": 5.0,
+          "g1": 0.36,
+          "g2": -0.22,
+          "g3": 0.18,
+          "g4": 0.11,
+          "g5": -0.08,
+          "tail": 0.82
+        }
+      },
+      "wavSha256": "435e43973b66e06f2e4b9cbfd666fd8bc17cd078d4cb43b026d2c43ee2c96715"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+[cvsisoloclient]
+[04:14:17] [Render thread/INFO]: CV_TEST mix tracked=3 ready=0 channels=0 feeds=0 windows=0 pool=2 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3]
+[04:14:17] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
+[04:14:17] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:14:17] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:14:17] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
+[04:14:17] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:14:17] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
+[04:14:17] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[04:14:18] [Sound engine/INFO]: CV_TEST levels={"AMBIENT":[0.3],"baseAMBIENT":[0.75],"world":[1.0,1.0,1.0]}
+[04:14:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:14:22] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:14:22] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false
+[04:14:23] [Sound engine/INFO]: CV_TEST levels={"AMBIENT":[0.0],"baseAMBIENT":[0.75],"preview":[0.65],"world":[0.0,0.0,0.0]}
+[04:14:28] [Sound engine/INFO]: CV_TEST levels={"AMBIENT":[0.0],"WEATHER":[0.0],"baseAMBIENT":[0.75],"baseWEATHER":[0.6],"preview":[0.325],"world":[0.0,0.0,0.0]}
+[04:14:30] [Render thread/INFO]: CV_TEST preview=已暂停 control=继续 volume=0.65 duration=165000 seek=true playing=false failed=false
+[04:14:31] [Sound engine/INFO]: CV_TEST levels={"AMBIENT":[0.112500004],"WEATHER":[0.16800001],"baseAMBIENT":[0.75],"baseWEATHER":[0.6],"world":[0.5,0.5,0.5]}
+[04:14:35] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false
+[04:14:35] [Sound engine/INFO]: CV_TEST levels={"AMBIENT":[0.0],"WEATHER":[0.0],"baseAMBIENT":[0.75],"baseWEATHER":[0.6],"preview":[0.325],"world":[0.0,0.0,0.0]}
+[04:14:36] [Sound engine/INFO]: CV_TEST levels={"AMBIENT":[0.112500004],"WEATHER":[0.16800001],"baseAMBIENT":[0.75],"baseWEATHER":[0.6],"preview":[0.0],"world":[0.5,0.5,0.5]}
+[04:14:37] [Sound engine/INFO]: CV_TEST levels={"AMBIENT":[0.0],"WEATHER":[0.0],"baseAMBIENT":[0.75],"baseWEATHER":[0.6],"preview":[0.325],"world":[0.0,0.0,0.0]}
+[04:14:38] [Sound engine/INFO]: CV_TEST levels={"AMBIENT":[0.112500004],"WEATHER":[0.16800001],"baseAMBIENT":[0.75],"baseWEATHER":[0.6],"world":[0.5,0.5,0.5]}
+[04:14:40] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:14:41] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:14:41] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false
+[04:14:41] [Sound engine/INFO]: CV_TEST levels={"preview":[0.65],"world":[0.0,0.0,0.0]}
+[04:14:43] [Sound engine/INFO]: CV_TEST levels={"preview":[0.65],"world":[0.0,0.0,0.0]}
+[04:14:44] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"world":[1.0,1.0,1.0]}
+[04:14:47] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900022
+[04:14:47] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900022
+[04:14:47] [/INFO]: CV_TEST HTTP /signal/900022 200 id=900022
+[04:14:48] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"world":[1.0,1.0,1.0]}
+[04:14:49] [Render thread/INFO]: CV_TEST preview=已取消试听 control=试听 volume=0.65 duration=165000 seek=false playing=false failed=false
+[04:14:49] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"world":[1.0,1.0,1.0]}
+[04:14:51] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900011
+[04:14:51] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900011
+[04:14:51] [/INFO]: CV_TEST HTTP /signal/900011 503 id=900011
+[04:14:51] [Render thread/INFO]: CV_TEST preview=音源暂不可用，请重试 (503) control=重试 volume=0.65 duration=135000 seek=false playing=false failed=true
+[04:14:52] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"world":[1.0,1.0,1.0]}
+[04:14:53] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900009
+[04:14:53] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900009
+[04:14:53] [/INFO]: CV_TEST HTTP /signal/900009 200 id=900009
+[04:14:54] [Render thread/INFO]: CV_TEST preview=正在试听授权片段 control=暂停 volume=0.65 duration=15000 seek=true playing=true failed=false
+[04:14:54] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"preview":[0.65],"world":[0.0,0.0,0.0]}
+[04:14:55] [Render thread/INFO]: CV_TEST preview=正在试听授权片段 control=暂停 volume=0.65 duration=15000 seek=true playing=true failed=false
+[04:14:55] [Render thread/INFO]: CV_TEST preview=正在试听授权片段 control=暂停 volume=0.65 duration=15000 seek=true playing=true failed=false
+[04:14:56] [Render thread/INFO]: CV_TEST preview=正在试听授权片段 control=暂停 volume=0.65 duration=15000 seek=true playing=true failed=false
+[04:14:57] [Render thread/INFO]: CV_TEST preview=试听结束 control=重播 volume=0.65 duration=15000 seek=false playing=false failed=false
+[04:14:57] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"world":[1.0,1.0,1.0]}
+[04:15:02] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"world":[1.0,1.0,1.0]}
+[04:15:05] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:15:05] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:15:05] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:15:06] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false
+[04:15:06] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"preview":[0.65],"world":[0.0,0.0,0.0]}
+[04:15:08] [Render thread/INFO]: CV_TEST preview=声音意外停止，请重试 control=重试 volume=0.65 duration=165000 seek=false playing=false failed=true
+[04:15:08] [Sound engine/INFO]: CV_TEST levels={"world":[1.0,1.0,1.0]}
+[04:15:09] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false
+[04:15:09] [Sound engine/INFO]: CV_TEST levels={"preview":[0.65],"world":[0.0,0.0,0.0]}
+[04:15:10] [Sound engine/INFO]: CV_TEST levels={"world":[1.0,1.0,1.0]}
+
+[cvsisolopeer]
+[04:14:17] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:14:17] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
+[04:14:17] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
+[04:14:17] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:14:17] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:14:17] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
+[04:14:17] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[04:14:26] [Sound engine/INFO]: CV_TEST levels={"world":[1.0,1.0,1.0]}
+[04:15:01] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:15:01] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:15:01] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:15:01] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false
+[04:15:01] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"preview":[0.65],"world":[0.0,0.0,0.0]}
+[04:15:03] [Sound engine/INFO]: CV_TEST levels={"other":[0.0],"world":[1.0,1.0,1.0]}

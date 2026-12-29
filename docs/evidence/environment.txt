@@ -1,0 +1,115 @@
+[cvsibareds]
+[04:23:50] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.19.3
+	- cloudvinyl 1.0.3+mc26.2
+	- fabric-api 0.154.0+26.2
+[04:24:05] [main/INFO]: 云胶唱片已加载 / CloudVinyl ready
+
+[cvsipack]
+[04:47:14] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- architectury 21.2.15
+	- baritone 1.19.0
+	- cloudvinyl 1.0.3+mc26.2
+	- cloudvinyl_test 1.0.2
+	- fabric-api 0.161.2+26.2
+	- ftblibrary 26.2.0.12
+	- ftbquests 26.2.0.10
+	- ftbteams 26.2.0.5
+	- jade 26.2.11+fabric
+	- jei 30.48.0.244
+	- modernfix 5.27.21-build.1
+	- modmenu 20.0.5
+	- quest_enhance 26.2-fabric-3.21
+	- zstdnet 1.4.2-m2.6
+[04:47:24] [Render thread/INFO]: 云胶唱片已加载 / CloudVinyl ready
+[04:47:53] [Render thread/INFO]: OpenAL initialized on device No Output
+
+[cvsids]
+[04:25:55] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- architectury 21.2.15
+	- cloudvinyl 1.0.3+mc26.2
+	- cloudvinyl_test 1.0.2
+	- fabric-api 0.161.2+26.2
+	- ftblibrary 26.2.0.12
+	- ftbquests 26.2.0.10
+	- ftbteams 26.2.0.5
+	- quest_enhance 26.2-fabric-3.21
+[04:26:03] [main/INFO]: 云胶唱片已加载 / CloudVinyl ready
+
+[cvsilead]
+[04:26:08] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- architectury 21.2.15
+	- cloudvinyl 1.0.3+mc26.2
+	- cloudvinyl_test 1.0.2
+	- fabric-api 0.161.2+26.2
+	- ftblibrary 26.2.0.12
+	- ftbquests 26.2.0.10
+	- ftbteams 26.2.0.5
+	- modmenu 20.0.5
+	- quest_enhance 26.2-fabric-3.21
+[04:26:20] [Render thread/INFO]: 云胶唱片已加载 / CloudVinyl ready
+[04:26:28] [Render thread/INFO]: OpenAL initialized on device No Output
+
+[cvsipeer]
+[04:26:08] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- architectury 21.2.15
+	- cloudvinyl 1.0.3+mc26.2
+	- cloudvinyl_test 1.0.2
+	- fabric-api 0.161.2+26.2
+	- ftblibrary 26.2.0.12
+	- ftbquests 26.2.0.10
+	- ftbteams 26.2.0.5
+	- quest_enhance 26.2-fabric-3.21
+[04:26:20] [Render thread/INFO]: 云胶唱片已加载 / CloudVinyl ready
+[04:26:28] [Render thread/INFO]: OpenAL initialized on device No Output
+
+[cvsipackjeiclient]
+[04:35:35] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- architectury 21.2.15
+	- baritone 1.19.0
+	- cloudvinyl 1.0.3+mc26.2
+	- cloudvinyl_test 1.0.2
+	- fabric-api 0.161.2+26.2
+	- ftblibrary 26.2.0.12
+	- ftbquests 26.2.0.10
+	- ftbteams 26.2.0.5
+	- jade 26.2.11+fabric
+	- jei 30.48.0.244
+	- modernfix 5.27.21-build.1
+	- modmenu 20.0.5
+	- quest_enhance 26.2-fabric-3.21
+	- zstdnet 1.4.2-m2.6
+[04:35:47] [Render thread/INFO]: 云胶唱片已加载 / CloudVinyl ready
+[04:36:28] [Render thread/INFO]: OpenAL initialized on device No Output
+[04:38:46] [Render thread/INFO]: CV_TEST PASS disconnected before cache teardown
+[04:38:46] [Render thread/INFO]: CV_TEST PASS pack cache workers stopped
+
+[cvsipackjeirejoin]
+[04:38:49] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- architectury 21.2.15
+	- baritone 1.19.0
+	- cloudvinyl 1.0.3+mc26.2
+	- cloudvinyl_test 1.0.2
+	- fabric-api 0.161.2+26.2
+	- ftblibrary 26.2.0.12
+	- ftbquests 26.2.0.10
+	- ftbteams 26.2.0.5
+	- jade 26.2.11+fabric
+	- jei 30.48.0.244
+	- modernfix 5.27.21-build.1
+	- modmenu 20.0.5
+	- quest_enhance 26.2-fabric-3.21
+	- zstdnet 1.4.2-m2.6
+[04:39:01] [Render thread/INFO]: 云胶唱片已加载 / CloudVinyl ready
+[04:39:38] [Render thread/INFO]: OpenAL initialized on device No Output
+[04:40:25] [Render thread/INFO]: CV_TEST PASS disconnected before cache teardown
+[04:40:25] [Render thread/INFO]: CV_TEST PASS pack cache workers stopped
+
+[cvsiolderclient]
+[04:37:42] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- cloudvinyl 1.0.3+mc26.2
+	- cloudvinyl_test 1.0.2
+	- fabric-api 0.161.2+26.2
+	- jei 30.35.0.223
+	- modernfix 5.27.21-build.1
+[04:37:51] [Render thread/INFO]: 云胶唱片已加载 / CloudVinyl ready
+[04:37:54] [Render thread/INFO]: OpenAL initialized on device No Output

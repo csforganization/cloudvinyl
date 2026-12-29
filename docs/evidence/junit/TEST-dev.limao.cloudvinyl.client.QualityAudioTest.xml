@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="dev.limao.cloudvinyl.client.QualityAudioTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:44.768Z" time="2.127">
+  <properties />
+  <testcase name="twentyFourBitFlacRetainsItsSourceSampleRate()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.228" />
+  <testcase name="losslessFlacUsesStreamInfoAndSharesTheRollingResponse()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.201" />
+  <testcase name="tailIndexReadsOnlyTheMissingMetadataOnce()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.44" />
+  <testcase name="twoEditionsShareOneReturnedRenditionAndReleaseTheLastReader()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.225" />
+  <testcase name="taggedMp3AndFlacAgreeAtTheStartAndAfterSparseSeeks()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.375" />
+  <testcase name="unsupportedProfileDoesNotPoisonAnotherEditionOrRetryItsBytes()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.273" />
+  <testcase name="fastStartAacUsesOneResponseForForwardAndBackwardSeeks()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.38" />
+  <testcase name="mp3LeadRequiresAnActualFirstFrameAndAKnownEncoder()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.002" />
+  <system-out />
+  <system-err />
+</testsuite>

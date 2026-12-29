@@ -1,0 +1,65 @@
+{
+  "instance": "cvsitable",
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "checks": [
+    "the disabled custom blank has no claimable result; survival inputs stay in the grid",
+    "live toggle and two edits retire the prior output, then give exactly one blank without moving the ingredients",
+    "Both new tables consume their respective materials once with switches independent of the old pair",
+    "the same table immediately crafts the custom engraver and returns no spent materials on close",
+    "two roles, one continuous table session, no catalogue, authorization or media traffic"
+  ],
+  "updates": [
+    [
+      2,
+      "blankRecipe"
+    ],
+    [
+      3,
+      "crafting"
+    ],
+    [
+      4,
+      "blankRecipe"
+    ],
+    [
+      5,
+      "blankRecipe"
+    ],
+    [
+      6,
+      "engraverRecipe"
+    ],
+    [
+      7,
+      "binderRecipe"
+    ],
+    [
+      8,
+      "toggleRecipe"
+    ],
+    [
+      9,
+      "toggleRecipe"
+    ],
+    [
+      10,
+      "channelRecipe"
+    ],
+    [
+      11,
+      "toggleRecipe"
+    ],
+    [
+      12,
+      "toggleRecipe"
+    ]
+  ],
+  "finalInventory": [
+    "cloudvinyl:binder",
+    "cloudvinyl:blank_record",
+    "cloudvinyl:channel_station",
+    "cloudvinyl:engraver"
+  ],
+  "result": "pass"
+}

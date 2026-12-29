@@ -1,0 +1,188 @@
+{
+  "instance": "originalwalltaps",
+  "sha256": "a688b28182247ef449dc3d2baeb418bdb83f8e3798d7f1ee966fdd9ef9d1fd49",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "testSha256": "2163319c9b2d383e1f563c63c5d2cab822ee509674a7720ea4968a64603b0bb3",
+  "sourceSha256": "00792f8c17eb9555ed7123be54d49c874f85554c0a2c9632c3d3e9c541cc800f",
+  "signalSha256": "8dd1cf2ba2167a721c7b4029ac8340d08276f46291c91dcceeaf53ad0573f6bb",
+  "sampleRate": 48000,
+  "strength": 0.65,
+  "geometry": {
+    "ear": [
+      0.5,
+      -58.38,
+      -8.5
+    ],
+    "source": [
+      0.5,
+      -59.5,
+      2.5
+    ],
+    "floor": -60,
+    "ceiling": -52
+  },
+  "clips": {
+    "plain": {
+      "air": {
+        "sha256": "9e55414f6665e796dc1dbe36606aaaf585604107a0c1172e7470d0d4a9469b2a",
+        "peak": 8031,
+        "rms": 2206.1614,
+        "minRms": 1978.1024,
+        "frames": 168000,
+        "route": "DIRECT",
+        "cursor": 608517313,
+        "deltaDb": 0.0
+      },
+      "stone1": {
+        "sha256": "d0271564d81092e6bf5f1c932445ff6e0b229b8ee9102c1e41486f9b84f1f59a",
+        "peak": 6490,
+        "rms": 1661.9433,
+        "minRms": 1442.1955,
+        "frames": 168000,
+        "route": "TRANSMITTED",
+        "cursor": 608517313,
+        "deltaDb": -2.46
+      },
+      "stone2": {
+        "sha256": "ebd4b334b3ec08ca98b806ba580858661c14a5dd5d1ea73c69014e2f08c558d8",
+        "peak": 6168,
+        "rms": 1626.2496,
+        "minRms": 1410.9642,
+        "frames": 168000,
+        "route": "TRANSMITTED",
+        "cursor": 608517313,
+        "deltaDb": -2.65
+      },
+      "stone3": {
+        "sha256": "a09f7dfbec68e97133ab55895e2e278bb1e294f73e6af3d676437e33740e17c7",
+        "peak": 5460,
+        "rms": 1473.0776,
+        "minRms": 1335.4005,
+        "frames": 168000,
+        "route": "TRANSMITTED",
+        "cursor": 608517313,
+        "deltaDb": -3.51
+      },
+      "stone6": {
+        "sha256": "701e9eb17a0b9f76c573cac30f9b36c04e23f730d67fb3ba5a4a98b8e5fa3bc1",
+        "peak": 5490,
+        "rms": 1493.2074,
+        "minRms": 1353.829,
+        "frames": 168000,
+        "route": "TRANSMITTED",
+        "cursor": 608517313,
+        "deltaDb": -3.39
+      },
+      "bore": {
+        "sha256": "b3e3402efb8e80d4ac0fd5abbaf00d307c47ccd9d3265dd25d4eccfd9e468a52",
+        "peak": 7952,
+        "rms": 2191.942,
+        "minRms": 2016.8068,
+        "frames": 168000,
+        "route": "DIRECT",
+        "cursor": 608517313,
+        "deltaDb": -0.06
+      },
+      "side": {
+        "sha256": "4dce6e6b2a225d8f8d3986edf7b47fd620c1152396c3dc5316d682cc1a607b19",
+        "peak": 8640,
+        "rms": 1905.1897,
+        "minRms": 1774.0981,
+        "frames": 168000,
+        "route": "EDGE",
+        "cursor": 608517313,
+        "deltaDb": -1.27
+      }
+    },
+    "hrtf": {
+      "air": {
+        "sha256": "ce8e36960f0d3538715f2aad3c894488fa95f458345dcee6395b66d98a938ef2",
+        "peak": 9178,
+        "rms": 2150.7292,
+        "minRms": 1917.4869,
+        "frames": 168000,
+        "route": "DIRECT",
+        "cursor": 891243607,
+        "deltaDb": 0.0
+      },
+      "stone1": {
+        "sha256": "e55187f0b598d60b9b876368cb195b3796e42e7239c8eb926d85b50c336f205a",
+        "peak": 6294,
+        "rms": 1673.4256,
+        "minRms": 1458.7018,
+        "frames": 168000,
+        "route": "TRANSMITTED",
+        "cursor": 891243607,
+        "deltaDb": -2.18
+      },
+      "stone2": {
+        "sha256": "359347ea29592f87385e7c3746f9db2ab22a9daf0e287f4541a64605c443dd00",
+        "peak": 6023,
+        "rms": 1643.6563,
+        "minRms": 1418.1871,
+        "frames": 168000,
+        "route": "TRANSMITTED",
+        "cursor": 891243607,
+        "deltaDb": -2.34
+      },
+      "stone3": {
+        "sha256": "e1ef103c8c467391c28176c9a660aaf4b117996656a3d86a89b4e462116eb70d",
+        "peak": 5351,
+        "rms": 1493.405,
+        "minRms": 1348.9611,
+        "frames": 168000,
+        "route": "TRANSMITTED",
+        "cursor": 891243607,
+        "deltaDb": -3.17
+      },
+      "stone6": {
+        "sha256": "3b81af4bd8f508f7add137313d735edcaec3f02d6b5168e3a6c3d262e839cba8",
+        "peak": 5263,
+        "rms": 1517.1308,
+        "minRms": 1305.5356,
+        "frames": 168000,
+        "route": "TRANSMITTED",
+        "cursor": 891243607,
+        "deltaDb": -3.03
+      },
+      "bore": {
+        "sha256": "4ece708f55840a51f4e4af754832ca97b7358b6e5e4fe84e41f84a834bc0d262",
+        "peak": 8703,
+        "rms": 2135.7915,
+        "minRms": 1960.4957,
+        "frames": 168000,
+        "route": "DIRECT",
+        "cursor": 891243607,
+        "deltaDb": -0.06
+      },
+      "side": {
+        "sha256": "8f4db77c7675278f4c0486ccbbcbbeeeb2a39d6d5b34b323cf59c98d89b712e0",
+        "peak": 7649,
+        "rms": 1840.1597,
+        "minRms": 1714.8848,
+        "frames": 168000,
+        "route": "EDGE",
+        "cursor": 891243607,
+        "deltaDb": -1.35
+      }
+    }
+  },
+  "requests": {
+    "plain": {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900033/pulse.flac": 1
+    },
+    "hrtf": {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900033/pulse.flac": 1
+    }
+  },
+  "checks": [
+    "One authorized local signal per player",
+    "Matched output without gain normalization at the same physical distance",
+    "Same cursor for all seven layouts and no server requests"
+  ],
+  "result": "baseline"
+}

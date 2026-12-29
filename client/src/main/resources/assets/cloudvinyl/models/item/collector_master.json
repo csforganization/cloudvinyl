@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cloudvinyl:item/collector",
+    "layer1": "cloudvinyl:item/label",
+    "layer2": "cloudvinyl:item/master"
+  }
+}

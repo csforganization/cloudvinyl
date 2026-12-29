@@ -1,0 +1,27 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "instance": "cvsiui",
+  "checks": [
+    "keyboard search, Chinese input, clear and back, arrows, paging, scrollbar and playlist history",
+    "double click, space, seek while paused, cover playback, skip, mute, volume drag and settings roundtrip",
+    "stop button and Ctrl+Space return to zero without discarding the preview queue",
+    "vanilla category silent at start and during playback, unexpected mixer stop, retry",
+    "no grant, 503, empty response, invalid MP3, truncated stream, 403 and expired media with retained retry state",
+    "instant progress, cancel before grant, cancel pending decoder by changing songs, ignore stale results",
+    "decoder underrun, 390 ms render stall, monotonic progress and automatic recovery without reconnecting",
+    "HTTP stream timeout remains visible and actionable",
+    "authorized 15 second clip ends and replays, even when seeking close to the boundary",
+    "320x240 shop, feedback, settings, validation and keyboard navigation"
+  ],
+  "feedback": {
+    "900010": "网易云暂未提供试听授权",
+    "900011": "音源暂不可用，请重试 (503)",
+    "900016": "音源内容为空，请重试",
+    "900017": "未读到可播放的 MP3 音频",
+    "900018": "音源提前中断，请重试",
+    "900019": "音源授权失效，请重试",
+    "900020": "音源已失效，请换一首歌",
+    "900021": "连接超时，请重试"
+  },
+  "result": "pass"
+}

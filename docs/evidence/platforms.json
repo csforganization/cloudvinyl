@@ -1,0 +1,92 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "host": "Linux x86_64",
+  "method": "Actual desktop clients. Android launcher marker simulated through POJAV_NATIVEDIR.",
+  "runs": {
+    "desktop": {
+      "migrate": {
+        "pathTracing": true,
+        "nativeAcceleration": false,
+        "enabled": true,
+        "strength": 0.49
+      },
+      "saved": {
+        "previewVolume": 0.41,
+        "listen": true,
+        "covers": false,
+        "recordHistory": true,
+        "collectorJukebox": true,
+        "collectorReverb": true,
+        "nativeAcceleration": false,
+        "bassCompensation": true,
+        "pathTracing": false,
+        "reverbStrength": 0.49,
+        "songFilter": "OFF",
+        "keepUnknown": true
+      },
+      "reopen": {
+        "pathTracing": false,
+        "nativeAcceleration": false,
+        "enabled": true,
+        "strength": 0.49
+      },
+      "reset": {
+        "previewVolume": 0.65,
+        "listen": true,
+        "covers": true,
+        "recordHistory": true,
+        "collectorJukebox": true,
+        "collectorReverb": true,
+        "nativeAcceleration": true,
+        "bassCompensation": true,
+        "pathTracing": true,
+        "reverbStrength": 0.65,
+        "songFilter": "OFF",
+        "keepUnknown": true
+      }
+    },
+    "pojav": {
+      "migrate": {
+        "pathTracing": false,
+        "nativeAcceleration": false,
+        "enabled": true,
+        "strength": 0.49
+      },
+      "saved": {
+        "previewVolume": 0.41,
+        "listen": true,
+        "covers": false,
+        "recordHistory": true,
+        "collectorJukebox": true,
+        "collectorReverb": true,
+        "nativeAcceleration": false,
+        "bassCompensation": true,
+        "pathTracing": true,
+        "reverbStrength": 0.49,
+        "songFilter": "OFF",
+        "keepUnknown": true
+      },
+      "reopen": {
+        "pathTracing": true,
+        "nativeAcceleration": false,
+        "enabled": true,
+        "strength": 0.49
+      },
+      "reset": {
+        "previewVolume": 0.65,
+        "listen": true,
+        "covers": true,
+        "recordHistory": true,
+        "collectorJukebox": true,
+        "collectorReverb": true,
+        "nativeAcceleration": true,
+        "bassCompensation": true,
+        "pathTracing": false,
+        "reverbStrength": 0.65,
+        "songFilter": "OFF",
+        "keepUnknown": true
+      }
+    }
+  },
+  "result": "pass"
+}

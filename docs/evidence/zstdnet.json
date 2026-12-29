@@ -1,0 +1,145 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsizstd",
+  "checks": [
+    "VANILLA route, OP panel, duplicate boxes share one media stream",
+    "DIRECT route, OP panel, duplicate boxes share one media stream",
+    "real ZSTD proxy and a direct client without the addon share a server",
+    "OP collection sync to direct peer, binding, one standard pressing and ejection over ZSTD",
+    "seven positions, three grants and three HTTP streams per client, compact clock updates, no extra requests from status UI",
+    "fresh compressed session resynchronizes the catalog and all playheads, peer stays connected and does not re-fetch"
+  ],
+  "samples": {
+    "vanilla": {
+      "network": {
+        "route": "VANILLA",
+        "packets": "0",
+        "events": "0"
+      },
+      "requests": {}
+    },
+    "direct": {
+      "network": {
+        "route": "DIRECT",
+        "packets": "0",
+        "events": "0"
+      },
+      "requests": {}
+    },
+    "compressed": {
+      "network": {
+        "route": "PROXY",
+        "packets": "0",
+        "events": "0",
+        "mode": "ZSTD",
+        "rawUpBytes": "2090",
+        "rawDownBytes": "1336322",
+        "wireUpBytes": "1968",
+        "wireDownBytes": "59881"
+      },
+      "requests": {}
+    },
+    "directPeer": {
+      "network": {
+        "route": "VANILLA",
+        "packets": "0",
+        "events": "0"
+      },
+      "requests": {}
+    },
+    "seven": {
+      "network": {
+        "route": "PROXY",
+        "packets": "3",
+        "events": "21",
+        "mode": "ZSTD",
+        "rawUpBytes": "4843",
+        "rawDownBytes": "1350915",
+        "wireUpBytes": "5856",
+        "wireDownBytes": "65332"
+      },
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900002": 1,
+        "/signal/900001": 1,
+        "/signal/900003": 1
+      }
+    },
+    "sevenRaw": {
+      "network": {
+        "route": "VANILLA",
+        "packets": "3",
+        "events": "21"
+      },
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900001": 1,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "disconnected": {
+      "network": {
+        "route": "OFFLINE",
+        "packets": "0",
+        "events": "0",
+        "mode": "ZSTD",
+        "rawUpBytes": "5071",
+        "rawDownBytes": "1352068",
+        "wireUpBytes": "6177",
+        "wireDownBytes": "65621"
+      },
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900002": 1,
+        "/signal/900001": 1,
+        "/signal/900003": 1
+      }
+    },
+    "rejoined": {
+      "network": {
+        "route": "PROXY",
+        "packets": "1",
+        "events": "7",
+        "mode": "ZSTD",
+        "rawUpBytes": "1662",
+        "rawDownBytes": "1345138",
+        "wireUpBytes": "1332",
+        "wireDownBytes": "59895"
+      },
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 6,
+        "/signal/900002": 2,
+        "/signal/900001": 2,
+        "/signal/900003": 2
+      }
+    }
+  },
+  "server": [
+    [
+      "云胶同步 · 0 台唱片机 · 0 名范围内玩家 · 音频由客户端直连",
+      "ZstdNet · 服务端未安装"
+    ],
+    [
+      "云胶同步 · 0 台唱片机 · 0 名范围内玩家 · 音频由客户端直连",
+      "ZstdNet · 服务端代理未运行"
+    ],
+    [
+      "云胶同步 · 0 台唱片机 · 0 名范围内玩家 · 音频由客户端直连",
+      "ZstdNet · 全服代理 1 个连接 · 原始 1.28 MiB · 传输 61.16 KiB"
+    ],
+    [
+      "云胶同步 · 7 台唱片机 · 2 名范围内玩家 · 音频由客户端直连",
+      "ZstdNet · 全服代理 1 个连接 · 原始 1.29 MiB · 传输 69.99 KiB"
+    ]
+  ],
+  "addon": "zstdnet-26.2-fabric-1.4.2-m2.6.jar",
+  "addonSha256": "09be25999ba30d2e7e1831f67e2f0e6768dc0c142bbbb54f47ce1a557c2ee225",
+  "zstdOnly": true,
+  "result": "pass"
+}

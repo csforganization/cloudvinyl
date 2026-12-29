@@ -1,0 +1,106 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "libraries": {
+    "linux-x86_64": {
+      "size": 14304,
+      "sha256": "7f581fbd0d004a906d27e7d7668e473e181d774e1e6057a2045cd35dd744dc60",
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2"
+    },
+    "linux-x86": {
+      "size": 14496,
+      "sha256": "a35a253024e7a754bb79101e387eb38b09c2bba4622e6926fd50570635e88733",
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2"
+    },
+    "linux-arm64": {
+      "size": 7624,
+      "sha256": "67f45eac49812149417fc75047e8a913a30c831a74686b5cba814c22a5b7d808",
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "NEON"
+    },
+    "android-arm64": {
+      "size": 7624,
+      "sha256": "2ba7ade1ad89a5b6d8bcf2f3a589760b89de9cef0909f19f31423c374e1090f3",
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "NEON"
+    },
+    "windows-x86_64": {
+      "size": 14336,
+      "sha256": "c1adb9731cf1eef7c3964c56dbf077a2bf19d7b612bf8cb6f65357d22c15b725",
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2"
+    },
+    "windows-x86": {
+      "size": 14336,
+      "sha256": "99270cee55c56ec7f459a200e8b3d03d7ba485e54b141e21b24355b8abb1b0fd",
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2"
+    },
+    "macos-x86_64": {
+      "size": 17040,
+      "sha256": "d54981a6548ad1a7e9be88220f945dfbcedb6d738fc69806eb78d69b30cf7e5f",
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2"
+    },
+    "macos-arm64": {
+      "size": 17008,
+      "sha256": "d7e33c7dea56371c8081f453ddeceb325f4c8f0d4cb0d69461345e4eec217699",
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "NEON"
+    }
+  },
+  "checks": {
+    "off": {
+      "backend": "Java",
+      "warnings": 0,
+      "identicalSamples": 96000
+    },
+    "hardware": {
+      "backend": "AVX2",
+      "warnings": 0,
+      "identicalSamples": 96000
+    },
+    "denied": {
+      "backend": "Java",
+      "warnings": 1,
+      "identicalSamples": 96000
+    },
+    "unwritable": {
+      "backend": "Java",
+      "warnings": 1,
+      "identicalSamples": 96000
+    },
+    "corrupt": {
+      "backend": "Java",
+      "warnings": 1,
+      "identicalSamples": 96000
+    }
+  },
+  "platform": "Linux x86_64",
+  "result": "pass"
+}

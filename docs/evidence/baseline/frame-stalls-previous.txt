@@ -1,0 +1,29 @@
+SHA-256 dc5f2824ea95b61a337050a64fbca9ab472d9eb6fd543f11c919540a7743f407
+[14:02:00] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[14:02:00] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
+[14:02:00] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003
+[14:02:00] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
+[14:02:00] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[14:02:00] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
+[14:02:00] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[14:02:00] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
+[14:02:00] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
+[14:02:00] [Render thread/INFO]: CV_TEST mix tracked=6 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6]
+[14:02:01] [Render thread/INFO]: CV_TEST mix tracked=6 ready=6 channels=6 feeds=3 windows=3 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 6/8 other=[] serials=[1, 2, 3, 4, 5, 6]
+[14:02:03] [Render thread/INFO]: CV_TEST mix tracked=6 ready=6 channels=6 feeds=3 windows=3 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 1/247 + 6/8 other=[] serials=[1, 2, 3, 4, 5, 6]
+[14:02:04] [Render thread/INFO]: CV_TEST DO longframe
+[14:02:05] [Render thread/INFO]: CV_TEST DONE longframe
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST mix tracked=6 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=6 counts={} device=Sounds: 1/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6]
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=2} 声音意外停止，请重试
+[14:02:07] [Render thread/INFO]: CV_TEST mix tracked=6 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=6 counts={} device=Sounds: 1/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6]

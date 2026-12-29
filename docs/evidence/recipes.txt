@@ -1,0 +1,90 @@
+[cvsiadminVinylTest]
+[04:33:24] [Render thread/INFO]: CV_TEST grid=minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block
+[04:33:25] [Render thread/INFO]: CV_TEST grid=,,,minecraft:diamond_block,,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block
+[04:33:26] [Render thread/INFO]: CV_TEST grid=minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block
+[04:33:26] [Render thread/INFO]: CV_TEST grid=,,,,,,,,
+[04:33:28] [Render thread/INFO]: CV_TEST grid=minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,cloudvinyl:blank_record,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block
+[04:33:29] [Render thread/INFO]: CV_TEST panel=配方尚未保存，再点一次关闭将放弃修改 hud= failed=false duration=0
+[04:33:38] [Render thread/INFO]: CV_TEST PASS pointer load at 271,216
+[04:33:39] [Render thread/INFO]: CV_TEST grid=,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,cloudvinyl:blank_record,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block
+[04:33:39] [Render thread/INFO]: CV_TEST panel=再次确认后将删除已保存配方 hud= failed=false duration=0
+[04:33:42] [Render thread/INFO]: CV_TEST grid=,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,cloudvinyl:blank_record,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block
+[04:33:43] [Render thread/INFO]: CV_TEST PASS pointer save at 271,216
+[04:33:59] [Render thread/INFO]: CV_TEST PASS pointer blankRecipe at 29,72
+[04:34:00] [Render thread/INFO]: CV_TEST grid=minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:amethyst_shard,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump
+[04:34:01] [Render thread/INFO]: CV_TEST DO pickgrid 1
+[04:34:02] [Render thread/INFO]: CV_TEST grid=minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:obsidian,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump
+[04:34:04] [Render thread/INFO]: CV_TEST grid=minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:diamond,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump
+[04:34:04] [Render thread/INFO]: CV_TEST grid=minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:amethyst_shard,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump
+[04:34:07] [Render thread/INFO]: CV_TEST grid=,,,minecraft:diamond_block,,minecraft:amethyst_block,,,
+[04:34:09] [Render thread/INFO]: CV_TEST PASS pointer defaults at 197,216
+[04:34:09] [Render thread/INFO]: CV_TEST grid=minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:amethyst_shard,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump
+[04:34:10] [Render thread/INFO]: CV_TEST grid=,,,minecraft:diamond_block,,minecraft:amethyst_block,,,
+[04:34:12] [Render thread/INFO]: CV_TEST panel=配置已保存 · 基础配方仍关闭 hud= failed=false duration=0
+[04:34:21] [Render thread/INFO]: CV_TEST PASS pointer crafting at 35,50
+[04:34:28] [Render thread/INFO]: CV_TEST PASS pointer blankRecipe at 29,72
+[04:34:28] [Render thread/INFO]: CV_TEST grid=,,,minecraft:diamond_block,,minecraft:amethyst_block,,,
+[04:34:29] [Render thread/INFO]: CV_TEST PASS pointer defaults at 197,216
+[04:34:30] [Render thread/INFO]: CV_TEST PASS pointer save at 271,216
+[04:34:34] [Render thread/INFO]: CV_TEST PASS pointer crafting at 35,50
+[04:34:36] [Render thread/INFO]: CV_TEST PASS pointer blankRecipe at 29,72
+[04:34:36] [Render thread/INFO]: CV_TEST PASS pointer toggleRecipe at 57,62
+[04:34:38] [Render thread/INFO]: CV_TEST PASS pointer toggleRecipe at 57,62
+[04:34:43] [Render thread/INFO]: CV_TEST PASS pointer binderRecipe at 101,72
+[04:34:44] [Render thread/INFO]: CV_TEST PASS pointer toggleRecipe at 57,62
+[04:34:45] [Render thread/INFO]: CV_TEST grid=minecraft:iron_block,minecraft:ender_pearl,minecraft:iron_block,minecraft:copper_block,minecraft:jukebox,minecraft:copper_block,minecraft:gold_ingot,minecraft:diamond,minecraft:gold_ingot
+[04:34:47] [Render thread/INFO]: CV_TEST PASS pointer save at 271,216
+[04:34:49] [Render thread/INFO]: CV_TEST PASS pointer defaults at 197,216
+[04:34:50] [Render thread/INFO]: CV_TEST PASS pointer save at 271,216
+[04:34:51] [Render thread/INFO]: CV_TEST PASS pointer toggleRecipe at 57,62
+[04:35:04] [Render thread/INFO]: CV_TEST PASS pointer save at 84,216
+[04:35:11] [Render thread/INFO]: CV_TEST PASS pointer load at 84,216
+[04:35:13] [Render thread/INFO]: CV_TEST panel=移出后将删除此歌配方，再点一次确认 hud= failed=false duration=0
+
+[cvsiadminGuestTest]
+[04:33:33] [Render thread/INFO]: CV_TEST panel=配方已被其他管理员更新，请重新载入 hud= failed=false duration=0
+[04:33:35] [Render thread/INFO]: CV_TEST PASS pointer load at 500,372
+[04:33:35] [Render thread/INFO]: CV_TEST grid=minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,cloudvinyl:blank_record,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block,minecraft:diamond_block
+[04:33:36] [Render thread/INFO]: CV_TEST PASS pointer save at 500,372
+[04:33:59] [Render thread/INFO]: CV_TEST PASS pointer blankRecipe at 114,158
+[04:34:01] [Render thread/INFO]: CV_TEST grid=minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:amethyst_shard,minecraft:obsidian,minecraft:resin_clump,minecraft:obsidian,minecraft:resin_clump
+[04:34:13] [Render thread/INFO]: CV_TEST panel=配方已被其他管理员更新，请重新载入 hud= failed=false duration=0
+[04:34:13] [Render thread/INFO]: CV_TEST PASS pointer load at 500,372
+[04:34:13] [Render thread/INFO]: CV_TEST grid=,,,minecraft:diamond_block,,minecraft:amethyst_block,,,
+[04:34:15] [Render thread/INFO]: CV_TEST PASS pointer engraverRecipe at 171,158
+[04:34:16] [Render thread/INFO]: CV_TEST grid=minecraft:iron_block,minecraft:diamond,minecraft:iron_block,minecraft:copper_block,minecraft:jukebox,minecraft:copper_block,minecraft:redstone,minecraft:comparator,minecraft:redstone
+[04:34:18] [Render thread/INFO]: CV_TEST PASS pointer save at 500,372
+[04:34:19] [Render thread/INFO]: CV_TEST panel=刻录机与空白唱片的配方重复 hud= failed=false duration=0
+[04:34:19] [Render thread/INFO]: CV_TEST PASS pointer defaults at 380,372
+[04:34:21] [Render thread/INFO]: CV_TEST grid=minecraft:iron_block,minecraft:nether_star,minecraft:iron_block,minecraft:copper_block,minecraft:jukebox,minecraft:copper_block,minecraft:redstone,minecraft:comparator,minecraft:redstone
+[04:34:23] [Render thread/INFO]: CV_TEST PASS pointer save at 500,372
+[04:34:25] [Render thread/INFO]: CV_TEST PASS pointer engraverRecipe at 171,158
+[04:34:29] [Render thread/INFO]: CV_TEST grid=minecraft:iron_block,minecraft:nether_star,minecraft:iron_block,minecraft:copper_block,minecraft:jukebox,minecraft:copper_block,minecraft:redstone,minecraft:comparator,minecraft:redstone
+[04:34:32] [Render thread/INFO]: CV_TEST PASS pointer defaults at 380,372
+[04:34:32] [Render thread/INFO]: CV_TEST PASS pointer save at 500,372
+[04:34:40] [Render thread/INFO]: CV_TEST PASS pointer engraverRecipe at 171,158
+[04:34:40] [Render thread/INFO]: CV_TEST PASS pointer toggleRecipe at 125,151
+[04:34:42] [Render thread/INFO]: CV_TEST PASS pointer toggleRecipe at 125,151
+[04:34:53] [Render thread/INFO]: CV_TEST PASS pointer channelRecipe at 287,158
+[04:34:53] [Render thread/INFO]: CV_TEST PASS pointer toggleRecipe at 125,151
+[04:34:55] [Render thread/INFO]: CV_TEST grid=minecraft:copper_block,minecraft:amethyst_shard,minecraft:copper_block,minecraft:comparator,minecraft:jukebox,minecraft:comparator,minecraft:iron_block,minecraft:ender_eye,minecraft:iron_block
+[04:34:56] [Render thread/INFO]: CV_TEST PASS pointer save at 500,372
+[04:34:59] [Render thread/INFO]: CV_TEST PASS pointer defaults at 380,372
+[04:35:00] [Render thread/INFO]: CV_TEST PASS pointer save at 500,372
+[04:35:01] [Render thread/INFO]: CV_TEST PASS pointer toggleRecipe at 125,151
+[04:35:08] [Render thread/INFO]: CV_TEST PASS pointer load at 201,379
+[04:35:09] [Render thread/INFO]: CV_TEST PASS pointer save at 201,379
+
+[cvsipeer]
+[04:26:39] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[04:26:40] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[04:26:41] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[04:26:42] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[04:26:42] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,amethyst_block,,,
+[04:26:42] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[04:26:43] [Render thread/INFO]: CV_TEST DO request engraverRecipe 0 ,,,jukebox,emerald,,,redstone,
+[04:26:43] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[04:26:44] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[04:26:45] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[04:26:45] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[04:26:46] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0

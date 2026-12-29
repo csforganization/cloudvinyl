@@ -1,0 +1,45 @@
+[cvsifilter]
+[04:29:58] [/INFO]: CV_TEST HTTP /api/v6/playlist/detail 200 id=900001
+[04:29:59] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:30:00] [/INFO]: CV_TEST HTTP /api/search/get/web 200 id=900001
+[04:30:00] [Render thread/INFO]: CV_TEST filtered=OFF keep=true raw=12 rows=[900001, 900009, 900010, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=4 pendingArt=0
+[04:30:01] [Render thread/INFO]: CV_TEST filtered=OFF keep=true raw=12 rows=[900001, 900009, 900010, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0
+[04:30:01] [Render thread/INFO]: CV_TEST filtered=OFF keep=true raw=12 rows=[900001, 900009, 900010, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0
+[04:30:01] [Render thread/INFO]: CV_TEST PASS pointer filter at 355,127
+[04:30:04] [Render thread/INFO]: CV_TEST PASS pointer filter at 355,127
+[04:30:04] [Render thread/INFO]: CV_TEST PASS pointer filter.PREVIEW at 295,192
+[04:30:05] [Render thread/INFO]: CV_TEST filtered=PREVIEW keep=true raw=12 rows=[900001, 900009, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0
+[04:30:06] [Render thread/INFO]: CV_TEST PASS pointer filter at 355,127
+[04:30:07] [Render thread/INFO]: CV_TEST PASS pointer filter.RECORD at 295,212
+[04:30:07] [Render thread/INFO]: CV_TEST filtered=RECORD keep=true raw=12 rows=[900001, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0
+[04:30:07] [Render thread/INFO]: CV_TEST PASS pointer filter at 355,127
+[04:30:08] [Render thread/INFO]: CV_TEST PASS pointer filter.unknown at 295,239
+[04:30:09] [Render thread/INFO]: CV_TEST filtered=RECORD keep=false raw=12 rows=[900001, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0
+[04:30:10] [Render thread/INFO]: CV_TEST PASS pointer filter at 355,127
+[04:30:11] [Render thread/INFO]: CV_TEST PASS pointer filter.PREVIEW at 295,192
+[04:30:11] [Render thread/INFO]: CV_TEST filtered=PREVIEW keep=false raw=12 rows=[900001, 900009, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0
+[04:30:11] [Render thread/INFO]: CV_TEST PASS pointer filter at 355,127
+[04:30:12] [Render thread/INFO]: CV_TEST PASS pointer filter.OFF at 295,172
+[04:30:12] [Render thread/INFO]: CV_TEST filtered=OFF keep=false raw=12 rows=[900001, 900009, 900010, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0
+[04:30:13] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900009
+[04:30:13] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900009
+[04:30:13] [/INFO]: CV_TEST HTTP /signal/900009 200 id=900009
+[04:30:14] [Render thread/INFO]: CV_TEST filtered=OFF keep=false raw=12 rows=[900001, 900009, 900010, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0
+[04:30:14] [Render thread/INFO]: CV_TEST PASS pointer filter at 355,127
+[04:30:15] [Render thread/INFO]: CV_TEST PASS pointer filter.RECORD at 295,212
+[04:30:15] [Render thread/INFO]: CV_TEST filtered=RECORD keep=false raw=12 rows=[900001, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=7 pendingArt=0
+[04:30:18] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900010
+[04:30:18] [Render thread/INFO]: CV_TEST filtered=RECORD keep=false raw=1 rows=[] rejectedArt=11 pendingArt=0
+[04:30:21] [Render thread/INFO]: CV_TEST PASS pointer filter at 355,127
+[04:30:22] [Render thread/INFO]: CV_TEST PASS pointer filter.unknown at 295,239
+[04:30:22] [Render thread/INFO]: CV_TEST PASS pointer filter.RECORD at 295,212
+[04:30:22] [Render thread/INFO]: CV_TEST filtered=RECORD keep=true raw=12 rows=[900001, 900025, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=11 pendingArt=0
+[04:30:23] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900025
+[04:30:25] [Render thread/INFO]: CV_TEST filtered=RECORD keep=true raw=12 rows=[900001, 900007, 900003, 900004, 900002, 900006, 900005, 900008, 900012] rejectedArt=11 pendingArt=0
+[04:30:26] [/INFO]: CV_TEST HTTP /api/personalized/playlist 200 id=900001
+[04:30:26] [/INFO]: CV_TEST HTTP /api/v6/playlist/detail 200 id=900001
+[04:30:28] [Render thread/INFO]: CV_TEST PASS pointer filter at 173,69
+[04:30:29] [Render thread/INFO]: CV_TEST PASS pointer filter.PREVIEW at 98,128
+[04:30:30] [Render thread/INFO]: CV_TEST filtered=PREVIEW keep=true raw=1 rows=[900001] rejectedArt=11 pendingArt=0
+[04:30:30] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:30:31] [Render thread/INFO]: CV_TEST filtered=OFF keep=true raw=1 rows=[900001] rejectedArt=11 pendingArt=0

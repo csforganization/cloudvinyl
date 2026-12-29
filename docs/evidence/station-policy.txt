@@ -1,0 +1,106 @@
+[cvsipermissions]
+[04:17:05] [Server thread/INFO]: CV_TEST tray 0 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[04:17:06] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[04:17:06] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=false owner= loop=false code=
+[04:17:06] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=false owner= loop=false code=
+[04:17:06] [Server thread/INFO]: CV_TEST slot=2 id=900001 edition=true owner= loop=false code=
+[04:17:17] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=false owner= loop=false code=
+[04:17:17] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=false owner= loop=false code=
+[04:17:17] [Server thread/INFO]: CV_TEST slot=2 id=900001 edition=true owner= loop=false code=
+[04:17:18] [Server thread/INFO]: CV_TEST tray 0 WORKING count=1 remaining=317 total=320 loop=true user=GuestTest code=
+[04:17:27] [Server thread/INFO]: CV_TEST tray 1 LOADED count=2 remaining=0 total=0 loop=false user=GuestTest code=
+[04:17:31] [Server thread/INFO]: CV_TEST tray 1 LOADED count=2 remaining=0 total=0 loop=false user=GuestTest code=
+[04:17:32] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[04:17:32] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
+[04:17:32] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=false owner= loop=false code=
+[04:17:33] [Server thread/INFO]: CV_TEST tray 0 WORKING count=1 remaining=16 total=320 loop=true user=GuestTest code=
+[04:17:33] [Server thread/INFO]: CV_TEST tray 0 WORKING count=1 remaining=8 total=320 loop=true user=GuestTest code=
+[04:17:33] [Server thread/INFO]: CV_TEST tray 0 READY count=1 remaining=0 total=0 loop=true user=GuestTest code=
+[04:17:34] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
+[04:17:34] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=false owner= loop=false code=
+[04:17:34] [Server thread/INFO]: CV_TEST slot=2 id=900001 edition=false owner=GuestTest loop=true code=
+[04:17:38] [Server thread/INFO]: CV_TEST tray 1 LOADED count=2 remaining=0 total=0 loop=false user=GuestTest code=
+[04:17:39] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=417 total=420 loop=false user=GuestTest code=
+[04:17:41] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=365 total=420 loop=false user=GuestTest code=
+[04:17:42] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=357 total=420 loop=false user=GuestTest code=
+[04:17:42] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=348 total=420 loop=false user=GuestTest code=
+[04:17:43] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=339 total=420 loop=false user=GuestTest code=
+[04:17:43] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=331 total=420 loop=false user=GuestTest code=
+[04:17:44] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=323 total=420 loop=false user=GuestTest code=
+[04:17:44] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=315 total=420 loop=false user=GuestTest code=
+[04:17:44] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=307 total=420 loop=false user=GuestTest code=
+[04:17:45] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=299 total=420 loop=false user=GuestTest code=
+[04:17:45] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=291 total=420 loop=false user=GuestTest code=
+[04:17:46] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=283 total=420 loop=false user=GuestTest code=
+[04:17:46] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=275 total=420 loop=false user=GuestTest code=
+[04:17:46] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=267 total=420 loop=false user=GuestTest code=
+[04:17:47] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=259 total=420 loop=false user=GuestTest code=
+[04:17:47] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=251 total=420 loop=false user=GuestTest code=
+[04:17:48] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=243 total=420 loop=false user=GuestTest code=
+[04:17:48] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=235 total=420 loop=false user=GuestTest code=
+[04:17:48] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=227 total=420 loop=false user=GuestTest code=
+[04:17:49] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=219 total=420 loop=false user=GuestTest code=
+[04:17:49] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=211 total=420 loop=false user=GuestTest code=
+[04:17:50] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=203 total=420 loop=false user=GuestTest code=
+[04:17:50] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=195 total=420 loop=false user=GuestTest code=
+[04:17:50] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=187 total=420 loop=false user=GuestTest code=
+[04:17:51] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=179 total=420 loop=false user=GuestTest code=
+[04:17:51] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=171 total=420 loop=false user=GuestTest code=
+[04:17:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=163 total=420 loop=false user=GuestTest code=
+[04:17:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=155 total=420 loop=false user=GuestTest code=
+[04:17:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=147 total=420 loop=false user=GuestTest code=
+[04:17:53] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=139 total=420 loop=false user=GuestTest code=
+[04:17:53] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=131 total=420 loop=false user=GuestTest code=
+[04:17:54] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=123 total=420 loop=false user=GuestTest code=
+[04:17:54] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=115 total=420 loop=false user=GuestTest code=
+[04:17:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=106 total=420 loop=false user=GuestTest code=
+[04:17:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=95 total=420 loop=false user=GuestTest code=
+[04:17:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=87 total=420 loop=false user=GuestTest code=
+[04:17:56] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=79 total=420 loop=false user=GuestTest code=
+[04:17:56] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=72 total=420 loop=false user=GuestTest code=
+[04:17:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=63 total=420 loop=false user=GuestTest code=
+[04:17:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=55 total=420 loop=false user=GuestTest code=
+[04:17:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=47 total=420 loop=false user=GuestTest code=
+[04:17:58] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=39 total=420 loop=false user=GuestTest code=
+[04:17:58] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=31 total=420 loop=false user=GuestTest code=
+[04:17:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=23 total=420 loop=false user=GuestTest code=
+[04:17:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=15 total=420 loop=false user=GuestTest code=
+[04:17:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=7 total=420 loop=false user=GuestTest code=
+[04:18:00] [Server thread/INFO]: CV_TEST tray 1 READY count=2 remaining=0 total=0 loop=false user=GuestTest code=65B3801C
+[04:18:00] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
+[04:18:00] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=false owner= loop=false code=65B3801C role=MASTER
+[04:18:00] [Server thread/INFO]: CV_TEST slot=2 id=900001 edition=false owner=GuestTest loop=true code=65B3801C role=FOLLOWER
+[04:18:01] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+
+[cvsipermissionsop]
+[04:17:10] [Render thread/INFO]: CV_TEST DO shot station-policy-default
+[04:17:12] [Render thread/INFO]: CV_TEST DO tap allowStandardBinder
+[04:17:16] [Render thread/INFO]: CV_TEST DO shot station-policy-binder
+[04:17:19] [Render thread/INFO]: CV_TEST DO tap allowStandardTuner
+[04:17:21] [Render thread/INFO]: CV_TEST DO tap allowStandardBinder
+[04:17:24] [Render thread/INFO]: CV_TEST DO shot station-policy-tuner
+[04:17:29] [Render thread/INFO]: CV_TEST DO tap allowStandardTuner
+[04:17:35] [Render thread/INFO]: CV_TEST DO tap allowStandardTuner
+[04:17:40] [Render thread/INFO]: CV_TEST DO tap allowStandardTuner
+
+[cvsipermissionsguest]
+[04:17:03] [Render thread/INFO]: CV_TEST DO request allowStandardBinder 0
+[04:17:03] [Render thread/INFO]: CV_TEST DO request allowStandardTuner 0
+[04:17:05] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:17:05] [Render thread/INFO]: CV_TEST DO sneakuse 1
+[04:17:17] [Render thread/INFO]: CV_TEST DO sneakuse 1
+[04:17:17] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:17:23] [Render thread/INFO]: CV_TEST jade station=1 count=0 length=0 name= loop=false text=调谐台.  潜行右键逐张放入同曲唱片.  支持标准版和典藏版唱片.  第一张为主控，控制全组播放和停止.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@4a04af65
+[04:17:26] [Render thread/INFO]: CV_TEST DO sneakuse 1
+[04:17:26] [Render thread/INFO]: CV_TEST jade station=1 count=1 length=0 name=GuestTest loop=false text=调谐台.  已装入 1 张 · 再放入一张同曲唱片.  支持标准版和典藏版唱片.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  GuestTest · 1 张唱片.  潜行空手右键取消并退回.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@7aae58a8
+[04:17:26] [Render thread/INFO]: CV_TEST DO sneakuse 1
+[04:17:31] [Render thread/INFO]: CV_TEST jade station=1 count=2 length=0 name=GuestTest loop=false text=调谐台.  已装入 2 张 · 含标准版，无法开始.  仅限典藏版唱片.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  GuestTest · 2 张唱片.  潜行空手右键取消并退回.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@436a96d3
+[04:17:31] [Render thread/INFO]: CV_TEST DO use 1
+[04:17:31] [Render thread/INFO]: CV_TEST DO shot station-policy-blocked
+[04:17:32] [Render thread/INFO]: CV_TEST DO sneakuse 1
+[04:17:34] [Render thread/INFO]: CV_TEST DO use 0
+[04:17:37] [Render thread/INFO]: CV_TEST DO sneakuse 1
+[04:17:38] [Render thread/INFO]: CV_TEST DO sneakuse 1
+[04:17:39] [Render thread/INFO]: CV_TEST DO use 1
+[04:18:00] [Render thread/INFO]: CV_TEST DO use 1
+[04:18:00] [Render thread/INFO]: CV_TEST DO use 1

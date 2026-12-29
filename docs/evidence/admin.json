@@ -1,0 +1,43 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsiadmin",
+  "checks": [
+    "compact live title and ID filter, retains selection on clear",
+    "Chinese material search, paint with interpolation, right erase, undo, clear and unsaved prompt",
+    "two competing recipe editors, reload on both sides, disable confirmation and recover with undo",
+    "song prefill, deny and allow move instead of duplication, allow-only switch and individual deletion",
+    "middle-click copies a material without changing the original, exact registry ID wins over partial matches",
+    "custom blank, undo defaults, save with switch off, stale editor reload and unsaved policy field retained",
+    "translated collision rejected, independent engraver edit, enable, disk persistence and command reload",
+    "reset each base recipe independently without changing collectors or the crafting switch",
+    "Each of the four physical items toggled separately, edited station patterns and restored both with two OPs",
+    "price validation, simultaneous edits, reload, small decimal probability roundtrip and discard protection",
+    "removing a collector with a saved recipe requires a second action"
+  ],
+  "patterns": {
+    "blank": [
+      "",
+      "",
+      "",
+      "minecraft:diamond_block",
+      "",
+      "minecraft:amethyst_block",
+      "",
+      "",
+      ""
+    ],
+    "engraver": [
+      "minecraft:iron_block",
+      "minecraft:nether_star",
+      "minecraft:iron_block",
+      "minecraft:copper_block",
+      "minecraft:jukebox",
+      "minecraft:copper_block",
+      "minecraft:redstone",
+      "minecraft:comparator",
+      "minecraft:redstone"
+    ]
+  },
+  "result": "pass"
+}

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="dev.limao.cloudvinyl.music.NetEaseTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:47.145Z" time="0.026">
+  <properties />
+  <testcase name="oldAndNewMetadata()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.006" />
+  <testcase name="songIdsAndShares()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.002" />
+  <testcase name="workerFailuresAreReadable()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.001" />
+  <testcase name="playlistAndRankingShares()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.001" />
+  <testcase name="clipCanOnlyBePreviewedAndIsBounded()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.002" />
+  <testcase name="onlyProviderMediaHosts()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.0" />
+  <testcase name="completeGrantRequiredForWorldPlayback()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.002" />
+  <testcase name="durableMetadataBoundaries()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.01" />
+  <system-out />
+  <system-err />
+</testsuite>

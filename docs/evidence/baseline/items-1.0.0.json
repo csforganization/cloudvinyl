@@ -1,0 +1,17 @@
+{
+  "sha256": "e62d721a0af9a7b44fd23e0a45d04c1546534687e04a371bb53dbe70912cca70",
+  "instance": "b100",
+  "pack": false,
+  "checks": [],
+  "snapshots": {
+    "before_tab": "tab=云胶唱片 size=2 slots=[] displayed=2",
+    "before_jei": "JEI all=[] filtered=[] visible=[] displayed=true",
+    "first_tab": "tab=云胶唱片 size=2 slots=[] displayed=2",
+    "first_jei": "JEI all=[] filtered=[] visible=[] displayed=true",
+    "open_tab": "tab=云胶唱片 size=2 slots=[] displayed=2",
+    "open_jei": "JEI all=[] filtered=[] visible=[] displayed=true",
+    "title": "tab=搜索物品 size=1931 slots=[] displayed=0",
+    "title_jei": "JEI all=[] filtered=[] visible=[] displayed=false"
+  },
+  "result": "observed"
+}

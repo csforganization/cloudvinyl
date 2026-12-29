@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "cloudvinyl",
+  "version": "${version}",
+  "name": "CloudVinyl · 云胶唱片",
+  "description": "把授权云端曲目刻上黑胶，在原版唱片机旁与朋友一起听。",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "dev.limao.cloudvinyl.CloudVinyl"
+    ]
+  },
+  "mixins": [
+    "cloudvinyl.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "ftbquests": "*",
+    "ftblibrary": "*",
+    "zstdnet": "*"
+  }
+}

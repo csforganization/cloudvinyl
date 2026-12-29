@@ -1,0 +1,491 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsilisteners",
+  "checks": [
+    "Desktop HRTF follows left opening, second client defaults to lightweight centered stereo",
+    "Same source and facing centerline, opposite arrival angles with both paths enabled",
+    "Blocking only the first listener leaves the other path unchanged",
+    "Moving both openings reverses the two outputs without new requests or cursors",
+    "Matched bass on/off: both >3 dB treble separation, consistent interaural delays, raw broadband >1 dB",
+    "Changing the desktop preference cannot disable a peer\u2019s signal processing"
+  ],
+  "scenes": {
+    "defaults": {
+      "desktop": {
+        "cursor": 2041292167,
+        "route": "EDGE",
+        "backend": "AVX2",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.0890337665758345,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          -4.5
+        ],
+        "located": [
+          3.5371678417273063,
+          -59.45355119901942,
+          1.8148633646049834
+        ],
+        "position": 3324,
+        "audio": {
+          "frames": 67584,
+          "rms": 16.56,
+          "stereo": [
+            16.87,
+            16.25
+          ],
+          "panDb": -0.32,
+          "highLowDb": -19.32,
+          "minRms": 12.72,
+          "lowPanDb": -0.35,
+          "midPanDb": -3.52,
+          "treblePanDb": -7.06,
+          "rightDelayFrames": 11
+        }
+      },
+      "pojav": {
+        "cursor": 2054388867,
+        "route": null,
+        "backend": "Java",
+        "loss": null,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          9.5
+        ],
+        "located": [
+          0.5,
+          -59.5,
+          2.5
+        ],
+        "position": 3755,
+        "audio": {
+          "frames": 71680,
+          "rms": 24.03,
+          "stereo": [
+            24.03,
+            24.03
+          ],
+          "panDb": 0.0,
+          "highLowDb": -11.82,
+          "minRms": 20.11
+        }
+      }
+    },
+    "both": {
+      "desktop": {
+        "cursor": 2041292167,
+        "route": "EDGE",
+        "backend": "AVX2",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.0890337665758345,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          -4.5
+        ],
+        "located": [
+          3.5371678417273063,
+          -59.45355119901942,
+          1.8148633646049834
+        ],
+        "position": 15626,
+        "audio": {
+          "frames": 67584,
+          "rms": 14.99,
+          "stereo": [
+            15.69,
+            14.26
+          ],
+          "panDb": -0.83,
+          "highLowDb": -19.22,
+          "minRms": 12.05,
+          "lowPanDb": -0.52,
+          "midPanDb": -3.48,
+          "treblePanDb": -7.01,
+          "rightDelayFrames": 11
+        }
+      },
+      "pojav": {
+        "cursor": 2054388867,
+        "route": "EDGE",
+        "backend": "Java",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          9.5
+        ],
+        "located": [
+          4.155098445503333,
+          -59.22352590417613,
+          3.4847594113466194
+        ],
+        "position": 15969,
+        "audio": {
+          "frames": 69632,
+          "rms": 19.19,
+          "stereo": [
+            5.79,
+            26.51
+          ],
+          "panDb": 13.22,
+          "highLowDb": -15.72,
+          "minRms": 14.83
+        }
+      }
+    },
+    "oneClosed": {
+      "desktop": {
+        "cursor": 2041292167,
+        "route": "TRANSMITTED",
+        "backend": "AVX2",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          -4.5
+        ],
+        "located": [
+          0.5,
+          -59.5,
+          2.5
+        ],
+        "position": 19658,
+        "audio": {
+          "frames": 67584,
+          "rms": 7.41,
+          "stereo": [
+            7.41,
+            7.41
+          ],
+          "panDb": 0.0,
+          "highLowDb": -28.18,
+          "minRms": 6.06,
+          "lowPanDb": 0.0,
+          "midPanDb": 0.0,
+          "treblePanDb": 0.0,
+          "rightDelayFrames": 0
+        }
+      },
+      "pojav": {
+        "cursor": 2054388867,
+        "route": "EDGE",
+        "backend": "Java",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          9.5
+        ],
+        "located": [
+          4.155098445503333,
+          -59.22352590417613,
+          3.4847594113466194
+        ],
+        "position": 20060,
+        "audio": {
+          "frames": 69632,
+          "rms": 18.74,
+          "stereo": [
+            5.65,
+            25.89
+          ],
+          "panDb": 13.22,
+          "highLowDb": -15.78,
+          "minRms": 15.38
+        }
+      }
+    },
+    "swapped": {
+      "desktop": {
+        "cursor": 2041292167,
+        "route": "EDGE",
+        "backend": "AVX2",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          -4.5
+        ],
+        "located": [
+          -2.5371678417272796,
+          -59.45355119901942,
+          1.8148633646049959
+        ],
+        "position": 24351,
+        "audio": {
+          "frames": 67584,
+          "rms": 15.18,
+          "stereo": [
+            14.43,
+            15.89
+          ],
+          "panDb": 0.84,
+          "highLowDb": -19.68,
+          "minRms": 12.42,
+          "lowPanDb": 0.45,
+          "midPanDb": 3.53,
+          "treblePanDb": 6.98,
+          "rightDelayFrames": -11
+        }
+      },
+      "pojav": {
+        "cursor": 2054388867,
+        "route": "EDGE",
+        "backend": "Java",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          9.5
+        ],
+        "located": [
+          -3.155098445499458,
+          -59.223525904176576,
+          3.484759411344328
+        ],
+        "position": 24685,
+        "audio": {
+          "frames": 69632,
+          "rms": 17.78,
+          "stereo": [
+            24.57,
+            5.36
+          ],
+          "panDb": -13.22,
+          "highLowDb": -15.61,
+          "minRms": 12.83
+        }
+      }
+    },
+    "rawWest": {
+      "desktop": {
+        "cursor": 2041292167,
+        "route": "EDGE",
+        "backend": "AVX2",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.0890337665758345,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          -4.5
+        ],
+        "located": [
+          -2.5371678417273063,
+          -59.45355119901942,
+          1.8148633646049834
+        ],
+        "position": 29913,
+        "audio": {
+          "frames": 67584,
+          "rms": 9.76,
+          "stereo": [
+            7.31,
+            11.7
+          ],
+          "panDb": 4.09,
+          "highLowDb": -18.52,
+          "minRms": 9.1,
+          "lowPanDb": 0.96,
+          "midPanDb": 3.62,
+          "treblePanDb": 7.0,
+          "rightDelayFrames": -11
+        }
+      },
+      "pojav": {
+        "cursor": 2054388867,
+        "route": "EDGE",
+        "backend": "Java",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          9.5
+        ],
+        "located": [
+          -3.1550984455033335,
+          -59.22352590417613,
+          3.4847594113466203
+        ],
+        "position": 30328,
+        "audio": {
+          "frames": 69632,
+          "rms": 18.18,
+          "stereo": [
+            25.11,
+            5.48
+          ],
+          "panDb": -13.22,
+          "highLowDb": -15.56,
+          "minRms": 13.69
+        }
+      }
+    },
+    "rawEast": {
+      "desktop": {
+        "cursor": 2041292167,
+        "route": "EDGE",
+        "backend": "AVX2",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          -4.5
+        ],
+        "located": [
+          3.5371678417227033,
+          -59.4535511990197,
+          1.8148633646071497
+        ],
+        "position": 34179,
+        "audio": {
+          "frames": 65536,
+          "rms": 9.62,
+          "stereo": [
+            11.58,
+            7.14
+          ],
+          "panDb": -4.19,
+          "highLowDb": -18.61,
+          "minRms": 8.75,
+          "lowPanDb": -0.9,
+          "midPanDb": -3.76,
+          "treblePanDb": -7.03,
+          "rightDelayFrames": 11
+        }
+      },
+      "pojav": {
+        "cursor": 2054388867,
+        "route": "EDGE",
+        "backend": "Java",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          9.5
+        ],
+        "located": [
+          -3.1550984455033335,
+          -59.22352590417613,
+          3.4847594113466203
+        ],
+        "position": 34538,
+        "audio": {
+          "frames": 67584,
+          "rms": 17.84,
+          "stereo": [
+            24.64,
+            5.38
+          ],
+          "panDb": -13.22,
+          "highLowDb": -15.92,
+          "minRms": 14.23
+        }
+      }
+    },
+    "localOnly": {
+      "desktop": {
+        "cursor": 2041292167,
+        "route": null,
+        "backend": "AVX2",
+        "loss": null,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          -4.5
+        ],
+        "located": [
+          0.5,
+          -59.5,
+          2.5
+        ],
+        "position": 41786,
+        "audio": {
+          "frames": 65536,
+          "rms": 22.19,
+          "stereo": [
+            22.19,
+            22.19
+          ],
+          "panDb": 0.0,
+          "highLowDb": -18.46,
+          "minRms": 18.77,
+          "lowPanDb": 0.0,
+          "midPanDb": 0.0,
+          "treblePanDb": 0.0,
+          "rightDelayFrames": 0
+        }
+      },
+      "pojav": {
+        "cursor": 2054388867,
+        "route": "EDGE",
+        "backend": "Java",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575834,
+        "listener": [
+          0.5,
+          -58.38000011444092,
+          9.5
+        ],
+        "located": [
+          -3.1550984455033335,
+          -59.22352590417613,
+          3.4847594113466203
+        ],
+        "position": 42185,
+        "audio": {
+          "frames": 69632,
+          "rms": 18.4,
+          "stereo": [
+            25.43,
+            5.55
+          ],
+          "panDb": -13.22,
+          "highLowDb": -16.14,
+          "minRms": 14.68
+        }
+      }
+    }
+  },
+  "method": "Two isolated Linux clients, second with simulated POJAV_NATIVEDIR. Separate OpenAL recordings. Both face one source from 7 blocks away.",
+  "requests": {
+    "desktop": {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900001": 1
+    },
+    "pojav": {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900001": 1
+    }
+  },
+  "result": "pass"
+}

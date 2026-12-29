@@ -1,0 +1,98 @@
+{
+  "revision": 1,
+  "crafting": true,
+  "blankCrafting": true,
+  "engraverCrafting": true,
+  "binderCrafting": true,
+  "channelCrafting": false,
+  "allowStandardBinder": false,
+  "allowStandardTuner": false,
+  "binderRecipe": [
+    "minecraft:iron_block",
+    "minecraft:ender_pearl",
+    "minecraft:iron_block",
+    "minecraft:copper_block",
+    "minecraft:jukebox",
+    "minecraft:copper_block",
+    "minecraft:gold_ingot",
+    "minecraft:diamond",
+    "minecraft:gold_ingot"
+  ],
+  "channelRecipe": [
+    "minecraft:copper_block",
+    "minecraft:amethyst_shard",
+    "minecraft:copper_block",
+    "minecraft:comparator",
+    "minecraft:jukebox",
+    "minecraft:comparator",
+    "minecraft:iron_block",
+    "minecraft:ender_eye",
+    "minecraft:iron_block"
+  ],
+  "blankRecipe": [
+    "minecraft:resin_clump",
+    "minecraft:obsidian",
+    "minecraft:resin_clump",
+    "minecraft:obsidian",
+    "minecraft:amethyst_block",
+    "minecraft:obsidian",
+    "minecraft:resin_clump",
+    "minecraft:obsidian",
+    "minecraft:resin_clump"
+  ],
+  "engraverRecipe": [
+    "minecraft:iron_block",
+    "minecraft:nether_star",
+    "minecraft:iron_block",
+    "minecraft:copper_block",
+    "minecraft:jukebox",
+    "minecraft:copper_block",
+    "minecraft:redstone",
+    "minecraft:comparator",
+    "minecraft:redstone"
+  ],
+  "engraving": true,
+  "collectorJukebox": true,
+  "collectorReverb": true,
+  "allowListOnly": false,
+  "allow": [],
+  "deny": [],
+  "natural": {
+    "900001": {
+      "id": 900001,
+      "title": "松林夜航",
+      "artist": "青苔电台",
+      "durationMs": 165000
+    }
+  },
+  "collection": {
+    "900001": {
+      "id": 900001,
+      "title": "松林夜航",
+      "artist": "青苔电台",
+      "durationMs": 165000
+    }
+  },
+  "recipes": {
+    "900001": [
+      "minecraft:diamond_block",
+      "",
+      "minecraft:diamond_block",
+      "",
+      "cloudvinyl:blank_record",
+      "",
+      "minecraft:diamond_block",
+      "",
+      "minecraft:diamond_block"
+    ]
+  },
+  "chances": [
+    1.0,
+    1.5,
+    0.25,
+    1.0,
+    2.0
+  ],
+  "emeralds": 32,
+  "stock": 1
+}

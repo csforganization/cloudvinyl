@@ -1,0 +1,4 @@
+[cvsinetclient]
+[04:35:43] [Render thread/INFO]: CV_TEST connected=true covers=7 pending=0 operator=true records=1 audio=0 preview=false
+[04:35:44] [Render thread/INFO]: CV_TEST connected=false covers=0 pending=0 operator=false records=0 audio=0 preview=false
+[04:35:44] [Render thread/INFO]: CV_TEST connected=false covers=0 pending=0 operator=false records=0 audio=0 preview=false

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="287" viewBox="0 0 728 287" role="img">
+<title>站在同一处，原地转身 180°</title><desc>唱片机与玩家水平相距 8 格。左右声道按同一刻度绘制，数字为 16 位 PCM 的 RMS。</desc>
+<rect width="728" height="287" fill="#faf4e6"/>
+<g font-family="sans-serif" font-size="16" fill="#254542">
+<text x="25" y="35" font-size="21" font-weight="bold" fill="#173c3b">站在同一处，原地转身 180°</text>
+<text x="25" y="62" font-size="15" fill="#6b5544">唱片机与玩家水平相距 8 格。左右声道按同一刻度绘制，数字为 16 位 PCM 的 RMS。</text>
+<rect x="24" y="82" width="330" height="185" fill="#efe4cc"/><text x="39" y="108" font-weight="bold">定向音频关闭</text><text x="39" y="154" font-size="15">转身前</text><text x="101" y="142" fill="#25695e" font-size="14">左</text>
+<rect x="123" y="129" width="141" height="14" fill="#dacfb6"/>
+<rect x="123" y="129" width="141.000" height="14" fill="#25695e"/>
+<text x="338" y="142" text-anchor="end" fill="#25695e" font-weight="bold">35.480</text><text x="101" y="165" fill="#9d612b" font-size="14">右</text>
+<rect x="123" y="152" width="141" height="14" fill="#dacfb6"/>
+<rect x="123" y="152" width="0.230" height="14" fill="#9d612b"/>
+<text x="338" y="165" text-anchor="end" fill="#9d612b" font-weight="bold">0.058</text><text x="39" y="223" font-size="15">转身后</text><text x="101" y="211" fill="#25695e" font-size="14">左</text>
+<rect x="123" y="198" width="141" height="14" fill="#dacfb6"/>
+<rect x="123" y="198" width="0.230" height="14" fill="#25695e"/>
+<text x="338" y="211" text-anchor="end" fill="#25695e" font-weight="bold">0.058</text><text x="101" y="234" fill="#9d612b" font-size="14">右</text>
+<rect x="123" y="221" width="141" height="14" fill="#dacfb6"/>
+<rect x="123" y="221" width="140.960" height="14" fill="#9d612b"/>
+<text x="338" y="234" text-anchor="end" fill="#9d612b" font-weight="bold">35.470</text><rect x="374" y="82" width="330" height="185" fill="#efe4cc"/><text x="389" y="108" font-weight="bold">定向音频开启</text><text x="389" y="154" font-size="15">转身前</text><text x="451" y="142" fill="#25695e" font-size="14">左</text>
+<rect x="473" y="129" width="141" height="14" fill="#dacfb6"/>
+<rect x="473" y="129" width="106.803" height="14" fill="#25695e"/>
+<text x="688" y="142" text-anchor="end" fill="#25695e" font-weight="bold">26.875</text><text x="451" y="165" fill="#9d612b" font-size="14">右</text>
+<rect x="473" y="152" width="141" height="14" fill="#dacfb6"/>
+<rect x="473" y="152" width="62.703" height="14" fill="#9d612b"/>
+<text x="688" y="165" text-anchor="end" fill="#9d612b" font-weight="bold">15.778</text><text x="389" y="223" font-size="15">转身后</text><text x="451" y="211" fill="#25695e" font-size="14">左</text>
+<rect x="473" y="198" width="141" height="14" fill="#dacfb6"/>
+<rect x="473" y="198" width="62.882" height="14" fill="#25695e"/>
+<text x="688" y="211" text-anchor="end" fill="#25695e" font-weight="bold">15.823</text><text x="451" y="234" fill="#9d612b" font-size="14">右</text>
+<rect x="473" y="221" width="141" height="14" fill="#dacfb6"/>
+<rect x="473" y="221" width="107.153" height="14" fill="#9d612b"/>
+<text x="688" y="234" text-anchor="end" fill="#9d612b" font-weight="bold">26.963</text>
+</g>
+</svg>

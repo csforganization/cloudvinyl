@@ -1,0 +1,9 @@
+1.0.3 test3 sha256 fdee94020454c8dd826d1d9c0e7afd8da518a6c51d7dee93264aa323a093099d
+[cvsiqualitya]
+[03:31:15] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900033
+[03:31:15] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900033
+[03:31:15] [/INFO]: CV_TEST HTTP /signal/900033/pulse.flac 200 id=900033
+id=900033 cursor=294246397 session=1418111052
+[03:32:15] [Render thread/INFO]: CV_TEST roomTick gap=528 pipe=294246397 closed=false active=true base=121 position=59654 server=59050 backend=AVX2
+[03:32:15] [Render thread/INFO]: CV_TEST roomTick gap=10 pipe=1401735762 closed=false active=true base=59670 position=59671 server=59050 backend=
+id=900033 cursor=1401735762 session=1418111052

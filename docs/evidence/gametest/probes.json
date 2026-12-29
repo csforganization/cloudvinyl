@@ -1,0 +1,25 @@
+{
+  "full": "437fe1fa0628a14adb567384509c665cb1a76490cf8cca81c38886a75931badc",
+  "withoutFtb": "3eec7487e838e4650ce53a63175e728f370227e3666546f1c94e4922765fd2a9",
+  "entries": {
+    "META-INF/MANIFEST.MF": "566ad1a80220026d05099562645ce968ff0e7c36cde22634332605bb34cc3eff",
+    "dev/limao/cloudvinyl/client/GeometryBenchmark.class": "566bbaa888f0ceab8805801eb4b28ec8c116ccc7b98c7f4d1f3cd2cbeef68666",
+    "dev/limao/cloudvinyl/client/ReverbBenchmark.class": "91ffd0c117a9dc507c6d0b5cbec757d7af490811c333285eb3119c0ebc6554bd",
+    "dev/limao/cloudvinyl/client/RoomLab.class": "9e2378cfa158a62cb2fb844eab0950c660855e8c9496c9b916ed82b64f0804ac",
+    "dev/limao/cloudvinyl/music/GrantCheck.class": "835a7bcfbfe95d21779c427b30b557f037178b8bffaf7e5e08c71d20d5b7d0d1",
+    "dev/limao/cloudvinyl/music/LoopbackAudio.class": "8168e14a7f56e35e454982fde2419f49943451e8ef7601c74e0fbdc9ae3cbb9d",
+    "dev/limao/cloudvinyl/test/AudioProbe.class": "ad259b2a8aa8cd3144028a1d48bd8bebeb293297fc0cc604f3dcdcda498e7fae",
+    "dev/limao/cloudvinyl/test/Fixture$Request.class": "de1fefa7c3226a1cb25a3a0c7d6e89d5a6e2e0525bf1af972c25cc0f84f00e0b",
+    "dev/limao/cloudvinyl/test/Fixture.class": "39d9afcadbdebaff258160377963b204ca31eab70a25670e64876e64bac293f3",
+    "dev/limao/cloudvinyl/test/JadeProbe$Client.class": "e05d4478892174a050b510c3eff421b952795d19b8a14e8251d87a00df6d4466",
+    "dev/limao/cloudvinyl/test/JadeProbe.class": "09feaf2e60b2d86298fdd8976c307ff425de9ff060d3fffd4ce75f5ea0e61862",
+    "dev/limao/cloudvinyl/test/JeiProbe$CloudClientData.class": "6acaec9c5204b027084cab325dcf71c38f17fe908537bb4faa03ed699efdb717",
+    "dev/limao/cloudvinyl/test/JeiProbe.class": "dacd3a87f468c7973bdc2d6b5e8e7d815855266549aaaa39004594dbd80bb382",
+    "dev/limao/cloudvinyl/test/Probe.class": "2df22c604edc53a760a35eceb9c8fe847a4f90a747279d0a16bd4d37c790623e",
+    "dev/limao/cloudvinyl/test/RewardProbe.class": "23e130093aa5563438c527881c2ee6e4a424abbc5c336105fcf794faff189761",
+    "dev/limao/cloudvinyl/test/SelectorProbe.class": "f503817f7c351651249369b975bd9bfca96d2f39ed6a1a1da08d84ef3e4e26fd",
+    "dev/limao/cloudvinyl/test/VinylGameTests.class": "51c1cb9c1b37bb91953094c2a03ea94fbbbdb4ccde17ea9e7fd8a8989dff4536",
+    "dev/limao/cloudvinyl/test/WorkerFrame.class": "c7123fb848b4d0aa97d64888defe7e682c4f6d082860f26d5255e885b6b81c14",
+    "fabric.mod.json": "674195d171605bc73bc6f4c69e73ec241fc87e73c76d48aad1bc1264c02ae76a"
+  }
+}

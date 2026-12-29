@@ -1,0 +1,42 @@
+{
+  "result": "pass",
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "checks": {
+    "linux-x86_64": {
+      "method": "Linux",
+      "librarySha256": "7f581fbd0d004a906d27e7d7668e473e181d774e1e6057a2045cd35dd744dc60",
+      "matchingSamples": 65536
+    },
+    "linux-x86": {
+      "method": "Linux",
+      "librarySha256": "a35a253024e7a754bb79101e387eb38b09c2bba4622e6926fd50570635e88733",
+      "matchingSamples": 65536
+    },
+    "linux-x86-sse2": {
+      "method": "QEMU i386 SSE2 without AVX",
+      "librarySha256": "a35a253024e7a754bb79101e387eb38b09c2bba4622e6926fd50570635e88733",
+      "matchingSamples": 65536
+    },
+    "linux-arm64": {
+      "method": "QEMU AArch64 with Linux loader",
+      "librarySha256": "67f45eac49812149417fc75047e8a913a30c831a74686b5cba814c22a5b7d808",
+      "matchingSamples": 65536
+    },
+    "android-arm64": {
+      "method": "QEMU AArch64 with Linux loader",
+      "librarySha256": "2ba7ade1ad89a5b6d8bcf2f3a589760b89de9cef0909f19f31423c374e1090f3",
+      "matchingSamples": 65536
+    },
+    "windows-x86_64": {
+      "method": "Wine",
+      "librarySha256": "c1adb9731cf1eef7c3964c56dbf077a2bf19d7b612bf8cb6f65357d22c15b725",
+      "matchingSamples": 65536
+    },
+    "windows-x86": {
+      "method": "Wine",
+      "librarySha256": "99270cee55c56ec7f459a200e8b3d03d7ba485e54b141e21b24355b8abb1b0fd",
+      "matchingSamples": 65536
+    }
+  },
+  "method": "Real libraries extracted from client JAR. Local JNI table stub, direct PCM comparison with Java 25. No guest Minecraft or Android runtime."
+}

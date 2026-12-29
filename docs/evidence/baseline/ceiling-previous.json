@@ -1,0 +1,1037 @@
+{
+  "sha256": "b6293c2935d5c0d6848c05d4b8264832173980e2e5c613e82bb5f2a544590168",
+  "serverSha256": "1e3ba9f0423f78738733cd815ec56e80138457c655315427c78d0b4ff840424c",
+  "instance": "priorceiling",
+  "fixture": "local mono 48 kHz white noise, one 43 by 31 by 14 hall, actual AL mixer and stereo output",
+  "scenes": {
+    "face": {
+      "building": false,
+      "completed": 1,
+      "ear": {
+        "space": "ROOM",
+        "enclosure": 1.0,
+        "reflectivity": 0.58,
+        "width": 15.0,
+        "depth": 43.840633,
+        "height": 1.0,
+        "nearest": 1.5,
+        "walls": 1.0,
+        "floor": 0.5,
+        "ground": 0.0,
+        "foliage": 0.0,
+        "distances": {
+          "east": 26.5,
+          "west": 16.5,
+          "south": 1.5,
+          "north": 13.5
+        }
+      },
+      "earSample": 134308639,
+      "enabled": true,
+      "exhaustions": 3,
+      "lastNanos": 3559,
+      "nativeAcceleration": true,
+      "pathTracing": true,
+      "rays": 3,
+      "reads": 0,
+      "revision": 0,
+      "scans": 2,
+      "server": true,
+      "strength": 0.65,
+      "submerged": false,
+      "voices": {
+        "-5": {
+          "absorption": 0.0,
+          "backend": "AVX2",
+          "bitrate": 999000,
+          "bytes": 240000,
+          "codec": "FLAC",
+          "collector": true,
+          "cursor": 2116110590,
+          "dsp": true,
+          "extraMs": 0.0,
+          "failed": false,
+          "first": "UNTAGGED",
+          "id": 900031,
+          "layers": 0,
+          "liquidMetres": 0.0,
+          "listener": [
+            -4.5,
+            -46.38000011444092,
+            -1.5
+          ],
+          "located": [
+            -4.5,
+            -46.5,
+            0.5
+          ],
+          "loss": 0.0,
+          "materialRoom": {
+            "space": "CLIFF",
+            "enclosure": 0.18,
+            "reflectivity": 0.58,
+            "width": 28.0,
+            "depth": 28.0,
+            "height": 1.0,
+            "nearest": 14.0,
+            "walls": 0.0,
+            "floor": 0.5,
+            "ground": 0.0,
+            "foliage": 0.0,
+            "distances": {
+              "east": 0.0,
+              "west": 0.0,
+              "south": 0.0,
+              "north": 0.0
+            }
+          },
+          "physical": 2.0035967589647856,
+          "position": 2155,
+          "processedSpace": "ROOM",
+          "radius": 2.0035967589647856,
+          "reason": "",
+          "reflections": 4,
+          "room": {
+            "space": "ROOM",
+            "wet": 0.120363384,
+            "decaySec": 0.86182344,
+            "cutoffHz": 5322.583,
+            "toneHz": 8298.0,
+            "immersion": 0.0,
+            "warmth": 0.04,
+            "pattern": {
+              "a": 14.275,
+              "b": 78.707436,
+              "c": 90.54569,
+              "d": 94.676575,
+              "e": 148.78793,
+              "pre": 8.99325,
+              "g1": 0.48,
+              "g2": -0.22117813,
+              "g3": 0.21577856,
+              "g4": 0.0675784,
+              "g5": -0.19820257,
+              "tail": 1.1468039
+            }
+          },
+          "route": "DIRECT",
+          "session": 899137593,
+          "sourceSample": 134308387,
+          "steer": 0.0,
+          "window": 936540384,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    },
+    "ground": {
+      "building": false,
+      "completed": 2,
+      "ear": {
+        "space": "HALL",
+        "enclosure": 1.0,
+        "reflectivity": 0.58,
+        "width": 31.0,
+        "depth": 43.840633,
+        "height": 14.0,
+        "nearest": 15.5,
+        "walls": 1.0,
+        "floor": 1.5,
+        "ground": 0.58,
+        "foliage": 0.0,
+        "distances": {
+          "east": 21.5,
+          "west": 21.5,
+          "south": 15.5,
+          "north": 15.5
+        }
+      },
+      "earSample": 134310780,
+      "enabled": true,
+      "exhaustions": 3,
+      "lastNanos": 4655,
+      "nativeAcceleration": true,
+      "pathTracing": true,
+      "rays": 7,
+      "reads": 0,
+      "revision": 0,
+      "scans": 4,
+      "server": true,
+      "strength": 0.65,
+      "submerged": false,
+      "voices": {
+        "-5": {
+          "absorption": 0.0,
+          "backend": "AVX2",
+          "bitrate": 999000,
+          "bytes": 399408,
+          "codec": "FLAC",
+          "collector": true,
+          "cursor": 2116110590,
+          "dsp": true,
+          "extraMs": 0.0,
+          "failed": false,
+          "first": "UNTAGGED",
+          "id": 900031,
+          "layers": 0,
+          "liquidMetres": 0.0,
+          "listener": [
+            0.5,
+            -58.38000011444092,
+            0.5
+          ],
+          "located": [
+            -4.5,
+            -46.5,
+            0.5
+          ],
+          "loss": 0.0,
+          "materialRoom": {
+            "space": "CLIFF",
+            "enclosure": 0.18,
+            "reflectivity": 0.58,
+            "width": 28.0,
+            "depth": 28.0,
+            "height": 1.0,
+            "nearest": 14.0,
+            "walls": 0.0,
+            "floor": 0.5,
+            "ground": 0.0,
+            "foliage": 0.0,
+            "distances": {
+              "east": 0.0,
+              "west": 0.0,
+              "south": 0.0,
+              "north": 0.0
+            }
+          },
+          "physical": 12.889313508450178,
+          "position": 4025,
+          "processedSpace": "HALL",
+          "radius": 12.889313508450178,
+          "reason": "",
+          "reflections": 4,
+          "room": {
+            "space": "HALL",
+            "wet": 0.21818642,
+            "decaySec": 1.9845136,
+            "cutoffHz": 4687.783,
+            "toneHz": 7768.0,
+            "immersion": 0.0,
+            "warmth": 0.19,
+            "pattern": {
+              "a": 2.7030337,
+              "b": 60.301777,
+              "c": 78.49689,
+              "d": 106.58597,
+              "e": 71.1,
+              "pre": 33.0,
+              "g1": 0.30816525,
+              "g2": 0.29113328,
+              "g3": -0.23851706,
+              "g4": 0.23782966,
+              "g5": -0.19,
+              "tail": 2.440681
+            }
+          },
+          "route": "DIRECT",
+          "session": 899137593,
+          "sourceSample": 134310728,
+          "steer": 0.0,
+          "window": 936540384,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    },
+    "high": {
+      "building": false,
+      "completed": 3,
+      "ear": {
+        "space": "ROOM",
+        "enclosure": 1.0,
+        "reflectivity": 0.58,
+        "width": 26.0,
+        "depth": 43.840633,
+        "height": 1.0,
+        "nearest": 4.5,
+        "walls": 1.0,
+        "floor": 0.5,
+        "ground": 0.0,
+        "foliage": 0.0,
+        "distances": {
+          "east": 21.5,
+          "west": 4.5,
+          "south": 15.5,
+          "north": 15.5
+        }
+      },
+      "earSample": 134312679,
+      "enabled": true,
+      "exhaustions": 3,
+      "lastNanos": 5055,
+      "nativeAcceleration": true,
+      "pathTracing": true,
+      "rays": 11,
+      "reads": 0,
+      "revision": 0,
+      "scans": 6,
+      "server": true,
+      "strength": 0.65,
+      "submerged": false,
+      "voices": {
+        "-5": {
+          "absorption": 0.0,
+          "backend": "AVX2",
+          "bitrate": 999000,
+          "bytes": 577664,
+          "codec": "FLAC",
+          "collector": true,
+          "cursor": 2116110590,
+          "dsp": true,
+          "extraMs": 0.0,
+          "failed": false,
+          "first": "UNTAGGED",
+          "id": 900031,
+          "layers": 0,
+          "liquidMetres": 0.0,
+          "listener": [
+            0.5,
+            -46.38000011444092,
+            0.5
+          ],
+          "located": [
+            -4.5,
+            -46.5,
+            0.5
+          ],
+          "loss": 0.0,
+          "materialRoom": {
+            "space": "CLIFF",
+            "enclosure": 0.18,
+            "reflectivity": 0.58,
+            "width": 28.0,
+            "depth": 28.0,
+            "height": 1.0,
+            "nearest": 14.0,
+            "walls": 0.0,
+            "floor": 0.5,
+            "ground": 0.0,
+            "foliage": 0.0,
+            "distances": {
+              "east": 0.0,
+              "west": 0.0,
+              "south": 0.0,
+              "north": 0.0
+            }
+          },
+          "physical": 5.001439789953908,
+          "position": 5925,
+          "processedSpace": "ROOM",
+          "radius": 5.001439789953908,
+          "reason": "",
+          "reflections": 4,
+          "room": {
+            "space": "ROOM",
+            "wet": 0.12927361,
+            "decaySec": 1.025315,
+            "cutoffHz": 5322.583,
+            "toneHz": 8298.0,
+            "immersion": 0.0,
+            "warmth": 0.04,
+            "pattern": {
+              "a": 21.0,
+              "b": 76.966255,
+              "c": 79.93383,
+              "d": 85.61266,
+              "e": 125.36067,
+              "pre": 13.23,
+              "g1": 0.48,
+              "g2": -0.266245,
+              "g3": 0.0675784,
+              "g4": 0.0675784,
+              "g5": -0.20887792,
+              "tail": 1.1456983
+            }
+          },
+          "route": "DIRECT",
+          "session": 899137593,
+          "sourceSample": 134313029,
+          "steer": 0.0,
+          "window": 936540384,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    }
+  },
+  "arrays": {
+    "late": {
+      "readings": [
+        {
+          "-5": {
+            "queued": 13712,
+            "cursor": 2116110590,
+            "silence": 0,
+            "sample": 332032,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2008
+          },
+          "19": {
+            "queued": 30000,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 332992,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 352
+          }
+        },
+        {
+          "-5": {
+            "queued": 13712,
+            "cursor": 2116110590,
+            "silence": 0,
+            "sample": 338688,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1808
+          },
+          "19": {
+            "queued": 30000,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 339648,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7008
+          }
+        },
+        {
+          "-5": {
+            "queued": 13712,
+            "cursor": 2116110590,
+            "silence": 0,
+            "sample": 346880,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3144
+          },
+          "19": {
+            "queued": 24000,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 347840,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3200
+          }
+        }
+      ],
+      "spreadMs": 20.0,
+      "stereoLagMs": -20.0,
+      "correlation": 0.98073,
+      "frames": 67584
+    },
+    "seven": {
+      "readings": [
+        {
+          "-18": {
+            "queued": 36000,
+            "cursor": 791165273,
+            "silence": 0,
+            "sample": 463392,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 9792
+          },
+          "-11": {
+            "queued": 36000,
+            "cursor": 300271857,
+            "silence": 0,
+            "sample": 463392,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 9792
+          },
+          "-5": {
+            "queued": 13712,
+            "cursor": 2116110590,
+            "silence": 0,
+            "sample": 462080,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1792
+          },
+          "6": {
+            "queued": 36000,
+            "cursor": 151225420,
+            "silence": 0,
+            "sample": 463392,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 9792
+          },
+          "10": {
+            "queued": 36000,
+            "cursor": 1272589630,
+            "silence": 0,
+            "sample": 463392,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 9792
+          },
+          "15": {
+            "queued": 36000,
+            "cursor": 626407405,
+            "silence": 0,
+            "sample": 463392,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 9792
+          },
+          "19": {
+            "queued": 13712,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 463040,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1832
+          }
+        },
+        {
+          "-18": {
+            "queued": 30000,
+            "cursor": 791165273,
+            "silence": 0,
+            "sample": 473120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7520
+          },
+          "-11": {
+            "queued": 30000,
+            "cursor": 300271857,
+            "silence": 0,
+            "sample": 473120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7520
+          },
+          "-5": {
+            "queued": 13712,
+            "cursor": 2116110590,
+            "silence": 0,
+            "sample": 471808,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1236
+          },
+          "6": {
+            "queued": 30000,
+            "cursor": 151225420,
+            "silence": 0,
+            "sample": 473120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7520
+          },
+          "10": {
+            "queued": 30000,
+            "cursor": 1272589630,
+            "silence": 0,
+            "sample": 473120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7520
+          },
+          "15": {
+            "queued": 30000,
+            "cursor": 626407405,
+            "silence": 0,
+            "sample": 473120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7520
+          },
+          "19": {
+            "queued": 13712,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 472768,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1276
+          }
+        },
+        {
+          "-18": {
+            "queued": 24000,
+            "cursor": 791165273,
+            "silence": 0,
+            "sample": 482336,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4736
+          },
+          "-11": {
+            "queued": 24000,
+            "cursor": 300271857,
+            "silence": 0,
+            "sample": 482336,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4736
+          },
+          "-5": {
+            "queued": 13712,
+            "cursor": 2116110590,
+            "silence": 0,
+            "sample": 481024,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 168
+          },
+          "6": {
+            "queued": 24000,
+            "cursor": 151225420,
+            "silence": 0,
+            "sample": 482336,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4736
+          },
+          "10": {
+            "queued": 24000,
+            "cursor": 1272589630,
+            "silence": 0,
+            "sample": 482336,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4736
+          },
+          "15": {
+            "queued": 24000,
+            "cursor": 626407405,
+            "silence": 0,
+            "sample": 482336,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4736
+          },
+          "19": {
+            "queued": 13712,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 481984,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 208
+          }
+        }
+      ],
+      "spreadMs": 27.33333
+    },
+    "six": {
+      "readings": [
+        {
+          "-18": {
+            "queued": 13712,
+            "cursor": 791165273,
+            "silence": 0,
+            "sample": 676896,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3028
+          },
+          "-11": {
+            "queued": 13712,
+            "cursor": 300271857,
+            "silence": 0,
+            "sample": 676896,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3028
+          },
+          "6": {
+            "queued": 13712,
+            "cursor": 151225420,
+            "silence": 0,
+            "sample": 676896,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3028
+          },
+          "10": {
+            "queued": 13712,
+            "cursor": 1272589630,
+            "silence": 0,
+            "sample": 676896,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3028
+          },
+          "15": {
+            "queued": 13712,
+            "cursor": 626407405,
+            "silence": 0,
+            "sample": 676896,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3028
+          },
+          "19": {
+            "queued": 13712,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 676544,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2800
+          }
+        },
+        {
+          "-18": {
+            "queued": 13712,
+            "cursor": 791165273,
+            "silence": 0,
+            "sample": 683552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2828
+          },
+          "-11": {
+            "queued": 13712,
+            "cursor": 300271857,
+            "silence": 0,
+            "sample": 683552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2828
+          },
+          "6": {
+            "queued": 13712,
+            "cursor": 151225420,
+            "silence": 0,
+            "sample": 683552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2828
+          },
+          "10": {
+            "queued": 13712,
+            "cursor": 1272589630,
+            "silence": 0,
+            "sample": 683552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2828
+          },
+          "15": {
+            "queued": 13712,
+            "cursor": 626407405,
+            "silence": 0,
+            "sample": 683552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2828
+          },
+          "19": {
+            "queued": 13712,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 683200,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2600
+          }
+        },
+        {
+          "-18": {
+            "queued": 13712,
+            "cursor": 791165273,
+            "silence": 0,
+            "sample": 693280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2272
+          },
+          "-11": {
+            "queued": 13712,
+            "cursor": 300271857,
+            "silence": 0,
+            "sample": 693280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2272
+          },
+          "6": {
+            "queued": 13712,
+            "cursor": 151225420,
+            "silence": 0,
+            "sample": 693280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2272
+          },
+          "10": {
+            "queued": 13712,
+            "cursor": 1272589630,
+            "silence": 0,
+            "sample": 693280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2272
+          },
+          "15": {
+            "queued": 13712,
+            "cursor": 626407405,
+            "silence": 0,
+            "sample": 693280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2272
+          },
+          "19": {
+            "queued": 13712,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 692928,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2044
+          }
+        }
+      ],
+      "spreadMs": 7.33333
+    },
+    "reinsert": {
+      "readings": [
+        {
+          "-18": {
+            "queued": 13712,
+            "cursor": 791165273,
+            "silence": 0,
+            "sample": 741408,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2408
+          },
+          "-11": {
+            "queued": 13712,
+            "cursor": 300271857,
+            "silence": 0,
+            "sample": 741408,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2408
+          },
+          "-5": {
+            "queued": 30000,
+            "cursor": 366372875,
+            "silence": 0,
+            "sample": 741360,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 864
+          },
+          "6": {
+            "queued": 13712,
+            "cursor": 151225420,
+            "silence": 0,
+            "sample": 741408,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2408
+          },
+          "10": {
+            "queued": 13712,
+            "cursor": 1272589630,
+            "silence": 0,
+            "sample": 741408,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2408
+          },
+          "15": {
+            "queued": 13712,
+            "cursor": 626407405,
+            "silence": 0,
+            "sample": 741408,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2408
+          },
+          "19": {
+            "queued": 13712,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 741056,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2180
+          }
+        },
+        {
+          "-18": {
+            "queued": 13712,
+            "cursor": 791165273,
+            "silence": 0,
+            "sample": 747552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1696
+          },
+          "-11": {
+            "queued": 13712,
+            "cursor": 300271857,
+            "silence": 0,
+            "sample": 747552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1696
+          },
+          "-5": {
+            "queued": 30000,
+            "cursor": 366372875,
+            "silence": 0,
+            "sample": 747504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7008
+          },
+          "6": {
+            "queued": 13712,
+            "cursor": 151225420,
+            "silence": 0,
+            "sample": 747552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1696
+          },
+          "10": {
+            "queued": 13712,
+            "cursor": 1272589630,
+            "silence": 0,
+            "sample": 747552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1696
+          },
+          "15": {
+            "queued": 13712,
+            "cursor": 626407405,
+            "silence": 0,
+            "sample": 747552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1696
+          },
+          "19": {
+            "queued": 13712,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 747200,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1468
+          }
+        },
+        {
+          "-18": {
+            "queued": 13712,
+            "cursor": 791165273,
+            "silence": 0,
+            "sample": 755744,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3032
+          },
+          "-11": {
+            "queued": 13712,
+            "cursor": 300271857,
+            "silence": 0,
+            "sample": 755744,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3032
+          },
+          "-5": {
+            "queued": 24000,
+            "cursor": 366372875,
+            "silence": 0,
+            "sample": 755696,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3200
+          },
+          "6": {
+            "queued": 13712,
+            "cursor": 151225420,
+            "silence": 0,
+            "sample": 755744,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3032
+          },
+          "10": {
+            "queued": 13712,
+            "cursor": 1272589630,
+            "silence": 0,
+            "sample": 755744,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3032
+          },
+          "15": {
+            "queued": 13712,
+            "cursor": 626407405,
+            "silence": 0,
+            "sample": 755744,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3032
+          },
+          "19": {
+            "queued": 13712,
+            "cursor": 905388798,
+            "silence": 0,
+            "sample": 755392,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2804
+          }
+        }
+      ],
+      "spreadMs": 7.33333
+    }
+  },
+  "checks": [
+    "one authorized response throughout a late join, seven emitters, removal and reinsert"
+  ],
+  "cost": {
+    "ticks": 56,
+    "meanUs": 44.844,
+    "p95Us": 116.767,
+    "p99Us": 143.368,
+    "maxUs": 168.818,
+    "idle": 30,
+    "maxReads": 765,
+    "sumReads": 11847,
+    "deferred": 0,
+    "sources": 35,
+    "fields": 1,
+    "maxTickGapMs": 67
+  },
+  "requests": {
+    "/api/v3/song/detail": 1,
+    "/api/song/enhance/player/url": 1,
+    "/signal/900031/lossless.flac": 1
+  },
+  "result": "baseline"
+}

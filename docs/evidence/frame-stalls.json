@@ -1,0 +1,141 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsiframes",
+  "stallMs": 1750,
+  "scenarios": [
+    {
+      "directional": false,
+      "preview": false,
+      "before": {
+        "state": "mix tracked=6 ready=6 channels=6 feeds=3 windows=3 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 6/8 other=[] serials=[1, 2, 3, 4, 5, 6]",
+        "positions": {
+          "x=0, y=-60, z=2": 2974,
+          "x=2, y=-60, z=2": 2972,
+          "x=1, y=-60, z=2": 2989,
+          "x=-1, y=-60, z=2": 2979,
+          "x=-3, y=-60, z=2": 2977,
+          "x=-2, y=-60, z=2": 2977
+        },
+        "requests": {
+          "/api/v3/song/detail": 3,
+          "/api/song/enhance/player/url": 3,
+          "/signal/900001": 1,
+          "/signal/900003": 1,
+          "/signal/900002": 1
+        },
+        "cursors": {
+          "-1": 1383551324,
+          "-2": 971637970,
+          "-3": 841771708,
+          "0": 1554301747,
+          "1": 721106192,
+          "2": 321319083
+        }
+      },
+      "after": {
+        "state": "mix tracked=6 ready=6 channels=6 feeds=3 windows=3 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 6/8 other=[] serials=[1, 2, 3, 4, 5, 6]",
+        "positions": {
+          "x=0, y=-60, z=2": 7297,
+          "x=2, y=-60, z=2": 7291,
+          "x=1, y=-60, z=2": 7307,
+          "x=-1, y=-60, z=2": 7297,
+          "x=-3, y=-60, z=2": 7296,
+          "x=-2, y=-60, z=2": 7296
+        },
+        "requests": {
+          "/api/v3/song/detail": 3,
+          "/api/song/enhance/player/url": 3,
+          "/signal/900001": 1,
+          "/signal/900003": 1,
+          "/signal/900002": 1
+        },
+        "cursors": {
+          "-1": 1383551324,
+          "-2": 971637970,
+          "-3": 841771708,
+          "0": 1554301747,
+          "1": 721106192,
+          "2": 321319083
+        }
+      },
+      "output": {
+        "frames": 169984,
+        "rms": 112.2872,
+        "stereo": [
+          86.3092,
+          133.295
+        ],
+        "minSectionRms": 97.2297,
+        "peak": 564
+      }
+    },
+    {
+      "directional": true,
+      "preview": true,
+      "before": {
+        "state": "mix tracked=6 ready=6 channels=6 feeds=3 windows=3 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[cloudvinyl:stream] serials=[1, 2, 3, 4, 5, 6]",
+        "positions": {
+          "x=0, y=-60, z=2": 12131,
+          "x=2, y=-60, z=2": 12125,
+          "x=1, y=-60, z=2": 12141,
+          "x=-1, y=-60, z=2": 12131,
+          "x=-3, y=-60, z=2": 12130,
+          "x=-2, y=-60, z=2": 12130
+        },
+        "requests": {
+          "/api/v3/song/detail": 3,
+          "/api/song/enhance/player/url": 4,
+          "/signal/900001": 2,
+          "/signal/900003": 1,
+          "/signal/900002": 1
+        },
+        "cursors": {
+          "-1": 2047146049,
+          "-2": 1420974988,
+          "-3": 96166452,
+          "0": 32495072,
+          "1": 753190109,
+          "2": 1775698430
+        }
+      },
+      "after": {
+        "state": "mix tracked=6 ready=6 channels=6 feeds=3 windows=3 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[cloudvinyl:stream] serials=[1, 2, 3, 4, 5, 6]",
+        "positions": {
+          "x=0, y=-60, z=2": 17512,
+          "x=2, y=-60, z=2": 17506,
+          "x=1, y=-60, z=2": 17521,
+          "x=-1, y=-60, z=2": 17511,
+          "x=-3, y=-60, z=2": 17510,
+          "x=-2, y=-60, z=2": 17510
+        },
+        "requests": {
+          "/api/v3/song/detail": 3,
+          "/api/song/enhance/player/url": 4,
+          "/signal/900001": 2,
+          "/signal/900003": 1,
+          "/signal/900002": 1
+        },
+        "cursors": {
+          "-1": 2047146049,
+          "-2": 1420974988,
+          "-3": 96166452,
+          "0": 32495072,
+          "1": 753190109,
+          "2": 1775698430
+        }
+      },
+      "output": {
+        "frames": 188416,
+        "rms": 17.2963,
+        "stereo": [
+          17.2963,
+          17.2963
+        ],
+        "minSectionRms": 16.7989,
+        "peak": 79
+      }
+    }
+  ],
+  "result": "pass"
+}

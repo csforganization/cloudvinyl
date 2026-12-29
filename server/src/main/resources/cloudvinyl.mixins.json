@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "dev.limao.cloudvinyl.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "JukeboxMixin",
+    "VillagerMixin",
+    "JukeboxUseMixin",
+    "LockedExplosionMixin",
+    "LockedChunkMixin",
+    "LockedDestroyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

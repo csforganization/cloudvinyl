@@ -1,0 +1,13 @@
+{
+  "instance": "cvsimetadata",
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "hot": 200,
+  "new": 100,
+  "rising": 100,
+  "lists": 30,
+  "detail": 10,
+  "query": 50,
+  "id": 1,
+  "link": 1,
+  "result": "pass"
+}

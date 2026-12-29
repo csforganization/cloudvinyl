@@ -1,0 +1,230 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "runs": [
+    {
+      "loader": "0.19.3",
+      "api": "0.154.0",
+      "modmenu": null,
+      "instance": "cvsifullmenu0",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.3",
+      "api": "0.154.0",
+      "modmenu": "20.0.0",
+      "instance": "cvsifullmenu1",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.3",
+      "api": "0.154.0",
+      "modmenu": "20.0.4",
+      "instance": "cvsifullmenu2",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.3",
+      "api": "0.154.0",
+      "modmenu": "20.0.5",
+      "instance": "cvsifullmenu3",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.3",
+      "api": "0.161.2",
+      "modmenu": null,
+      "instance": "cvsifullmenu4",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.3",
+      "api": "0.161.2",
+      "modmenu": "20.0.0",
+      "instance": "cvsifullmenu5",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.3",
+      "api": "0.161.2",
+      "modmenu": "20.0.4",
+      "instance": "cvsifullmenu6",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.3",
+      "api": "0.161.2",
+      "modmenu": "20.0.5",
+      "instance": "cvsifullmenu7",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.4",
+      "api": "0.154.0",
+      "modmenu": null,
+      "instance": "cvsifullmenu8",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.4",
+      "api": "0.154.0",
+      "modmenu": "20.0.0",
+      "instance": "cvsifullmenu9",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.4",
+      "api": "0.154.0",
+      "modmenu": "20.0.4",
+      "instance": "cvsifullmenu10",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.4",
+      "api": "0.154.0",
+      "modmenu": "20.0.5",
+      "instance": "cvsifullmenu11",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.4",
+      "api": "0.161.2",
+      "modmenu": null,
+      "instance": "cvsifullmenu12",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.4",
+      "api": "0.161.2",
+      "modmenu": "20.0.0",
+      "instance": "cvsifullmenu13",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.4",
+      "api": "0.161.2",
+      "modmenu": "20.0.4",
+      "instance": "cvsifullmenu14",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.4",
+      "api": "0.161.2",
+      "modmenu": "20.0.5",
+      "instance": "cvsifullmenu15",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.5",
+      "api": "0.154.0",
+      "modmenu": null,
+      "instance": "cvsifullmenu16",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.5",
+      "api": "0.154.0",
+      "modmenu": "20.0.0",
+      "instance": "cvsifullmenu17",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.5",
+      "api": "0.154.0",
+      "modmenu": "20.0.4",
+      "instance": "cvsifullmenu18",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.5",
+      "api": "0.154.0",
+      "modmenu": "20.0.5",
+      "instance": "cvsifullmenu19",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.5",
+      "api": "0.161.2",
+      "modmenu": null,
+      "instance": "cvsifullmenu20",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.5",
+      "api": "0.161.2",
+      "modmenu": "20.0.0",
+      "instance": "cvsifullmenu21",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.5",
+      "api": "0.161.2",
+      "modmenu": "20.0.4",
+      "instance": "cvsifullmenu22",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.5",
+      "api": "0.161.2",
+      "modmenu": "20.0.5",
+      "instance": "cvsifullmenu23",
+      "result": "pass"
+    },
+    {
+      "loader": "0.20.1",
+      "api": "0.154.0",
+      "modmenu": null,
+      "instance": "cvsifullmenu24",
+      "result": "pass"
+    },
+    {
+      "loader": "0.20.1",
+      "api": "0.154.0",
+      "modmenu": "20.0.0",
+      "instance": "cvsifullmenu25",
+      "result": "pass"
+    },
+    {
+      "loader": "0.20.1",
+      "api": "0.154.0",
+      "modmenu": "20.0.4",
+      "instance": "cvsifullmenu26",
+      "result": "pass"
+    },
+    {
+      "loader": "0.20.1",
+      "api": "0.154.0",
+      "modmenu": "20.0.5",
+      "instance": "cvsifullmenu27",
+      "result": "pass"
+    },
+    {
+      "loader": "0.20.1",
+      "api": "0.161.2",
+      "modmenu": null,
+      "instance": "cvsifullmenu28",
+      "result": "pass"
+    },
+    {
+      "loader": "0.20.1",
+      "api": "0.161.2",
+      "modmenu": "20.0.0",
+      "instance": "cvsifullmenu29",
+      "result": "pass"
+    },
+    {
+      "loader": "0.20.1",
+      "api": "0.161.2",
+      "modmenu": "20.0.4",
+      "instance": "cvsifullmenu30",
+      "result": "pass"
+    },
+    {
+      "loader": "0.20.1",
+      "api": "0.161.2",
+      "modmenu": "20.0.5",
+      "instance": "cvsifullmenu31",
+      "result": "pass"
+    }
+  ]
+}

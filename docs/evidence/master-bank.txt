@@ -1,0 +1,362 @@
+[cvsifullband]
+[04:44:39] [Server thread/INFO]: CV_TEST tray 0 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[04:44:40] [Server thread/INFO]: CV_TEST tray 0 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:41] [Server thread/INFO]: CV_TEST tray 0 LOADED count=2 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:41] [Server thread/INFO]: CV_TEST tray 0 LOADED count=3 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:42] [Server thread/INFO]: CV_TEST tray 0 LOADED count=4 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:43] [Server thread/INFO]: CV_TEST tray 0 LOADED count=5 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:43] [Server thread/INFO]: CV_TEST tray 0 LOADED count=6 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:44] [Server thread/INFO]: CV_TEST tray 0 LOADED count=7 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:44] [Server thread/INFO]: CV_TEST tray 0 LOADED count=8 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:45] [Server thread/INFO]: CV_TEST tray 0 LOADED count=9 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:46] [Server thread/INFO]: CV_TEST tray 0 LOADED count=10 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:46] [Server thread/INFO]: CV_TEST tray 0 LOADED count=11 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:47] [Server thread/INFO]: CV_TEST tray 0 LOADED count=12 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:48] [Server thread/INFO]: CV_TEST tray 0 LOADED count=13 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:48] [Server thread/INFO]: CV_TEST tray 0 LOADED count=14 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:49] [Server thread/INFO]: CV_TEST tray 0 LOADED count=15 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:49] [Server thread/INFO]: CV_TEST tray 0 LOADED count=16 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:50] [Server thread/INFO]: CV_TEST tray 0 LOADED count=17 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:51] [Server thread/INFO]: CV_TEST tray 0 LOADED count=18 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:51] [Server thread/INFO]: CV_TEST tray 0 LOADED count=19 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:52] [Server thread/INFO]: CV_TEST tray 0 LOADED count=20 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:53] [Server thread/INFO]: CV_TEST tray 0 LOADED count=21 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:53] [Server thread/INFO]: CV_TEST tray 0 LOADED count=22 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:54] [Server thread/INFO]: CV_TEST tray 0 LOADED count=23 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:54] [Server thread/INFO]: CV_TEST tray 0 LOADED count=24 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:55] [Server thread/INFO]: CV_TEST tray 0 LOADED count=25 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:56] [Server thread/INFO]: CV_TEST tray 0 LOADED count=26 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:56] [Server thread/INFO]: CV_TEST tray 0 LOADED count=27 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:57] [Server thread/INFO]: CV_TEST tray 0 LOADED count=28 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:58] [Server thread/INFO]: CV_TEST tray 0 LOADED count=29 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:58] [Server thread/INFO]: CV_TEST tray 0 LOADED count=30 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:59] [Server thread/INFO]: CV_TEST tray 0 LOADED count=31 remaining=0 total=0 loop=false user=VinylTest code=
+[04:44:59] [Server thread/INFO]: CV_TEST tray 0 LOADED count=32 remaining=0 total=0 loop=false user=VinylTest code=
+[04:45:00] [Server thread/INFO]: CV_TEST tray 0 LOADED count=32 remaining=0 total=0 loop=false user=VinylTest code=
+[04:45:00] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
+[04:45:00] [Server thread/INFO]: CV_TEST discs=1 hand=0
+[04:45:01] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=576 total=580 loop=false user=VinylTest code=
+[04:45:02] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=561 total=580 loop=false user=VinylTest code=
+[04:45:02] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=553 total=580 loop=false user=VinylTest code=
+[04:45:03] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=545 total=580 loop=false user=VinylTest code=
+[04:45:03] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=537 total=580 loop=false user=VinylTest code=
+[04:45:03] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=529 total=580 loop=false user=VinylTest code=
+[04:45:04] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=521 total=580 loop=false user=VinylTest code=
+[04:45:04] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=513 total=580 loop=false user=VinylTest code=
+[04:45:05] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=505 total=580 loop=false user=VinylTest code=
+[04:45:05] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=497 total=580 loop=false user=VinylTest code=
+[04:45:05] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=489 total=580 loop=false user=VinylTest code=
+[04:45:06] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=481 total=580 loop=false user=VinylTest code=
+[04:45:06] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=473 total=580 loop=false user=VinylTest code=
+[04:45:07] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=465 total=580 loop=false user=VinylTest code=
+[04:45:07] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=457 total=580 loop=false user=VinylTest code=
+[04:45:07] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=449 total=580 loop=false user=VinylTest code=
+[04:45:08] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=441 total=580 loop=false user=VinylTest code=
+[04:45:08] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=433 total=580 loop=false user=VinylTest code=
+[04:45:09] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=425 total=580 loop=false user=VinylTest code=
+[04:45:09] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=417 total=580 loop=false user=VinylTest code=
+[04:45:09] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=409 total=580 loop=false user=VinylTest code=
+[04:45:10] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=401 total=580 loop=false user=VinylTest code=
+[04:45:10] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=393 total=580 loop=false user=VinylTest code=
+[04:45:11] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=385 total=580 loop=false user=VinylTest code=
+[04:45:11] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=377 total=580 loop=false user=VinylTest code=
+[04:45:11] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=369 total=580 loop=false user=VinylTest code=
+[04:45:12] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=361 total=580 loop=false user=VinylTest code=
+[04:45:12] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=353 total=580 loop=false user=VinylTest code=
+[04:45:13] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=345 total=580 loop=false user=VinylTest code=
+[04:45:13] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=337 total=580 loop=false user=VinylTest code=
+[04:45:13] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=329 total=580 loop=false user=VinylTest code=
+[04:45:14] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=321 total=580 loop=false user=VinylTest code=
+[04:45:14] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=313 total=580 loop=false user=VinylTest code=
+[04:45:15] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=305 total=580 loop=false user=VinylTest code=
+[04:45:15] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=297 total=580 loop=false user=VinylTest code=
+[04:45:15] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=289 total=580 loop=false user=VinylTest code=
+[04:45:16] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=281 total=580 loop=false user=VinylTest code=
+[04:45:16] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=273 total=580 loop=false user=VinylTest code=
+[04:45:17] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=265 total=580 loop=false user=VinylTest code=
+[04:45:17] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=257 total=580 loop=false user=VinylTest code=
+[04:45:17] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=249 total=580 loop=false user=VinylTest code=
+[04:45:18] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=241 total=580 loop=false user=VinylTest code=
+[04:45:18] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=233 total=580 loop=false user=VinylTest code=
+[04:45:19] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=225 total=580 loop=false user=VinylTest code=
+[04:45:19] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=217 total=580 loop=false user=VinylTest code=
+[04:45:19] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=209 total=580 loop=false user=VinylTest code=
+[04:45:20] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=201 total=580 loop=false user=VinylTest code=
+[04:45:20] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=193 total=580 loop=false user=VinylTest code=
+[04:45:21] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=185 total=580 loop=false user=VinylTest code=
+[04:45:21] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=177 total=580 loop=false user=VinylTest code=
+[04:45:21] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=169 total=580 loop=false user=VinylTest code=
+[04:45:22] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=161 total=580 loop=false user=VinylTest code=
+[04:45:22] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=153 total=580 loop=false user=VinylTest code=
+[04:45:23] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=145 total=580 loop=false user=VinylTest code=
+[04:45:23] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=137 total=580 loop=false user=VinylTest code=
+[04:45:23] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=129 total=580 loop=false user=VinylTest code=
+[04:45:24] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=121 total=580 loop=false user=VinylTest code=
+[04:45:24] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=113 total=580 loop=false user=VinylTest code=
+[04:45:25] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=105 total=580 loop=false user=VinylTest code=
+[04:45:25] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=97 total=580 loop=false user=VinylTest code=
+[04:45:25] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=89 total=580 loop=false user=VinylTest code=
+[04:45:26] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=80 total=580 loop=false user=VinylTest code=
+[04:45:26] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=72 total=580 loop=false user=VinylTest code=
+[04:45:27] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=63 total=580 loop=false user=VinylTest code=
+[04:45:27] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=54 total=580 loop=false user=VinylTest code=
+[04:45:28] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=46 total=580 loop=false user=VinylTest code=
+[04:45:28] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=38 total=580 loop=false user=VinylTest code=
+[04:45:28] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=30 total=580 loop=false user=VinylTest code=
+[04:45:29] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=22 total=580 loop=false user=VinylTest code=
+[04:45:29] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=14 total=580 loop=false user=VinylTest code=
+[04:45:30] [Server thread/INFO]: CV_TEST tray 0 WORKING count=32 remaining=6 total=580 loop=false user=VinylTest code=
+[04:45:30] [Server thread/INFO]: CV_TEST tray 0 READY count=32 remaining=0 total=0 loop=false user=VinylTest code=B410AA5C
+[04:45:30] [Server thread/INFO]: CV_TEST tray 0 READY count=32 remaining=0 total=0 loop=false user=VinylTest code=B410AA5C
+[04:45:31] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
+[04:45:31] [Server thread/INFO]: CV_TEST slot=1 id=900002 edition=true owner= loop=false code=
+[04:45:31] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=true owner= loop=false code=
+[04:45:31] [Server thread/INFO]: CV_TEST slot=3 id=900002 edition=true owner= loop=false code=
+[04:45:31] [Server thread/INFO]: CV_TEST slot=4 id=900002 edition=true owner= loop=false code=
+[04:45:31] [Server thread/INFO]: CV_TEST discs=5 hand=8
+[04:45:32] [Server thread/INFO]: CV_TEST tray 0 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[04:45:32] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
+[04:45:32] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=B410AA5C role=MASTER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=2 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=3 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=4 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=5 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=6 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=7 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=8 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=9 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=10 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=11 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=12 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=13 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=14 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=15 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=16 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=17 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=18 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=19 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=20 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=21 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=22 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=23 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=24 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=25 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=26 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=27 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=28 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=29 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=30 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=31 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST slot=32 id=900001 edition=true owner= loop=false code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST discs=33 hand=8
+[04:45:32] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
+[04:45:32] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=B410AA5C role=MASTER
+[04:45:32] [Server thread/INFO]: CV_TEST discs=2 hand=8
+[04:45:32] [Server thread/INFO]: CV_TEST deck=0 disc=empty playing=false ticks=0
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-16 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-15 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-14 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-13 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-12 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-11 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-10 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-9 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-8 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-7 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-6 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-5 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-4 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-3 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-2 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=-1 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=1 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=3 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=5 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=6 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=7 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=8 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=9 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=10 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=11 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=12 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=13 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=14 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:32] [Server thread/INFO]: CV_TEST deck=15 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=MASTER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-16 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-15 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-14 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-13 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-12 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-11 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-10 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-9 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-8 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-7 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-6 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-5 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-4 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-3 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-2 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=-1 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=1 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=3 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=5 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=6 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=7 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=8 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=9 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=10 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=11 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=12 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=13 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=14 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:33] [Server thread/INFO]: CV_TEST deck=15 disc=900001 playing=true ticks=3 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=MASTER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-16 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-15 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-14 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-13 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-12 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-11 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-10 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-9 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-8 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-7 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-6 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-5 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-4 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-3 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-2 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-1 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=1 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=3 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=5 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=6 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=7 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=8 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=9 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=10 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=11 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=12 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=13 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=14 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=15 disc=900001 playing=true ticks=133 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=0 disc=empty playing=false ticks=0
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-16 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-15 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-14 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-13 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-12 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-11 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-10 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-9 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-8 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-7 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-6 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-5 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-4 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-3 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-2 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=-1 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=1 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=3 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=4 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=5 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=6 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=7 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=8 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=9 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=10 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=11 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=12 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=13 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=14 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+[04:45:40] [Server thread/INFO]: CV_TEST deck=15 disc=900001 playing=false ticks=0 loop=false owner= code=B410AA5C role=FOLLOWER
+
+[cvsifullbanda]
+[04:44:40] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:41] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:41] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:42] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:42] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:43] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:44] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:44] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:45] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:46] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:46] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:47] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:47] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:48] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:49] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:49] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:50] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:51] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:51] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:52] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:52] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:53] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:54] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:54] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:55] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:56] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:56] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:57] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:57] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:58] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:59] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:44:59] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:45:00] [Render thread/INFO]: CV_TEST DO sneakuse 0
+[04:45:00] [Render thread/INFO]: CV_TEST panel= hud=已放满 32 张 · 空手右键开始 failed=false duration=0
+[04:45:01] [Render thread/INFO]: CV_TEST DO use 0
+[04:45:30] [Render thread/INFO]: CV_TEST DO use 0
+[04:45:30] [Render thread/INFO]: CV_TEST panel= hud=请再腾出 1 格背包空间，唱片仍在机器里 failed=false duration=0
+[04:45:31] [Render thread/INFO]: CV_TEST DO use 0
+[04:45:32] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 1/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:45:33] [Render thread/INFO]: CV_TEST DO use 0
+[04:45:33] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:45:33] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:45:33] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:45:33] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+[04:45:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5823932, -59.131428, 2.5466094] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5823932, -59.131428, 2.5466094] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:35] [Sound engine/INFO]: CV_TEST heads={"-3":{"state":4114,"sample":60269,"silence":0,"cursor":812686251,"queued":12600,"offset":2612,"rate":44100},"-2":{"state":4114,"sample":60269,"silence":0,"cursor":385266252,"queued":12600,"offset":2612,"rate":44100},"-1":{"state":4114,"sample":60269,"silence":0,"cursor":1459518465,"queued":12600,"offset":2612,"rate":44100},"0":{"state":4114,"sample":60269,"silence":0,"cursor":777837273,"queued":12600,"offset":2612,"rate":44100},"1":{"state":4114,"sample":60269,"silence":0,"cursor":449163642,"queued":12600,"offset":2612,"rate":44100},"2":{"state":4114,"sample":60269,"silence":0,"cursor":956433596,"queued":12600,"offset":2612,"rate":44100},"3":{"state":4114,"sample":60268,"silence":0,"cursor":481917417,"queued":12600,"offset":2611,"rate":44100}}
+[04:45:35] [Sound engine/INFO]: CV_TEST heads={"-3":{"state":4114,"sample":74381,"silence":0,"cursor":812686251,"queued":12600,"offset":974,"rate":44100},"-2":{"state":4114,"sample":74381,"silence":0,"cursor":385266252,"queued":12600,"offset":974,"rate":44100},"-1":{"state":4114,"sample":74381,"silence":0,"cursor":1459518465,"queued":12600,"offset":974,"rate":44100},"0":{"state":4114,"sample":74381,"silence":0,"cursor":777837273,"queued":12600,"offset":974,"rate":44100},"1":{"state":4114,"sample":74381,"silence":0,"cursor":449163642,"queued":12600,"offset":974,"rate":44100},"2":{"state":4114,"sample":74381,"silence":0,"cursor":956433596,"queued":12600,"offset":974,"rate":44100},"3":{"state":4114,"sample":74380,"silence":0,"cursor":481917417,"queued":12600,"offset":973,"rate":44100}}
+[04:45:35] [Sound engine/INFO]: CV_TEST heads={"-3":{"state":4114,"sample":89433,"silence":0,"cursor":812686251,"queued":12600,"offset":276,"rate":44100},"-2":{"state":4114,"sample":89433,"silence":0,"cursor":385266252,"queued":12600,"offset":276,"rate":44100},"-1":{"state":4114,"sample":89433,"silence":0,"cursor":1459518465,"queued":12600,"offset":276,"rate":44100},"0":{"state":4114,"sample":89433,"silence":0,"cursor":777837273,"queued":12600,"offset":276,"rate":44100},"1":{"state":4114,"sample":89433,"silence":0,"cursor":449163642,"queued":12600,"offset":276,"rate":44100},"2":{"state":4114,"sample":89433,"silence":0,"cursor":956433596,"queued":12600,"offset":276,"rate":44100},"3":{"state":4114,"sample":89433,"silence":0,"cursor":481917417,"queued":12600,"offset":276,"rate":44100}}
+[04:45:36] [Sound engine/INFO]: CV_TEST heads={"-3":{"state":4114,"sample":103075,"silence":0,"cursor":812686251,"queued":12600,"offset":1318,"rate":44100},"-2":{"state":4114,"sample":103075,"silence":0,"cursor":385266252,"queued":12600,"offset":1318,"rate":44100},"-1":{"state":4114,"sample":103075,"silence":0,"cursor":1459518465,"queued":12600,"offset":1318,"rate":44100},"0":{"state":4114,"sample":103075,"silence":0,"cursor":777837273,"queued":12600,"offset":1318,"rate":44100},"1":{"state":4114,"sample":103075,"silence":0,"cursor":449163642,"queued":12600,"offset":1318,"rate":44100},"2":{"state":4114,"sample":103075,"silence":0,"cursor":956433596,"queued":12600,"offset":1318,"rate":44100},"3":{"state":4114,"sample":103075,"silence":0,"cursor":481917417,"queued":12600,"offset":1318,"rate":44100}}
+[04:45:36] [Sound engine/INFO]: CV_TEST heads={"-3":{"state":4114,"sample":119069,"silence":0,"cursor":812686251,"queued":12600,"offset":1562,"rate":44100},"-2":{"state":4114,"sample":119069,"silence":0,"cursor":385266252,"queued":12600,"offset":1562,"rate":44100},"-1":{"state":4114,"sample":119069,"silence":0,"cursor":1459518465,"queued":12600,"offset":1562,"rate":44100},"0":{"state":4114,"sample":119069,"silence":0,"cursor":777837273,"queued":12600,"offset":1562,"rate":44100},"1":{"state":4114,"sample":119069,"silence":0,"cursor":449163642,"queued":12600,"offset":1562,"rate":44100},"2":{"state":4114,"sample":119069,"silence":0,"cursor":956433596,"queued":12600,"offset":1562,"rate":44100},"3":{"state":4114,"sample":119068,"silence":0,"cursor":481917417,"queued":12600,"offset":1561,"rate":44100}}
+[04:45:36] [Sound engine/INFO]: CV_TEST heads={"-3":{"state":4114,"sample":135062,"silence":0,"cursor":812686251,"queued":12600,"offset":1805,"rate":44100},"-2":{"state":4114,"sample":135062,"silence":0,"cursor":385266252,"queued":12600,"offset":1805,"rate":44100},"-1":{"state":4114,"sample":135062,"silence":0,"cursor":1459518465,"queued":12600,"offset":1805,"rate":44100},"0":{"state":4114,"sample":135062,"silence":0,"cursor":777837273,"queued":12600,"offset":1805,"rate":44100},"1":{"state":4114,"sample":135062,"silence":0,"cursor":449163642,"queued":12600,"offset":1805,"rate":44100},"2":{"state":4114,"sample":135062,"silence":0,"cursor":956433596,"queued":12600,"offset":1805,"rate":44100},"3":{"state":4114,"sample":135062,"silence":0,"cursor":481917417,"queued":12600,"offset":1805,"rate":44100}}
+[04:45:40] [Render thread/INFO]: CV_TEST DO use 0
+[04:45:40] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+
+[cvsifullbandb]
+[04:45:33] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[04:45:33] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
+[04:45:33] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
+[04:45:33] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
+[04:45:37] [Render thread/INFO]: CV_TEST mix tracked=5 ready=5 channels=5 feeds=1 windows=1 pool=1 failed=0 counts={900001=5} device=Sounds: 0/247 + 6/8 other=[minecraft:music.game] serials=[28, 29, 30, 31, 32]
+[04:45:38] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[15.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:38] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[11.458312, -58.380287, 0.50051427] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:38] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[12.457641, -58.382877, 0.5051408] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:38] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[13.456974, -58.40819, 0.55034536] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:38] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[14.479133, -59.500618, 1.7223543] relative=0 directional=true hrtf=true hrtfStatus=1
+[04:45:38] [Sound engine/INFO]: CV_TEST heads={"11":{"rate":44100,"offset":1368,"queued":12600,"cursor":514828441,"silence":0,"sample":198360,"state":4114},"12":{"rate":44100,"offset":1368,"queued":12600,"cursor":100742150,"silence":0,"sample":198360,"state":4114},"13":{"rate":44100,"offset":1368,"queued":12600,"cursor":95778359,"silence":0,"sample":198360,"state":4114},"14":{"rate":44100,"offset":1838,"queued":12600,"cursor":1065304929,"silence":0,"sample":198360,"state":4114},"15":{"rate":44100,"offset":1838,"queued":12600,"cursor":1559748471,"silence":0,"sample":198360,"state":4114}}
+[04:45:38] [Sound engine/INFO]: CV_TEST heads={"11":{"rate":44100,"offset":1611,"queued":12600,"cursor":514828441,"silence":0,"sample":214353,"state":4114},"12":{"rate":44100,"offset":1612,"queued":12600,"cursor":100742150,"silence":0,"sample":214354,"state":4114},"13":{"rate":44100,"offset":1612,"queued":12600,"cursor":95778359,"silence":0,"sample":214354,"state":4114},"14":{"rate":44100,"offset":2082,"queued":12600,"cursor":1065304929,"silence":0,"sample":214354,"state":4114},"15":{"rate":44100,"offset":2082,"queued":12600,"cursor":1559748471,"silence":0,"sample":214354,"state":4114}}
+[04:45:38] [Sound engine/INFO]: CV_TEST heads={"11":{"rate":44100,"offset":2653,"queued":12600,"cursor":514828441,"silence":0,"sample":227995,"state":4114},"12":{"rate":44100,"offset":2653,"queued":12600,"cursor":100742150,"silence":0,"sample":227995,"state":4114},"13":{"rate":44100,"offset":2653,"queued":12600,"cursor":95778359,"silence":0,"sample":227995,"state":4114},"14":{"rate":44100,"offset":3123,"queued":12600,"cursor":1065304929,"silence":0,"sample":227995,"state":4114},"15":{"rate":44100,"offset":3124,"queued":12600,"cursor":1559748471,"silence":0,"sample":227996,"state":4114}}
+[04:45:39] [Sound engine/INFO]: CV_TEST heads={"11":{"rate":44100,"offset":1956,"queued":12600,"cursor":514828441,"silence":0,"sample":243048,"state":4114},"12":{"rate":44100,"offset":1956,"queued":12600,"cursor":100742150,"silence":0,"sample":243048,"state":4114},"13":{"rate":44100,"offset":1956,"queued":12600,"cursor":95778359,"silence":0,"sample":243048,"state":4114},"14":{"rate":44100,"offset":2426,"queued":12600,"cursor":1065304929,"silence":0,"sample":243048,"state":4114},"15":{"rate":44100,"offset":2426,"queued":12600,"cursor":1559748471,"silence":0,"sample":243048,"state":4114}}
+[04:45:39] [Sound engine/INFO]: CV_TEST heads={"11":{"rate":44100,"offset":2199,"queued":12600,"cursor":514828441,"silence":0,"sample":259041,"state":4114},"12":{"rate":44100,"offset":2199,"queued":12600,"cursor":100742150,"silence":0,"sample":259041,"state":4114},"13":{"rate":44100,"offset":2199,"queued":12600,"cursor":95778359,"silence":0,"sample":259041,"state":4114},"14":{"rate":44100,"offset":2669,"queued":12600,"cursor":1065304929,"silence":0,"sample":259041,"state":4114},"15":{"rate":44100,"offset":2670,"queued":12600,"cursor":1559748471,"silence":0,"sample":259042,"state":4114}}
+[04:45:39] [Sound engine/INFO]: CV_TEST heads={"11":{"rate":44100,"offset":1502,"queued":12600,"cursor":514828441,"silence":0,"sample":274094,"state":4114},"12":{"rate":44100,"offset":1502,"queued":12600,"cursor":100742150,"silence":0,"sample":274094,"state":4114},"13":{"rate":44100,"offset":1502,"queued":12600,"cursor":95778359,"silence":0,"sample":274094,"state":4114},"14":{"rate":44100,"offset":1972,"queued":12600,"cursor":1065304929,"silence":0,"sample":274094,"state":4114},"15":{"rate":44100,"offset":1973,"queued":12600,"cursor":1559748471,"silence":0,"sample":274095,"state":4114}}
+[04:45:40] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]

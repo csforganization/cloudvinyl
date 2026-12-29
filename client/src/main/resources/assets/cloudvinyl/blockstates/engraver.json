@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,phase=empty": {
+      "model": "cloudvinyl:block/engraver",
+      "y": 0
+    },
+    "facing=north,phase=bound": {
+      "model": "cloudvinyl:block/engraver_bound",
+      "y": 0
+    },
+    "facing=north,phase=working": {
+      "model": "cloudvinyl:block/engraver_working",
+      "y": 0
+    },
+    "facing=north,phase=ready": {
+      "model": "cloudvinyl:block/engraver_ready",
+      "y": 0
+    },
+    "facing=east,phase=empty": {
+      "model": "cloudvinyl:block/engraver",
+      "y": 90
+    },
+    "facing=east,phase=bound": {
+      "model": "cloudvinyl:block/engraver_bound",
+      "y": 90
+    },
+    "facing=east,phase=working": {
+      "model": "cloudvinyl:block/engraver_working",
+      "y": 90
+    },
+    "facing=east,phase=ready": {
+      "model": "cloudvinyl:block/engraver_ready",
+      "y": 90
+    },
+    "facing=south,phase=empty": {
+      "model": "cloudvinyl:block/engraver",
+      "y": 180
+    },
+    "facing=south,phase=bound": {
+      "model": "cloudvinyl:block/engraver_bound",
+      "y": 180
+    },
+    "facing=south,phase=working": {
+      "model": "cloudvinyl:block/engraver_working",
+      "y": 180
+    },
+    "facing=south,phase=ready": {
+      "model": "cloudvinyl:block/engraver_ready",
+      "y": 180
+    },
+    "facing=west,phase=empty": {
+      "model": "cloudvinyl:block/engraver",
+      "y": 270
+    },
+    "facing=west,phase=bound": {
+      "model": "cloudvinyl:block/engraver_bound",
+      "y": 270
+    },
+    "facing=west,phase=working": {
+      "model": "cloudvinyl:block/engraver_working",
+      "y": 270
+    },
+    "facing=west,phase=ready": {
+      "model": "cloudvinyl:block/engraver_ready",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="dev.limao.cloudvinyl.client.AudioSessionTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:41.430Z" time="1.122">
+  <properties />
+  <testcase name="longRewindUsesSparseIndexAndRestoresTheIdenticalSample()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.078" />
+  <testcase name="tunedJoinUsesAlreadyDecodedAudioAndCannotSeekOutsideTheRing()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.013" />
+  <testcase name="sevenNearbyPlayheadsUseOneGrantOneResponseOneDecoder()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.008" />
+  <testcase name="liveReaderSurvivesAnEightMiBOverrunWithoutReplayingThePrefix()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.074" />
+  <testcase name="removingAllAudibleCopiesTransfersToPreviouslyUnselectedOnes()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.013" />
+  <testcase name="joiningEightSecondsAheadCannotSkipPcmOnTheSlowerChannel()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.045" />
+  <testcase name="noPreviewReuseOnDeniedGrantOrJukeboxPlayback()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.008" />
+  <testcase name="mixedStaggeredPlaybackAndPreviewKeepIndependentPositionsAndPermissions()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.036" />
+  <testcase name="pauseAndRepeatedDeviceRebuildsDoNotReadAheadOrReconnect()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.232" />
+  <testcase name="failureFanOutAndDeliberateRetryCreateExactlyTwoRequests()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.005" />
+  <testcase name="simultaneousCopiesAttachToTheSameStartingSample()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.009" />
+  <testcase name="outputOnlyRetryRetainsSamplesAndTheOriginalTrialLimit()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.009" />
+  <testcase name="silentLateJoinStopsPrefixReadsUntilSelectionReturns()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.154" />
+  <testcase name="radiusGraceIsLimitedToSameSerialAndExpiresWithoutTraffic()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.013" />
+  <testcase name="forwardBackwardAndRepeatedSeeksReuseBytesAndExactPcm()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.046" />
+  <testcase name="inactivePositionsDoNotExtendAnIdleGrantsLifetime()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.006" />
+  <testcase name="rollingBufferStaysBoundedAndReleasesOnClose()" classname="dev.limao.cloudvinyl.client.AudioSessionTest" time="0.007" />
+  <system-out />
+  <system-err />
+</testsuite>

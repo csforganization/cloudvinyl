@@ -1,0 +1,74 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsipermissions",
+  "states": [
+    {
+      "binder": false,
+      "tuner": false,
+      "revision": 1,
+      "source": "legacy"
+    },
+    {
+      "binder": true,
+      "tuner": false,
+      "revision": 2,
+      "source": "allowStandardBinder"
+    },
+    {
+      "binder": true,
+      "tuner": true,
+      "revision": 3,
+      "source": "allowStandardTuner"
+    },
+    {
+      "binder": false,
+      "tuner": true,
+      "revision": 4,
+      "source": "allowStandardBinder"
+    },
+    {
+      "binder": false,
+      "tuner": true,
+      "revision": 5,
+      "source": "reload"
+    },
+    {
+      "binder": false,
+      "tuner": false,
+      "revision": 6,
+      "source": "allowStandardTuner"
+    },
+    {
+      "binder": false,
+      "tuner": true,
+      "revision": 7,
+      "source": "allowStandardTuner"
+    },
+    {
+      "binder": false,
+      "tuner": false,
+      "revision": 8,
+      "source": "allowStandardTuner"
+    }
+  ],
+  "messages": {
+    "allowStandardBinder": "panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0",
+    "allowStandardTuner": "panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0",
+    "bind": "panel= hud=铭刻台仅允许典藏版唱片 failed=false duration=0",
+    "tune": "panel= hud=调谐台仅允许典藏版唱片 failed=false duration=0",
+    "bindOnly": "panel= hud=调谐台仅允许典藏版唱片 failed=false duration=0",
+    "loaded": "panel= hud=调谐台已禁用标准版唱片 · 潜行空手右键退回整组 failed=false duration=0"
+  },
+  "checks": [
+    "Old keys untouched, both defaults off, guest edits rejected, no items consumed",
+    "Each switch applies immediately, with no recipe changes or implicit save of a numeric edit",
+    "A loaded mixed tray is checked again at start and cancellation returns the original records",
+    "Started jobs finish with access disabled. Both standard records retain their different marks"
+  ],
+  "blockedHint": "jade station=1 count=2 length=0 name=GuestTest loop=false text=调谐台.  已装入 2 张 · 含标准版，无法开始.  仅限典藏版唱片.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  GuestTest · 2 张唱片.  潜行空手右键取消并退回.  云胶唱片. ",
+  "cancelled": "slot=0 id=900001 edition=true owner= loop=false code=\nslot=1 id=900001 edition=false owner= loop=false code=\ndiscs=2 hand=6",
+  "bound": "slot=0 id=900001 edition=true owner= loop=false code=\nslot=1 id=900001 edition=false owner= loop=false code=\nslot=2 id=900001 edition=false owner=GuestTest loop=true code=\ndiscs=3 hand=6",
+  "grouped": "slot=0 id=900001 edition=true owner= loop=false code=\nslot=1 id=900001 edition=false owner= loop=false code=65B3801C role=MASTER\nslot=2 id=900001 edition=false owner=GuestTest loop=true code=65B3801C role=FOLLOWER\ndiscs=3 hand=6",
+  "result": "pass"
+}

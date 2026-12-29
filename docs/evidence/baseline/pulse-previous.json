@@ -1,0 +1,50 @@
+{
+  "sha256": "b49d32b3f8513560302c9616231042027010fc9964c79d071c67655cb4716a48",
+  "serverSha256": "95305c0799271e806b66fac73460cee3057e8be6c5f3b65866f796c55e161398",
+  "instance": "fixedlagpulse",
+  "description": "Seven collector voices, three pink-noise requests, vanilla HRTF. A 2600 ms render stall spans a real server pulse.",
+  "checks": [
+    "seven positioned HRTF voices, three signals",
+    "real server pulses aligned to a render stall",
+    "previous client rewound"
+  ],
+  "runs": [
+    {
+      "stallMs": 2601,
+      "receiptAfterStartMs": 2682,
+      "queuedMs": null,
+      "positionErrorsMs": {
+        "-3": -2019,
+        "-2": -2051,
+        "-1": -2015,
+        "0": -2195,
+        "1": -2051,
+        "2": -2012,
+        "3": -2018
+      },
+      "intervalMs": 4290,
+      "windows": 202,
+      "replaced": 7,
+      "silentWindows": 8,
+      "minRms": 0.0,
+      "progress": false,
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900001": 1,
+        "/signal/900003": 1,
+        "/signal/900002": 1
+      }
+    }
+  ],
+  "windowMs": 20,
+  "stallMs": 2600,
+  "requests": {
+    "/api/v3/song/detail": 3,
+    "/api/song/enhance/player/url": 3,
+    "/signal/900001": 1,
+    "/signal/900003": 1,
+    "/signal/900002": 1
+  },
+  "result": "baseline"
+}

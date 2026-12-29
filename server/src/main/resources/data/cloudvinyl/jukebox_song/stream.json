@@ -1,0 +1,6 @@
+{
+  "sound_event": "cloudvinyl:stream",
+  "description": { "translate": "jukebox_song.cloudvinyl.stream" },
+  "length_in_seconds": 7200,
+  "comparator_output": 12
+}

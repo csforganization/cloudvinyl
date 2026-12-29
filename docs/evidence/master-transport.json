@@ -1,0 +1,56 @@
+{
+  "instance": "cvsiremote",
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "testSha256": "437fe1fa0628a14adb567384509c665cb1a76490cf8cca81c38886a75931badc",
+  "checks": [
+    "Two overworld followers start from one Nether master. A second same-song channel remains silent",
+    "Unloading only the master chunk stops both nearby sources; all three inserted items remain",
+    "Reloaded master resumes both followers without a manual ejection",
+    "A real restart keeps the looping master in the Nether and the same two followers in the overworld"
+  ],
+  "observations": {
+    "waiting": "deck=0 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "joinedA": "deck=0 disc=900001 playing=true ticks=2 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=2 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "joinedB": "deck=0 disc=900001 playing=true ticks=34 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=34 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "joined": [
+      2,
+      29,
+      34
+    ],
+    "unloaded": "deck=0 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "reloadedA": "deck=0 disc=900001 playing=true ticks=68 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=68 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "reloadedB": "deck=0 disc=900001 playing=true ticks=91 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=91 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "reloaded": [
+      68,
+      86,
+      91
+    ],
+    "restartA": "deck=0 disc=900001 playing=true ticks=485 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=485 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "restartB": "deck=0 disc=900001 playing=true ticks=498 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=498 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "restart": [
+      485,
+      496,
+      498
+    ],
+    "stopped": "deck=0 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER"
+  },
+  "requests": {
+    "joined": {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900001": 1
+    },
+    "reloaded": {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 2,
+      "/signal/900001": 2
+    },
+    "restart": {
+      "/api/v3/song/detail": 1,
+      "/api/song/enhance/player/url": 1,
+      "/signal/900001": 1
+    }
+  },
+  "result": "pass"
+}

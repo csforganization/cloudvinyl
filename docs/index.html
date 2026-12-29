@@ -1,0 +1,3826 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>云胶唱片 · CloudVinyl 1.0.3 使用手册</title>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAFvklEQVR4nO2dT4iVVRjGv1t34x0Dh2mma/SHJhcVmcpYRCg1mAohMrgQosJFULmwRYskFy4khFzmYvqzirKghUTEkFMyE8YgkzKZUC10wgq9jYiRem0R3NbnmTgvL+d8373T8/x2h/Pd795hHt73Oe/5VyvIeOr+ZifWP32+VSuIuKXbP0B0FwmAHAmAnNpSz9m9znSPewpFAHIkAHIkAHJqSy3HT331SrT/6tyM6/tPHf+1yMnBY38uKY+gCECOBECOBEBOrddyvpXjkeaGI0G7sbyvKJP29RtB+8OxW7N6hKo9gSIAORIAORIAOaXnm861jyHn112fX73xcNC+0b4WzclV0zA8x7tP/53kEcr2BIoA5EgA5EgA5PgScgm1/eGRg0G7r3FbNOdjv0WqR2g46wr4fS9/3eeqI+zbuiJ84bGiU6YnUAQgRwIgRwIgp5Z/nA8sfzZsX/8k+vjwyCGXJ8CcWvVcAILf733eqhvkrhMoApAjAZAjAZBTSx3nT33/tvGJf4LW6o3jQXvZskbQvnmz7aoDXF5oFR4sj9B21g1Sc77lYcr2BIoA5EgA5EgA5NRz1/a37ZoI2l98sMWV87EfQU8wONSM9mOOTc3xiLcOYT2P/S98VrjWIOL/y/IEigDkSADkSADkuNcDWOP+u++9K2hv2zUZtIdWrgzaC5cuZfUESO65gXbJOR9Z/P6wLnD00CNBe8frPxQeFAHIkQDIkQDIqaeO+3fvD3PObxd+j3oC7B95/NHo+7+d+ibJE5w7uqlI4c4tn5daF0Asj4BrDE8bf55VF1AEIEcCIEcCIMesA9jz/YUr53v7N4w+GfUEZz56LPp7nrnyRJHCxbCMUbpHSPUQ3rqAIgA5EgA5EgA57rkA3K+PWPP9iNcTYM5PzfEW1vvRI6zacTzrXACCzz+455eg/dPh+1zvUwQgRwIgRwIgx+0BvDken78wfz66HgDnBtATFMVA0cu0M88FeJ/vX4eeRXUAEUEpgBwJgBy3B7D27mH79oE7XO87ffK7oH3y/YezjvvP7Nwb7V/z6Vuu9+Hv8dYFLMo+B1ERgBwJgBwJgJx62ffyWXUCa11/KpjzW3+ci++f37m3k+IJEOtcQ++5h6mfx/+3IgA5EgA5EgA5dh3g8o+V/BCRicGHXI8rApAjAZAjAZBTx71iVl0g9c6equ/4WTSOh3E+kjruR6y9jNbzuesk2hsoApQCyJEAyMl+Z1DuNXC49w7n273rA3Ln+ImBmaC9ff+V6BpHXO9gzZXgegrvGUoWigDkSADkSADkmB7g6txMpeP+qu8Ayo33TCTsx30TZ0/sjt63YHkIC0UAciQAciQActx1ANx/PvLGguvzqWfiWHUBJHUfwQSM85E1z89GzzTynn9gge8fPxCeCeRFEYAcCYAcCYCcRWvkrfUAeA4deoD5U+8VOWk+8FzSOXwXJ7cnff8q2NuH6/Ct8xIwZyPjB4w1fM67l0fXvhbt13oAEaAUQI4EQI55zyx6AvQA/ZvfLKpkeP1LPTV30Of0BNiPdygheO+iVboZXftq0Na9gSKKUgA5EgA57rkAPH9+aq6oFG+dAesIXhrgKTDnW+v2LU+A5yRansDK+V4UAciRAMiRAMhZ5AE6f82WemZQ1bR+PpJUV2gb7cGhZqmewGvTrHE/oghAjgRAjgRATu3/lvNTGQZPgFhzD1adwJo7mJ18MWut30IRgBwJgBwJgJzs5wMsddpGjk/N+dh/9sSeSnM+oghAjgRAjgRAjjxA5vMNMOdbOb7qnI8oApAjAZAjAZBTH5tpdfs39BQN597D+S/HXPctjG5+J/p42TkfUQQgRwIgRwIgp9J881947y3ct3VF1u9fv+ke1/P96+JnDlk5vts5H1EEIEcCIEcCIKfrHsCi7LuNy6bbOd5CEYAcCYAcCYCcns5P3fAU0z2es3OjCECOBECOBEDOv/f4PC6WO1GDAAAAAElFTkSuQmCC"><style>
+:root{--ink:#193735;--pine:#133a39;--leaf:#226b5c;--mint:#acddc6;--beige:#efe6d5;--cream:#fffbf1;--gold:#ffcd75;--line:#dcccb4}
+*{box-sizing:border-box}
+html{scroll-padding-top:24px}
+body{padding:0;margin:0;font:16px/1.8 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#302d27;background:var(--cream)}
+a{color:#136458;text-underline-offset:.26em;text-decoration-color:#7eac94}
+a:hover{color:#97430d}
+aside{display:flex;flex-direction:column;position:fixed;left:0;top:0;bottom:0;width:249px;background:var(--pine);color:var(--cream);padding:37px 22px;overflow:auto;border-right:5px solid #ce9253}
+.brand{font-size:24px;line-height:1.35;font-weight:730;letter-spacing:.03em}
+.brand img{width:74px;display:block;image-rendering:pixelated;margin:0 0 18px 3px}
+.brand span{display:block;color:var(--mint);font:600 12px/1.55 ui-monospace,monospace;letter-spacing:.16em;margin-top:5px}
+nav{margin:42px 0 32px}
+nav a{display:flex;align-items:center;color:#d8e8dc;text-decoration:none;padding:11px 10px 11px 15px;border-left:3px solid transparent;gap:15px}
+nav a b{color:var(--mint);font:14px/1 monospace}
+nav a:hover,nav a.current{border-color:var(--gold);background:#25534f;color:white}
+nav a.current b{color:var(--gold)}
+.quick{display:flex;gap:6px 18px;flex-wrap:wrap;margin:0 0 18px;font-size:15px}
+.quick a{font-weight:600;text-decoration-thickness:1px}
+.quick a::after{content:' ↓';color:#905321}
+.cabinet-switch:not([hidden]){display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cabinet-switch strong{font-size:14px;color:var(--pine);margin-right:5px}
+.cabinet-switch button{font:inherit;font-size:14px;cursor:pointer;background:transparent;border:1px solid var(--leaf);padding:5px 12px;color:var(--pine);border-radius:3px}
+.cabinet-switch button[aria-pressed=true]{color:#fff;background:var(--leaf)}
+.cabinet-switch button:hover{box-shadow:inset 0 0 0 2px #d8a553}
+.cabinet-switch+figure{margin-top:10px}
+.perf{display:grid;gap:14px;margin:12px 0 24px}
+.perf-box{min-width:0;padding:18px;background:#f5efdf;border:1px solid #d4c6ac}
+.perf-buttons{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 18px}
+.perf-buttons button{font:inherit;font-size:14px;border:1px solid #aaa792;border-radius:3px;color:var(--ink);background:var(--cream);padding:7px 12px;cursor:pointer}
+.perf-buttons button:hover{border-color:var(--leaf);text-decoration:underline}
+.perf-buttons button[aria-pressed=true]{background:var(--leaf);border-color:var(--leaf);color:white;font-weight:bold}
+.perf-row{display:grid;grid-template-columns:120px 1fr 100px;align-items:center;margin:9px 0;font-size:15px}
+.perf-row div{background:#e6dbc4;height:13px}
+.perf-row i{display:block;height:100%;background:#247868;min-width:1px}
+.perf-row:nth-child(2) i{background:#468d70}
+.perf-row:nth-child(3) i{background:#a35f25}
+.perf-row:nth-child(4) i{background:#c18a38}
+.perf-row b{text-align:right;font:600 14px ui-monospace,monospace}
+.perf-box p{font-size:14px;line-height:1.65;color:#65563e;margin:14px 0 0}
+@media(max-width:560px){.perf-box{padding:12px}.perf-row{grid-template-columns:1fr auto;gap:3px;margin:10px 0}
+.perf-row div{grid-row:2;grid-column:1/3;height:9px}.perf-buttons button{padding:8px 10px}}
+@media print{.perf{display:none}}
+.trace{border:1px solid #b6c9b7;padding:20px;margin:20px 0 30px;background:#f6f1df;color:var(--ink);font-size:14px;line-height:1.6}
+.trace-head,.trace-jump{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.trace-head{justify-content:space-between;margin-bottom:13px;color:#525e4b}
+.trace-head strong{font-size:19px}
+.trace-steps{display:grid;grid-template-columns:44px 1fr 44px;gap:7px;margin:14px 0 20px}
+.trace select,.trace button{font:inherit;color:var(--ink);background:var(--cream);border:1px solid #b0b59e;padding:8px 10px;min-width:0;cursor:pointer;border-radius:2px}
+.trace select{font-size:16px;font-weight:650;max-width:100%;width:100%;text-overflow:ellipsis}
+.trace-steps button{font-size:18px;padding:4px}
+.trace button[aria-pressed=true]{background:#22594f;color:white;border-color:#22594f}
+.trace button:disabled{opacity:.38;cursor:default}
+.trace button:enabled:hover{background:#ffe2a7;color:#3f3924;border-color:#be824b}
+.trace dl,.trace-slots{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin:0;text-align:center}
+.trace dl>div{background:var(--cream);padding:10px 3px}
+.trace dl>div:last-child{background:#f6d493}
+.trace dd{font:700 28px/1.25 ui-monospace,monospace;margin:2px 0 0}
+.trace-slots{grid-template-columns:repeat(8,1fr);margin-top:12px;font-weight:bold;gap:4px}
+.trace-slots span{padding:9px 0;color:white;background:#2c6e62;border-bottom:3px solid #0003}
+.trace-slots [data-part="B"]{background:#965328}
+.trace-slots [data-part="C"]{background:#4d5385}
+.trace-slots [data-part="D"]{background:#804461}
+.trace-slots [data-part="E"]{background:#446937}
+.trace-slots [data-part="F"]{background:#2c6684}
+.trace-slots [data-part="G"]{background:#6d4c7c}
+.trace-slots [data-part="H"]{background:#81572a}
+.trace-slots [data-part="*"]{background:#ecbd70;color:#3c3626}
+.trace-slots [data-part="+"]{background:#5d635c}
+.trace-slots [data-part="-"]{background:#e8dfc9;color:#6e6859}
+.trace-note{margin:14px 0 0;font-size:16px;font-weight:600;min-height:3.2em}
+.trace-caption{font-size:13px;color:#65563e;margin:7px 0}
+@media(max-width:1000px){.trace{padding:12px}.trace dt{font-size:12px}.trace dd{font-size:23px}}
+@media(max-width:550px){.trace dl{grid-template-columns:repeat(6,1fr)}.trace dl>div{grid-column:span 2;padding:7px 2px}
+.trace dl>div:nth-child(n+4){grid-column:span 3}.trace-note{min-height:4.8em;font-size:15px}.trace-jump button{padding:7px 8px}.trace-slots{grid-template-columns:repeat(4,1fr)}
+.trace-steps{grid-template-columns:36px minmax(0,1fr) 36px;gap:4px;margin:12px 0}.trace select{font-size:14px;padding:6px 3px}.trace-steps button{height:40px}}
+@media print{.trace{display:none}}
+small{color:var(--mint);margin-top:auto;font-size:13px}
+small strong{color:var(--gold)}
+.back{display:none}
+main{max-width:1024px;margin-left:max(249px,calc((100% - 775px)/2));padding:38px 54px 84px}
+article{padding-bottom:46px}
+article+article{border-top:3px solid var(--ink);padding-top:31px}
+h1,h2,h3{color:var(--ink);line-height:1.42}
+h1{font-size:clamp(26px,3.2vw,38px);margin:0 0 17px;letter-spacing:-.025em}
+h2{font-size:24px;margin:38px 0 13px;border-left:5px solid #bd7936;padding-left:12px}
+h3{font-size:19px;margin:28px 0 12px}
+p{margin:10px 0 18px}
+li{margin:6px 0}
+ul,ol{padding-left:25px}
+li::marker{color:var(--leaf);font-weight:bold}
+strong{color:var(--ink)}
+img{max-width:100%;height:auto}
+figure{margin:22px 0 30px}
+figure img{display:block;border:2px solid var(--ink);width:100%;background:var(--beige)}
+figure a img{cursor:zoom-in}
+figcaption{font-size:13px;color:#665542;margin-top:6px}
+dialog{width:min(1390px,96vw);max-width:96vw;max-height:95dvh;padding:0;border:2px solid #4a8278;background:#122f2e;color:#fff8e7}
+dialog::backdrop{background:#051b1be0}
+dialog img{display:block;margin:0 auto;max-height:calc(95dvh - 96px);object-fit:contain}
+dialog footer{display:flex;align-items:center;gap:9px;padding:13px 14px;background:var(--pine);flex-wrap:wrap}
+dialog span{flex:1 1 210px;line-height:1.4}
+dialog a{font-size:14px;color:var(--mint);text-decoration-color:var(--mint);padding:6px}
+dialog a:hover{color:var(--gold)}
+dialog button{padding:7px 12px;font:inherit;line-height:1.5;border:1px solid #59867d;background:#25534f;color:white;cursor:pointer}
+dialog button:hover{background:#346c60}
+dialog button:last-child{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+html:has(dialog[open]){overflow:hidden}
+.grid{overflow-x:auto;max-width:100%;margin:18px 0 25px}
+table{width:100%;border-spacing:0;font-size:15px;border-bottom:1px solid var(--line)}
+tr:nth-child(even){background:#f6efdf}
+th,td{text-align:left;padding:.63em .85em}
+th{color:white;background:#235b53;white-space:nowrap}
+td{vertical-align:top;border-top:1px solid #ebdfc8}
+code{font: .88em/1.5 ui-monospace,Consolas,monospace;color:#744521;background:#f0e5d4;padding:2px 5px;overflow-wrap:anywhere}
+pre{padding:14px 19px;overflow:auto;background:var(--pine);border-left:4px solid #c6884d}
+pre code{color:#effbe4;background:none;font-size:14px;padding:0}
+:focus-visible{outline:3px solid #cd8134;outline-offset:3px}
+@media(max-width:810px){
+aside{position:relative;width:100%;border-right:0;border-bottom:4px solid #ce9253;padding:19px}
+.brand{font-size:21px}
+.brand img{width:51px;margin:0 12px 0 0;float:left}
+nav{display:flex;flex-wrap:wrap;margin:16px 0 0;gap:3px}
+nav a{padding:5px 9px;font-size:14px}
+nav a b,small{display:none}
+main{padding:24px 18px 50px;margin:0}
+h2{font-size:21px}
+body{font-size:15px}
+td{min-width:85px}
+td:first-child{min-width:105px}
+.grid{border-right:1px solid var(--line)}
+.back{display:block;text-align:right;color:var(--leaf);font-size:14px}
+dialog img{max-height:calc(95dvh - 154px)}
+dialog span{flex-basis:100%}
+dialog footer{padding:10px;gap:6px}
+dialog button{padding:6px 9px}
+}
+@media print{aside{display:none}main{margin:0;padding:0}body{background:white;font-size:10pt}
+article+article{break-before:page}figure,tr,pre{break-inside:avoid}pre{white-space:pre-wrap}pre code{color:black}th{color:black}}
+</style></head>
+<body><aside id="contents"><div class="brand"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAFvklEQVR4nO2dT4iVVRjGv1t34x0Dh2mma/SHJhcVmcpYRCg1mAohMrgQosJFULmwRYskFy4khFzmYvqzirKghUTEkFMyE8YgkzKZUC10wgq9jYiRem0R3NbnmTgvL+d8373T8/x2h/Pd795hHt73Oe/5VyvIeOr+ZifWP32+VSuIuKXbP0B0FwmAHAmAnNpSz9m9znSPewpFAHIkAHIkAHJqSy3HT331SrT/6tyM6/tPHf+1yMnBY38uKY+gCECOBECOBEBOrddyvpXjkeaGI0G7sbyvKJP29RtB+8OxW7N6hKo9gSIAORIAORIAOaXnm861jyHn112fX73xcNC+0b4WzclV0zA8x7tP/53kEcr2BIoA5EgA5EgA5PgScgm1/eGRg0G7r3FbNOdjv0WqR2g46wr4fS9/3eeqI+zbuiJ84bGiU6YnUAQgRwIgRwIgp5Z/nA8sfzZsX/8k+vjwyCGXJ8CcWvVcAILf733eqhvkrhMoApAjAZAjAZBTSx3nT33/tvGJf4LW6o3jQXvZskbQvnmz7aoDXF5oFR4sj9B21g1Sc77lYcr2BIoA5EgA5EgA5NRz1/a37ZoI2l98sMWV87EfQU8wONSM9mOOTc3xiLcOYT2P/S98VrjWIOL/y/IEigDkSADkSADkuNcDWOP+u++9K2hv2zUZtIdWrgzaC5cuZfUESO65gXbJOR9Z/P6wLnD00CNBe8frPxQeFAHIkQDIkQDIqaeO+3fvD3PObxd+j3oC7B95/NHo+7+d+ibJE5w7uqlI4c4tn5daF0Asj4BrDE8bf55VF1AEIEcCIEcCIMesA9jz/YUr53v7N4w+GfUEZz56LPp7nrnyRJHCxbCMUbpHSPUQ3rqAIgA5EgA5EgA57rkA3K+PWPP9iNcTYM5PzfEW1vvRI6zacTzrXACCzz+455eg/dPh+1zvUwQgRwIgRwIgx+0BvDken78wfz66HgDnBtATFMVA0cu0M88FeJ/vX4eeRXUAEUEpgBwJgBy3B7D27mH79oE7XO87ffK7oH3y/YezjvvP7Nwb7V/z6Vuu9+Hv8dYFLMo+B1ERgBwJgBwJgJx62ffyWXUCa11/KpjzW3+ci++f37m3k+IJEOtcQ++5h6mfx/+3IgA5EgA5EgA5dh3g8o+V/BCRicGHXI8rApAjAZAjAZBTx71iVl0g9c6equ/4WTSOh3E+kjruR6y9jNbzuesk2hsoApQCyJEAyMl+Z1DuNXC49w7n273rA3Ln+ImBmaC9ff+V6BpHXO9gzZXgegrvGUoWigDkSADkSADkmB7g6txMpeP+qu8Ayo33TCTsx30TZ0/sjt63YHkIC0UAciQAciQActx1ANx/PvLGguvzqWfiWHUBJHUfwQSM85E1z89GzzTynn9gge8fPxCeCeRFEYAcCYAcCYCcRWvkrfUAeA4deoD5U+8VOWk+8FzSOXwXJ7cnff8q2NuH6/Ct8xIwZyPjB4w1fM67l0fXvhbt13oAEaAUQI4EQI55zyx6AvQA/ZvfLKpkeP1LPTV30Of0BNiPdygheO+iVboZXftq0Na9gSKKUgA5EgA57rkAPH9+aq6oFG+dAesIXhrgKTDnW+v2LU+A5yRansDK+V4UAciRAMiRAMhZ5AE6f82WemZQ1bR+PpJUV2gb7cGhZqmewGvTrHE/oghAjgRAjgRATu3/lvNTGQZPgFhzD1adwJo7mJ18MWut30IRgBwJgBwJgJzs5wMsddpGjk/N+dh/9sSeSnM+oghAjgRAjgRAjjxA5vMNMOdbOb7qnI8oApAjAZAjAZBTH5tpdfs39BQN597D+S/HXPctjG5+J/p42TkfUQQgRwIgRwIgp9J881947y3ct3VF1u9fv+ke1/P96+JnDlk5vts5H1EEIEcCIEcCIKfrHsCi7LuNy6bbOd5CEYAcCYAcCYCcns5P3fAU0z2es3OjCECOBECOBEDOv/f4PC6WO1GDAAAAAElFTkSuQmCC" alt="">云胶唱片<span>CLOUDVINYL　1.0.3</span></div>
+<nav aria-label="文档目录"><a href="#start"><b>01</b>快速开始</a><a href="#guide"><b>02</b>安装与管理</a><a href="#quests"><b>03</b>FTB 任务奖励</a><a href="#gallery"><b>04</b>实机截图</a><a href="#tests"><b>05</b>测试报告</a><a href="#build"><b>06</b>开发与复现</a></nav>
+<small><strong>Minecraft Java 26.2</strong><br>Fabric Loader 0.19.3+<br>Java 25+</small></aside>
+<main><article id="start"><h1>CloudVinyl · 云胶唱片</h1>
+<p>把喜欢的网易云音乐刻成一张唱片，放进 Minecraft 的原版唱片机。朋友走进店里，听到的正是你在听的那一段。想给整座大厅放音乐，也可以用一张唱片控制多台唱片机。</p><div class="quick" role="navigation" aria-label="常用操作"><a href="#mark-help">绑定与循环</a><a href="#group-help">同曲编组</a><a href="#material-help">F3 + 8 声路</a><a href="#bass-help">低频补偿</a><a href="#paths-help">声学路径追踪</a><a href="#jade-help">Jade 设置</a><a href="#zstd-help">ZstdNet 联动</a><a href="#native-help">原生加速</a><a href="#reverb-help">环境试听</a><a href="#press-help">刻录与取碟</a><a href="#quality-help">音质和格式</a><a href="#inventory-help">背包入口</a><a href="#filter-help">歌曲筛选</a><a href="#solo-help">试听静音</a><a href="#library-help">收藏和历史</a><a href="#cabinet-help">典藏唱片机材质</a><a href="#subtitle-help">原版字幕</a><a href="#pause-help">单人暂停</a><a href="#base-recipes">修改基础配方</a><a href="#preview-help">试听排错</a><a href="#collection-help">创造栏与 JEI</a><a href="#directional-help">定向音频</a><a href="#mix-help">多台混播</a><a href="#controls-help">键盘和鼠标</a></div>
+<figure><a href="images/record-shop.png" title="查看原图"><img loading="lazy" width="1280" height="488" alt="两台原版唱片机正在播放，中央是云胶唱片的刻录机" src="images/record-shop.png"></a><figcaption>两台原版唱片机正在播放，中央是云胶唱片的刻录机</figcaption></figure>
+<h2>我该装哪一份？</h2>
+<p>需要 <strong>Minecraft Java 版 26.2</strong>、<strong>Java 25+</strong>、<strong>Fabric Loader 0.19.3+</strong> 和适配 26.2 的 <strong>Fabric API</strong>。每个实例的 <code>mods/</code> 里只放一份云胶唱片。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>使用场景</th>
+<th>放进 <code>mods/</code> 的文件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单人游戏、局域网房主、加入服务器的每位玩家</td>
+<td><code>CloudVinyl-Client-1.0.3+mc26.2.jar</code></td>
+</tr>
+<tr>
+<td>独立运行的多人服务器</td>
+<td><code>CloudVinyl-Server-1.0.3+mc26.2.jar</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>客户端已包含单人和局域网所需的逻辑。升级时先备份存档，退出游戏并保存停服，替换两端旧包。原配置、已发出的唱片和任务文件都可以保留。</p>
+<h2>放第一首歌</h2>
+<p><strong>服主试播</strong>　用 OP 等级 2 及以上的角色输入 <code>/cloudvinyl</code>，或点物品栏里的小唱片。搜索歌名、粘贴歌曲 ID 或网易云分享链接，选一首标有「可完整播放」的歌，点「领取典藏唱片」，手持唱片右键原版唱片机。</p>
+<p><strong>生存刻录</strong>　请服主先在「管理设置」里开启空白唱片和刻录机的合成。放好刻录机后，按这三步操作。</p>
+<ol>
+<li>潜行右键刻录机，从榜单、歌单或搜索结果里选歌。双击可以试听，选好后点「绑定到刻录机」。</li>
+<li>关掉面板，手持一张空白唱片右键刻录机。唱盘会转动 <strong>5–15 秒</strong>。</li>
+<li>绿灯亮起后再右键一次，从机顶拾取标准版唱片。机器会记住这首歌，下一张可以直接刻。</li>
+</ol>
+<figure><a href="screenshots/browse-playing.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="在 OP 面板查看收藏。底栏正在试听《松林夜航》，右侧可将选中的《琥珀车站》做成唱片" src="screenshots/browse-playing.png"></a><figcaption>在 OP 面板查看收藏。底栏正在试听《松林夜航》，右侧可将选中的《琥珀车站》做成唱片</figcaption></figure>
+<p>试听只有自己听见，其他游戏声音会暂时静音。收藏和历史按账号保存在本机，刻录机和 OP 面板都能打开。各玩家的客户端独立获取平台授权的音频，服务器只保存曲目信息和播放状态。无需自建音乐服务，能否完整播放取决于各自的网络和平台授权。</p>
+<h2>给大厅布置一组唱片机</h2>
+<p>把一台唱片机放在吧台，其他的挂在天花板上。分好组以后，在吧台放入或取出一张唱片，就能让全厅的音乐一起响起或停下。</p>
+<ul>
+<li><strong>调谐台</strong>　准备同一首歌的 <strong>2–32 张</strong>唱片，潜行右键逐张放入。双手留空，正常右键开始调谐，等 15–30 秒再右键一次取回整组。第一张会带上<a href="screenshots/station-master-item.png">主控金冠</a>。</li>
+<li><strong>一起播放</strong>　把跟随唱片留在天花板上的唱片机里，它们会等待主控。在吧台插入主控，全组一起播。中途加入的唱片自动跟上，取出主控全组就停。旧频道重新调谐后也能指定主控。</li>
+<li><strong>铭刻台</strong>　手持唱片右键可绑定给自己，潜行右键还会开启循环。要全厅循环，只需给主控开启。绑定后仅本人或 OP 能取碟，拆唱片机前必须先取出唱片。</li>
+</ul>
+<p>两台设备默认只接收典藏版，服主可分别允许标准版使用。每台唱片机的收听范围是 <strong>64 格</strong>，单个客户端最多同时播放 <strong>7 个</strong>世界唱片机声源。</p>
+<p>典藏版会根据墙体、门洞、水面和房间大小改变听感。按 <strong>F3 + 8</strong> 可<a href="screenshots/tuned-hall.png">查看声音的传播路径</a>。路径追踪在电脑上默认开启，手机上默认关闭。定向音频、隐藏式字幕和唱片音量沿用游戏设置。</p>
+<h2>服主常用设置</h2>
+<p>新世界的自然曲库和典藏列表都是空的。空白唱片、刻录机、铭刻台和调谐台的合成也默认关闭，每项可以单独改配方和开关。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>想做什么</th>
+<th>在管理面板里怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>让玩家探索时找到标准版</td>
+<td>点「加入自然曲库」，再设置宝箱、苦力怕掉落和图书管理员交易的概率</td>
+</tr>
+<tr>
+<td>限制玩家刻录曲目</td>
+<td>在「管理设置」编辑黑白名单，或关闭玩家刻录</td>
+</tr>
+<tr>
+<td>在创造栏、JEI 和任务奖励里显示典藏版</td>
+<td>点「加入典藏列表」。只领取到背包不会上架</td>
+</tr>
+<tr>
+<td>给某首歌单独设置合成</td>
+<td>在典藏列表打开「配方」，排好九宫格后点「保存并启用」</td>
+</tr>
+</tbody>
+</table></div>
+<p>用 <code>/cloudvinyl give &lt;玩家&gt; &lt;歌曲ID&gt;</code> 可直接发一张典藏版。手改 <code>config/cloudvinyl/server.json</code> 后，用 <code>/cloudvinyl reload</code> 重读。管理面板快捷键默认未绑定，可在「选项 → 控制 → 按键绑定 → 云胶唱片」设置。</p>
+<p>可选联动包括 Mod Menu 的个人设置、Jade 的设备状态、JEI 的物品和配方、FTB Quests 的「云胶典藏」奖励分类，以及 ZstdNet 的连接统计。使用 FTB 时请一并安装 FTB Library 等相应依赖。</p>
+<h2>文档与开发</h2>
+<ul>
+<li><a href="#guide">安装、配方与排错</a> · <a href="examples/server.defaults.json">服务端默认配置</a> · <a href="examples/client.defaults.json">客户端默认配置</a></li>
+<li><a href="#quests">FTB Quests 奖励教程</a> · <a href="examples/ftb-collector.json5">奖励示例</a></li>
+<li><a href="#gallery">实机截图</a> · <a href="#tests">兼容性与测试报告</a> · <a href="#build">构建、测试和资源来源</a></li>
+</ul>
+<p>试听样本使用合成信号，发行包不含歌曲录音。</p>
+<p>使用 JDK 25 在项目根目录运行 <code>./gradlew build</code>，Windows 使用 <code>gradlew.bat build</code>。正式 JAR 分别生成在 <code>client/build/libs/</code> 和 <code>server/build/libs/</code>。完整运行音频测试还需要 FFmpeg。</p>
+<p>客户端使用 JLayer、JAAD 和 jFLAC 解码。声学材质表改编自 USS_Shenzhou 的 Channel，保留原数值，原作者对修改版不提供保证。来源、许可与附加条款见客户端 JAR 内的 <code>META-INF/licenses/cloudvinyl/</code>。</p><a class="back" href="#contents">↑ 返回目录</a></article>
+<article id="guide"><h1>云胶唱片安装与管理</h1>
+<h2>安装</h2>
+<p>安装 ZIP 中按使用环境分为两个目录。将对应文件复制到该游戏实例的 <code>mods/</code> 下，每个实例只装一个云胶唱片包。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>安装位置</th>
+<th>文件</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>玩家客户端</td>
+<td><code>client/CloudVinyl-Client-1.0.3+mc26.2.jar</code></td>
+<td>多人联机、单人世界和局域网房主都用这一份</td>
+</tr>
+<tr>
+<td>独立专用服务器</td>
+<td><code>server/CloudVinyl-Server-1.0.3+mc26.2.jar</code></td>
+<td>物品、配方、刻录、权限、元数据校验和附近播放同步</td>
+</tr>
+</tbody>
+</table></div>
+<p>这两份文件共用模组 ID <code>cloudvinyl</code>。不要混装、对调或与旧通用试玩包并存。不要安装开发用的测试模组或源码包。重启各端后在日志中查找 <code>CloudVinyl ready</code>。</p>
+<p>从 1.0.0、1.0.1、1.0.2 或同名预览包升级时，先保存停服并退出游戏，用新版替换各端的旧文件。不要把两个版本同时留在 <code>mods/</code>。保留原配置、世界和任务文件即可。进服后玩家自动收到典藏列表，管理员还会收到自然曲库和刻录名单。已有典藏条目无需逐个重新添加。</p>
+<p><strong>两端一起升级。</strong> 1.0.2 新增铭刻台、调谐台及对应物品和方块实体。旧通用客户端连接新版专服时会在进世界前被 Fabric 拒绝。升级前备份世界，如需回退请配套恢复旧存档，避免丢失新设备和唱片标记。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>组件</th>
+<th>要求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minecraft Java 版</td>
+<td>26.2</td>
+</tr>
+<tr>
+<td>Java</td>
+<td>25 或更高</td>
+</tr>
+<tr>
+<td>Fabric Loader</td>
+<td>0.19.3 或更高，未设上限</td>
+</tr>
+<tr>
+<td>Fabric API</td>
+<td>必装，版本声明为 <code>*</code>，选用适合 Minecraft 26.2 与本机 Loader 的版本</td>
+</tr>
+<tr>
+<td>Mod Menu</td>
+<td>可选，版本声明为 <code>*</code>，提供个人配置入口</td>
+</tr>
+<tr>
+<td>Jade</td>
+<td>客户端可选。显示刻录机、铭刻台、调谐台和唱片机状态，专服无需安装 Jade</td>
+</tr>
+<tr>
+<td>ZstdNet</td>
+<td>可选。按该模组的配置接入游戏连接，未启用时云胶唱片照常工作</td>
+</tr>
+<tr>
+<td>JEI</td>
+<td>客户端可选。显示每首上架的典藏唱片，以及服务器当前启用的云胶配方</td>
+</tr>
+<tr>
+<td>FTB Quests、FTB Library</td>
+<td>可选，版本声明为 <code>*</code>，联动时按 FTB 模组本身要求装齐依赖</td>
+</tr>
+</tbody>
+</table></div>
+<p>安装包没有内置音乐。服务器能连接网易云才能验证新歌资料。各客户端独立访问网易云查询曲库、封面和授权播放流，无需自建接口服务、输入账号或提供 Cookie。玩家可关闭联网封面及附近唱片。公开接口、地区与授权状态可能变化。</p>
+<h2>服主第一次设置</h2>
+<p>进入服务器后用具有 OP 等级 2 的角色执行 <code>/cloudvinyl</code>。首次启动自然曲库和典藏列表均为空，基础配方关闭。可按服务器玩法分别设置。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>想实现的玩法</th>
+<th>操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只做活动奖励</td>
+<td>保持基础配方关闭，选择歌曲后点「领取典藏唱片」，或使用发放指令</td>
+</tr>
+<tr>
+<td>玩家自己刻录</td>
+<td>在「管理设置」分别允许合成空白唱片、刻录机，并保留「玩家刻录」开启，再按需要启用白名单</td>
+</tr>
+<tr>
+<td>调整生存材料成本</td>
+<td>在「管理设置」分别点空白唱片、刻录机、铭刻台或调谐台，保存不改变合成开关</td>
+</tr>
+<tr>
+<td>探索时碰到唱片</td>
+<td>搜索歌曲，逐首点「加入自然曲库」。无需开放玩家合成</td>
+</tr>
+<tr>
+<td>自定义典藏物品</td>
+<td>搜索歌曲，点「加入典藏列表」。在创造栏、JEI 和 FTB 选择器会看到独立的金边条目</td>
+</tr>
+<tr>
+<td>典藏版合成</td>
+<td>将歌曲加入典藏列表后点「配方」，在九宫格中排好材料并点「保存并启用」</td>
+</tr>
+</tbody>
+</table></div>
+<figure><a href="screenshots/policy.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="服主管理与名单设置" src="screenshots/policy.png"></a><figcaption>服主管理与名单设置</figcaption></figure>
+<h3 id="inventory-help">四个管理入口</h3>
+<ul>
+<li><strong>命令</strong>　<code>/cloudvinyl</code> 打开 OP 面板。需要在线玩家身份。</li>
+<li><strong>物品栏</strong>　点击生存背包右下方或创造物品栏左侧的小唱片图标。按钮跟随配方书移动，鼠标拿着物品时暂时隐藏。按背包键或点关闭回到原物品栏。普通玩家看不到此按钮，权限变化后自动更新。</li>
+<li><strong>Mod Menu</strong>　选择「CloudVinyl · 云胶唱片」的配置按钮。在多人世界中，OP 可以从个人设置进入管理面板。普通玩家或标题界面只显示个人播放设置。</li>
+<li><strong>快捷键</strong>　「选项 → 控制 → 按键绑定 → 云胶唱片 → 打开 OP 管理面板」。初始为「未指定」。点选按键后可自行绑定，选中后按 Esc 解除绑定。回到游戏内按下快捷键，服务器会再次检查权限。</li>
+</ul>
+<figure><a href="screenshots/inventory-book.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="打开配方书后，背包中的云胶唱片按钮仍在原来的相对位置" src="screenshots/inventory-book.png"></a><figcaption>打开配方书后，背包中的云胶唱片按钮仍在原来的相对位置</figcaption></figure>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>指令</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/cloudvinyl</code></td>
+<td>打开管理面板</td>
+</tr>
+<tr>
+<td><code>/cloudvinyl network</code></td>
+<td>查看正在同步的唱片机、范围内玩家数和 ZstdNet 全服代理统计，支持专服控制台</td>
+</tr>
+<tr>
+<td><code>/cloudvinyl reload</code></td>
+<td>校验并重读服务端配置，推送给在线玩家</td>
+</tr>
+<tr>
+<td><code>/cloudvinyl give &lt;玩家&gt; &lt;歌曲ID&gt;</code></td>
+<td>在线校验歌曲，给一名在线玩家发放一张典藏版。无需先加入典藏列表</td>
+</tr>
+</tbody>
+</table></div>
+<p>控制台可执行后三条命令，省略开头的 <code>/</code>。发放指令需要正整数歌曲 ID。发放结果取决于服务器联网检查。面板和指令均要求等同 OP 2 的原版游戏管理员权限。撤权后等待中的面板发放会取消。</p>
+<h2>玩家操作</h2>
+<h3 id="press-help">用刻录机制作标准版</h3>
+<ol>
+<li><strong>潜行右键</strong>刻录机，打开它的面板。默认按住 Shift 再点右键，手里拿着物品也可以。绑定时不消耗空白唱片。</li>
+<li>从热歌榜、新歌榜、飙升榜、推荐歌单、收藏或历史选歌。也可以输入关键词、歌曲 ID 或网易云分享链接，按 Enter 提交。歌单可点进去看曲目。</li>
+<li>点封面、双击曲目或点「试听」。右侧显示封面、歌名、作者、时长和可用状态。找到可完整播放的曲目后，点「绑定到刻录机」。小屏显示「绑定歌曲」。</li>
+<li><strong>关面板，手持空白唱片，正常右键</strong>。等服务器检查通过后，机器接收一张空白碟。唱盘开始转动，随机工作 5–15 秒。此时右键可看到剩余时间。</li>
+<li><strong>唱盘停转、绿灯亮起后，正常右键取碟</strong>。标准版唱片会从机顶弹出，靠近拾取即可。把它放进原版唱片机，附近的玩家就能各自收听。</li>
+</ol>
+<figure><a target="_blank" rel="noopener" href="evidence/engraver-detail.png" title="查看原图"><img loading="lazy" width="766" height="902" alt="从未绑定、已绑定到刻录中和待取碟，四个状态的游戏内画面" src="evidence/engraver-detail.png"></a><figcaption>从未绑定、已绑定到刻录中和待取碟，四个状态的游戏内画面</figcaption></figure>
+<p><a href="screenshots/engraver-panel.png">选歌与绑定</a> · <a href="screenshots/engraver-bound-panel.png">已绑定歌曲</a> · <a href="screenshots/engraver-ready-panel.png">待取碟</a> · <a href="screenshots/engraver-eject.png">唱片弹出</a></p>
+<p>每台机器只绑定一首歌，取碟后仍然保留。放下一张空白唱片就能继续刻录。空机时可以潜行右键更换绑定，或连点两次绑定栏的 × 清除。多人共用同一台机器，正在刻录或等待取碟时不能改歌或塞入第二张空白唱片。</p>
+<p>服务器会检查距离、歌曲授权、刻录开关、黑白名单、机器状态和手中物品。校验失败不扣材料。工作中拆除机器会掉出空白唱片，完成后拆除会掉出成品。刻录过程中如果服主禁止这首歌，到期会退还空白唱片。机器和内容随世界存档保存，服务器停机时倒计时不走。</p>
+<p>搜索默认取前 50 条，推荐歌单最多 30 个，歌单详情请求最多 500 首。服务可能只返回部分公开条目。短链支持 <code>163cn.tv</code> 直接跳转到受支持的网易云链接。匿名权限不足时界面会显示「仅可试听片段」或「暂无播放授权」。只有平台给出允许的试听片段时才能试听受限曲目。</p>
+<h3>标准版能用哪些设备</h3>
+<p><strong>1.0.3 初次安装或从旧版升级，两台设备都默认只收典藏版。</strong> 想保留旧版允许标准版加工的玩法，等级 2 及以上的 OP 进入「管理设置」，在右上方打开需要的选项。两个开关各自立即保存并同步，保留当前尚未提交的概率输入。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>面板选项</th>
+<th>开启后的变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标准版 · 铭刻台</td>
+<td>标准版可以绑定玩家，潜行操作可同时设置循环</td>
+</tr>
+<tr>
+<td>标准版 · 调谐台</td>
+<td>标准版可以编组，也能与同曲典藏版一起调谐</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="screenshots/station-policy-default.png">默认设置</a> · <a href="screenshots/station-policy-binder.png">仅开放铭刻</a> · <a href="screenshots/station-policy-tuner.png">仅开放调谐</a></p>
+<p>合成开关和「玩家刻录」独立生效。关闭标准版权限后，已有唱片的绑定、循环和频道依然有效，开工的任务可以完成并取回。调谐台里若有尚未开工的标准版唱片，整组暂停接收和启动。<strong>双手留空，潜行右键</strong>即可退回整组原盘，包括混放的典藏版。<a href="screenshots/station-policy-blocked.png">Jade 提示</a></p>
+<h3 id="mark-help">铭刻台与唱片保护</h3>
+<ol>
+<li>手持典藏版唱片，对铭刻台右键。服主开放标准版铭刻后，也可使用标准版。正常右键只绑定给自己，潜行右键会同时开启循环。</li>
+<li>等待 <strong>15–30 秒</strong>。工作时台面有动画，完成时会响起提示音并冒出音符。右键把成品取回背包。</li>
+<li>将它插入原版唱片机。绑定标记会留在唱片机上，开启循环的唱片另有循环标记。对准唱片机可通过 Jade 查看绑定者和模式。</li>
+</ol>
+<figure><a href="screenshots/station-binder-working.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="铭刻台正在绑定并设置循环" src="screenshots/station-binder-working.png"></a><figcaption>铭刻台正在绑定并设置循环</figcaption></figure>
+<p>绑定按玩家 UUID 判断。只有绑定者或等级 2 及以上的 OP 可以取碟，播完也一样。唱片未取出时，任何人要拆唱片机都需先取碟，漏斗不能抽走绑定唱片。只做频道编组不会自动绑定玩家。</p>
+<p>如需关闭循环，由绑定者将唱片放回铭刻台，<strong>正常右键</strong>重新绑定。重新铭刻保留频道。OP 代为重新铭刻时，唱片会绑定给操作的 OP。机器中已有唱片时只有本次操作者或 OP 能取回。</p>
+<p><a href="screenshots/station-locked.png">只看绑定和循环标记</a> · <a href="screenshots/station-standard.png">标准版唱片上的标记</a></p>
+<h3 id="group-help">调谐台与同曲同步</h3>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>潜行，手持唱片右键</td>
+<td>逐张放入，第一张决定歌曲 ID，完成后成为金冠主控。共 2–32 张。服主开放标准版调谐后，可混放同曲的两种版本</td>
+</tr>
+<tr>
+<td>开始前双手留空，潜行右键</td>
+<td>取消本批并退回全部原唱片</td>
+</tr>
+<tr>
+<td>双手留空，正常右键</td>
+<td>启动编组，随机耗时 15–30 秒</td>
+</tr>
+<tr>
+<td>处理完成后右键一次</td>
+<td>将整组唱片取回背包。空间不足时整组留在台内，腾出对应数量的空格后再取</td>
+</tr>
+</tbody>
+</table></div>
+<figure><a href="screenshots/station-tuner-loaded.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="调谐台已放入两张同曲唱片" src="screenshots/station-tuner-loaded.png"></a><figcaption>调谐台已放入两张同曲唱片</figcaption></figure>
+<p>每次完成会为整组分配一个新频道。可在唱片提示和 Jade 中核对八位短码。重新编组替换原频道，保留每张唱片原有的版本、绑定者和循环设置。没有权限处理的绑定唱片和不同歌曲会被拒绝。</p>
+<p><strong>主控由放入调谐台的顺序决定。</strong> 第一张在背包里带金冠，物品提示和 Jade 显示「主控」。其他唱片显示「跟随」。想更换主控时，把整组重新放入调谐台，先放想要的那一张。若主控遗失，仍可用至少两张同曲唱片组成新频道。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>你在原版唱片机上的操作</th>
+<th>同频道的变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>先插跟随唱片</td>
+<td>等待主控，保持安静，无音符和播放红石信号，比较器仍可读碟</td>
+</tr>
+<tr>
+<td>插入主控唱片</td>
+<td>主控和已经插入的跟随唱片一起从头播放</td>
+</tr>
+<tr>
+<td>播放中插入或取出一张跟随唱片</td>
+<td>插入时接上当前进度，取出时仅该位置停播</td>
+</tr>
+<tr>
+<td>取出主控或主控停止</td>
+<td>全组停止。跟随唱片留在原处等待，下次只需重新插入主控</td>
+</tr>
+<tr>
+<td>主控播完</td>
+<td>主控开启循环时整组重播，否则全组停止。跟随唱片上的个人循环标记保留，转为主控时生效</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="screenshots/station-master-item.png">主控唱片</a> · <a href="screenshots/station-follower-item.png">跟随唱片</a> · <a href="screenshots/station-waiting.png">等待主控时的 Jade 提示</a></p>
+<p><strong>在大厅布置多台唱片机</strong>　把主控放在便于取放的位置，其他唱片装进天花板和墙边的唱片机。想全厅循环，先用铭刻台潜行右键给主控绑定并开启循环。要关掉循环，对同一张唱片在铭刻台正常右键重新绑定。未开启标准版调谐时，整组都需使用典藏版。</p>
+<p><strong>收听范围</strong>　每台唱片机各自覆盖 64 格。只要主控仍在运行，玩家即使离主控超过 64 格，也可以听到身边的跟随唱片机。同一频道最多 32 张，客户端同时播放至多七个世界声源。<a target="_blank" rel="noopener" href="evidence/master-bank.json">查看满组双人实测</a></p>
+<p><strong>跨区块和跨维度</strong>　主控唱片机需要处于服务器正常运转的区块。主控区块停止模拟，其他位置暂停出声。主控区块恢复时按保存的游戏时间重新判断进度，已过期的非循环主控继续保持停止。频道不会强制加载任何区块。玩家离开收听范围、个人静音或某一客户端断流只影响该玩家。复制出两张完全相同的主控时，先起播的继续控制频道，另一张不会抢占或自动接管。</p>
+<p><strong>升级旧存档</strong>　旧频道没有记录调谐顺序，仍按先播放的唱片计时，有循环成员时一起循环。重新调谐后采用金冠主控规则，绑定者与循环标记会保留。调谐台已装盘、尚未完成的任务按存档中的托盘顺序分配主控。</p>
+<p>服务器统一计时，每个客户端再根据同频道正在出声的采样位置对齐。玩家重新走进范围、切换定向音频或某台短暂断声时，也会用仍在播放的声源校准。播放器不会为了跟随卡住的声源把其他几台倒回去。没有其他成员可参考时沿用服务器进度。频道不会扩大收听范围。</p>
+<p>开启「标准版 · 调谐台」后，两种版本可以混编。两种音质若取自不同母带，或文件没有可用的编码延迟标记，仍可能听到错位。遇到这种情况，可先用同一版本的唱片比较。不同玩家的网络和输出设备也会影响实际到耳时间。<a href="#tests">查看实测</a></p>
+<p><a href="screenshots/station-tuner-working.png">编组中</a> · <a href="screenshots/station-tuner-ready.png">编组完成</a> · <a href="screenshots/station-linked.png">唱片机上的频道标记</a></p>
+<h3 id="jade-help">Jade 方块提示</h3>
+<p>客户端安装适配 26.2 的 Jade，再从云胶唱片「播放设置」右上方点「Jade 设置」，页面会定位到「云胶唱片」分组。也可直接进 Jade 的插件配置，找到「云胶唱片」。四个开关互不影响。未装 Jade 时不会出现这个按钮。</p>
+<figure><a href="screenshots/jade-config.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="Jade 插件配置中的四个云胶唱片开关" src="screenshots/jade-config.png"></a><figcaption>Jade 插件配置中的四个云胶唱片开关</figcaption></figure>
+<ul>
+<li><strong>刻录机状态</strong>　瞄准机器查看未绑定、已绑定、刻录中或刻录完成。绑定后显示曲名、歌手和下一步操作。刻录中另有实时进度和剩余秒数。</li>
+<li><strong>铭刻台状态</strong>　显示可用唱片版本、操作人、绑定模式、剩余时间和取回提示。</li>
+<li><strong>调谐台状态</strong>　显示可用唱片版本、第一张为主控的提示、曲目、装盘数量、编组进度和完成后的频道短码。装盘后若权限被关闭，会显示退回方法。</li>
+<li><strong>唱片机播放信息</strong>　瞄准云胶唱片机查看版本、歌曲和进度。典藏版能看到本机实际处理的环境、强度、后端和声路。加载中、个人关闭、全服关闭、播放结束会分别提示。取出唱片后恢复默认显示，原版唱片仍由 Jade 处理。</li>
+</ul>
+<figure><a href="screenshots/jade-working.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="刻录机工作时的倒计时与进度条" src="screenshots/jade-working.png"></a><figcaption>刻录机工作时的倒计时与进度条</figcaption></figure>
+<figure><a href="screenshots/jade-collector.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="Jade 报告当前唱片机的典藏音效" src="screenshots/jade-collector.png"></a><figcaption>Jade 报告当前唱片机的典藏音效</figcaption></figure>
+<p>若没有提示，先看 Jade 自己的方块提示是否启用，确认两端分别装了分端版本，客户端没有遗留旧通用包。普通的播放信息复用已有同步。悬停不会额外请求音源。</p>
+<h3 id="solo-help">试听时的游戏声音</h3>
+<p>试听开始后，本机只播放试听曲。环境声、脚步、界面音效、游戏背景音乐和附近的唱片机暂时静音。其他玩家的声音设置和播放进度不受影响。原版隐藏式字幕仍可用。</p>
+<ul>
+<li>等待授权或首次缓冲时，游戏正常发声。试听暂停、静音、停止、结束、失败或退出面板时，游戏声音恢复。</li>
+<li>后台唱片机按世界时间继续。恢复时会听到此刻的进度，期间新开始的唱片在实际听到后才记入历史。</li>
+<li>试听期间调整的原版音量仍然有效。只控制经过 Minecraft 声音引擎的声音，系统音量和其他程序不会改变。</li>
+</ul>
+<h3 id="filter-help">歌曲筛选</h3>
+<p>刻录机和 OP 面板共用本机偏好。点列表标题旁的漏斗即可选择筛选方式。小屏幕只显示漏斗图标，绿色底色表示已启用。</p>
+<figure><a href="screenshots/filter-menu.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="歌曲筛选菜单" src="screenshots/filter-menu.png"></a><figcaption>歌曲筛选菜单</figcaption></figure>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>选项</th>
+<th>显示的曲目</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不过滤（默认）</td>
+<td>展示所有条目，包括受限曲目</td>
+</tr>
+<tr>
+<td>可试听</td>
+<td>允许完整播放的歌曲和允许试听片段的歌曲</td>
+</tr>
+<tr>
+<td>可刻录</td>
+<td>需要完整播放授权，排除仅能试听片段的歌曲</td>
+</tr>
+</tbody>
+</table></div>
+<p>「筛选时保留待确认歌曲」默认开启。榜单、搜索、歌单详情、收藏、历史及 OP 曲库只按已有的授权资料和本机缓存判断。部分页面没有返回权限时，相应歌曲标为「待确认」。若只想看已确认的歌曲，关闭这个选项。整页都被隐藏时可点「关闭筛选」恢复。</p>
+<p>筛选本身不请求歌曲详情、音频或封面，选歌和翻页仍可按需载入资料。手动选中后发现不符合条件的歌曲会隐藏，不会接着查询下一首。筛选不会删除收藏、历史或改变已建立的试听队列。实际试听仍看平台本次授权，刻录另需服务器验证开关、黑白名单、距离和材料。</p>
+<h3 id="library-help">收藏和播放历史</h3>
+<p>潜行右键刻录机或打开 OP 管理面板，左栏都有「我的收藏」和「播放历史」。点击行尾爱心、右侧「收藏」或按 Ctrl+D 可以添加或取消收藏。历史里会标出「面板试听」或「附近唱片机」与本机时间。选中任意一首后，仍可按面板权限试听、刻录或管理。</p>
+<figure><a href="screenshots/bench-favorites.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="刻录机中的我的收藏" src="screenshots/bench-favorites.png"></a><figcaption>刻录机中的我的收藏</figcaption></figure>
+<ul>
+<li><strong>记录时机</strong>　实际发声约 0.35 秒后记入历史。仅浏览、加载失败、静音和单纯开启字幕不会新增记录。相同歌曲 ID 只保留最近一次记录，最多 200 首。连续启动多台同曲唱片机也只显示一行。</li>
+<li><strong>删除和暂停</strong>　点历史行尾的垃圾桶，或选中后按 Delete。清空全部历史需要再次确认。清空会覆盖筛选范围以外的记录，收藏保持不变。「播放设置 → 记录播放历史」可随时关闭，保留原有记录。</li>
+<li><strong>保存位置</strong>　当前游戏目录的 <code>config/cloudvinyl/library/&lt;玩家 UUID&gt;.json</code>。同一个客户端账号跨服务器共用一份，换账号时分别读取。文件含曲目资料、历史时间及来源，不含歌曲文件或播放链接。退出游戏后可单独备份。读取到损坏文件时会尝试保留带 <code>.broken-</code> 后缀的副本。</li>
+<li><strong>隐私范围</strong>　收藏列表、历史列表只写在客户端。加入收藏、移除和清空不会上传列表。查看曲目时，客户端可能向网易云查询所选歌曲资料和封面。只有主动提交刻录、发放或曲库修改时，才会向游戏服务器发送对应操作。</li>
+</ul>
+<h3 id="controls-help">键盘和鼠标</h3>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>用法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>搜索或筛选</td>
+<td>Ctrl+F 聚焦。榜单和歌单页按 Enter 搜索。在收藏、历史、队列、典藏列表或自然曲库中输入可按歌名、歌手、ID 筛选。点「搜网易云」或按 Ctrl+Enter 可直接查平台</td>
+</tr>
+<tr>
+<td>选歌与翻页</td>
+<td>上下方向键逐项移动，Page Up / Page Down 翻页。可以滚轮滚动或拖动滚动条。歌单页选中后按回车进入，左箭头返回并保留位置</td>
+</tr>
+<tr>
+<td>试听与定位</td>
+<td>退出输入框后，Enter 试听所选，空格控制底栏里正在试听的歌。点底栏曲名或按 Ctrl+L 定位。拖动进度条可预览时间，松手后跳转。暂停时拖动仍保持暂停</td>
+</tr>
+<tr>
+<td>试听队列</td>
+<td>点队列图标或按 Ctrl+Q 查看本次试听顺序。右键歌曲选择「下一首播放」，再点下一首切入。Ctrl+← 和 Ctrl+→ 切歌。队列中可以移除非当前项，或二次确认只保留当前歌曲</td>
+</tr>
+<tr>
+<td>停止试听</td>
+<td>点底栏方形按钮或按 Ctrl+空格，进度回零并保留当前队列。关掉整个面板后队列结束。暂停则保留进度</td>
+</tr>
+<tr>
+<td>音量</td>
+<td>底部滑杆、滚轮和喇叭按钮只控制本地试听。附近唱片机音量在原版「音乐和声音」里调整</td>
+</tr>
+<tr>
+<td>歌曲 ID</td>
+<td>按 Ctrl+C，或点击右侧曲名、歌手、ID 复制。OP 点「名单」将直接带入这首歌的 ID</td>
+</tr>
+<tr>
+<td>返回与切换</td>
+<td>Tab 和 Shift+Tab 切换控件。Esc 先退出输入焦点，再从歌单详情或搜索结果返回。未保存的配方或数值退出前会提示确认</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="collection-help">典藏唱片在创造栏和 JEI 中的显示</h3>
+<p>点击「加入典藏列表」并看到成功消息后，查看创造模式的「云胶唱片」页或搜索歌名。安装 JEI 的客户端可输入 <code>@cloudvinyl</code> 查看工具及全部上架唱片，或直接搜歌名。两处列表在服务器提交后自动更新，通常下一客户端刻可见。各玩家以当前服务器下发的列表为准。</p>
+<figure><a href="screenshots/jei-three.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="同一时刻，创造模式和 JEI 均出现三张上架金边唱片" src="screenshots/jei-three.png"></a><figcaption>同一时刻，创造模式和 JEI 均出现三张上架金边唱片</figcaption></figure>
+<p>只点「领取典藏唱片」、使用发放指令或只加入「自然曲库」均不会上架。标准版不作为可领取条目。移出带配方的歌曲需要再次确认，移出时删除该曲的典藏配方，但保留已发出的唱片和已保存的任务奖励。已有唱片的显示信息仍来自物品本身。</p>
+<p>JEI 中把鼠标放在唱片上查看合成配方。只有启用过该曲配方的典藏版会显示对应工作台配方。「基础配方」单独控制空白唱片和刻录机的展示。未安装 JEI 时，也可以按下文在工作台手动摆放。</p>
+<h3 id="cabinet-help">典藏唱片机材质</h3>
+<p>放入典藏版唱片后，侧面格栅四角会多出小黄铜铆钉，顶部投碟槽带有一圈细窄的黄铜包边。原版木纹、格栅和黑色投碟槽都保留。无额外标记的标准版、原版唱片和空唱片机继续使用当前资源包的外观。同一首歌也能按唱片版本区分。</p>
+<div class="cabinet-switch" role="group" aria-label="比较唱片机材质" hidden>
+<strong>同一视角</strong>
+<button type="button" aria-pressed="true" data-image="collector-cabinet">开启典藏材质</button>
+<button type="button" aria-pressed="false" data-image="cabinet-disabled">关闭典藏材质</button>
+</div><figure><a href="screenshots/collector-cabinet.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="左边是典藏版，右边是同一首歌的标准版，中间为刻录机" src="screenshots/collector-cabinet.png"></a><figcaption>左边是典藏版，右边是同一首歌的标准版，中间为刻录机</figcaption></figure>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>想改哪里</th>
+<th>操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只改自己的画面</td>
+<td>从刻录机、OP 面板或 Mod Menu 打开「播放设置」，切换「典藏唱片机材质」。<a href="screenshots/cabinet-settings.png">查看个人开关</a></td>
+</tr>
+<tr>
+<td>全服统一关闭</td>
+<td>OP 打开「管理设置」，关闭「典藏唱片机材质」。小屏上显示为「典藏材质」。<a href="screenshots/policy.png">查看管理入口</a></td>
+</tr>
+<tr>
+<td>通过配置文件调整</td>
+<td><code>config/cloudvinyl/server.json</code> 和 <code>config/cloudvinyl/client.json</code> 中的 <code>collectorJukebox</code> 均默认 <code>true</code>。编辑服务端文件后执行 <code>/cloudvinyl reload</code>，手改客户端文件需要重启客户端。</td>
+</tr>
+</tbody>
+</table></div>
+<p>两个开关都打开时才显示典藏材质。服务器关闭后，个人设置会显示「材质 · 全服关闭」，原来的偏好仍保留。服务器重新开放后，每人按自己的选择显示。面板切换即时生效，无需取出再放入，也不会打断播放。</p>
+<p>唱片播完后，只要还留在机器里，铆钉和槽边就会保留。右键取出或漏斗抽走后恢复原样。静音、暂停、不开启附近唱片或把歌曲移出典藏列表都不改变已插入唱片的版本。绑定、循环与频道标记独立于黄铜装饰。金冠表示主控，紫色链环表示跟随或旧频道。绑定唱片受取出和拆除保护，未绑定唱片沿用原版漏斗行为。</p>
+<h2>生存合成</h2>
+<p>四项基础配方各自默认关闭，每次合成一个物品。下面列出出厂配方。服主修改后以服务器实际配方为准。原版配方书可能不展示运行时配方，可在 JEI 中查看。</p>
+<h3 id="base-recipes">修改基础配方</h3>
+<ol>
+<li>等级 2 或以上的 OP 打开管理面板，点「管理设置」。在「配方全开」下方，点要修改的空白唱片、刻录机、铭刻台或调谐台。无需先选歌、上架典藏唱片或打开合成开关。</li>
+<li>在右侧搜索中文物品名或注册 ID，点选材料或按回车选择首项。完整名称和 ID 优先。也可以在左侧已有材料上按鼠标中键取样，再用左键拖动填入，右键拖动擦除。</li>
+<li>点「保存配方」或按 Ctrl+S 提交。服务器会校验权限、格子、材料和云胶配方之间的冲突。若另一名 OP 已经改过同一配方，点「重新载入」查看最新内容，原草稿可以用撤销找回。</li>
+<li>用九宫格上方的「可合成 / 不可合成」切换当前物品。开关立即生效，关闭时保留材料设置。配方本身要另点保存。需要一次切换全部四项时，返回管理页点「配方全开」。</li>
+</ol>
+<p><strong>恢复默认</strong>只会把当前物品的原配方填进九宫格。保存前可撤销或放弃，其他三件物品和所有典藏配方都保持原样。「清空」用于重新摆放材料，空配方不能提交。</p>
+<figure><a href="screenshots/custom-engraver.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="刻录机配方将上排中间的钻石换成下界之星" src="screenshots/custom-engraver.png"></a><figcaption>刻录机配方将上排中间的钻石换成下界之星</figcaption></figure>
+<p><a href="screenshots/custom-blank.png">小屏编辑空白唱片</a> · <a href="screenshots/jei-custom-blank.png">JEI 中带留空格的空白唱片配方</a> · <a href="screenshots/jei-custom-engraver.png">JEI 中改成 2×2 的刻录机配方</a></p>
+<p>保存配方或切换对应物品的合成开关后，玩家已打开的工作台会重新计算结果。材料保留在原来的格子中。失效的产物无法再拿走。可查看<a href="screenshots/workbench-off.png">开启前</a>、<a href="screenshots/workbench-blank.png">开启后</a>、<a href="screenshots/workbench-retired.png">改掉所需材料后</a>和<a href="screenshots/workbench-engraver.png">合成刻录机</a>的实际画面。</p>
+<h3>空白唱片 · cloudvinyl:blank_record</h3>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>左</th>
+<th>中</th>
+<th>右</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>树脂团</td>
+<td>黑曜石</td>
+<td>树脂团</td>
+</tr>
+<tr>
+<td>黑曜石</td>
+<td>紫水晶碎片</td>
+<td>黑曜石</td>
+</tr>
+<tr>
+<td>树脂团</td>
+<td>黑曜石</td>
+<td>树脂团</td>
+</tr>
+</tbody>
+</table></div>
+<p>每次合成一张，最多堆叠 16 张。刻录完成后的唱片不可堆叠。</p>
+<h3>刻录机 · cloudvinyl:engraver</h3>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>左</th>
+<th>中</th>
+<th>右</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>铁块</td>
+<td>钻石</td>
+<td>铁块</td>
+</tr>
+<tr>
+<td>铜块</td>
+<td>唱片机</td>
+<td>铜块</td>
+</tr>
+<tr>
+<td>红石粉</td>
+<td>红石比较器</td>
+<td>红石粉</td>
+</tr>
+</tbody>
+</table></div>
+<p>刻录中唱盘转动，完成后出现音符粒子，绿灯持续到取碟。使用铁镐或更高等级的镐采集。关闭「基础配方」后已有机器仍可工作。要暂停玩家在已有机器上刻录，单独关闭「玩家刻录」。</p>
+<h3>铭刻台 · cloudvinyl:binder</h3>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>左</th>
+<th>中</th>
+<th>右</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>铁块</td>
+<td>末影珍珠</td>
+<td>铁块</td>
+</tr>
+<tr>
+<td>铜块</td>
+<td>唱片机</td>
+<td>铜块</td>
+</tr>
+<tr>
+<td>金锭</td>
+<td>钻石</td>
+<td>金锭</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="screenshots/custom-binder.png">配方编辑</a> · <a href="screenshots/workbench-binder.png">工作台</a> · <a href="screenshots/jei-binder.png">JEI</a></p>
+<h3>调谐台 · cloudvinyl:channel_station</h3>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>左</th>
+<th>中</th>
+<th>右</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>铜块</td>
+<td>紫水晶碎片</td>
+<td>铜块</td>
+</tr>
+<tr>
+<td>红石比较器</td>
+<td>唱片机</td>
+<td>红石比较器</td>
+</tr>
+<tr>
+<td>铁块</td>
+<td>末影之眼</td>
+<td>铁块</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="screenshots/custom-channel.png">配方编辑</a> · <a href="screenshots/workbench-channel_station.png">工作台</a> · <a href="screenshots/jei-channel.png">JEI</a></p>
+<h3>典藏配方</h3>
+<p>从「典藏列表」选中歌曲，点「配方」或「改配方」。右侧按中文物品名或注册 ID 筛选，点选材料或按回车选择第一件。左键按住拖动可连续填入，右键拖动擦除。「清空」只清除正在编辑的九宫格。点「撤销」或在输入框外按 Ctrl+Z 撤销一次操作。点「保存并启用」或按 Ctrl+S 提交。点「禁用配方」并确认后删除配方，仍保留典藏条目。</p>
+<p>两位管理员同时编辑同一配方时，后提交的一方会看到「其他管理员已修改」。点「重新载入」查看服务器最新配方，必要时可以撤销载入操作找回自己的草稿。概率与交易参数遇到冲突时也会提示，重新载入前请记下想保留的数值。</p>
+<figure><a href="screenshots/recipe.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="典藏唱片九宫格有序配方" src="screenshots/recipe.png"></a><figcaption>典藏唱片九宫格有序配方</figcaption></figure>
+<p>每个格子匹配物品注册 ID，不区分额外数据组件。配方保留内部空格和方向，允许整体平移，不自动镜像或旋转。每首典藏曲默认不可合成，与两种基础配方的总开关相互独立。服务器拒绝空配方、无效物品和重复的云胶配方。设计时也请避开其他模组或原版已有的配方。</p>
+<h2>自然生成与掉落</h2>
+<p>从「自然曲库」选择歌曲可移出。每次符合条件时先按下表掷一次概率，命中后再从自然曲库中等概率选一首，产出一张标准版。空库始终不产生唱片。扩充曲库不会提高总概率。新增曲目影响以后生成的战利品和交易，已经生成的库存保持原状。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>管理面板</th>
+<th>对应来源</th>
+<th style="text-align: right;">默认值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>遗迹宝箱</td>
+<td>地牢、废弃矿井、要塞走廊、交叉口、图书馆、林地府邸</td>
+<td style="text-align: right;">1%</td>
+</tr>
+<tr>
+<td>稀有宝箱</td>
+<td>远古城市、堡垒遗迹、试炼密室普通与不祥特殊奖励子表</td>
+<td style="text-align: right;">1.5%</td>
+</tr>
+<tr>
+<td>村庄宝箱</td>
+<td>各类村庄宝箱</td>
+<td style="text-align: right;">0.25%</td>
+</tr>
+<tr>
+<td>苦力怕</td>
+<td>被骷髅类实体击杀的苦力怕</td>
+<td style="text-align: right;">1%</td>
+</tr>
+<tr>
+<td>图书管理员</td>
+<td>大师级图书管理员生成额外交易</td>
+<td style="text-align: right;">2%</td>
+</tr>
+</tbody>
+</table></div>
+<p>试炼密室只在特殊奖励子表实际被调用时掷概率，外层表不会再掷一次。村民额外交易默认基础价格为 32 个绿宝石，初始与每次补货后库存为 1。已有交易随村民存档保留。编辑概率、价格、库存后点「保存概率和交易参数」。</p>
+<h2>配置文件</h2>
+<h3>服务端</h3>
+<p>首次启动生成 <code>config/cloudvinyl/server.json</code>。推荐在管理面板里操作。手动编辑时先备份并避免其他管理员同时提交，保存 UTF-8 JSON 后执行 <code>/cloudvinyl reload</code>。读取失败时保留原文件和上一次有效配置，面板暂时停止写入。修好后再次重载。</p>
+<p><a href="examples/server.defaults.json">默认配置</a> · <a href="examples/server.demo.json">带双曲库和九宫格配方的示例</a></p>
+<p>示例将空白唱片中央换成紫水晶块，把刻录机上排中央换成下界之星。「松林夜航」是虚构测试资料。正式使用请在面板添加真实曲目，避免歌曲 ID 与资料不一致。示例同时允许合成铭刻台，保留调谐台配方但关闭其合成。缺少某项材料列表的旧配置会沿用该项出厂配方。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>默认值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>revision</code></td>
+<td>自动维护</td>
+<td>用来识别过期编辑。提示配置已更新时，确认当前内容后重试</td>
+</tr>
+<tr>
+<td><code>crafting</code></td>
+<td><code>false</code></td>
+<td>兼容旧配置，仅在下列前两个开关缺失时为对应项提供初值</td>
+</tr>
+<tr>
+<td><code>blankCrafting</code>、<code>engraverCrafting</code></td>
+<td>各 <code>false</code></td>
+<td>空白唱片、刻录机的独立合成开关</td>
+</tr>
+<tr>
+<td><code>allowStandardBinder</code></td>
+<td><code>false</code></td>
+<td>允许铭刻台接收标准版唱片，包含绑定与设置循环</td>
+</tr>
+<tr>
+<td><code>allowStandardTuner</code></td>
+<td><code>false</code></td>
+<td>允许调谐台接收标准版唱片，包括同一首歌的混合编组</td>
+</tr>
+<tr>
+<td><code>binderCrafting</code>、<code>channelCrafting</code></td>
+<td>各 <code>false</code></td>
+<td>铭刻台、调谐台的独立合成开关</td>
+</tr>
+<tr>
+<td><code>binderRecipe</code>、<code>channelRecipe</code></td>
+<td>上方两台设备的配方</td>
+<td>每项各九个物品 ID，按行填写</td>
+</tr>
+<tr>
+<td><code>blankRecipe</code></td>
+<td>上方空白唱片配方</td>
+<td>九个物品 ID，按行填写，空位用 <code>""</code></td>
+</tr>
+<tr>
+<td><code>engraverRecipe</code></td>
+<td>上方刻录机配方</td>
+<td>同样为九个物品 ID。留空的外圈会裁掉，内部空格与顺序必须保留</td>
+</tr>
+<tr>
+<td><code>engraving</code></td>
+<td><code>true</code></td>
+<td>是否接受玩家刻录，包括已经放置的刻录机</td>
+</tr>
+<tr>
+<td><code>collectorJukebox</code></td>
+<td><code>true</code></td>
+<td>允许插入典藏版时显示专属唱片机材质。关闭后所有玩家沿用原材质</td>
+</tr>
+<tr>
+<td><code>collectorReverb</code></td>
+<td><code>true</code></td>
+<td>允许客户端为典藏版加入环境混响。关闭后所有玩家听到原声</td>
+</tr>
+<tr>
+<td><code>allowListOnly</code></td>
+<td><code>false</code></td>
+<td>开启后只允许白名单里的歌曲刻录，空白名单将禁止全部歌曲</td>
+</tr>
+<tr>
+<td><code>allow</code>、<code>deny</code></td>
+<td><code>[]</code></td>
+<td>歌曲 ID 数组，合计最多 8192 项。黑名单优先。只约束标准版刻录</td>
+</tr>
+<tr>
+<td><code>natural</code>、<code>collection</code></td>
+<td><code>{}</code></td>
+<td>分别为自然曲库和典藏列表，每库最多 512 首。键为歌曲 ID，资料有 <code>id</code>、<code>title</code>、<code>artist</code>、<code>durationMs</code></td>
+</tr>
+<tr>
+<td><code>recipes</code></td>
+<td><code>{}</code></td>
+<td>典藏歌曲 ID 对应九个物品 ID，从左往右、从上往下，留空填 <code>""</code>。移出典藏列表会同时删除该曲配方</td>
+</tr>
+<tr>
+<td><code>chances</code></td>
+<td><code>[1, 1.5, 0.25, 1, 2]</code></td>
+<td>依上表顺序填写百分数 0 到 100。填 1 表示 1%，填 0 禁用该来源</td>
+</tr>
+<tr>
+<td><code>emeralds</code>、<code>stock</code></td>
+<td><code>32</code>、<code>1</code></td>
+<td>绿宝石基础价格和补货库存，各为 1 至 64 的整数</td>
+</tr>
+</tbody>
+</table></div>
+<p>在「管理设置」中输入歌曲 ID 即可加入或移出黑白名单，也可以点列表右侧的 ×。普通玩家无法获取服务器的自然曲库或刻录名单。服务器会限制整个配置的同步体积，紧凑 JSON 最多 800000 字节，手写文件最多 4000000 字节。</p>
+<h3>客户端</h3>
+<p>个人面板关闭时写入 <code>config/cloudvinyl/client.json</code>。<a href="examples/client.defaults.json">默认配置</a> 中 <code>previewVolume</code> 为 0.65，范围为 0 到 1。<code>listen</code> 控制附近唱片，<code>covers</code> 控制联网封面，<code>recordHistory</code> 控制本机播放历史，<code>collectorJukebox</code> 控制本机的典藏唱片机材质，四项默认开启。关闭封面时使用内置像素封套。旧版的世界音量倍率会被忽略。恢复默认设置会保留收藏和历史，也会保留原版的声音与字幕设置。</p>
+<p>原生混响加速 <code>nativeAcceleration</code> 默认 <code>true</code>。个人混响开关 <code>collectorReverb</code> 默认 <code>true</code>，<code>reverbStrength</code> 默认 <code>0.65</code>，范围为 0 到 1。强度为 0 时停止混响处理。两份配置中的混响开关彼此独立，必须同时打开。</p>
+<p><code>pathTracing</code> 控制本机的声学路径追踪。电脑默认 <code>true</code>，手机默认 <code>false</code>。上面的示例是电脑配置。旧配置缺少此项时按平台选默认值，已经保存的选择优先。把电脑配置整份复制到手机上也会带去其中的开关值。</p>
+<p>歌曲筛选会立即保存到个人配置。<code>songFilter</code> 默认为 <code>OFF</code>，另外可选 <code>PREVIEW</code>（可试听）或 <code>RECORD</code>（可刻录）。<code>keepUnknown</code> 默认为 <code>true</code>，仅开启筛选时生效。恢复默认设置会关闭筛选。</p>
+<h2>播放与排错</h2>
+<h3 id="quality-help">唱片音质与格式</h3>
+<p>每次开始播放时，客户端按当前可用的授权档位选音源。标准版从低到高，典藏版从高到低。只有一档时两版可以相同。平台有时会返回与请求不同的实际码率，播放提示会显示返回的格式和码率。唱片物品保存歌曲资料和版本，平台之后增加或撤下档位时不用重新制作。</p>
+<p>可以解码 MP3、M4A/MP4 中支持的 AAC，以及 FLAC。客户端检查容器、编码和文件头。遇到不支持的格式会尝试下一个允许的档位，同一档不会反复请求。若都不能播放，会提示「此曲目没有兼容的音频格式」。拒绝授权、联网超时和已经开始播放后的传输中断会单独提示。</p>
+<p>两种唱片都需要完整播放授权。面板试听优先使用较低带宽的兼容档，试听片段按平台给出的时长结束。典藏版能获得的最高音质由各玩家当次授权决定，不保证无损。世界声音会转换成供原版定位的单声道，面板试听保留原声道。</p>
+<h3 id="reverb-help">典藏环境混响</h3>
+<p><strong><a href="环境试听.html">打开离线环境试听页</a></strong>，用同一声合成敲击比较十种场景和原声。每种环境都可用 65% 强度「新旧连听」，先听原试玩包、再听新版。音乐厅还可切到 100%。页面内的音量只影响试听样本。</p>
+<p>把典藏唱片放进原版唱片机，在「播放设置」查看上方的环境名称。可以从 OP 面板、刻录机面板或 Mod Menu 进入。按耳机、音箱和个人偏好拖动「混响强度」，默认 65%。拖到 0 或关闭「典藏环境混响」可恢复原声。OP 在「管理设置」里关掉「典藏混响」可全服停用，重新开启后每人沿用自己的偏好。</p>
+<figure><a href="screenshots/reverb-hall.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="典藏版在木质大厅播放，个人播放设置显示音乐厅和混响强度" src="screenshots/reverb-hall.png"></a><figcaption>典藏版在木质大厅播放，个人播放设置显示音乐厅和混响强度</figcaption></figure>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>环境</th>
+<th>可以听到的变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>旷野</td>
+<td>直达声清楚，只有很轻的地面反射。硬地比草地明显</td>
+</tr>
+<tr>
+<td>林地</td>
+<td>树冠把反射打散，高频柔和，尾音短</td>
+</tr>
+<tr>
+<td>山壁</td>
+<td>空旷地带靠近大块岩壁时，多一道可分辨的反射，距离影响到达时间</td>
+</tr>
+<tr>
+<td>室内</td>
+<td>小屋的反射紧凑。石墙回响明显，木板较柔，羊毛进一步吸收声音</td>
+</tr>
+<tr>
+<td>音乐厅</td>
+<td>高顶宽厅先出现一组相近的反射，随后尾音逐渐变密，低频延续得更久。靠近侧墙，第一道反射会提前</td>
+</tr>
+<tr>
+<td>岩洞</td>
+<td>厚岩层和石壁带来的回声间隔不齐，大空腔中尾音消散得更慢</td>
+</tr>
+<tr>
+<td>隧道</td>
+<td>先听到两侧近墙的短反射，沿长边传回的声音会再晚一些</td>
+</tr>
+<tr>
+<td>水下</td>
+<td>眼睛没入水中后，高频收敛，低频和柔和的反射更明显。出水后平滑恢复</td>
+</tr>
+</tbody>
+</table></div>
+<p>想试音乐厅，可以先搭一个内部约 <strong>23 × 43 格、净高 14 格</strong>的封闭木厅。保留高顶和较宽的两侧，站到中间再慢慢走向侧墙。把同样大小的墙面换成自然岩石并加厚石顶，可对比岩洞的回响。具体结果取决于玩家和唱片机周围实际加载的方块、开口与遮挡。音乐厅为算法模拟，没有使用任何实景录音。</p>
+<p>每位玩家根据自己的位置和浸水状态独立计算，标准版和面板试听保持原声。关闭音效时不再采样周围方块。移动、潜水、改变混响强度都不需要重新取音频。原版音频队列会带来短暂延迟，过渡时无需拔碟。</p>
+<p><strong>大厅变化不明显时</strong>，确认用的是金边典藏唱片，退出面板试听，瞄准唱片机核对 Jade 显示的处理状态。确保「典藏环境混响」和服务端「典藏混响」都打开，再试 100% 强度。听敲击、停顿或句末最容易分辨尾音。无遮挡直达声沿用原版音量，较晚到达的反射会逐渐融入尾音，减轻多台同时播放时的重复拍点。</p>
+<p><strong>吊装与嵌顶</strong>　站在唱片机前或正下方都能检查大厅。客户端会向下探测地面，并从嵌入顶板的唱片机朝向玩家的一侧测量空间。孤立的吊灯、立柱和唱片机不会轻易被当成整面墙。刚修完墙或屋顶时，请等几秒让玩家和唱片机两处的测量都更新。四面敞开的雨棚可能显示「山壁」，露天广场可能显示「旷野」。</p>
+<figure><a href="screenshots/reverb-full.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="音乐厅示例，混响强度调到 100%" src="screenshots/reverb-full.png"></a><figcaption>音乐厅示例，混响强度调到 100%</figcaption></figure>
+<h3 id="paths-help">声学路径追踪</h3>
+<p><a href="隔墙试听.html">听不同厚度的石墙</a>　先用无遮挡场景调到舒适音量。再切换一层、两层、三层和六层，注意先消失的高频。六层密封石墙后的声音很轻，切回无遮挡前请保持音量不变。选择正面打通或侧边开门，比较声音恢复的位置和程度。</p>
+<p>默认 65% 强度下，直达声按声线在实体里实际穿过的长度衰减。两堵墙之间的空气不算石头。封闭墙后没有连通的反射路线时，声音只保留经过墙体过滤的部分。多台唱片机同时开始时也先检查每台的直线遮挡。强度调低会减轻遮挡，65% 以上主要增强房间的回声。</p>
+<p>戴上耳机，打开<a href="环境试听.html#paths">声音路径试听</a>。这些片段来自游戏实际输出，保留原有左右声道和距离衰减。播放页只切换录音，不改动游戏选项。</p>
+<ol>
+<li>选「左侧门洞」，点击第一行「依次听」。先听轻量混响，再听路径追踪。原来在正前方的声音会向左侧开口偏移。</li>
+<li>保持追踪开启，点击第二行「依次听」，对比普通立体声和游戏自带的定向音频。再点「左右门洞连听」。唱片机和玩家都没动，变化的只有墙上的开口。</li>
+<li>点「开门 → 关门 → 石墙」，留意高频的变化。再听「石墙 → 矮墙」，图会切到侧面，显示声音从天花板反射回来的路径。最后试试「转角 → 封路」。</li>
+</ol>
+<p>示意图用金色唱片表示声源，绿色箭头表示玩家及面朝方向。线条只标出主要声路，其他反射汇入同一个声源。</p>
+<p>在游戏中打开「播放设置 → 声学路径追踪」。电脑默认开启，手机默认关闭。若启动器没有报告正确的平台，可以手动切换。关闭追踪后仍有轻量环境混响。要把两者都关掉，关闭「典藏环境混响」即可。原生加速和原版定向音频分别独立控制。</p>
+<figure><a href="screenshots/path-enabled.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="开启声学路径追踪，声音从门洞绕行" src="screenshots/path-enabled.png"></a><figcaption>开启声学路径追踪，声音从门洞绕行</figcaption></figure>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>播放设置或 Jade 的提示</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直达</td>
+<td>唱片机与听者之间有直接通道。附近的墙面仍会产生反射</td>
+</tr>
+<tr>
+<td>绕行</td>
+<td>直线受阻，找到可通行的开口或转角。声音偏向到达听者的方向</td>
+</tr>
+<tr>
+<td>反射</td>
+<td>直线受阻，声音可经墙面等表面反射到达</td>
+</tr>
+<tr>
+<td>隔墙</td>
+<td>没找到可用的绕行或反射路线。门和墙体按实际厚度衰减音量，高频衰减更多</td>
+</tr>
+<tr>
+<td>待采样</td>
+<td>通路经过尚未加载的区块，暂用基础环境信息</td>
+</tr>
+<tr>
+<td>轻量</td>
+<td>当前处理使用房间和材质估算，不进行逐台声路追踪</td>
+</tr>
+</tbody>
+</table></div>
+<p>播放设置显示附近实际处理的最近一台典藏唱片机。想单独看另一台，请用 Jade 瞄准它。开关门、移动或改设置时会短暂过渡，已排队的声音先播完。声源越多，客户端越会把检查分到不同游戏刻。不会为声音强制加载区块，也不会因声路改变重新请求歌曲。</p>
+<p>追踪只对典藏版的环境效果生效。每台唱片机仍占一个原版声源，播放方向随主要到达路径平滑变化，距离按唱片机原位置保留。多次反射合并在该声源中，复杂迷宫、异形方块和极窄开口可能只听到隔墙效果。</p>
+<p><strong>想在游戏里听出方向变化</strong>，把典藏唱片机放在面前约 7 格远的位置，在中间砌一道从地板到天花板、从左墙连到右墙的石墙。先在正前方留一格宽、两格高的门洞，接着封上它，在左边约 3 格处重新开洞。保持视角不变，声音应向左偏。再把门洞移到右侧，就能和上一处比较。听的时候退出面板试听，避免附近的唱片机被临时静音。</p>
+<p><strong>需要降低开销时</strong>，可以先保留原生混响加速，关闭路径追踪，听一听轻量混响。若仍希望减少运算，再关掉典藏环境混响。两项都是个人偏好，其他玩家的声音不受影响。手机也可单独开启追踪，建议先在常去的场景试用。<a href="#performance-help">查看七台实测和 CPU、GPU 对照</a></p>
+<figure><a href="screenshots/path-light.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="同一位置关闭追踪，仍有轻量环境混响" src="screenshots/path-light.png"></a><figcaption>同一位置关闭追踪，仍有轻量环境混响</figcaption></figure>
+<h3 id="material-help">查看声路与材质损耗</h3>
+<p>播放一张典藏唱片，开启「典藏环境混响」和「声学路径追踪」。在游戏世界中按 <strong>F3 + 8</strong>，其中 8 是键盘上排的数字。再次按下关闭。使用重新绑定的原版调试键时，用该键代替 F3。简化调试信息开启时绘制不可用。此开关只控制本机绘制，退出世界会关闭。</p>
+<p>按住 F3，再按上排 8。看到「声路显示已开启」即可松手。长按只切换一次，单独按 8 仍可切到第八格。若只有提示没有线条，先退出面板试听、检查典藏混响是否启用，再走到唱片机附近试试第三人称视角。<a href="screenshots/acoustic-pack.png">洌泉实测截图</a></p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>颜色</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>绿</td>
+<td>直达听者</td>
+</tr>
+<tr>
+<td>黄</td>
+<td>经门洞或转角绕行</td>
+</tr>
+<tr>
+<td>红</td>
+<td>穿过遮挡</td>
+</tr>
+<tr>
+<td>紫</td>
+<td>墙面或天花板反射</td>
+</tr>
+<tr>
+<td>蓝</td>
+<td>声路穿过液体</td>
+</tr>
+<tr>
+<td>浅蓝</td>
+<td>听者周围多个声源共用的采样路径</td>
+</tr>
+</tbody>
+</table></div>
+<figure><a href="screenshots/acoustic-edge.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="墙体与门洞的声路" src="screenshots/acoustic-edge.png"></a><figcaption>墙体与门洞的声路</figcaption></figure>
+<p>标签中的米数是直线穿过实体的总长度，按一格一米换算。dB 表示直达声增益，HF 表示直达高频损耗百分比。它们不包含距离、耳机定位、其他唱片机或从门洞传来的声音，所以与最终录音音量会有差异。</p>
+<p>1.0.3 采用 Channel 的 121 组方块声音类型参数与默认值，客户端无需安装 Channel。相同位置的单层隔墙测试中，玻璃、石头、木板、羊毛依次削弱更多高频。含水台阶、部分液面和玻璃夹水会分别考虑实体与液体部分。材质系数用于游戏听感，无法还原现实房间的全部声学细节。</p>
+<p><a href="screenshots/acoustic-direct.png">直达</a> · <a href="screenshots/acoustic-through.png">穿透</a> · <a href="screenshots/acoustic-reflect.png">反射</a> · <a href="screenshots/acoustic-water.png">液体</a></p>
+<h3 id="native-help">原生混响加速</h3>
+<p>在播放设置中切换「原生混响加速」，右侧显示当前可用的处理方式。关闭加速后 Java 仍会计算混响。想听原声，请关闭「典藏环境混响」或把强度拖到 0。切换处理方式不重开音源，不改变进度、歌曲音质或原版音量。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>客户端环境</th>
+<th>随包提供的处理方式</th>
+<th>本次验证范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Linux x86-64、x86</td>
+<td>AVX2 或 SSE2</td>
+<td>x86-64 游戏和 JNI 实测，另执行 32 位库及仅有 SSE2 的模拟测试</td>
+</tr>
+<tr>
+<td>Windows x86-64、x86</td>
+<td>AVX2 或 SSE2</td>
+<td>通过 Wine 执行两种 DLL 的采样对照</td>
+</tr>
+<tr>
+<td>macOS Intel 64 位、Apple 芯片</td>
+<td>AVX2 或 SSE2、NEON</td>
+<td>核对文件、指令和导出符号，未在 Mac 运行游戏</td>
+</tr>
+<tr>
+<td>Linux ARM64、Android ARM64</td>
+<td>NEON</td>
+<td>QEMU 配合 Linux 加载器执行两种库，未在 Android 真机或启动器运行</td>
+</tr>
+</tbody>
+</table></div>
+<p>游戏和启动器需自行支持对应系统与 Java 25。客户端仅尝试读取自己 JAR 内与本机匹配的库，校验 SHA-256 并对照 Java 自检。平台不匹配、临时目录不可用、系统限制或校验失败时显示「Java · 已回退」。无需下载动态库，也无需为模组关闭系统保护。Windows 会在游戏工作目录的 <code>.fabric/cloudvinyl-native/</code> 留下校验过的 DLL，这里不存音乐。</p>
+<figure><a href="screenshots/reverb-java.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="同一段播放使用 Java 处理混响" src="screenshots/reverb-java.png"></a><figcaption>同一段播放使用 Java 处理混响</figcaption></figure>
+<h3 id="directional-help">定向音频跟随原版</h3>
+<p>在原版「选项 → 音乐和声音 → 定向音频」中开启或关闭。每位玩家独立选择，服务端无需配置。模组「播放设置」只读显示原版开关，恢复云胶唱片的默认设置也不会改变原版选项。</p>
+<p>开启时，原版声音引擎会在支持的设备上使用 HRTF 处理唱片机声源，适合用耳机分辨方向。关闭后仍有原版左右定位和距离衰减。切换原版选项或输出设备会重建声音通道，活跃的唱片机和试听沿用当前音频数据，在原进度继续。通道正忙时可能短暂停顿。暂停的试听继续暂停。面板试听保留原声道，不随视角旋转。</p>
+<figure><a href="screenshots/settings-directional.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="播放设置只读显示原版定向音频状态" src="screenshots/settings-directional.png"></a><figcaption>播放设置只读显示原版定向音频状态</figcaption></figure>
+<h3 id="bass-help">定向音频低频补偿</h3>
+<p>在「播放设置」切换「低频补偿」，对应客户端 <code>bassCompensation</code>，默认开启。只有原版定向音频已开启且当前设备实际启用了 HRTF 才会处理。看到「未生效」时可以先检查游戏输出设备和原版声音选项。</p>
+<p>补偿也覆盖原版有距离衰减的 16 位单声道世界音效。界面声、独立音乐、面板试听和立体声素材保持原声。关闭补偿不会关闭定向音频，也不会改变服务器或其他玩家的声音。切换后可用同一段声音或重新触发同一方块音效作比较。</p>
+<p>在本次 Linux 客户端的 OpenAL Soft 上，八个方向的 30–180 Hz 平均偏差从约 −9.1 dB 降到 −0.1 dB。不同耳机、设备和 HRTF 数据的低频响应不同。如感觉低频偏重，可保留原版定向音频并单独关闭此项。<a href="#tests">查看测量</a></p>
+<h3 id="subtitle-help">原版隐藏式字幕</h3>
+<p>进入「选项 → 音乐和声音」，打开「隐藏式字幕」。也可从模组「播放设置 → 原版声音设置」进入。已经播放中的唱片也会出现字幕，无需重新插入。字幕内容为歌曲名和歌手，使用游戏自带的字体、背景与方向箭头。它显示声源信息，不显示歌词。</p>
+<figure><a href="screenshots/captions-stereo.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="两台唱片机分别在听者左右，同一原版字幕区显示两首歌和对应箭头" src="screenshots/captions-stereo.png"></a><figcaption>两台唱片机分别在听者左右，同一原版字幕区显示两首歌和对应箭头</figcaption></figure>
+<p>同曲多台合并为一行，以最近的声源计算方向。转身、跨过两台之间的中线或取走最近的唱片，方向都会更新。声源在面前时，游戏可能不显示箭头。不同歌曲分行显示。极长曲名和歌手会分别截短。唱片字幕挤到快捷栏中央时，整组字幕会在屏幕高度允许的范围内向上避让。<a href="screenshots/captions-item.png">小屏示例</a>试听使用本机位置，没有指向世界坐标原点的箭头。</p>
+<p>字幕在播放中持续更新，亮度变化跟随游戏的通知显示时长。取碟、破坏、离开范围、换维度和断开连接会清理对应条目。原版音量为零时仍可通过同步资料显示附近的唱片字幕，开启字幕本身不会申请音频，也不会写入播放历史。如果连附近唱片的提示都不需要，关掉「播放设置 → 附近的唱片机」。</p>
+<h3 id="pause-help">单人游戏暂停</h3>
+<p>在单人世界按 Esc 暂停后，可以切去其他窗口。即使切回游戏，只要还在暂停菜单里，唱片就会保持静音。点「回到游戏」才会从原处继续。游戏因失去焦点自动暂停时也一样。模组保留游戏原有的失焦暂停设置。</p>
+<p>缓冲中的歌曲即使在暂停期间准备好，也会等游戏恢复再启动。停在菜单里的时间不计入播放进度或 15 秒的同步超时。若暂停期间声音设备重载或某台唱片机的通道丢失，会在游戏恢复时从保留的进度接回。</p>
+<p>多人服务器和已对局域网开放的世界继续运行，打开菜单时歌曲也继续。背包、刻录机和 OP 面板本身不暂停世界。只想暂停面板里正在听的曲目，可点底栏「暂停」。</p>
+<h3 id="mix-help">同曲叠放与多曲混播</h3><section class="trace" hidden aria-label="多台唱片机实测记录">
+<div class="trace-head"><strong>多机实测回放</strong><span>单个客户端 · 27 步</span></div>
+<div class="trace-jump"><button type="button" data-seek="fourDuplicates">4 台同曲</button><button type="button" data-seek="mixed">7 台混播</button><button type="button" data-seek="frontRow">两排同曲</button><button type="button" data-seek="forty">40 台混播</button><button type="button" data-seek="failedGroup">故障</button></div>
+<div class="trace-steps"><button type="button" aria-label="上一步" data-step="-1">←</button>
+<select aria-label="选择实测步骤"><option value="catalog" data-metrics="0 0 0 0 0" data-slots="--------" data-note="重复浏览榜单、歌单和同一个搜索结果，尚未请求音频。">01　浏览曲库</option><option value="fourDuplicates" data-metrics="4 4 1 1 1" data-slots="AAAA----" data-note="测试曲只有一个实际音质档，两版共用数据，4 台各自保留声源位置。">02　4 台同时放同一首</option><option value="mixed" data-metrics="7 7 3 4 2" data-slots="AAAAABC-" data-note="增加一台错时播放的 A 和两首新歌。两处 A 的进度分开解码，共享一份音频。">03　7 台混播 3 首</option><option value="hrtf" data-metrics="7 7 3 4 0" data-slots="AAAAABC-" data-note="声源继续跟随游戏的定向音频选项，重载设备沿用原有缓冲。">04　开启原版定向音频</option><option value="pausedWorld" data-metrics="7 7 3 4 1" data-slots="AAAAABC-" data-note="面板试听单独获得一次授权。拖动和重载没有再次请求。暂停后仅世界唱片机继续发声。">05　试听、拖动 4 次再暂停</option><option value="plusPreview" data-metrics="7 6 3 4 0" data-slots="AAAABC*+" data-note="试听占用一个通道，其余通道静音。6 个唱片机位置继续跟踪全部 3 首歌的进度。">06　继续试听，8 个通道满载</option><option value="muted" data-metrics="7 0 0 0 0" data-slots="--------" data-note="7 台仍在跟踪。播放器停止输出，短时保留已有缓冲。">07　将唱片机音量调至零</option><option value="unmuted" data-metrics="7 7 3 4 0" data-slots="AAAAABC-" data-note="原来的 3 条流重新用于 7 个位置。">08　短时静音后恢复</option><option value="outside" data-metrics="0 0 0 0 0" data-slots="--------" data-note="超出范围，唱片机声源全部停止。">09　移动到 110 格外</option><option value="reentered" data-metrics="7 7 3 4 0" data-slots="AAAAABC-" data-note="原先的唱片还在播放，按各自的最新进度接回。">10　迅速返回范围内</option><option value="ejected" data-metrics="5 5 3 4 0" data-slots="AAABC---" data-note="只有对应的 2 个位置停止发声，A 仍有 3 个位置。">11　取出 2 张同曲唱片</option><option value="lastCopyRemoved" data-metrics="2 2 2 2 0" data-slots="BC------" data-note="A 的最后一张已被取走，B、C 照常播放。">12　取出剩余的 A</option><option value="dense" data-metrics="14 7 3 3 1" data-slots="AAAAABC-" data-note="重新插入 12 张 A。这是新一次播放，需再申请一次。B 和 C 都保留通道。">13　14 台混播 3 首</option><option value="denseMoved" data-metrics="14 7 3 3 0" data-slots="AAAAABC-" data-note="切换到靠近玩家的同曲声源，3 条流不变。">14　沿 14 台的一侧移动</option><option value="empty" data-metrics="0 0 0 0 0" data-slots="--------" data-note="移除所有已跟踪的唱片机后，声音和缓冲池均已清空。">15　移除 14 台</option><option value="forty" data-metrics="32 7 7 7 7" data-slots="ABCDEFG-" data-note="优先选择不同曲目，只请求入选的 7 首。还有 8 台超出当前跟踪上限。">16　40 台混播 8 首</option><option value="fortyMoved" data-metrics="32 7 7 7 1" data-slots="ACDEFGH-" data-note="H 首次获得播放通道，新增一条音频请求。">17　走近第 8 首</option><option value="fortyBack" data-metrics="32 7 7 7 0" data-slots="ABCDEFG-" data-note="刚才让出通道的歌曲再次入选，直接复用尚未释放的数据。">18　返回原先位置</option><option value="emptyAfterForty" data-metrics="0 0 0 0 0" data-slots="--------" data-note="没有位置在发声。刚离开跟踪范围的数据按短时保留规则释放。">19　取走 40 张唱片</option><option value="frontRow" data-metrics="14 7 1 1 1" data-slots="AAAAAAA-" data-note="最近的 7 台发声，后排 7 台在跟踪。玩家静止时专服复用已有列表。">20　两排各 7 台同曲</option><option value="backRow" data-metrics="7 7 1 1 0" data-slots="AAAAAAA-" data-note="后排切换到发声状态，沿用同一份数据，各自从当前进度接上。">21　同时取走前排 7 张</option><option value="afterClock" data-metrics="7 7 1 1 0" data-slots="AAAAAAA-" data-note="模拟 16 秒未收到服务器校时，声源先静音。收到真实进度包后，7 个位置全部恢复。">22　校时中断后恢复</option><option value="emptyAfterRows" data-metrics="0 0 0 0 0" data-slots="--------" data-note="最后一排移除，全部通道和缓冲均已释放。">23　移除后排 7 台</option><option value="failedGroup" data-metrics="21 1 1 1 2" data-slots="B-------" data-note="20 台同曲共收到一次 503。另 1 台的 B 正常播放，合计发起 2 次音频请求。">24　20 台同曲故障，另 1 台正常</option><option value="failedAfterHeartbeat" data-metrics="21 1 1 1 0" data-slots="B-------" data-note="校时没有引发 20 台逐个重试，仍只有 B 在发声。">25　故障后再等一次校时</option><option value="stopped" data-metrics="0 0 0 0 0" data-slots="--------" data-note="故障和正常曲目的记录均已清空。">26　全部取出</option><option value="disconnected" data-metrics="0 0 0 0 0" data-slots="--------" data-note="退出世界后，客户端不再持有本轮播放的数据。">27　离开服务器</option></select>
+<button type="button" aria-label="下一步" data-step="1">→</button></div>
+<div aria-live="polite" aria-atomic="true"><dl><div><dt>跟踪位置</dt><dd>0</dd></div><div><dt>发声位置</dt><dd>0</dd></div><div><dt>世界音频流</dt><dd>0</dd></div><div><dt>解码进度</dt><dd>0</dd></div><div><dt>新增请求</dt><dd>0</dd></div></dl>
+<div class="trace-slots" role="img"></div><p class="trace-note"></p></div>
+<p class="trace-caption">每格为一个原版流式通道，字母相同表示同一首歌。新增请求按实测顺序与前一步比较，只统计此客户端发起的音频请求，包含试听和失败响应。</p>
+<a target="_blank" rel="noopener" href="evidence/many-boxes.json">查看原始计数</a></section>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>播放和网络行为</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多台放同一首歌</td>
+<td>同一客户端按曲目与档位合并授权请求，按实际文件共享压缩流。两版选中不同文件时分别取流。进度接近时还会共享解码，错开播放时各走各的进度。每台仍有独立方向和距离</td>
+</tr>
+<tr>
+<td>同一时刻响起多张同曲唱片</td>
+<td>每台使用原版唱片的音量规则，不按台数降低音量。多个声源会自然叠加，过响时请调整原版唱片机分类音量</td>
+</tr>
+<tr>
+<td>一次取走正在发声的整排同曲唱片</td>
+<td>若后排同曲仍在播放并已纳入跟踪，后排沿用本次缓冲，按自己的进度加入</td>
+</tr>
+<tr>
+<td>不同歌曲混播</td>
+<td>各曲分别请求和解码。附近有大量唱片机时，先给每首歌选最近的一台，再用剩余通道播放其他副本。移动时优先保留距离接近的现有声源，减少来回切换</td>
+</tr>
+<tr>
+<td>原版通道不足</td>
+<td>在附近最多跟踪 32 台，最多同时播放 7 个唱片机声源。原版背景音乐、面板试听和其他模组也会占用通道。未分配到的唱片机只跟踪进度，空出通道后按当前时间加入</td>
+</tr>
+<tr>
+<td>短暂静音、跨出范围或换维度</td>
+<td>立即停止相应声源。仍在同一连接、原唱片仍然在播放且缓冲没有被替换时，8 秒内返回可复用本次数据。退出世界会释放缓冲</td>
+</tr>
+<tr>
+<td>暂时收不到服务器进度</td>
+<td>连续 15 秒没有校时时，客户端停止对应声音并保留曲目信息。下一次校时到达后按服务器进度恢复</td>
+</tr>
+<tr>
+<td>某台唱片机意外断声</td>
+<td>客户端会尝试用原有缓冲重建丢失的声源，其他声源继续播放。连续失败时会逐步延长重试间隔。取出再放入时，同频道仍有成员播放就跟随它，否则从头开始</td>
+</tr>
+<tr>
+<td>游戏画面卡住</td>
+<td>声音线程为正在播放的通道补充缓冲。已暂停或停止的通道不会被唤醒。声音设备本身失效时，恢复后优先使用已有缓冲</td>
+</tr>
+<tr>
+<td>面板试听</td>
+<td>试听独立校验。暂停 2 分钟内、拖动进度和原版声音重载优先沿用当前内存缓冲。同一面板最多短暂保留两首已切走的有效试听，20 秒内切回可复用仍含开头的缓冲。停止试听或关闭整个面板会释放试听缓冲</td>
+</tr>
+</tbody>
+</table></div>
+<p>一份压缩流按需使用最多 8 MiB 的滚动内存，每个独立解码进度保留最多约 12 秒声音。错时播放会给进度相差较大的唱片机分开解码，避免较快的一台挤掉较慢一台的声音。客户端只为实际选中的歌曲请求音频。</p>
+<p>超长歌曲的两处进度相隔太远，或回拖到已淘汰的部分时，客户端会先查找其他缓冲。确实缺少数据时才再次申请授权，尽量从附近的音频帧开始分段读取。平台若返回整条流，客户端会跳过开头的部分。远距离跳转可能需要等待。主动重试、缓存过期或开始一次新播放也可能需要新请求。退出游戏不会留下音乐文件。</p>
+<p>服务器按听众汇总起播、停止和校时，正常每 100 个游戏刻校时一次，约 5 秒。玩家静止且唱片机状态未变时，复用附近的唱片机列表。若同曲的多张唱片同时遇到音源故障，当前这一组按档位合并请求，其他歌曲可以继续播放。</p>
+<p>多人游戏偶尔遇到长帧时，客户端会把校时消息在本机排队的时间计入进度，避免恢复画面时把已经播放的两秒再播一遍。单人暂停期间的时间不计入进度。</p>
+<p>歌曲详情、关键词、歌单及榜单、推荐歌单分别在内存中保留最多 30 秒、60 秒、2 分钟、5 分钟。查询失败后可以重试。只对当前页面主动点「重新加载」会刷新该页资料。缓存的歌曲资料仅用于展示和制作校验，播放仍需要平台授予本次许可。</p>
+<h3 id="zstd-help">ZstdNet 游戏连接</h3>
+<p>使用已配置好的 ZstdNet 加入服务器即可，不用改云胶唱片配置。没装、只装在一端或服务器关闭代理时，云胶唱片的协议和物品一致。<strong>ZstdNet 1.4.2-m2.6 的专用压缩入口拒绝原版直连</strong>。没装 ZstdNet 的玩家应使用服主提供的普通游戏入口。是否开放该入口由服主决定。</p>
+<p>打开「播放设置」看连接提示。鼠标停在提示上还能看到本次连接收到的唱片机合并包与更新条数。离开世界会清空计数。小屏下连接提示移到标题栏。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>显示</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ZstdNet · 本机代理</td>
+<td>当前连接使用 ZstdNet 在本机创建的代理，具体压缩或透传模式由它决定</td>
+</tr>
+<tr>
+<td>ZstdNet · 未走本机代理</td>
+<td>已装 ZstdNet，当前没有连接它的本地代理。远端仍可能有透传代理</td>
+</tr>
+<tr>
+<td>游戏连接、本地世界</td>
+<td>客户端未装 ZstdNet，或正在使用内置服务器</td>
+</tr>
+<tr>
+<td>ZstdNet · 状态不可用</td>
+<td>无法读取该版本的公开状态接口。继续使用现有游戏连接</td>
+</tr>
+</tbody>
+</table></div>
+<figure><a href="screenshots/zstd-compressed.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="通过本机代理加入测试服的播放设置" src="screenshots/zstd-compressed.png"></a><figcaption>通过本机代理加入测试服的播放设置</figcaption></figure>
+<p>OP 等级 2 或专服控制台执行 <code>/cloudvinyl network</code>，可以查看同步中的唱片机和范围内的玩家数。范围内的玩家可能静音或关闭收听。第二行显示本服 ZstdNet 代理是否运行、连接数及全服代理累计原始和传输字节量。统计包含其他游戏内容，不能用来计算单首歌曲的压缩率。命令不展示玩家或服务器地址。</p>
+<p>云胶唱片不修改 ZstdNet 的开关、端口、压缩等级或回退策略，不会重复压缩或额外探测服务器。曲库、刻录操作和播放时钟复用当前游戏连接。封面、歌曲授权与音频由玩家电脑直接访问，服务端仍只校验制作等操作所需的曲目资料。遇到能进服但歌曲不可用的情况，先读面板错误提示，再检查客户端联网与授权。</p>
+<h3 id="preview-help">试听没有声音时</h3>
+<p>底部播放器会保留状态，错误不会随顶部服务器通知消失。试听只有当前玩家能听到。</p>
+<p>如果只是本机的声音通道意外停止，在同一面板内 20 秒内点「重试」，播放器会优先使用仍有效的试听缓冲，从中断处继续。若授权或音源本身出错，或已无可用缓冲，重试会重新申请授权。试听片段的播放上限不变。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>底栏提示</th>
+<th>可以怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正在获取播放授权、正在缓冲</td>
+<td>查看等待秒数。可以点「取消」或换歌，不必等超时</td>
+</tr>
+<tr>
+<td>暂未提供试听授权、音源授权失效</td>
+<td>检查选曲右侧授权标记。有重新校验提示时可以点击。平台未授权的曲目请换歌</td>
+</tr>
+<tr>
+<td>仅可试听片段</td>
+<td>按平台许可长度试听，到达端点后停止。片段不能用于刻录或发放</td>
+</tr>
+<tr>
+<td>连接超时、网络较慢、音源暂不可用</td>
+<td>检查当前客户端的网络，稍后重试。返回 503 时会保留状态码</td>
+</tr>
+<tr>
+<td>音源为空、没有兼容的音频格式、提前中断</td>
+<td>重试后仍失败时换歌。不会绕过平台授权或改用其他音源</td>
+</tr>
+<tr>
+<td>已静音、音频通道不可用</td>
+<td>先看游戏主音量与唱片机分类，再看模组内试听音量、喇叭图标及游戏输出设备</td>
+</tr>
+<tr>
+<td>声音意外停止</td>
+<td>面板试听可直接点「重试」。唱片机出现临时断声会尝试自行恢复。管理员有意用 <code>/stopsound 玩家名 record cloudvinyl:stream</code> 停止当前播放后，可取出再放回唱片</td>
+</tr>
+</tbody>
+</table></div>
+<figure><a href="screenshots/held-error.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="故障保留在播放器，左侧可直接重试" src="screenshots/held-error.png"></a><figcaption>故障保留在播放器，左侧可直接重试</figcaption></figure>
+<h3>其他问题</h3>
+<ul>
+<li><strong>附近听不到</strong>　先检查客户端已安装同一版本，位于同一维度、距离唱片机中心小于 64 格。把原版主音量、唱片机分类音量调高，开启「附近的唱片机」。密集摆放时走近目标唱片机，给原版流式音频通道留出空间。</li>
+<li><strong>有人能听，有人不能</strong>　每个客户端独立向平台申请本次授权。服务器只查元数据并同步坐标、曲目和游戏刻进度，不保存、不缓存、不转发音频。歌曲资料显示可播放也可能遭遇授权变化、限流、地区限制、网络失败或格式不支持。受限歌曲不会自动替换为其他来源。</li>
+<li><strong>声音与进度</strong>　世界音源先混合为单声道，再由原版 OpenAL 根据听者位置计算左右方向和距离衰减。中途走近会从当前进度接入。弹出、破坏、远离、换维度或断开连接会停止对应音源。</li>
+<li><strong>播放格式</strong>　支持平台授权的 MP3、M4A 中的 AAC 与 FLAC，曲长上限 2 小时。只试听的授权片段最多 120 秒，并受平台实际授权时长限制。每次重新播放都重新检查，不保存持久播放链接。播放器保持有限的内存缓冲。</li>
+<li><strong>自动化</strong>　原版唱片机继续处理插入、漏斗、弹出、存档和音符粒子。播放时红石信号 15，插有云胶唱片时比较器输出 12，播放结束后按原版保留约一秒尾段，漏斗随后能取走唱片。</li>
+<li><strong>刻录失败</strong>　检查允许刻录的歌曲名单与材料，靠近刻录机重新打开。等待联网校验期间请勿拆机、走远或连续点击。拒绝、超时、资料失效都不会扣除空白唱片。后续播放权限变化不会自动改写已经制作的物品。</li>
+<li><strong>找不到任务奖励</strong>　先将歌曲加入典藏列表。用 <a href="#quests">FTB 任务奖励指南</a> 里的选择器选择指定金边条目。单独输入 <code>cloudvinyl:record</code> 缺少歌曲数据。</li>
+</ul><a class="back" href="#contents">↑ 返回目录</a></article>
+<article id="quests"><h1>在 FTB Quests 里发放指定唱片</h1>
+<p><strong>推荐用「云胶典藏」分类选物品。</strong> 这样任务文件会保存完整的曲目、版本、金边模型和颜色。无需给每首歌注册一个新物品 ID，也无需在服务端保存录音。</p>
+<h2>在游戏内设置</h2>
+<ol>
+<li>双端安装 CloudVinyl 及匹配的 FTB Quests、FTB Library 和 FTB 自身依赖。以有编辑权限的 OP 身份进服。</li>
+<li>打开 <code>/cloudvinyl</code>，选中歌曲，点「加入典藏列表」。在创造模式的「云胶唱片」页可确认每首歌都有一个独立条目。只点「领取典藏唱片」不会把歌曲加入选择器。</li>
+<li>在 FTB Quests 编辑模式下打开目标任务，新增<strong>物品奖励</strong>并打开物品选择器。点搜索框左侧的分类图标切换到「云胶典藏」，点选目标金边唱片，核对歌名后确认。</li>
+<li>保存任务并用普通玩家领取。发放的物品带 ✦ 星标、金色标题、歌手、时长、典藏标识和平台 ID。任务奖励引用完整物品，移出典藏列表或重启后，已保存的奖励与已领取的唱片仍会保留歌曲资料。</li>
+</ol>
+<figure><a href="screenshots/ftb.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="FTB 选择器里三首独立典藏曲目" src="screenshots/ftb.png"></a><figcaption>FTB 选择器里三首独立典藏曲目</figcaption></figure>
+<h2>配错标准版时</h2>
+<p>实际发放物品时，服务器检查唱片组件。标准版或缺少歌曲组件的 <code>cloudvinyl:record</code> 会被阻止，玩家会看到提示，领取资格保留。编辑<strong>原奖励</strong>，重新从「云胶典藏」选取正确条目，保存后让玩家再次领取。避免删除整个任务或清空玩家任务进度。</p>
+<p>这项拦截针对 FTB 的物品发放事件。手写原版指令、其他模组自定义脚本或管理员直接改物品数据有各自的权限和执行路径。</p>
+<h2>JSON5 示例</h2>
+<p><a href="examples/ftb-collector.json5">查看从测试服保存的奖励中提取的完整 JSON5</a>。它是一个 <code>rewards</code> 数组成员，仅包含典藏版本。「松林夜航」与 <code>900001</code> 是离线测试资料。实际任务应使用游戏内生成的歌曲资料和任务编辑器分配的唯一奖励 ID，不要直接把示例文件覆盖到现有章节。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最外层 <code>id</code></td>
+<td>FTB 奖励节点 ID，与歌曲 ID 含义不同</td>
+</tr>
+<tr>
+<td><code>type</code> 与 <code>item.id</code></td>
+<td>分别为 <code>item</code> 与 <code>cloudvinyl:record</code></td>
+</tr>
+<tr>
+<td><code>item.components["cloudvinyl:disc"].song</code></td>
+<td>包含 <code>id</code>、<code>title</code>、<code>artist</code>、<code>duration_ms</code>。物品用 <code>duration_ms</code>，服务端曲库配置用 <code>durationMs</code></td>
+</tr>
+<tr>
+<td><code>item.components["cloudvinyl:disc"].collector</code></td>
+<td>典藏版为 <code>true</code></td>
+</tr>
+<tr>
+<td><code>minecraft:item_model</code></td>
+<td><code>cloudvinyl:collector</code> 启用金边模型</td>
+</tr>
+<tr>
+<td><code>minecraft:custom_model_data</code></td>
+<td><code>colors</code> 保留中心标签颜色</td>
+</tr>
+<tr>
+<td><code>minecraft:item_name</code> 和 <code>minecraft:lore</code></td>
+<td>对应星标标题及说明。只改显示名不会改变歌曲或版本</td>
+</tr>
+</tbody>
+</table></div>
+<h2>奖励与玩家绑定</h2>
+<p>给多位玩家发放时，从「云胶典藏」选择一张未铭刻、未编组的典藏唱片，避免把管理者自己的 UUID 或现成频道一起写进任务。领取者可以到铭刻台自行绑定，也可以将同一首歌的多张唱片放入调谐台编组。配置界面与服端发放都使用对应的 1.0.3 分端包。</p>
+<h2>临时发放</h2>
+<p>服主需要补发时可使用 <code>/cloudvinyl give &lt;在线玩家&gt; &lt;歌曲ID&gt;</code>。服务器会联网重新验证并发放一张典藏版。该指令不修改 FTB 的任务领取记录。长期任务推荐用上述物品奖励，以便保存具体物品和沿用 FTB 的领取记录。</p>
+<p>本次联动验收使用 FTB Quests 26.2.0.10、FTB Library 26.2.0.12、FTB Teams 26.2.0.5，并同时加载 Quest Enhance 3.21。详见<a href="#tests">验收报告</a>。</p><a class="back" href="#contents">↑ 返回目录</a></article>
+<article id="gallery"><h1>云胶唱片实机截图</h1>
+<p>本页收录 <strong>177 张 1.0.3 游戏截图</strong>。点击画面或文字链接查看原图。「联网」画面来自网易云公开曲目资料与封面。其余画面使用虚构曲目和原创封套，进度条由本机合成的非音乐信号驱动。另附一张旧版对照图。</p>
+<h2>铭刻台和调谐台</h2>
+<p>标准版的两项权限可以分开设置。下图中四项配方已开放，标准版的两个开关都关着。</p>
+<figure><a href="screenshots/station-policy-default.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="管理设置右上角的两个标准版开关" src="screenshots/station-policy-default.png"></a><figcaption>管理设置右上角的两个标准版开关</figcaption></figure>
+<p><a href="screenshots/station-policy-binder.png">仅允许铭刻，紧凑界面</a> · <a href="screenshots/station-policy-tuner.png">仅允许调谐</a> · <a href="screenshots/station-policy-blocked.png">装盘后关闭权限时的 Jade 退回提示</a></p>
+<figure><a href="screenshots/station-binder-working.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="铭刻台工作中的绑定对象、循环和倒计时" src="screenshots/station-binder-working.png"></a><figcaption>铭刻台工作中的绑定对象、循环和倒计时</figcaption></figure>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>设备</th>
+<th>处理前</th>
+<th>工作动画</th>
+<th>取回</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>铭刻台</td>
+<td><a href="screenshots/station-binder-empty.png">空台</a></td>
+<td><a href="screenshots/station-binder-moving.png">压印动作</a></td>
+<td><a href="screenshots/station-binder-ready.png">绑定完成</a></td>
+</tr>
+<tr>
+<td>调谐台</td>
+<td><a href="screenshots/station-tuner-empty.png">空台</a> · <a href="screenshots/station-tuner-loaded.png">已放两张</a></td>
+<td><a href="screenshots/station-tuner-working.png">开始</a> · <a href="screenshots/station-tuner-moving.png">旋转中</a></td>
+<td><a href="screenshots/station-tuner-ready.png">同一频道</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure><a href="screenshots/station-master-item.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="调谐台中第一张放入的唱片有金冠，提示显示主控" src="screenshots/station-master-item.png"></a><figcaption>调谐台中第一张放入的唱片有金冠，提示显示主控</figcaption></figure>
+<p><a href="screenshots/station-follower-item.png">跟随唱片的物品提示</a> · <a href="screenshots/station-waiting.png">主控取出后，跟随唱片留在原位等待</a></p>
+<figure><a href="screenshots/station-locked.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="唱片机上的绑定、循环与主控金冠" src="screenshots/station-locked.png"></a><figcaption>唱片机上的绑定、循环与主控金冠</figcaption></figure>
+<p><a href="screenshots/station-linked.png">跟随唱片机的紫色链环</a> · <a href="screenshots/station-standard.png">标准版绑定且不循环</a> · <a href="screenshots/station-options.png">四项 Jade 配置</a></p>
+<h2>声路绘制</h2>
+<figure><a href="screenshots/tuned-hall.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="大厅里的五台吊装唱片机和两台地面唱片机" src="screenshots/tuned-hall.png"></a><figcaption>大厅里的五台吊装唱片机和两台地面唱片机</figcaption></figure>
+<p>同一频道播放五张典藏版和两张标准版。七台都参与定向播放，五张典藏版显示声路。可查看<a target="_blank" rel="noopener" href="evidence/hall-loops.json">连续三轮的进度记录</a>。</p>
+<figure><a href="screenshots/acoustic-water.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="玻璃和水之间的传播路径" src="screenshots/acoustic-water.png"></a><figcaption>玻璃和水之间的传播路径</figcaption></figure>
+<p>按 F3 + 8 查看<a href="screenshots/acoustic-direct.png">直达</a>、<a href="screenshots/acoustic-through.png">穿透</a>、<a href="screenshots/acoustic-edge.png">绕行</a>和<a href="screenshots/acoustic-reflect.png">反射</a>。蓝色表示流体。</p>
+<p><a href="screenshots/acoustic-pack.png">洌泉整合包中的 F3 + 8 实测</a> · <a target="_blank" rel="noopener" href="evidence/path-keys-pack.json">开关提示和快捷栏状态</a></p>
+<h2>声音绕过门洞</h2>
+<figure><a href="screenshots/path-enabled.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="同一间屋子，播放设置显示室内和绕行" src="screenshots/path-enabled.png"></a><figcaption>同一间屋子，播放设置显示室内和绕行</figcaption></figure>
+<p><a href="screenshots/path-light.png">关闭追踪后保留轻量混响</a> · <a href="环境试听.html#paths">戴耳机听门洞左右切换</a> · <a target="_blank" rel="noopener" href="evidence/paths.json">查看实机声道与耗时数据</a></p>
+<p>同服两名玩家听同一台唱片机，各自打开播放设置。甲使用<a href="screenshots/listener-desktop.png">电脑默认的声路追踪</a>，乙使用<a href="screenshots/listener-pojav.png">模拟手机启动器时的默认轻量混响</a>。两张都是 Linux 客户端截图。测试时甲开启了游戏定向音频，乙使用普通立体声，这个选项单独跟随各自的原版设置。</p>
+<h2>Jade 提示和插件配置</h2>
+<figure><a target="_blank" rel="noopener" href="evidence/jade-detail.png" title="查看原图"><img loading="lazy" width="580" height="518" alt="刻录中、典藏唱片正在播放与播放结束的 Jade 提示局部" src="evidence/jade-detail.png"></a><figcaption>刻录中、典藏唱片正在播放与播放结束的 Jade 提示局部</figcaption></figure>
+<figure><a href="screenshots/jade-entry.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="从云胶唱片打开 Jade 的插件设置" src="screenshots/jade-entry.png"></a><figcaption>从云胶唱片打开 Jade 的插件设置</figcaption></figure>
+<figure><a href="screenshots/jade-config.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="云胶唱片分组内的四个独立开关" src="screenshots/jade-config.png"></a><figcaption>云胶唱片分组内的四个独立开关</figcaption></figure>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>瞄准对象</th>
+<th>实机画面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>刻录机</td>
+<td><a href="screenshots/jade-empty.png">空机</a> · <a href="screenshots/jade-bound.png">已绑定</a> · <a href="screenshots/jade-working.png">正在刻录</a> · <a href="screenshots/jade-later.png">倒计时变化</a> · <a href="screenshots/jade-ready.png">刻录完成</a></td>
+</tr>
+<tr>
+<td>原版唱片机</td>
+<td><a href="screenshots/jade-standard.png">标准版</a> · <a href="screenshots/jade-collector.png">典藏版与实际处理</a> · <a href="screenshots/jade-localOff.png">关闭混响</a> · <a href="screenshots/jade-stopped.png">播放结束</a> · <a href="screenshots/jade-vanilla.png">原版唱片</a></td>
+</tr>
+<tr>
+<td>重启重进</td>
+<td><a href="screenshots/jade-restored.png">机器内的成品</a> · <a href="screenshots/jade-restoredBox.png">未取出的已结束唱片</a></td>
+</tr>
+<tr>
+<td>洌泉副本</td>
+<td><a href="screenshots/jade-pack-entry.png">设置入口</a> · <a href="screenshots/jade-pack-config.png">Jade 插件页</a> · <a href="screenshots/jade-pack-working.png">刻录机</a> · <a href="screenshots/jade-pack-collector.png">典藏版</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>播放后端和网络</h2>
+<figure><a href="screenshots/reverb-full.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="音乐厅 100% 强度与实际启用的原生处理" src="screenshots/reverb-full.png"></a><figcaption>音乐厅 100% 强度与实际启用的原生处理</figcaption></figure>
+<p><a href="screenshots/reverb-java.png">切到 Java 处理混响</a> · <a href="环境试听.html">音乐厅新旧对照试听</a></p>
+<figure><a href="screenshots/zstd-compressed.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="通过 ZstdNet 本机代理进服" src="screenshots/zstd-compressed.png"></a><figcaption>通过 ZstdNet 本机代理进服</figcaption></figure>
+<p><a href="screenshots/zstd-direct.png">已安装但直连</a> · <a href="screenshots/zstd-vanilla.png">未安装</a></p>
+<h2>背包、收藏和历史</h2>
+<figure><a href="screenshots/inventory-survival.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="OP 的生存物品栏入口" src="screenshots/inventory-survival.png"></a><figcaption>OP 的生存物品栏入口</figcaption></figure>
+<p><a href="screenshots/inventory-book.png">配方书打开时</a> · <a href="screenshots/inventory-creative.png">创造物品栏入口</a> · <a href="screenshots/favorites.png">OP 的本机收藏</a> · <a href="screenshots/compact-favorites.png">小屏收藏列表</a></p>
+<figure><a href="screenshots/bench-history.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="玩家从刻录机直接打开播放历史" src="screenshots/bench-history.png"></a><figcaption>玩家从刻录机直接打开播放历史</figcaption></figure>
+<p><a href="screenshots/bench-favorites.png">从刻录机使用收藏</a> · <a href="screenshots/history.png">OP 播放历史</a> · <a href="screenshots/clear-confirm.png">清空前再次确认</a></p>
+<figure><a href="screenshots/browse-playing.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="切换选中项时底部仍在播放先前选的歌" src="screenshots/browse-playing.png"></a><figcaption>切换选中项时底部仍在播放先前选的歌</figcaption></figure>
+<p><a href="screenshots/queue.png">试听队列</a> · <a href="screenshots/context.png">右键操作菜单</a></p>
+<h2>试听与筛选</h2>
+<figure><a href="screenshots/filter-menu.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="默认不过滤，可以选择可试听或可刻录" src="screenshots/filter-menu.png"></a><figcaption>默认不过滤，可以选择可试听或可刻录</figcaption></figure>
+<p><a href="screenshots/filter-playable.png">可试听含片段</a> · <a href="screenshots/filter-recordable.png">仅已确认可刻录</a> · <a href="screenshots/filter-empty.png">全部隐藏后关闭筛选</a> · <a href="screenshots/filter-compact.png">小屏幕菜单</a></p>
+<figure><a href="screenshots/bench-filter.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="普通玩家在刻录机面板开启可刻录筛选并试听" src="screenshots/bench-filter.png"></a><figcaption>普通玩家在刻录机面板开启可刻录筛选并试听</figcaption></figure>
+<p><a href="screenshots/preview-focus.png">OP 面板试听</a> · <a target="_blank" rel="noopener" href="evidence/preview-focus.json">当前客户端与另一位玩家的通道读数</a></p>
+<h2>典藏唱片机</h2>
+<p>左侧唱片机装着典藏版，右侧装着同曲的标准版。中间是刻录机。两台唱片机都使用原版方块。</p>
+<figure><a href="screenshots/cabinet-pack.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="洌泉副本中典藏唱片机的格栅铆钉和槽口包边" src="screenshots/cabinet-pack.png"></a><figcaption>洌泉副本中典藏唱片机的格栅铆钉和槽口包边</figcaption></figure>
+<figure><a target="_blank" rel="noopener" href="evidence/cabinet-detail.png" title="查看原图"><img loading="lazy" width="576" height="294" alt="同一台唱片机的实机局部对比，左侧开启典藏材质，右侧关闭" src="evidence/cabinet-detail.png"></a><figcaption>同一台唱片机的实机局部对比，左侧开启典藏材质，右侧关闭</figcaption></figure>
+<p><a href="screenshots/cabinet-pack-disabled.png">洌泉副本关闭材质</a> · <a href="screenshots/collector-cabinet.png">精简环境开启</a> · <a href="screenshots/cabinet-disabled.png">精简环境关闭</a> · <a href="screenshots/cabinet-settings.png">个人开关</a> · <a href="screenshots/cabinet-limited.png">服务器关闭后的提示</a></p>
+<h2>典藏环境混响</h2>
+<figure><a href="screenshots/reverb-hall.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="高顶木厅里的个人播放设置" src="screenshots/reverb-hall.png"></a><figcaption>高顶木厅里的个人播放设置</figcaption></figure>
+<p><a href="screenshots/reverb-settings.png">普通石室</a> · <a href="screenshots/reverb-disabled.png">关闭本机混响</a> · <a href="screenshots/reverb-compact.png">小屏模式</a> · <a href="screenshots/reverb-policy.png">OP 管理开关</a> · <a href="screenshots/reverb-server-off.png">服务器停用后的个人面板</a></p>
+<p><a href="#reverb-help">听同一声敲击在不同地点的变化</a> · <a target="_blank" rel="noopener" href="evidence/quality.json">查看游戏内实际波形读数</a></p>
+<h2>原版隐藏式字幕与单人暂停</h2>
+<figure><a href="screenshots/captions-booth.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="两台原版唱片机、刻录机与两行歌曲字幕" src="screenshots/captions-booth.png"></a><figcaption>两台原版唱片机、刻录机与两行歌曲字幕</figcaption></figure>
+<p><a href="screenshots/vanilla-captions.png">游戏内开启隐藏式字幕</a> · <a href="screenshots/captions-stereo.png">左右方向箭头</a> · <a href="screenshots/captions-vanilla.png">与铁砧字幕同时出现</a> · <a href="screenshots/captions-compact.png">小屏显示长标题</a> · <a href="screenshots/captions-item.png">手持长标题唱片与多行字幕</a></p>
+<p><a href="screenshots/singleplayer-paused.png">单人世界暂停菜单</a> · <a target="_blank" rel="noopener" href="evidence/pause.json">暂停和恢复的声音采样实测</a> · <a target="_blank" rel="noopener" href="evidence/focus.json">暂停后切换窗口</a></p>
+<h2>典藏列表、创造栏与 JEI</h2>
+<p>在同一首歌上点「加入典藏列表」，OP 面板会显示勾选状态。下图中，云胶唱片创造页的前两格是刻录机和空白唱片，接着是三种金边唱片。右上角 JEI 同时显示这五个条目。底部使用 @cloudvinyl 筛选。</p>
+<figure><a href="screenshots/jei-three.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="洌泉副本中三首典藏在创造栏和 JEI 同时可见" src="screenshots/jei-three.png"></a><figcaption>洌泉副本中三首典藏在创造栏和 JEI 同时可见</figcaption></figure>
+<p><a target="_blank" rel="noopener" href="evidence/baseline/items-1.0.0.png">旧版加入三首后仍然缺失</a> · <a href="screenshots/jei-first.png">第一首加入后</a> · <a href="screenshots/creative-search.png">按歌名搜索创造栏</a> · <a href="screenshots/jei-title.png">按歌名搜索 JEI</a> · <a href="screenshots/creative-jei.png">列表重载后的物品信息</a></p>
+<figure><a href="screenshots/jei-recipe.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="JEI 展示选中曲目的专属配方" src="screenshots/jei-recipe.png"></a><figcaption>JEI 展示选中曲目的专属配方</figcaption></figure>
+<p><a href="screenshots/blank-recipe.png">在 JEI 查看空白唱片配方</a> · <a href="screenshots/creative.png">不装 JEI 的创造栏</a> · <a href="screenshots/creative-hover.png">典藏版物品提示</a></p>
+<h2>试听操作与故障反馈</h2>
+<p>点封面、双击曲目或按 Enter 试听所选。空格键和底部主按钮控制当前试听。底栏会显示等待、播放、暂停、缓冲、结束和错误状态。授权失败后会保留原因，供玩家决定重试或换歌。</p>
+<figure><a href="screenshots/held-error.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="试听失败后底部保留原因和「重试」按钮" src="screenshots/held-error.png"></a><figcaption>试听失败后底部保留原因和「重试」按钮</figcaption></figure>
+<p><a href="screenshots/keyboard.png">键盘搜索</a> · <a href="screenshots/authorizing.png">获取授权中</a> · <a href="screenshots/buffering.png">等待解码</a> · <a href="screenshots/slow.png">网络较慢</a> · <a href="screenshots/trial.png">获授权的 15 秒试听片段</a></p>
+<p><a href="screenshots/no-grant.png">没有试听授权</a> · <a href="screenshots/invalid-mp3.png">无效音频内容</a> · <a href="screenshots/preview-timeout.png">试听连接超时</a> · <a href="screenshots/stream-failed.png">刻录机面板中的音源失效</a></p>
+<h2>原版定向音频</h2>
+<figure><a href="screenshots/vanilla-directional.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="原版「音乐和声音」页面中已开启定向音频" src="screenshots/vanilla-directional.png"></a><figcaption>原版「音乐和声音」页面中已开启定向音频</figcaption></figure>
+<figure><a href="screenshots/settings-directional.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="云胶唱片跟随原版设置，仅显示当前状态" src="screenshots/settings-directional.png"></a><figcaption>云胶唱片跟随原版设置，仅显示当前状态</figcaption></figure>
+<p><a href="screenshots/pack-settings.png">模组个人播放设置</a> · <a href="#tests">混音测量和切换验证</a></p>
+<h2>玩家刻录</h2>
+<p>中间是刻录机，两侧是原版唱片机。潜行右键选歌，绑定后手持空白唱片右键进料。工作时唱盘转动，绿灯亮起后右键取碟。</p>
+<figure><a target="_blank" rel="noopener" href="evidence/engraver-detail.png" title="查看原图"><img loading="lazy" width="766" height="902" alt="四个状态的同视角实机裁剪" src="evidence/engraver-detail.png"></a><figcaption>四个状态的同视角实机裁剪</figcaption></figure>
+<p><a href="screenshots/engraver-empty.png">未绑定</a> · <a href="screenshots/engraver-bound.png">已绑定</a> · <a href="screenshots/engraver-working.png">刻录中</a> · <a href="screenshots/engraver-spin.png">转动后的下一帧</a> · <a href="screenshots/engraver-ready.png">已完成</a> · <a href="screenshots/engraver-eject.png">右键弹出掉落物</a></p>
+<p><a href="screenshots/engraver-panel.png">绑定面板</a> · <a href="screenshots/engraver-bound-panel.png">更换绑定</a> · <a href="screenshots/engraver-ready-panel.png">另一名玩家查看待取碟状态</a></p>
+<figure><a href="screenshots/listening.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="独立测试世界中的刻录机和唱片机" src="screenshots/listening.png"></a><figcaption>独立测试世界中的刻录机和唱片机</figcaption></figure>
+<p><a href="screenshots/engraver.png">工作中的刻录机</a> · <a href="screenshots/bench.png">初次打开刻录面板</a> · <a href="screenshots/burned.png">完成后剩余 4 张</a> · <a href="screenshots/timeout.png">刻录校验超时</a></p>
+<figure><a href="screenshots/preview.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="选好曲目后进行本地试听" src="screenshots/preview.png"></a><figcaption>选好曲目后进行本地试听</figcaption></figure>
+<h2>网易云内容 · 联网</h2>
+<figure><a href="screenshots/hot.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="热歌榜和选中曲目的专辑封面" src="screenshots/hot.png"></a><figcaption>热歌榜和选中曲目的专辑封面</figcaption></figure>
+<p><a href="screenshots/new.png">新歌榜</a> · <a href="screenshots/rising.png">飙升榜</a> · <a href="screenshots/query.png">关键词搜索</a> · <a href="screenshots/id.png">歌曲 ID</a> · <a href="screenshots/link.png">歌曲分享链接</a></p>
+<figure><a href="screenshots/lists.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="推荐歌单" src="screenshots/lists.png"></a><figcaption>推荐歌单</figcaption></figure>
+<p><a href="screenshots/detail.png">歌单详情</a> · <a href="screenshots/live-collection.png">同一首歌加入两种曲库</a> · <a href="screenshots/live-press.png">专服核验后成功刻录</a></p>
+<h2>服主管理</h2>
+<figure><a href="screenshots/operator.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="OP 面板可以领取典藏唱片、管理两份曲库和编辑配方" src="screenshots/operator.png"></a><figcaption>OP 面板可以领取典藏唱片、管理两份曲库和编辑配方</figcaption></figure>
+<p><a href="screenshots/collector-clean.png">典藏列表</a> · <a href="screenshots/filtered.png">曲库内按 ID 筛选</a> · <a href="screenshots/natural.png">自然曲库</a> · <a href="screenshots/personal-clean.png">Mod Menu 中的 OP 入口</a> · <a href="screenshots/keys.png">未指定的快捷键</a></p>
+<figure><a href="screenshots/policy.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="服务器概率、配方开关、交易与黑白名单" src="screenshots/policy.png"></a><figcaption>服务器概率、配方开关、交易与黑白名单</figcaption></figure>
+<figure><a href="screenshots/custom-blank.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="空白唱片配方允许中间留空，左右材料的顺序会保留" src="screenshots/custom-blank.png"></a><figcaption>空白唱片配方允许中间留空，左右材料的顺序会保留</figcaption></figure>
+<figure><a href="screenshots/custom-engraver.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="刻录机配方单独保存，支持恢复默认和撤销" src="screenshots/custom-engraver.png"></a><figcaption>刻录机配方单独保存，支持恢复默认和撤销</figcaption></figure>
+<p><a href="screenshots/jei-custom-blank.png">JEI 中的自定义空白唱片</a> · <a href="screenshots/jei-custom-engraver.png">JEI 中另一种 2×2 刻录机配方</a></p>
+<p>同一位生存玩家保持工作台打开，另一位管理员在远处修改配方。钻石块和紫水晶块中间留一格。下列图片是同一个工作台依次显示的结果。</p>
+<p><a href="screenshots/workbench-off.png">关闭基础配方</a> · <a href="screenshots/workbench-blank.png">开启后出现空白唱片</a> · <a href="screenshots/workbench-retired.png">改掉材料后原产物消失</a> · <a href="screenshots/workbench-engraver.png">同一个工作台合成刻录机</a></p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>独立开关和配方</th>
+<th>OP 设置</th>
+<th>工作台</th>
+<th>JEI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>铭刻台</td>
+<td><a href="screenshots/custom-binder.png">改配方</a></td>
+<td><a href="screenshots/workbench-binder.png">合成</a></td>
+<td><a href="screenshots/jei-binder.png">展示</a></td>
+</tr>
+<tr>
+<td>调谐台</td>
+<td><a href="screenshots/custom-channel.png">改配方</a></td>
+<td><a href="screenshots/workbench-channel_station.png">合成</a></td>
+<td><a href="screenshots/jei-channel.png">展示</a></td>
+</tr>
+</tbody>
+</table></div>
+<figure><a href="screenshots/recipe.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="四角钻石块和中央空白唱片的典藏配方" src="screenshots/recipe.png"></a><figcaption>四角钻石块和中央空白唱片的典藏配方</figcaption></figure>
+<p><a href="screenshots/recipe-conflict.png">配方并发修改提示</a> · <a href="screenshots/policy-conflict.png">概率和交易参数并发修改提示</a> · <a href="screenshots/remove-confirm.png">移出带配方的歌曲前再次确认</a></p>
+<h2>物品与任务</h2>
+<p>下面两张同名唱片截图来自歌曲移出两份曲库、关服再启动后的背包。标准版标题为青色，典藏版为金色并带 ✦。</p>
+<p><a href="screenshots/ordinary.png">标准版</a> · <a href="screenshots/collector.png">同曲典藏版</a> · <a href="screenshots/guest-collector.png">指令发放的另一张典藏版</a></p>
+<figure><a href="screenshots/ftb-category.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="FTB 物品选择器中的云胶典藏分类及移出一首后剩余的两首歌" src="screenshots/ftb-category.png"></a><figcaption>FTB 物品选择器中的云胶典藏分类及移出一首后剩余的两首歌</figcaption></figure>
+<p><a href="screenshots/ftb.png">原有三首的 FTB 选择器</a> · <a href="screenshots/ftb-hover.png">查看《琥珀色车站》的物品信息</a> · <a href="#quests">任务奖励设置方法</a></p>
+<h2>洌泉整合包与紧凑界面</h2>
+<figure><a href="screenshots/pack-preview.png" title="查看原图"><img loading="lazy" width="1280" height="800" alt="洌泉模组副本中正在试听和拖动进度" src="screenshots/pack-preview.png"></a><figcaption>洌泉模组副本中正在试听和拖动进度</figcaption></figure>
+<figure><a href="screenshots/compact.png" title="查看原图"><img loading="lazy" width="1280" height="960" alt="320 × 240 逻辑分辨率下的 OP 面板" src="screenshots/compact.png"></a><figcaption>320 × 240 逻辑分辨率下的 OP 面板</figcaption></figure>
+<p><a href="screenshots/compact-error.png">小屏试听错误</a> · <a href="screenshots/compact-settings.png">个人设置</a> · <a href="screenshots/recipe-compact.png">九宫格拖动画配方</a> · <a href="screenshots/policy-compact.png">名单与交易设置</a> · <a href="screenshots/compact-invalid.png">输入错误的即时提示</a></p>
+<p><a target="_blank" rel="noopener" href="evidence/screenshots.json">截图实例与 SHA-256 清单</a> · <a href="#tests">兼容性与播放测量结果</a> · <a href="#start">回到首页</a></p><a class="back" href="#contents">↑ 返回目录</a></article>
+<article id="tests"><h1>CloudVinyl 1.0.3+mc26.2 验收报告</h1>
+<p>本次用 Linux x86-64、Java 25、Minecraft Java 26.2 进行隔离测试。游戏客户端在独立的 Xvfb 显示器中运行，使用软件渲染和 30 帧上限。游戏截图里的帧率受测试环境影响。显卡只参与单独的射线基准。每个实例只装下面对应的一份，客户端含单人和局域网房主需要的服务端逻辑。专服包不包含桌面界面、解码器或本机混响库。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>安装位置</th>
+<th>文件</th>
+<th>字节</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>客户端或单人</td>
+<td><code>CloudVinyl-Client-1.0.3+mc26.2.jar</code></td>
+<td>1465402</td>
+<td><code>50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa</code></td>
+</tr>
+<tr>
+<td>独立专服</td>
+<td><code>CloudVinyl-Server-1.0.3+mc26.2.jar</code></td>
+<td>168472</td>
+<td><code>f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>182 项单元测试通过</strong>，共 23 个测试类。8 组受支持的专服组合每组通过 21 项云胶唱片 GameTest 和 1 项原版自检，32 组无头客户端组合通过。Loader 0.19.2 如期拒绝启动。另有 177 张正式版本的<a href="#gallery">游戏截图</a>，可用<a target="_blank" rel="noopener" href="evidence/screenshots.json">截图清单</a>核对来源和摘要。</p>
+<h2>铭刻台与调谐台</h2>
+<p><strong>调谐顺序决定主控。</strong> 服务端在调谐完成时把第一张唱片标记为主控，其余标记为跟随。测试先插入跟随盘，检查没有声音请求、播放红石信号或播放进度。插入主控后全组起播，中途加入的唱片跟随当前进度。主控停止时跟随盘归零，留在唱片机内。另测了同歌异组、异歌、重复主控、换位置、破坏机器和存档编解码。旧频道没有调谐顺序，保留旧行为，重新调谐即可指定主控。</p>
+<p><a href="screenshots/station-master-item.png">主控背包金冠</a> · <a href="screenshots/station-follower-item.png">跟随唱片</a> · <a href="screenshots/station-waiting.png">Jade 等待提示</a> · <a href="screenshots/station-locked.png">唱片机标记</a></p>
+<p><strong>标准版设备权限。</strong> 云胶唱片对旧配置缺失的两项权限均按关闭处理。已测试铭刻台与调谐台的四种开关组合、重载、普通玩家无权修改、关停后退回未开工的混合批次，以及已开工的批次仍能完成。权限与工作台合成开关独立。<a href="screenshots/station-policy-default.png">默认设置</a> · <a target="_blank" rel="noopener" href="evidence/station-policy.json">权限测试</a> · <a target="_blank" rel="noopener" href="evidence/station-policy.txt">拒绝与退回记录</a></p>
+<p>本次操作中，铭刻耗时 <strong>17 秒</strong>，两张同曲唱片编组耗时 <strong>24 秒</strong>。两项均在 15–30 秒内。第二张唱片接入时，服务端读到同一进度 71 刻。两轮跨越循环边界时各自保持同步，两位玩家各请求一次授权和一份合成音频。测试还覆盖不同歌曲被拒绝、取消退回、非所有者取碟、创造破坏、爆炸和漏斗保护。</p>
+<p>在独立临时世界中进行两次保存、关服和重启。先放未绑定的标准版，再放带个人循环标记的同曲典藏版，实际卸载过设备所在区块。恢复后标准版仍是主控。重启后让无人在线的服务器快进 600 刻，再登入时两台都停止，未请求音频。重新插入主控后两台同时播完。跟随盘上的个人循环标记不会延长主控播放时间。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>观测点</th>
+<th>典藏跟随盘（刻）</th>
+<th>标准主控盘（刻）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>先插入跟随盘，等待主控</td>
+<td>0</td>
+<td>未插入</td>
+</tr>
+<tr>
+<td>停服前</td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td>重启并快进 600 刻，主控已过期</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>重新插入主控</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>继续播放</td>
+<td>33</td>
+<td>33</td>
+</tr>
+<tr>
+<td>自然结束</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p><a target="_blank" rel="noopener" href="evidence/stations.json">设备与权限</a> · <a target="_blank" rel="noopener" href="evidence/stations.txt">Jade 与播放记录</a> · <a target="_blank" rel="noopener" href="evidence/station-restart.json">重启数据</a> · <a target="_blank" rel="noopener" href="evidence/station-restart.txt">区块和服务器日志</a> · <a href="screenshots/station-options.png">四项 Jade 设置</a></p>
+<h3>32 张满组与收听范围</h3>
+<p>连续潜行右键装入 32 张同曲唱片。第 33 张被拒绝并保留在首个背包格。空手启动，29 秒后完成。先只留 31 个空格，整组仍在台内。腾出空间后一次取回 1 张主控和 31 张跟随，最先放入调谐台的唱片带金冠，原先多出的一张没有频道标记。</p>
+<p>让 31 张跟随盘先进入原版唱片机。两名玩家均未请求音频。右键插入主控，32 台在服务端的进度一致。第二名玩家位于主控收听范围外，仍听见身边五台跟随唱片机。两台客户端均开启原版定向音频，每人只取一份本地合成信号。表中进度差分别在单台客户端内测量。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>听者</th>
+<th>跟踪位置</th>
+<th>出声位置</th>
+<th>音频流</th>
+<th>采样次数</th>
+<th>最大进度差 ms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主控旁</td>
+<td>32</td>
+<td>7</td>
+<td>1</td>
+<td>6</td>
+<td>0.02268</td>
+</tr>
+<tr>
+<td>主控水平距离 74 格</td>
+<td>5</td>
+<td>5</td>
+<td>1</td>
+<td>6</td>
+<td>0.02268</td>
+</tr>
+</tbody>
+</table></div>
+<p>玩家右键取出主控后，31 张跟随盘全部留在机器中且进度归零。两名玩家的云胶音频通道、解码窗口和缓冲池全部清空。<a target="_blank" rel="noopener" href="evidence/master-bank.json">实测数据</a> · <a target="_blank" rel="noopener" href="evidence/master-bank.txt">逐机进度、声道与请求</a></p>
+<h3>跨维度主控</h3>
+<p>下界一张循环主控，主世界两张同频道跟随盘，另加一张同歌不同频道的跟随盘。每次先读两台主世界唱片机，再用原版指令读下界主控，最后再次读主世界。两张同频道唱片每次都同刻，主控读数落在前后两次读数之间。另一频道全程为零。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>观测点</th>
+<th>跟随盘第一次（刻）</th>
+<th>下界主控（刻）</th>
+<th>跟随盘第二次（刻）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>下界主控开始播放</td>
+<td>2</td>
+<td>29</td>
+<td>34</td>
+</tr>
+<tr>
+<td>主控区块恢复模拟</td>
+<td>68</td>
+<td>86</td>
+<td>91</td>
+</tr>
+<tr>
+<td>专服重启后</td>
+<td>485</td>
+<td>496</td>
+<td>498</td>
+</tr>
+</tbody>
+</table></div>
+<p>单独卸载主控区块，两台跟随唱片机停止且保留唱片，客户端的声音和解码缓冲清空。重新加载后两台自动跟上，共用一个解码窗口。首次播放请求一份测试流，重载额外请求 1 份。重启服务器并换用新客户端后请求一份。服务端全程没有媒体请求。测试用原版指令控制下界区块加载，模组不强制加载区块。<a target="_blank" rel="noopener" href="evidence/master-transport.json">跨维度读数</a> · <a target="_blank" rel="noopener" href="evidence/master-transport.txt">双进程日志</a></p>
+<h3>天花板唱片机与同频道出声时间</h3>
+<p>在净空 <strong>43 × 31 × 14 格</strong>的木质大厅里，把唱片机吊在顶板下，玩家站在它正前方。旧试玩包把净高估成 1 格，显示「室内」。本次在机器前、地面和贴顶位置听到的处理结果都是「音乐厅」，净高均为 14 格。把唱片机嵌入顶板后，在它前方和正下方也得到同一结果。拆墙留下四柱敞棚、移走屋顶、另建小屋，依次识别为山壁、旷野和室内。</p>
+<p>以下使用<strong>没有主控标记的历史频道</strong>，用于复核升级兼容性。首张取走后其余唱片继续播放。固定种子的白噪声在同一客户端播放，每项从原版声音引擎连续读三次，取同频道内最早和最晚位置之差的最大值。两台分别在左右两侧时，另用双声道混音录音的互相关峰核对实际出声时间。两台相距 24 格，后放入一张时，录音时间差绝对值从 <strong>20 毫秒</strong>降到 <strong>0 毫秒</strong>。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>旧包游标差 ms</th>
+<th>本版游标差 ms</th>
+<th>录音差 ms</th>
+<th>相关系数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第二台晚加入，相距 24 格</td>
+<td>20.0</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>0.96373</td>
+</tr>
+<tr>
+<td>七台同曲同档</td>
+<td>27.33333</td>
+<td>0.0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>旧频道取走首张后剩六台</td>
+<td>7.33333</td>
+<td>0.0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>首台重新插入</td>
+<td>7.33333</td>
+<td>0.0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>开启定向音频</td>
+<td>—</td>
+<td>0.0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>重建一个丢失的声源</td>
+<td>—</td>
+<td>0.0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>切到轻量混响</td>
+<td>—</td>
+<td>0.0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>恢复追踪</td>
+<td>—</td>
+<td>0.0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>关闭定向音频</td>
+<td>—</td>
+<td>0.0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>离开一台的范围后折返</td>
+<td>—</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>0.96548</td>
+</tr>
+<tr>
+<td>AAC 与 FLAC</td>
+<td>—</td>
+<td>0.0068</td>
+<td>0.0</td>
+<td>0.86461</td>
+</tr>
+<tr>
+<td>AAC 与 MP3</td>
+<td>—</td>
+<td>0.02268</td>
+<td>0.0208</td>
+<td>0.87998</td>
+</tr>
+<tr>
+<td>MP3 断流后重新跟随 AAC</td>
+<td>—</td>
+<td>0.02268</td>
+<td>-0.0208</td>
+<td>0.88027</td>
+</tr>
+</tbody>
+</table></div>
+<p>横线表示该项未测。混合音质时只比较 5.5 kHz 以下的共同频段。两份编码使用同一段原始信号，MP3 有有效的前导标记。零值表示本次采样未测出差异。不同母带、缺失延迟信息的文件、其他耳机和不同玩家设备仍可能存在偏差。另一个频道及未调谐的同曲唱片均保持独立进度。</p>
+<p>七台同曲同档、取出重插、丢失声源、切换输出和重进范围，合计一次资料查询、一次授权和一次音频传输。混编增加另一档的授权和音频传输各一次。模拟 MP3 输入停传 3530 毫秒时，该路累计补入 1571 毫秒静音，正常 AAC 声源补入 0 毫秒。两路恢复后仍沿用各自的原始响应。全部取出后另行启动嵌顶测试，单独计数。</p>
+<p>七台同频道的 58 个采样刻里，空间测量平均 72.734 微秒，P95 为 252.398 微秒。36 刻没有读取方块，单刻最多读取 1246 次。这里仅统计客户端空间采样和计算。</p>
+<p><a target="_blank" rel="noopener" href="evidence/baseline/ceiling-previous.json">旧包实测</a> · <a target="_blank" rel="noopener" href="evidence/ceiling.json">本版实测</a> · <a target="_blank" rel="noopener" href="evidence/ceiling.txt">声源游标和网络请求</a></p>
+<h3>大厅内连续循环和取碟</h3>
+<p>在同一座带舞台的大厅里，五台唱片机吊在天花板下，两台放在地面。先插入带循环标记的典藏版，再让另外六台中途加入。五张典藏版使用 48 kHz FLAC，两张标准版使用 44.1 kHz AAC。五台典藏版显示声路，逐台读取 OpenAL 确认所有正在播放的声源都使用原版定向音频。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>每轮操作</th>
+<th>HRTF 声源数</th>
+<th>采样次数</th>
+<th>最大进度差 ms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主控起播，六台跟随</td>
+<td>7</td>
+<td>12</td>
+<td>0.04989</td>
+</tr>
+<tr>
+<td>移动听者并暂停渲染 1750 毫秒</td>
+<td>7</td>
+<td>12</td>
+<td>0.05215</td>
+</tr>
+<tr>
+<td>第二次循环，取出主控前</td>
+<td>7</td>
+<td>12</td>
+<td>0.03175</td>
+</tr>
+</tbody>
+</table></div>
+<p>每轮 20 秒，三轮合计一次资料查询、两次授权和两份音频。第三轮采样结束时，主控和对侧跟随盘同为第 166 刻。所有者在本轮中途右键取回主控，六台跟随唱片机一起停止，客户端在播通道和音频缓冲归零。外部测试工具从发出交互到读完背包、方块和混音状态共耗时 604 毫秒，包含多次指令往返。表中测量各台的进度差，未测量停播延迟或循环交界处的停顿时长。</p>
+<p><a href="screenshots/tuned-hall.png">实机画面</a> · <a target="_blank" rel="noopener" href="evidence/hall-loops.json">三轮采样</a> · <a target="_blank" rel="noopener" href="evidence/hall-loops.txt">HRTF、取碟与请求记录</a></p>
+<h2>声音路径与听感</h2>
+<h3>石墙厚度与门洞</h3>
+<p><a href="隔墙试听.html">离线听七种布局</a> · <a target="_blank" rel="noopener" href="evidence/wall.json">立体声实测</a> · <a target="_blank" rel="noopener" href="evidence/wall-hrtf.json">定向音频实测</a> · <a target="_blank" rel="noopener" href="evidence/baseline/wall-previous.json">旧立体声</a> · <a target="_blank" rel="noopener" href="evidence/baseline/wall-hrtf-previous.json">旧定向音频</a></p>
+<p>固定 17 × 19 格木室、净高 8 格，听者与典藏唱片机水平相距 11 格，耳朵比声源高 1.12 格。使用相同服务器及固定种子的 48 kHz 白噪声。每次只改变墙体或表中标出的客户端设置。混响强度 65%，原版负责距离衰减。下表为每种输出相对自身无遮挡时的电平变化，单位为 dB。数值越低，衰减越多。最后两列只取新版普通立体声，频带分别为 80–360 Hz 和 6.5–11.5 kHz。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>布局</th>
+<th>原立体声</th>
+<th>新立体声</th>
+<th>原定向</th>
+<th>新定向</th>
+<th>新低频</th>
+<th>新高频</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无遮挡</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+</tr>
+<tr>
+<td>一层</td>
+<td>-7.84</td>
+<td>-17.26</td>
+<td>-7.60</td>
+<td>-16.94</td>
+<td>-9.50</td>
+<td>-19.41</td>
+</tr>
+<tr>
+<td>两层</td>
+<td>-9.33</td>
+<td>-28.87</td>
+<td>-8.99</td>
+<td>-28.06</td>
+<td>-16.45</td>
+<td>-38.75</td>
+</tr>
+<tr>
+<td>三层</td>
+<td>-10.36</td>
+<td>-37.06</td>
+<td>-9.99</td>
+<td>-36.35</td>
+<td>-23.31</td>
+<td>-56.88</td>
+</tr>
+<tr>
+<td>六层</td>
+<td>-10.18</td>
+<td>-60.80</td>
+<td>-9.81</td>
+<td>-59.23</td>
+<td>-47.04</td>
+<td>-75.96</td>
+</tr>
+<tr>
+<td>六层正面打通</td>
+<td>-0.02</td>
+<td>+0.01</td>
+<td>+0.05</td>
+<td>+0.09</td>
+<td>-0.40</td>
+<td>+0.18</td>
+</tr>
+<tr>
+<td>单层侧门</td>
+<td>-3.11</td>
+<td>-5.58</td>
+<td>-2.99</td>
+<td>-5.32</td>
+<td>-2.26</td>
+<td>-5.62</td>
+</tr>
+<tr>
+<td>三层，Java 回退</td>
+<td>-10.38</td>
+<td>-37.10</td>
+<td>-10.03</td>
+<td>-36.28</td>
+<td>-24.09</td>
+<td>-56.78</td>
+</tr>
+<tr>
+<td>三层，关闭追踪</td>
+<td>-0.16</td>
+<td>-0.09</td>
+<td>-0.15</td>
+<td>-0.04</td>
+<td>-2.54</td>
+<td>+0.17</td>
+</tr>
+</tbody>
+</table></div>
+<p>六层实心墙后，立体声的 16 位输出均方根已降至 1.82，接近量化底噪。此时高频读数只能说明剩余能量很低。正面打通一格宽、三格高的通道后，直接声恢复。侧门位于中心线左侧三格，开启追踪后声音从开口方向传来。各客户端在十一种状态之间始终使用同一个播放游标、一次授权和一份本地信号。关闭追踪后回到轻量混响。</p>
+<p>试听页使用偏低频的合成噪声脉冲，保留原始响度。六层墙的立体声变化由 -3.39 降至 -48.81 dB，定向音频由 -3.03 降至 -48.29 dB。输入频谱与上表不同，因此不应直接比较绝对数值。<a target="_blank" rel="noopener" href="evidence/wall-taps.json">两名听者</a> · <a target="_blank" rel="noopener" href="evidence/baseline/wall-taps-previous.json">旧版对照</a> · <a target="_blank" rel="noopener" href="evidence/wall-taps.txt">设备与请求日志</a></p>
+<h3>七台同时起播</h3>
+<p>六层密封石墙后同时插入七张同曲典藏唱片。每种模式重新插入三次，从插碟前开始录音，每 25 毫秒统计一次双声道均方根。下表前三列是各轮的绝对采样峰值，16 位满刻度为 32767。后两列合并三轮统计。起播对照使用已修正持续隔墙衰减、尚未处理第一批音频的中间构建，和上表的旧客户端分开记录。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>构建与设备</th>
+<th>第一次</th>
+<th>第二次</th>
+<th>第三次</th>
+<th>均方根超过 100 的窗口</th>
+<th>全部窗口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>立体声 · 改动前</td>
+<td>9458</td>
+<td>37</td>
+<td>4758</td>
+<td>58</td>
+<td>499</td>
+</tr>
+<tr>
+<td>立体声 · 新版</td>
+<td>43</td>
+<td>50</td>
+<td>50</td>
+<td>0</td>
+<td>470</td>
+</tr>
+<tr>
+<td>原版定向 · 改动前</td>
+<td>19170</td>
+<td>15714</td>
+<td>19573</td>
+<td>90</td>
+<td>465</td>
+</tr>
+<tr>
+<td>原版定向 · 新版</td>
+<td>30</td>
+<td>39</td>
+<td>45</td>
+<td>0</td>
+<td>474</td>
+</tr>
+</tbody>
+</table></div>
+<p>旧实现有时来不及在首批音频进入播放队列前处理遮挡。新版在获取授权期间先测声路，第一批音频入队前再核对直达路径。正式版六次起播均满足峰值小于 350、无均方根超过 100 的窗口，且最大窗口均方根低于稳定段中位数的四倍。一次起播只取一份音频。<a target="_blank" rel="noopener" href="evidence/wall-start.json">立体声</a> · <a target="_blank" rel="noopener" href="evidence/wall-start-hrtf.json">定向</a> · <a target="_blank" rel="noopener" href="evidence/baseline/wall-start-previous.json">旧立体声</a> · <a target="_blank" rel="noopener" href="evidence/baseline/wall-start-hrtf-previous.json">旧定向</a> · <a target="_blank" rel="noopener" href="evidence/wall.txt">播放记录</a></p>
+<h3>材质和液体</h3>
+<p>客户端使用 USS-Shenzhou/Channel 提交 257ba0c2 的 121 组方块声音类型参数与默认值。路径和播放处理参考其 RayTraceCalculator 与 SpeakerAudio。直达声按实际穿过的实体厚度累计衰减，反射按路径长度平方倒数加权，密封且没有连通反射路径时不再向混响发送信号。岩洞的长路径额外计入后段扩散。水和熔岩按实际液面分开计算。客户端本地处理，保留每台的原版定位、音量和频道时钟。<a href="#build">实现、数据来源与许可</a></p>
+<p>同一位置使用相同宽带合成信号，表中高低频比来自实际游戏输出。数值越低，高频相对越弱。损耗列是声路计算的内部无量纲数值，液体长度以格为单位。材质系数用于游戏模拟，未经现实建筑声学标定。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>声路介质</th>
+<th>层数</th>
+<th>液体长度</th>
+<th>损耗</th>
+<th>高低频比 dB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>空气</td>
+<td>0</td>
+<td>0.00</td>
+<td>0.000</td>
+<td>-0.92</td>
+</tr>
+<tr>
+<td>玻璃</td>
+<td>1</td>
+<td>0.00</td>
+<td>0.692</td>
+<td>-8.13</td>
+</tr>
+<tr>
+<td>橡木木板</td>
+<td>1</td>
+<td>0.00</td>
+<td>0.878</td>
+<td>-16.44</td>
+</tr>
+<tr>
+<td>石头</td>
+<td>1</td>
+<td>0.00</td>
+<td>0.754</td>
+<td>-10.34</td>
+</tr>
+<tr>
+<td>白色羊毛</td>
+<td>1</td>
+<td>0.00</td>
+<td>0.985</td>
+<td>-31.51</td>
+</tr>
+<tr>
+<td>铁块</td>
+<td>1</td>
+<td>0.00</td>
+<td>0.708</td>
+<td>-8.89</td>
+</tr>
+<tr>
+<td>书架</td>
+<td>1</td>
+<td>0.00</td>
+<td>0.878</td>
+<td>-16.08</td>
+</tr>
+<tr>
+<td>蜂蜜块</td>
+<td>1</td>
+<td>0.00</td>
+<td>0.954</td>
+<td>-24.05</td>
+</tr>
+<tr>
+<td>沙子</td>
+<td>1</td>
+<td>0.00</td>
+<td>0.970</td>
+<td>-26.58</td>
+</tr>
+<tr>
+<td>浮冰</td>
+<td>1</td>
+<td>0.00</td>
+<td>0.692</td>
+<td>-8.36</td>
+</tr>
+<tr>
+<td>玻璃与羊毛</td>
+<td>2</td>
+<td>0.00</td>
+<td>0.995</td>
+<td>-33.40</td>
+</tr>
+<tr>
+<td>羊毛与玻璃</td>
+<td>2</td>
+<td>0.00</td>
+<td>0.995</td>
+<td>-33.44</td>
+</tr>
+<tr>
+<td>玻璃夹空气</td>
+<td>2</td>
+<td>0.00</td>
+<td>0.905</td>
+<td>-17.91</td>
+</tr>
+<tr>
+<td>玻璃夹水</td>
+<td>3</td>
+<td>1.01</td>
+<td>0.927</td>
+<td>-19.72</td>
+</tr>
+<tr>
+<td>玻璃夹熔岩</td>
+<td>3</td>
+<td>1.01</td>
+<td>0.955</td>
+<td>-23.90</td>
+</tr>
+</tbody>
+</table></div>
+<p>按 F3 + 8 时记录到 <code>debug=true slot=2 lines=85 labels=1 overlay=false</code>，只出现一份声路标签。关闭后回到零线、零标签，快捷栏位置不变。切换材质与绘制共用同一测试流。<a href="screenshots/acoustic-water.png">实机绘制</a> · <a target="_blank" rel="noopener" href="evidence/materials.json">材质数据</a> · <a target="_blank" rel="noopener" href="evidence/materials.txt">操作记录</a></p>
+<p>另在包含 130 个其他模组文件的洌泉副本里，通过 XTest 将键盘事件送入游戏窗口。按住 F3 和上排 8 超过一秒只切换一次，松开后再次组合按键会关闭声路。两次操作均未改变快捷栏或打开调试信息，单按 8 正常选择第八格。绘制开关没有触发新的媒体请求。<a href="screenshots/acoustic-pack.png">洌泉画面</a> · <a target="_blank" rel="noopener" href="evidence/path-keys-pack.json">按键读数</a> · <a target="_blank" rel="noopener" href="evidence/path-keys-pack.txt">游戏日志</a></p>
+<h3>原版定向音频的低频响应</h3>
+<p>以普通立体声为参考，在同一设备上每隔 45° 放置一次单声道合成声源。每个角度测量 24 个频率的双耳平均功率，表中是各方向分贝差的算术平均值。最后一列为所列八个频点的平均值。关闭游戏定向音频后另做旁路检查。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>处理方式</th>
+<th>30</th>
+<th>40</th>
+<th>55</th>
+<th>70</th>
+<th>90</th>
+<th>110</th>
+<th>140</th>
+<th>180</th>
+<th>平均 dB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原版 HRTF</td>
+<td>-12.10</td>
+<td>-11.65</td>
+<td>-10.88</td>
+<td>-10.05</td>
+<td>-8.94</td>
+<td>-7.89</td>
+<td>-6.47</td>
+<td>-4.86</td>
+<td>-9.10</td>
+</tr>
+<tr>
+<td>开启低频补偿</td>
+<td>-0.77</td>
+<td>-0.47</td>
+<td>-0.05</td>
+<td>+0.26</td>
+<td>+0.41</td>
+<td>+0.30</td>
+<td>-0.06</td>
+<td>-0.45</td>
+<td>-0.10</td>
+</tr>
+<tr>
+<td>旁路复核</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+</tr>
+</tbody>
+</table></div>
+<p>本机低频平均偏差从 -9.104 dB 变为 -0.103 dB。额外验证原版石头和蜜蜂音效、同文件的界面与音乐旁路、缓存隔离和重载。此结果只适用于本次 OpenAL Soft 输出和设置。<a target="_blank" rel="noopener" href="evidence/bass.json">频率与角度</a> · <a target="_blank" rel="noopener" href="evidence/bass.txt">通道与请求</a></p>
+<h3>门和转角</h3>
+<p><a href="环境试听.html#paths">戴耳机打开声音路径试听</a> · <a href="screenshots/path-enabled.png">查看开关</a> · <a target="_blank" rel="noopener" href="evidence/paths.json">实机测量</a> · <a target="_blank" rel="noopener" href="evidence/paths-hrtf.json">定向音频测量</a></p>
+<p>测试在同一个专服世界中改变门、墙和转角。唱片机在玩家正前方，关上橡木门使高低频能量比下降 2.77 dB，封为石墙下降 10.25 dB。改变墙上唯一门洞的位置后，主声道左右对换。恢复轻量混响，声音重新指向原位置。下表使用原版双声道输出，未打开 HRTF。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>主要声路</th>
+<th>高低频比 dB</th>
+<th>右相对左 dB</th>
+<th>估计额外路程折算 ms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>门打开</td>
+<td>直达</td>
+<td>-0.08</td>
+<td>+0.00</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>关门</td>
+<td>隔墙</td>
+<td>-2.85</td>
+<td>+0.00</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>重新开门</td>
+<td>直达</td>
+<td>-0.35</td>
+<td>+0.00</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>石墙</td>
+<td>隔墙</td>
+<td>-10.33</td>
+<td>+0.00</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>左侧门洞</td>
+<td>绕行</td>
+<td>-4.07</td>
+<td>-10.41</td>
+<td>8.04</td>
+</tr>
+<tr>
+<td>右侧门洞</td>
+<td>绕行</td>
+<td>-3.60</td>
+<td>+10.41</td>
+<td>8.04</td>
+</tr>
+<tr>
+<td>关闭追踪</td>
+<td>轻量</td>
+<td>+0.02</td>
+<td>+0.00</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>L 形转角</td>
+<td>绕行</td>
+<td>-3.14</td>
+<td>-5.41</td>
+<td>3.90</td>
+</tr>
+<tr>
+<td>转角封路</td>
+<td>隔墙</td>
+<td>-29.38</td>
+<td>-14.31</td>
+<td>0.00</td>
+</tr>
+</tbody>
+</table></div>
+<p>高低频比取 6.5–11.5 kHz 与 240–1200 Hz 的平均谱能量比，使用 32 毫秒窗口取中位数。右相对左为两声道 RMS 比的分贝值，负值表示左侧更强。额外路程按每秒 343 格换算，用于塑造反射和声音方向。隔墙显示 0 代表未选到可连接的间接路径。</p>
+<p>本轮从发出关门命令到音色持续变化约 <strong>720 毫秒</strong>，包含命令传送、回环同步、方块更新、游戏声道中已排队的数据及窗口检测。结果取自一次连续测量。每台机器使用一个原版声源，声路转向时维持原始半径。复杂掩体可能遗漏路径，不对每个反弹点分别做 HRTF。</p>
+<p>另开原版定向音频，实测低墙上方能通过天花板反射，封到顶后切换为隔墙。把门洞移到听者左右，右相对左分别为 -0.69 和 0.81 dB。七台典藏机混播三首合成测试信号，追踪开启、切到轻量、重新追踪、关闭混响、恢复混响时各制造一次 1.75 秒长帧，七个播放游标保持不变，三首各使用一次音频请求。</p>
+<h3>同一台唱片机，两名听众</h3>
+<p>甲乙站在同一台典藏唱片机的两侧，都正对唱片机，水平距离均为 7 格。两侧各有一堵墙，门洞起初都在世界坐标的东侧。甲用原版定向音频，乙用普通立体声并模拟 Android 启动器标记。两个客户端分别记录原版声音输出，下面的数值表示右声道相对左声道的分贝差。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>甲声路</th>
+<th>甲全频 dB</th>
+<th>甲高频 dB</th>
+<th>甲右耳延迟（采样）</th>
+<th>乙声路</th>
+<th>乙全频 dB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>沿用平台默认值</td>
+<td>绕行</td>
+<td>-0.32</td>
+<td>-7.06</td>
+<td>11</td>
+<td>轻量</td>
+<td>+0.00</td>
+</tr>
+<tr>
+<td>两端都开追踪</td>
+<td>绕行</td>
+<td>-0.83</td>
+<td>-7.01</td>
+<td>11</td>
+<td>绕行</td>
+<td>+13.22</td>
+</tr>
+<tr>
+<td>只封甲侧开口</td>
+<td>隔墙</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>0</td>
+<td>绕行</td>
+<td>+13.22</td>
+</tr>
+<tr>
+<td>两侧门洞换边</td>
+<td>绕行</td>
+<td>+0.84</td>
+<td>+6.98</td>
+<td>-11</td>
+<td>绕行</td>
+<td>-13.22</td>
+</tr>
+<tr>
+<td>甲关闭补偿</td>
+<td>绕行</td>
+<td>+4.09</td>
+<td>+7.00</td>
+<td>-11</td>
+<td>绕行</td>
+<td>-13.22</td>
+</tr>
+<tr>
+<td>只把甲侧门洞换回</td>
+<td>绕行</td>
+<td>-4.19</td>
+<td>-7.03</td>
+<td>11</td>
+<td>绕行</td>
+<td>-13.22</td>
+</tr>
+<tr>
+<td>甲恢复补偿并关闭追踪</td>
+<td>轻量</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>0</td>
+<td>绕行</td>
+<td>-13.22</td>
+</tr>
+</tbody>
+</table></div>
+<p>甲的高频列取 1.2–6 kHz。右耳延迟来自 48 kHz 双声道互相关，正值表示左耳先到。恢复近似居中的低频会缩小全频声级差。早期测量在右侧门洞录得 0.77 dB，低于旧的全频 1 dB 判据。为区分低频能量和方向变化，复测追加同一开口关闭补偿的对照，保留未补偿时双侧全频差大于 1 dB 的要求。开启补偿时另核对全频方向、两个频段和双耳时差。两侧门洞的高频差与各自关闭补偿时相差均小于 0.6 dB，时差变化不超过一个采样。</p>
+<p>两人朝向相反，打开追踪后同侧门洞会把声音分别引向两人的左耳和右耳。只封一边时，另一人仍能听到来自门洞的声音。每人全程各用一次授权和一次音频请求，改变个人设置、封墙和换边均保留播放游标与音量衰减距离。<a target="_blank" rel="noopener" href="evidence/listeners.json">双客户端录音读数</a> · <a target="_blank" rel="noopener" href="evidence/listeners.txt">设备和请求记录</a></p>
+<h3>同一站位比较两项开关</h3>
+<p>让两名玩家重叠站在同一格，视角一致。两端均使用 65% 强度，一端开启 Minecraft 定向音频，另一端使用普通立体声。每个场景分别录下轻量混响和路径追踪两种状态。下表数字为三秒合成敲击的右声道相对左声道电平，单位是 dB。与上面的连续噪声测量相比，输入信号和分析窗口均有差异。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>开启后的声路</th>
+<th>轻量立体声</th>
+<th>轻量定向</th>
+<th>追踪立体声</th>
+<th>追踪定向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开门</td>
+<td>直达</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+</tr>
+<tr>
+<td>左侧门洞</td>
+<td>绕行</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>-10.41</td>
+<td>-5.09</td>
+</tr>
+<tr>
+<td>右侧门洞</td>
+<td>绕行</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+10.41</td>
+<td>+5.09</td>
+</tr>
+<tr>
+<td>矮墙</td>
+<td>反射</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>+0.00</td>
+</tr>
+<tr>
+<td>L 形转角</td>
+<td>绕行</td>
+<td>-15.56</td>
+<td>-7.38</td>
+<td>-5.41</td>
+<td>-3.36</td>
+</tr>
+<tr>
+<td>转角封路</td>
+<td>隔墙</td>
+<td>-15.56</td>
+<td>-7.41</td>
+<td>-15.53</td>
+<td>-2.84</td>
+</tr>
+</tbody>
+</table></div>
+<p>在<a href="环境试听.html#paths">声音路径试听</a>选「左侧门洞」，点第一行「依次听」比较轻量混响和路径追踪。接着点第二行「依次听」比较定向音频关和开。矮墙和直达声的左右电平可能接近，听感差异更多体现在频谱和尾音。每段录音都保留原始左右声道，打包时还原文件并核对摘要和声道能量。<a target="_blank" rel="noopener" href="evidence/path-examples.json">32 段实机读数</a> · <a target="_blank" rel="noopener" href="evidence/path-examples.txt">声道与请求</a></p>
+<h3>七台唱片机的耗时</h3>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>刻数</th>
+<th>零读取刻数</th>
+<th>平均 μs</th>
+<th>P95 μs</th>
+<th>最大 μs</th>
+<th>最多读取方块</th>
+<th>预算中止次数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>七台，玩家静止</td>
+<td>111</td>
+<td>67</td>
+<td>41.373</td>
+<td>140.897</td>
+<td>169.049</td>
+<td>504</td>
+<td>0</td>
+</tr>
+<tr>
+<td>七台，玩家移动</td>
+<td>123</td>
+<td>7</td>
+<td>84.902</td>
+<td>136.967</td>
+<td>279.856</td>
+<td>623</td>
+<td>0</td>
+</tr>
+<tr>
+<td>七台，交替开关门</td>
+<td>76</td>
+<td>0</td>
+<td>68.438</td>
+<td>120.921</td>
+<td>151.476</td>
+<td>579</td>
+<td>0</td>
+</tr>
+<tr>
+<td>一台，关闭路径追踪</td>
+<td>53</td>
+<td>49</td>
+<td>4.55</td>
+<td>34.01</td>
+<td>46.022</td>
+<td>82</td>
+<td>0</td>
+</tr>
+<tr>
+<td>全部取碟</td>
+<td>54</td>
+<td>54</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>本机移动时平均 0.0849 毫秒每刻，P95 即第 95 百分位为 0.1370 毫秒。计时只覆盖游戏线程内的声学采样和几何求解，排除解码、混音、网络和渲染。表内零读取包括没有新采样任务的游戏刻。0.30 毫秒为目标，每 64 次读取检查一次，硬性限制为每刻最多 2048 次读取。该结果不能预测所有机器的帧率。</p>
+<p><strong>并发压测的例外。</strong> 同机并行启动多组游戏与兼容性测试时，首次移动 P95 为 676.207 微秒，超过 600 微秒的验收线。降低测试并发数后，对相同 JAR 保留原场景与判据复测，结果见上表。首次结果未并入复测数据。CPU 繁忙时仍可能超出目标。<a target="_blank" rel="noopener" href="evidence/baseline/paths-load-103.txt">首次计时</a></p>
+<p>七台同曲错开播放时，一次授权和一次数据传输支持两份解码窗口。重新对齐后七台共用一份解码窗口，各自在本机进行空间处理。门洞变化、关闭追踪和重新启用均未新增请求。最后取碟后不再读取方块。<a target="_blank" rel="noopener" href="evidence/paths.txt">查看回环请求和切换记录</a></p>
+<h3>同一局游戏切换四种处理方式</h3>
+<p>在同一个 Linux 客户端打开原版定向音频，七台典藏唱片机同时播放三个本地合成信号。每轮让玩家沿同一路线移动，经过带偏侧门洞的隔墙。在所有模式预热后轮换测试顺序，每种模式分别排在第一至第四位各一次。每个测量窗口持续约 3.6 秒，避开了设置界面和效果切换。全部切换后七个游标和三条音频请求均未改变。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>模式</th>
+<th>混响后端</th>
+<th>声音线程单核中位数</th>
+<th>四次观测范围</th>
+<th>游戏线程采样 μs/刻</th>
+<th>每刻最多读取</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>关闭混响</td>
+<td>—</td>
+<td>0.913%</td>
+<td>0.838–0.998%</td>
+<td>0.0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>轻量混响</td>
+<td>AVX2</td>
+<td>2.417%</td>
+<td>2.123–2.504%</td>
+<td>18.819</td>
+<td>147</td>
+</tr>
+<tr>
+<td>路径追踪与 Java 混响</td>
+<td>Java</td>
+<td>2.396%</td>
+<td>2.306–2.438%</td>
+<td>90.699</td>
+<td>560</td>
+</tr>
+<tr>
+<td>路径追踪与原生混响</td>
+<td>AVX2</td>
+<td>1.810%</td>
+<td>1.610–2.094%</td>
+<td>76.463</td>
+<td>538</td>
+</tr>
+</tbody>
+</table></div>
+<p>追踪开启时，启用原生加速后声音线程单核占用的中位数降低了 24.4%。数据取自 Linux 对 Minecraft <code>Sound engine</code> 线程的 CPU 计时，包含该线程的其他游戏任务。游戏线程一栏为四次平均采样耗时的中位数，两者单位不同。音频解码、OpenAL 设备混音、渲染和整机功耗均不在声音线程计时内。无头客户端限帧 30，不能用这些数据推算游戏帧率。<a target="_blank" rel="noopener" href="evidence/sound-cost.json">16 次原始观测</a> · <a target="_blank" rel="noopener" href="evidence/sound-cost.txt">设备和开关记录</a></p>
+<h3 id="performance-help">CPU 和 GPU 对照</h3><section class="perf" aria-label="本机性能实测"><div class="perf-box" data-unit=" μs" id="ray-comparison">
+<strong>同一批射线，哪种处理更快？</strong><div class="perf-buttons" role="group" aria-label="同一批射线，哪种处理更快？"><button type="button" data-points="2.345 0.357 42.835 74.235" aria-pressed="false">4 条</button><button type="button" data-points="11.203 2.483 50.45 83.092" aria-pressed="true">24 条</button><button type="button" data-points="35.614 7.559 48.335 85.795" aria-pressed="false">84 条</button><button type="button" data-points="116.621 23.689 54.99 88.315" aria-pressed="false">256 条</button><button type="button" data-points="589.58 191.675 58.034 92.524" aria-pressed="false">1024 条</button><button type="button" data-points="1224.748 395.655 61.607 98.876" aria-pressed="false">2048 条</button></div>
+<div aria-live="polite" aria-atomic="true"><div class="perf-row"><span>Java 路径代码</span><div><i style="width:13.4826%"></i></div><b>11.203 μs</b></div><div class="perf-row"><span>C 对照程序</span><div><i style="width:2.9883%"></i></div><b>2.483 μs</b></div><div class="perf-row"><span>GPU 网格常驻</span><div><i style="width:60.7158%"></i></div><b>50.450 μs</b></div><div class="perf-row"><span>GPU 更新网格</span><div><i style="width:100.0000%"></i></div><b>83.092 μs</b></div></div><p>按中位耗时比较，数值越小越快。游戏每刻通常推进四条共享反射路径，整组共 24 条。这里仅测第一次碰撞，GPU 两组均包含结果读回。</p></div><div class="perf-box" data-unit="%" id="dsp-comparison">
+<strong>改变声源数量，混响占用多少单核时间？</strong><div class="perf-buttons" role="group" aria-label="改变声源数量，混响占用多少单核时间？"><button type="button" data-points="0.27189 0.10312" aria-pressed="false">1 路 · 固定</button><button type="button" data-points="0.21504 0.12255" aria-pressed="false">1 路 · 切换</button><button type="button" data-points="1.53764 0.72492" aria-pressed="false">7 路 · 固定</button><button type="button" data-points="1.58597 0.90732" aria-pressed="true">7 路 · 切换</button><button type="button" data-points="1.4807 0.83947" aria-pressed="false">7 路 · 切换 · 慢帧</button></div>
+<div aria-live="polite" aria-atomic="true"><div class="perf-row"><span>Java 回退</span><div><i style="width:100.0000%"></i></div><b>1.586%</b></div><div class="perf-row"><span>AVX2 加速</span><div><i style="width:57.2092%"></i></div><b>0.907%</b></div></div><p>48 kHz。固定组持续模拟音乐厅，切换组每两页改变一次实测声路。常规每页约 71 毫秒，慢帧约 125 毫秒。仅计混响和复制。</p></div><div class="perf-box" data-unit="%" id="mixer-comparison">
+<strong>七台唱片机混播三首，游戏声音线程用多少 CPU？</strong><div class="perf-buttons" role="group" aria-label="七台唱片机混播三首，游戏声音线程用多少 CPU？"><button type="button" data-points="0.9128 2.417 2.3957 1.8104" aria-pressed="true">中位数</button><button type="button" data-points="0.99795 2.12306 2.43822 1.61045" aria-pressed="false">第 1 轮</button><button type="button" data-points="0.83854 2.50396 2.30587 1.7862" aria-pressed="false">第 2 轮</button><button type="button" data-points="0.83821 2.43552 2.37107 1.83462" aria-pressed="false">第 3 轮</button><button type="button" data-points="0.98715 2.3984 2.42034 2.09436" aria-pressed="false">第 4 轮</button></div>
+<div aria-live="polite" aria-atomic="true"><div class="perf-row"><span>关闭混响</span><div><i style="width:37.7658%"></i></div><b>0.913%</b></div><div class="perf-row"><span>轻量 · AVX2</span><div><i style="width:100.0000%"></i></div><b>2.417%</b></div><div class="perf-row"><span>追踪 · Java</span><div><i style="width:99.1187%"></i></div><b>2.396%</b></div><div class="perf-row"><span>追踪 · AVX2</span><div><i style="width:74.9028%"></i></div><b>1.810%</b></div></div><p>同一客户端，原版定向音频开启。每轮经过同一组位置，轮换四种模式的测试顺序。数值为游戏声音线程占用的单核时间，不含游戏主线程、解码、设备混音和渲染。</p></div></section>
+<p>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz，NVIDIA GeForce RTX 3050 Ti Laptop GPU。合成 64 × 32 × 64 格场景，以下为各批次射线首次撞击的中位耗时，单位为微秒。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>射线数</th>
+<th>Java DDA</th>
+<th>C 对照</th>
+<th>GPU 网格常驻</th>
+<th>GPU 更新网格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>2.345</td>
+<td>0.357</td>
+<td>42.835</td>
+<td>74.235</td>
+</tr>
+<tr>
+<td>24</td>
+<td>11.203</td>
+<td>2.483</td>
+<td>50.45</td>
+<td>83.092</td>
+</tr>
+<tr>
+<td>84</td>
+<td>35.614</td>
+<td>7.559</td>
+<td>48.335</td>
+<td>85.795</td>
+</tr>
+<tr>
+<td>256</td>
+<td>116.621</td>
+<td>23.689</td>
+<td>54.99</td>
+<td>88.315</td>
+</tr>
+<tr>
+<td>1024</td>
+<td>589.58</td>
+<td>191.675</td>
+<td>58.034</td>
+<td>92.524</td>
+</tr>
+<tr>
+<td>2048</td>
+<td>1224.748</td>
+<td>395.655</td>
+<td>61.607</td>
+<td>98.876</td>
+</tr>
+</tbody>
+</table></div>
+<p>本实现将听者周围的 24 条共享路径拆到多刻，每刻推进四条。四条射线的首次碰撞，Java 为 2.345 微秒，显卡网格常驻为 42.835 微秒。即使一口气处理 24 条，Java 也只用 11.203 微秒，显卡往返需要 50.45 微秒。大批量射线可以摊薄提交和读回的成本。游戏里采用客户端 CPU，无需 OpenCL。</p>
+<p>C 与 GPU 以相同输入逐次核对命中格，测量 121 次。GPU 网格常驻一栏包含射线传入和结果读回，更新组另含 128 KiB 网格传输，均不含从游戏区块整理网格的时间。Java 使用正式射线代码和双精度坐标。完整反射路径还会检查材质、薄面和连通性。该对照只能描述这台设备和本次工作量。<a target="_blank" rel="noopener" href="evidence/geometry.json">几何对照原始数据</a></p>
+<h2>十种环境与原生加速</h2>
+<p><a href="环境试听.html">55 段离线对照</a> · <a target="_blank" rel="noopener" href="evidence/quality.json">双客户端实测</a> · <a target="_blank" rel="noopener" href="evidence/room-lab.json">混响器单独测量</a> · <a target="_blank" rel="noopener" href="evidence/quality.txt">授权和声音开关记录</a></p>
+<p><strong>高负载下的例外。</strong> 1.0.2 在环境切换时曾记录到 644 毫秒的帧间隔。1.0.3 第三次试玩包在并发压测中也出现过 528 毫秒的间隔，随后重建了播放游标，沿用原授权和音频响应。两次均未通过全程保持同一游标的检查，未计入下表。本次正式包通过相同检查。极端负载下仍可能听到短暂断续。<a target="_blank" rel="noopener" href="evidence/baseline/quality-overload.txt">1.0.2 日志</a> · <a target="_blank" rel="noopener" href="evidence/baseline/quality-overload-103.txt">第三次试玩包日志</a></p>
+<p>大厅在默认 65% 强度下，原版混音器中 240–580 毫秒窗口的尾音能量是试玩版的 <strong>6.62 倍</strong>，提高 8.21 dB。切到 100% 后，这段能量再提高到默认值的 2.37 倍。两档直达声的峰值分别为 15591 和 15592。尾音能量不能直接换算成人感知的响度倍数。天窗、低梁和玻璃墙带开口仍能识别高厅，靠近侧墙后第一组早期反射提前。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>环境</th>
+<th>首个返回 ms</th>
+<th>低频 s</th>
+<th>中频 s</th>
+<th>高频 s</th>
+<th>新版差值 dB</th>
+<th>试玩版差值 dB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>旷野</td>
+<td>1.208</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>-39.814</td>
+<td>-43.199</td>
+</tr>
+<tr>
+<td>林地</td>
+<td>1.208</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>-32.523</td>
+<td>-32.644</td>
+</tr>
+<tr>
+<td>山壁</td>
+<td>1.208</td>
+<td>0.413</td>
+<td>—</td>
+<td>—</td>
+<td>-28.353</td>
+<td>-30.552</td>
+</tr>
+<tr>
+<td>羊毛房</td>
+<td>13.646</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>-38.964</td>
+<td>-30.289</td>
+</tr>
+<tr>
+<td>木屋</td>
+<td>13.646</td>
+<td>0.789</td>
+<td>0.778</td>
+<td>—</td>
+<td>-18.45</td>
+<td>-21.77</td>
+</tr>
+<tr>
+<td>石室</td>
+<td>13.646</td>
+<td>0.869</td>
+<td>0.882</td>
+<td>0.478</td>
+<td>-14.542</td>
+<td>-17.936</td>
+</tr>
+<tr>
+<td>音乐厅</td>
+<td>28.0</td>
+<td>2.333</td>
+<td>1.559</td>
+<td>0.257</td>
+<td>-11.122</td>
+<td>-16.922</td>
+</tr>
+<tr>
+<td>岩洞</td>
+<td>48.0</td>
+<td>3.343</td>
+<td>2.076</td>
+<td>0.278</td>
+<td>-11.324</td>
+<td>-15.864</td>
+</tr>
+<tr>
+<td>隧道</td>
+<td>6.833</td>
+<td>1.623</td>
+<td>1.439</td>
+<td>0.623</td>
+<td>-14.21</td>
+<td>-16.06</td>
+</tr>
+<tr>
+<td>水下</td>
+<td>0.833</td>
+<td>1.221</td>
+<td>1.074</td>
+<td>—</td>
+<td>-1.356</td>
+<td>-2.008</td>
+</tr>
+</tbody>
+</table></div>
+<p>三频段按合成脉冲 110–325 Hz、430–1250 Hz、3–6.4 kHz 分析，从下降 5 到 25 dB 的斜率外推衰减 60 dB 所需时间。短声没有足够拟合区间时用横线表示。差值为处理后波形减去同一原声后的能量相对于原声能量的分贝值，水下包含低通带来的变化。这组单声道对照来自游戏内实测环境参数，未经过声卡和原版空间定位。</p>
+<p>离线页面使用同一个合成敲击。23 段单声道样本包括十种环境的新旧对照、两份满强度大厅和原声，另有八种场景各四段实际游戏双声道输出。试玩版对照以 <code>3235e0ae60a88d99b469be6e7cfd6605906eb5d20359014cc782c8aac981dfbf</code> 为基准，11 段历史样本均按原始 SHA-256 核对。没有嵌入歌曲或商业空间脉冲响应。</p>
+<h3>SIMD 开销</h3>
+<p>先按游戏启用追踪后的实际缓冲长度测量。下表使用 48 kHz 单声道，计入每台的 PCM 复制、参数过渡、处理器选择和混响。每批包含表中所列全部声源。固定组使用高厅的参数，切换组每两页更换一组实测参数，覆盖直达、天花板反射、关门、石墙、左右门洞及转角。最后一行使用慢帧时临时加长的缓冲。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>路数</th>
+<th>声路参数</th>
+<th>每页 ms</th>
+<th>Java 单核</th>
+<th>AVX2 单核</th>
+<th>加速比</th>
+<th>AVX2 每批 P99 μs</th>
+<th>AVX2 每批堆分配 B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>固定</td>
+<td>71.42</td>
+<td>0.272%</td>
+<td>0.103%</td>
+<td>2.64 倍</td>
+<td>81.188</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>切换</td>
+<td>71.42</td>
+<td>0.215%</td>
+<td>0.123%</td>
+<td>1.75 倍</td>
+<td>142.467</td>
+<td>5.67</td>
+</tr>
+<tr>
+<td>7</td>
+<td>固定</td>
+<td>71.42</td>
+<td>1.538%</td>
+<td>0.725%</td>
+<td>2.12 倍</td>
+<td>594.947</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>切换</td>
+<td>71.42</td>
+<td>1.586%</td>
+<td>0.907%</td>
+<td>1.75 倍</td>
+<td>1101.81</td>
+<td>39.67</td>
+</tr>
+<tr>
+<td>7</td>
+<td>切换</td>
+<td>125.0</td>
+<td>1.481%</td>
+<td>0.839%</td>
+<td>1.76 倍</td>
+<td>1604.999</td>
+<td>123.3</td>
+</tr>
+</tbody>
+</table></div>
+<p><a target="_blank" rel="noopener" href="evidence/path-benchmark.json">短缓冲基准</a>使用 3 个独立 JVM，各组分别预热 84 批，再测 240 批，表内取各轮的中位数。逐一比对 94,136,256 个采样点，两个实现的输出字节完全一致。P99 表示第 99 百分位线程 CPU 时间。堆分配不包含已分配的直接缓冲、原生内存、输入准备或场景求解。整机帧率和耗电取决于其他工作负载。</p>
+<p>再用固定六分之一秒的音频页，比较更多采样率和指令集。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>采样率 Hz</th>
+<th>路数</th>
+<th>环境参数</th>
+<th>Java</th>
+<th>原生标量</th>
+<th>SSE2</th>
+<th>AVX2</th>
+<th>AVX2 对 Java 加速比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>44100</td>
+<td>1</td>
+<td>固定</td>
+<td>0.342%</td>
+<td>0.241%</td>
+<td>0.181%</td>
+<td>0.176%</td>
+<td>1.91 倍</td>
+</tr>
+<tr>
+<td>44100</td>
+<td>7</td>
+<td>固定</td>
+<td>2.345%</td>
+<td>1.632%</td>
+<td>1.222%</td>
+<td>1.211%</td>
+<td>1.91 倍</td>
+</tr>
+<tr>
+<td>48000</td>
+<td>1</td>
+<td>固定</td>
+<td>0.355%</td>
+<td>0.249%</td>
+<td>0.191%</td>
+<td>0.182%</td>
+<td>1.94 倍</td>
+</tr>
+<tr>
+<td>48000</td>
+<td>7</td>
+<td>固定</td>
+<td>2.665%</td>
+<td>1.855%</td>
+<td>1.353%</td>
+<td>1.347%</td>
+<td>1.95 倍</td>
+</tr>
+<tr>
+<td>96000</td>
+<td>1</td>
+<td>固定</td>
+<td>0.721%</td>
+<td>0.516%</td>
+<td>0.374%</td>
+<td>0.373%</td>
+<td>1.91 倍</td>
+</tr>
+<tr>
+<td>96000</td>
+<td>7</td>
+<td>固定</td>
+<td>5.267%</td>
+<td>3.764%</td>
+<td>2.743%</td>
+<td>2.706%</td>
+<td>1.93 倍</td>
+</tr>
+<tr>
+<td>192000</td>
+<td>1</td>
+<td>固定</td>
+<td>1.508%</td>
+<td>1.074%</td>
+<td>0.810%</td>
+<td>0.777%</td>
+<td>1.93 倍</td>
+</tr>
+<tr>
+<td>192000</td>
+<td>7</td>
+<td>固定</td>
+<td>10.487%</td>
+<td>7.339%</td>
+<td>5.633%</td>
+<td>5.424%</td>
+<td>1.91 倍</td>
+</tr>
+<tr>
+<td>48000</td>
+<td>7</td>
+<td>变化</td>
+<td>2.715%</td>
+<td>1.934%</td>
+<td>1.578%</td>
+<td>1.566%</td>
+<td>1.70 倍</td>
+</tr>
+</tbody>
+</table></div>
+<p>各列为所需单核时间占比，含 PCM 复制和混响。独立 JVM 运行 3 轮，取各轮中位数。比较了 263,390,400 个参照采样点，三种原生实现相对 Java 的非一致采样数均为 0。基准使用六分之一秒音频页，游戏中的声路追踪会使用更短的自适应队列。几何、I/O、解码、OpenAL 和整机耗电没有计入。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="evidence/native-benchmark.json">原生基准</a> · <a target="_blank" rel="noopener" href="evidence/reverb-benchmark.json">Java 混响压力测量</a>。在同一游戏场景内切换 Java 和原生处理，实测大厅尾音能量相差 0.007%，音频会话、解码窗口和游标均保留。</li>
+<li><a target="_blank" rel="noopener" href="evidence/native-health.json">加载与故障回退</a>。加速关闭、JNI 访问受限、临时路径不可写和文件损坏时均使用 Java，每种情况核对 96,000 个样本。</li>
+<li><a target="_blank" rel="noopener" href="evidence/native-cross.json">跨架构测试</a>。Linux x86-64 运行游戏，Linux x86 与 x86-64 执行数值测试。Windows 两种 x86 架构通过 Wine，Linux 与 Android 的 ARM64 库通过 QEMU 和 Linux 加载器。另测仅支持 SSE2 的模拟环境。macOS 两种库仅核对构建、格式和导出，没有在 Mac 上运行。Windows 和手机没有真机游戏实测。</li>
+<li><a target="_blank" rel="noopener" href="evidence/platforms.json">平台偏好</a>。桌面默认开启路径追踪，模拟 PojavLauncher 标记时默认关闭。用缺字段旧设置进入游戏、修改、重启和恢复默认设置，核对两种平台值。原生加速独立默认开启。</li>
+</ul>
+<h3>七路混响缓冲占用</h3>
+<p>回放十种实测环境，每个场景持续 14 页音频。七台同时进入室内、走到旷野、在水下收听。逐页核对原生版与 Java 的输出，共 130,209,660 个采样点。每 14 页读取一次七个混响器仍持有的数组和直接缓冲容量。下表单位为 MiB，时长为每个声源处理的音频秒数。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>采样率 Hz</th>
+<th>每路秒数</th>
+<th>原生旷野</th>
+<th>原生长尾</th>
+<th>Java 旷野</th>
+<th>Java 长尾</th>
+<th>切换时两套共存</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>44100</td>
+<td>30.0</td>
+<td>0.442</td>
+<td>0.911</td>
+<td>0.438</td>
+<td>0.904</td>
+<td>1.867</td>
+</tr>
+<tr>
+<td>48000</td>
+<td>180.0</td>
+<td>0.442</td>
+<td>0.952</td>
+<td>0.438</td>
+<td>0.945</td>
+<td>1.953</td>
+</tr>
+<tr>
+<td>96000</td>
+<td>30.0</td>
+<td>0.880</td>
+<td>1.895</td>
+<td>0.875</td>
+<td>1.889</td>
+<td>3.897</td>
+</tr>
+<tr>
+<td>192000</td>
+<td>30.0</td>
+<td>1.755</td>
+<td>3.782</td>
+<td>1.750</td>
+<td>3.776</td>
+<td>7.783</td>
+</tr>
+</tbody>
+</table></div>
+<p>走到旷野后，反射声逐渐衰减，长尾缓冲随之释放。各次重回同类场景的容量相同。运行中切换 Java 和原生混响时，两套处理器在第一批音频中共同工作，第二批结束时只保留新处理器。统计只包含混响器当前引用的数组数据区和直接缓冲容量，不含等待回收的内存、对象头、动态库、音频流、解码、设备混音和游戏其他内存。该数字不能当作整个模组的内存增量。<a target="_blank" rel="noopener" href="evidence/room-footprint.json">逐项字节数和测量范围</a></p>
+<h2>多人播放、暂停和网络</h2>
+<ul>
+<li>双客户端分别在唱片机附近与 32 格处收听。后加入者第一次读到 10631 毫秒的播放位置，两端估计的起始时刻相差 194 毫秒。进出维度和卸载区块后，恢复时读到 25425 毫秒的位置。两端是分次读取，这些值受客户端渲染与校时影响，不代表端到端听觉延迟。<a target="_blank" rel="noopener" href="evidence/http-multiplayer.json">回环实测</a> · <a target="_blank" rel="noopener" href="evidence/local-multiplayer.json">本地输入对照</a> · <a target="_blank" rel="noopener" href="evidence/playback.txt">实际声音通道</a></li>
+<li>原版唱片距离 64 格。两台同时播放时，各自 OpenAL 增益为 1.0，将唱片分类调到一半后均为 0.5。声道总和沿用游戏混音。分别测试<a target="_blank" rel="noopener" href="evidence/spatial.json">左右声道</a>、<a target="_blank" rel="noopener" href="evidence/spatial-hrtf.json">原版 HRTF</a>、<a target="_blank" rel="noopener" href="evidence/direction.json">切换设备</a>、<a target="_blank" rel="noopener" href="evidence/levels.json">普通混音</a>和<a target="_blank" rel="noopener" href="evidence/levels-hrtf.json">定向混音</a>。缩放 4 倍时，<a href="screenshots/captions-item.png">物品名与多行字幕</a>分别显示在独立高度。字幕开关、同曲多位置、转身、静音和退出清理见<a target="_blank" rel="noopener" href="evidence/subtitles.json">字幕记录</a>。</li>
+</ul>
+<figure><a target="_blank" rel="noopener" href="evidence/direction.svg" title="查看原图"><img loading="lazy" width="728" height="287" alt="原地转身时两条声道的变化" src="evidence/direction.svg"></a><figcaption>原地转身时两条声道的变化</figcaption></figure>
+<figure><a target="_blank" rel="noopener" href="evidence/distance.svg" title="查看原图"><img loading="lazy" width="728" height="310" alt="同一声源在不同距离的衰减" src="evidence/distance.svg"></a><figcaption>同一声源在不同距离的衰减</figcaption></figure>
+<h3>两台客户端实际输出的时间差</h3>
+<p>甲固定在距唱片机水平四格处。乙从范围外走入，再向远处移动。两台客户端各自将原版混音器的输出写入测试录音，使用同一段合成噪声的左声道做互相关，取最匹配位置的时间差绝对值。相对电平为乙和甲的双声道平均 RMS 之比。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>输出模式</th>
+<th>乙距声源的水平距离（格）</th>
+<th>相对电平</th>
+<th>录音时间差（毫秒）</th>
+<th>相关系数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>立体声</td>
+<td>4</td>
+<td>0.997</td>
+<td>28.7</td>
+<td>0.9756</td>
+</tr>
+<tr>
+<td>立体声</td>
+<td>32</td>
+<td>0.538</td>
+<td>28.7</td>
+<td>0.9784</td>
+</tr>
+<tr>
+<td>立体声</td>
+<td>56</td>
+<td>0.134</td>
+<td>28.7</td>
+<td>0.9623</td>
+</tr>
+<tr>
+<td>原版定向音频</td>
+<td>4</td>
+<td>1.005</td>
+<td>136.3</td>
+<td>0.9370</td>
+</tr>
+<tr>
+<td>原版定向音频</td>
+<td>32</td>
+<td>0.593</td>
+<td>136.4</td>
+<td>0.8766</td>
+</tr>
+<tr>
+<td>原版定向音频</td>
+<td>56</td>
+<td>0.148</td>
+<td>136.4</td>
+<td>0.8967</td>
+</tr>
+</tbody>
+</table></div>
+<p>两台客户端在同一台电脑上通过回环地址连接。测量包含加入时机、解码、游戏声音队列和分批写入录音的影响。玩家会接上同一段播放进度，设备间仍会有时间差。这里没有测量实际耳机的输出延迟、异地网络或音源服务的响应时间。</p>
+<h3>同一首歌反复进出播放范围</h3>
+<p>上表的两种模式分开启动，单轮数据无法区分启动时机和定向音频的影响。为此让两台客户端在同一个世界听同一张典藏唱片，持续开启声学路径追踪。两人先离开 64 格范围，随后一前一后回到同一格。按立体声、定向、定向、立体声的顺序轮换，每组四次，每人轮流晚到。首次播放单列，后续 16 次只使用各自最初的一次授权和一条音频流。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>每种模式 8 次</th>
+<th>进度差中位数</th>
+<th>录音差中位数</th>
+<th>校正后中位数</th>
+<th>校正后范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>立体声</td>
+<td>3.5</td>
+<td>9.8</td>
+<td>7.8</td>
+<td>1.0–101.0</td>
+</tr>
+<tr>
+<td>原版定向音频</td>
+<td>7.5</td>
+<td>11.3</td>
+<td>9.9</td>
+<td>0.3–35.9</td>
+</tr>
+</tbody>
+</table></div>
+<p>单位均为毫秒。首次播放的录音差绝对值为 27.0，校正后为 52.4。进度差按各客户端播放位置与读取时刻估算。录音差按两个文件的实际波形匹配。由于录音文件按块写入，起始位置可能落在不同批次，校正值用测量期间两边累计写入帧数之差的平均值估计这个偏差。校正只用于分析，不改变播放或游戏设置。<a target="_blank" rel="noopener" href="evidence/alignment.json">逐轮数据</a> · <a target="_blank" rel="noopener" href="evidence/alignment.txt">声道状态与请求</a></p>
+<h3>同曲与混播</h3>
+<p><strong>通道占用和界面复测。</strong> 首次混播测试中，原版背景音乐在预留声道后启动。八个流式声道被背景音乐、测试预留、试听和五个世界声源用满，未满足测试预期的六个世界声源。原条件复测时只有预留和试听占用两个声道，六个世界声源正常出声。另一次双管理员测试在移出典藏的两次点击间隔了约五秒，超过四秒确认时限，条目和配方保留。保持相同操作重测，在时限内确认后双方均收到更新。<a target="_blank" rel="noopener" href="evidence/baseline/ui-overlap-103.txt">首次日志节选</a> · <a target="_blank" rel="noopener" href="evidence/many-boxes.txt">混播复测</a> · <a target="_blank" rel="noopener" href="evidence/admin.json">双管理员复测</a></p>
+<p>同曲同档四台共用一条流、一个解码窗口。七台三曲按文件共用三条流，错峰进度使用独立窗口。十四台同时取出前排七张，后排接上进度。四十台八曲时跟踪最多 32 台，优先播放七首，移动后只增加一首，折返复用数据。试听单独申请授权并临时静音本机外界声音。其他玩家仍能听到原有内容。<a href="#mix-help">逐步查看请求变化</a> · <a target="_blank" rel="noopener" href="evidence/many-boxes.json">原始数据</a> · <a target="_blank" rel="noopener" href="evidence/preview-focus.json">试听独占</a></p>
+<figure><a target="_blank" rel="noopener" href="evidence/streams.svg" title="查看原图"><img loading="lazy" width="728" height="341" alt="播放声道数与请求流数" src="evidence/streams.svg"></a><figcaption>播放声道数与请求流数</figcaption></figure>
+<p>模拟主线程卡住 1750 毫秒。六台三曲、打开定向音频并同时试听两轮的最低分段 RMS 分别为 97.2297 和 16.7989，播放游标和网络请求数未变化。<a target="_blank" rel="noopener" href="evidence/baseline/frame-stalls-previous.txt">旧版故障</a> · <a target="_blank" rel="noopener" href="evidence/frame-stalls.json">本次测量</a></p>
+<h3>长帧中的服务器校时</h3>
+<p>特意让服务器的五秒校时包落在主线程卡顿期间。修复前，声音线程继续播放，主线程恢复后才处理校时包，七路游标全部重建。与实际经过时间相比，进度少走了 2012–2195 毫秒。现在解包时即记录本机单调时钟，处理时计入排队时间，排除单人暂停。时间戳不通过网络传输。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>轮次</th>
+<th>长帧 ms</th>
+<th>包已排队至少 ms</th>
+<th>最大进度误差 ms</th>
+<th>重建游标数</th>
+<th>检测窗口数</th>
+<th>静音窗口数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2600</td>
+<td>2174</td>
+<td>0</td>
+<td>0</td>
+<td>200</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2600</td>
+<td>2055</td>
+<td>0</td>
+<td>0</td>
+<td>200</td>
+<td>0</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2601</td>
+<td>2087</td>
+<td>0</td>
+<td>0</td>
+<td>200</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>每轮播放七台典藏唱片机、三首合成信号。原版定向音频开启。比较各声源的进度增量与本机时钟，另按每 20 毫秒一个窗口检查游戏双声道混音。全程三次授权和三条音频响应。进度差用于判断是否回退，不代表设备的输出延迟。<a target="_blank" rel="noopener" href="evidence/baseline/pulse-previous.json">修复前</a> · <a target="_blank" rel="noopener" href="evidence/pulse.json">修复后</a> · <a target="_blank" rel="noopener" href="evidence/pulse.txt">校时记录</a></p>
+<h3>后台工作线程被占用</h3>
+<p>洌泉副本的一次初始加载中，暂停时有一条典藏声道已经停止。录音显示另一条声道仍在播放，进入暂停菜单后保持静音。为单独检验补充缓冲的调度，两个版本分别使用对应的专服与测试模组，保持相同场景与原版定向音频设置，令 JVM 公共线程池的两个工作线程同时等待，并让渲染线程休眠。先用标准版和典藏版各一台，再用七台典藏版。下表的播放数取自下一次渲染前对 OpenAL 的查询。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>渲染停顿 ms</th>
+<th>声道总数</th>
+<th>修复前仍播放</th>
+<th>修复后仍播放</th>
+<th>修复前静音窗口</th>
+<th>修复后静音窗口</th>
+<th>新版重建游标数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>540</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1750</td>
+<td>7</td>
+<td>0</td>
+<td>7</td>
+<td>73</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2600</td>
+<td>7</td>
+<td>0</td>
+<td>7</td>
+<td>120</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>每个窗口 20 毫秒。两路混音时仅有一条声道停止，整体未静音，因此还要逐一核对声道和已写入的字节。旧客户端 <code>433bd587931a86fa3ed6787323863a236fc65d32ffbf037d7b8f6ee8217347e6</code> 依赖公共线程池的延时任务。新版共用一个独立计时线程，只向游戏原有的声音线程提交补缓冲操作。三组测试期间均只观察到一个计时线程。全部取碟或长时间暂停后为零，重新播放恢复为一个。此机制不能消除设备本身的阻塞、缺失的音频数据或系统级停顿。</p>
+<p><a target="_blank" rel="noopener" href="evidence/baseline/workers-previous.json">旧客户端</a> · <a target="_blank" rel="noopener" href="evidence/workers.json">修复后</a> · <a target="_blank" rel="noopener" href="evidence/workers.txt">逐声道记录</a> · <a target="_blank" rel="noopener" href="evidence/pause.txt">长暂停</a></p>
+<h3>暂停、恢复与网络联动</h3>
+<p>单人游戏在暂停、切出窗口、切回、再切出、再切回期间维持静音，未出现读头倒退。实测包含普通环境、Dynamic FPS 及洌泉副本。多人游戏切出窗口继续按服务器时间走。单独停止声道或释放整个混音器后能重建丢失的声音。显式停止、取碟和破坏仍终止播放。试听通道丢失后点击重试，从 1192 毫秒附近的 2335 毫秒重新开始，没有新增媒体请求。<a target="_blank" rel="noopener" href="evidence/pause.json">暂停记录</a> · <a target="_blank" rel="noopener" href="evidence/focus.json">窗口焦点</a> · <a target="_blank" rel="noopener" href="evidence/recovery.json">断声恢复</a></p>
+<figure><a target="_blank" rel="noopener" href="evidence/pause-focus.svg" title="查看原图"><img loading="lazy" width="728" height="310" alt="暂停后切换窗口的历史对照" src="evidence/pause-focus.svg"></a><figcaption>暂停后切换窗口的历史对照</figcaption></figure>
+<p><strong>ZstdNet。</strong> 使用 <code>zstdnet-26.2-fabric-1.4.2-m2.6.jar</code>。在隔离回环网络分别测试未安装、安装后直连、代理压缩、普通玩家与压缩玩家同服、断线重进。该版本的压缩端口拒绝普通登录，未装者通过同一世界的原版入口进入。七台三曲每名玩家各请求三份音频响应，代理计数只反映游戏连接。正式包不创建代理，也不转发音频。<a target="_blank" rel="noopener" href="evidence/zstdnet.json">联动数据</a> · <a target="_blank" rel="noopener" href="evidence/zstdnet.txt">日志</a></p>
+<p>未调谐的同曲七台协议样本由此前 1358 字节 JSON 缩至首次 131 字节，后续校时 87 字节。两端都支持 <code>mix_v3</code> 时，每个调谐起播条目额外发送一个 1–5 字节的本轮编号，后续校时和停止不附加该编号。以上均为编解码器的负载长度，不包括网络封装或其他模组的数据。<a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.MixPacketTest.xml">数据包测试</a></p>
+<h2>界面、物品与整合包</h2>
+<ul>
+<li>在精简客户端和洌泉副本测试 Jade 26.2.11+fabric。点击播放设置的 Jade 入口，切换「刻录机状态」和「唱片机播放信息」。检查空机、绑定、刻录进度、成品、标准版、典藏版、处理后端、取碟和正常播完。重启后仍能识别未取出的成品和结束的唱片。两种提示产生的额外授权与音频请求均为零。<a href="screenshots/jade-config.png">设置</a> · <a href="screenshots/jade-working.png">刻录中</a> · <a href="screenshots/jade-collector.png">唱片机</a> · <a target="_blank" rel="noopener" href="evidence/jade-pack.json">洌泉副本</a></li>
+<li>潜行绑定不扣碟，手持空白唱片开始一次工作。5–15 秒的服务端计时内拒绝并发重复操作，完成后右键掉出一张标准版。覆盖中途拆机、重启、权限变化、网络超时和黑白名单。默认关闭基础配方，OP 分别编辑四种基础物品的配方与开关，工作台与 JEI 跟随服务端更新。<a target="_blank" rel="noopener" href="evidence/engraver-detail.png">四态对比</a> · <a target="_blank" rel="noopener" href="evidence/engraver.txt">刻录日志</a> · <a target="_blank" rel="noopener" href="evidence/recipes.txt">配方日志</a></li>
+<li>JEI 30.35.0.223、30.48.0.244 及完整整合包检查在线加入与移出曲库、创造搜索、JEI 项目和有序配方。旧版 <code>e62d721a0af9a7b44fd23e0a45d04c1546534687e04a371bb53dbe70912cca70</code> 的缺失结果作为<a target="_blank" rel="noopener" href="evidence/baseline/items-1.0.0.json">历史基线</a>。典藏唱片机沿用原版模型、格栅四角小铆钉与槽口细边，测试同位置切换和重载。<a target="_blank" rel="noopener" href="evidence/jei.txt">JEI 记录</a> · <a target="_blank" rel="noopener" href="evidence/cabinet-detail.png">材质比较</a></li>
+<li>FTB Quests 实机建立奖励、保存并重启，在选择器识别独立歌曲。误配的标准版不能领取，改为典藏版后原资格仍可领取。移出曲库、重进和从 1.0.0 测试世界升级后，已发物品保留资料和版本。以实际写出的物品片段核对<a href="examples/ftb-collector.json5">奖励示例</a>。<a target="_blank" rel="noopener" href="evidence/ftb.txt">FTB 日志</a> · <a target="_blank" rel="noopener" href="evidence/restart.json">重启</a> · <a target="_blank" rel="noopener" href="evidence/upgrade.json">升级</a></li>
+<li>搜索、双击、按键、队列、试听失败提示、重试和最小界面尺寸均在真实画面操作。收藏与历史只写入客户端。过滤默认关闭，按本次页面和已有详情判断。切换筛选不逐首联网探测。<a target="_blank" rel="noopener" href="evidence/interactions.json">报错记录</a> · <a target="_blank" rel="noopener" href="evidence/library.json">本机曲库</a> · <a target="_blank" rel="noopener" href="evidence/song-filter.json">筛选计数</a></li>
+<li>洌泉副本统计到 130 个额外 JAR，排除正式包和探针。测试复制模组文件并生成临时配置，不使用原账号或原存档。<a target="_blank" rel="noopener" href="evidence/environment.txt">环境版本</a> · <a target="_blank" rel="noopener" href="evidence/pack.json">整合包</a></li>
+</ul>
+<h3>网易云验证边界</h3>
+<p>联网只读公开曲目资料、封面与授权应答。样本中热歌 200 首、新歌 100 首、飙升 100 首、歌单 30 项。核对名称搜索、ID 和分享链接，使用真实元数据完成 OP 发碟、曲库持久化及实体刻录。公开授权样本解析到标准版 M4A 64 kbps、典藏版 MP3 320 kbps。该检查访问媒体文件 0 次。授权、码率和可用曲目会随平台、地区和时间变化。<a target="_blank" rel="noopener" href="evidence/metadata.json">目录</a> · <a target="_blank" rel="noopener" href="evidence/live-server.json">发放与刻录</a> · <a target="_blank" rel="noopener" href="evidence/grant.json">授权摘要</a></p>
+<p>音频链路使用本机生成的宽带噪声、粉红噪声和脉冲。实测标准版选低档、典藏版选高档、双版本指向同一文件时合并、AAC 损坏和格式不兼容时跳档、全部不兼容时明确提示、24 位 FLAC、试听片段边界和超时恢复。没有取回受保护的歌曲，未把真实版权音频播放计为通过项。</p>
+<h2>兼容性与复建</h2>
+<p>每个客户端格按「未安装、20.0.0、20.0.4、20.0.5」四种 Mod Menu 组合运行。每组都检查默认未指定、绑定、解除绑定、进入设置、试听、拖动和暂停。管理权限另在多人专服检查。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>Loader</th>
+<th>API 0.154.0 专服</th>
+<th>客户端</th>
+<th>API 0.161.2 专服</th>
+<th>客户端</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.19.3</td>
+<td><a target="_blank" rel="noopener" href="evidence/gametest/cvsig0193a01540.xml">22/22</a></td>
+<td>4/4</td>
+<td><a target="_blank" rel="noopener" href="evidence/gametest/cvsig0193a01612.xml">22/22</a></td>
+<td>4/4</td>
+</tr>
+<tr>
+<td>0.19.4</td>
+<td><a target="_blank" rel="noopener" href="evidence/gametest/cvsig0194a01540.xml">22/22</a></td>
+<td>4/4</td>
+<td><a target="_blank" rel="noopener" href="evidence/gametest/cvsig0194a01612.xml">22/22</a></td>
+<td>4/4</td>
+</tr>
+<tr>
+<td>0.19.5</td>
+<td><a target="_blank" rel="noopener" href="evidence/gametest/cvsig0195a01540.xml">22/22</a></td>
+<td>4/4</td>
+<td><a target="_blank" rel="noopener" href="evidence/gametest/cvsig0195a01612.xml">22/22</a></td>
+<td>4/4</td>
+</tr>
+<tr>
+<td>0.20.1</td>
+<td><a target="_blank" rel="noopener" href="evidence/gametest/cvsig0201a01540.xml">22/22</a></td>
+<td>4/4</td>
+<td><a target="_blank" rel="noopener" href="evidence/gametest/cvsig0201a01612.xml">22/22</a></td>
+<td>4/4</td>
+</tr>
+</tbody>
+</table></div>
+<p>每份专服 XML 包含 21 个本模组用例和 1 项原版自检。另启仅装正式模组与 Fabric API 的专服，检查初次加载和配置重载。版本下限在 Loader 0.19.2 的真实启动日志中验证。<a target="_blank" rel="noopener" href="evidence/minimum.txt">最低版本提示</a> · <a target="_blank" rel="noopener" href="evidence/minimal-server.json">基础专服</a> · <a target="_blank" rel="noopener" href="evidence/clients-full.json">完整客户端矩阵</a> · <a target="_blank" rel="noopener" href="evidence/controls-full.txt">控件记录</a></p>
+<p>源码在新的工作目录重建，指定空模组目录和不存在的游戏实例，客户端和服务端发行 JAR 分别与上表逐字节一致。独立重建重复 8 组专服、1 组拒绝和 4 组代表性客户端组合。集成用例另使用洌泉现有依赖。离线构建使用已准备好的 Gradle 缓存。<a target="_blank" rel="noopener" href="evidence/verify-servers.json">复建专服</a> · <a target="_blank" rel="noopener" href="evidence/verify-clients.json">复建客户端</a> · <a href="#build">复现方法</a></p>
+<h3>旧通用试玩包兼容边界</h3>
+<p>旧通用包的 SHA-256 为 <code>3235e0ae60a88d99b469be6e7cfd6605906eb5d20359014cc782c8aac981dfbf</code>。旧客户端缺少 5 个注册项，包括两台设备的方块、物品和共用方块实体类型。进服时 Fabric 拒绝同步。另一方向实际进入了世界，下面记录跨校时包的进度增量。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>组合</th>
+<th>结果</th>
+<th>标准版 ms</th>
+<th>典藏版 ms</th>
+<th>音频请求数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>旧通用客户端与新专服</td>
+<td>注册同步被拒绝</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>新客户端与旧通用专服</td>
+<td>进服、播放与取碟通过</td>
+<td>6171</td>
+<td>6171</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<p>新版客户端连接旧通用专服时，两台保留了校时前的播放游标，取出第一张后另一台仍在播放。新设备需两端一起升级。<a target="_blank" rel="noopener" href="evidence/trial.json">新旧版本读数</a> · <a target="_blank" rel="noopener" href="evidence/trial.txt">注册同步和声音通道</a></p>
+<h3>集成测试记录</h3>
+<p>括号内是各脚本记录的检查组数。每组可包含多项断言，独立于单元测试和 GameTest 的数量。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>功能</th>
+<th>检查结果与原始读数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>操作与本机资料</td>
+<td><a target="_blank" rel="noopener" href="evidence/interactions.json">交互与报错（10）</a> · <a target="_blank" rel="noopener" href="evidence/library.json">收藏与历史（8）</a> · <a target="_blank" rel="noopener" href="evidence/song-filter.json">过滤（5）</a> · <a target="_blank" rel="noopener" href="evidence/preview-focus.json">试听独占（6）</a></td>
+</tr>
+<tr>
+<td>物品和配方</td>
+<td><a target="_blank" rel="noopener" href="evidence/admin.json">OP 编辑（11）</a> · <a target="_blank" rel="noopener" href="evidence/workbench.json">工作台（5）</a> · <a target="_blank" rel="noopener" href="evidence/engraver.json">刻录机（5）</a> · <a target="_blank" rel="noopener" href="evidence/cabinet.json">典藏外观（7）</a> · <a target="_blank" rel="noopener" href="evidence/cabinet-pack.json">整合包材质（5）</a></td>
+</tr>
+<tr>
+<td>设备与声音</td>
+<td><a target="_blank" rel="noopener" href="evidence/stations.json">铭刻与调谐（7）</a> · <a target="_blank" rel="noopener" href="evidence/station-policy.json">标准版权限（4）</a> · <a target="_blank" rel="noopener" href="evidence/station-restart.json">频道恢复（4）</a> · <a target="_blank" rel="noopener" href="evidence/master-bank.json">32 张满组（4）</a> · <a target="_blank" rel="noopener" href="evidence/master-transport.json">跨维度主控（4）</a> · <a target="_blank" rel="noopener" href="evidence/ceiling.json">吊装与旧频道实测（7）</a> · <a target="_blank" rel="noopener" href="evidence/hall-loops.json">七台混合音质循环（4）</a> · <a target="_blank" rel="noopener" href="evidence/materials.json">材质与调试线（5）</a> · <a target="_blank" rel="noopener" href="evidence/path-keys-pack.json">整合包按键（3）</a> · <a target="_blank" rel="noopener" href="evidence/bass.json">原版低频补偿（2）</a></td>
+</tr>
+<tr>
+<td>隔墙与起播</td>
+<td><a target="_blank" rel="noopener" href="evidence/wall.json">普通立体声（4）</a> · <a target="_blank" rel="noopener" href="evidence/wall-hrtf.json">定向音频（4）</a> · <a target="_blank" rel="noopener" href="evidence/wall-start.json">七台同时起播（1）</a> · <a target="_blank" rel="noopener" href="evidence/wall-start-hrtf.json">七台定向起播（1）</a> · <a target="_blank" rel="noopener" href="evidence/wall-taps.json">试听录音（3）</a></td>
+</tr>
+<tr>
+<td>物品索引</td>
+<td><a target="_blank" rel="noopener" href="evidence/items-older.json">较早的 JEI（6）</a> · <a target="_blank" rel="noopener" href="evidence/items.json">当前实例的 JEI（6）</a> · <a target="_blank" rel="noopener" href="evidence/items-pack.json">整合包 JEI（6）</a></td>
+</tr>
+<tr>
+<td>多人状态</td>
+<td><a target="_blank" rel="noopener" href="evidence/http-multiplayer.json">回环传输（23）</a> · <a target="_blank" rel="noopener" href="evidence/local-multiplayer.json">本地输入（22）</a> · <a target="_blank" rel="noopener" href="evidence/restart.json">重启补领（5）</a> · <a target="_blank" rel="noopener" href="evidence/upgrade.json">旧存档升级（6）</a> · <a target="_blank" rel="noopener" href="evidence/trial.json">旧包兼容边界（2）</a></td>
+</tr>
+<tr>
+<td>播放</td>
+<td><a target="_blank" rel="noopener" href="evidence/direction.json">设备切换（6）</a> · <a target="_blank" rel="noopener" href="evidence/subtitles.json">原版字幕（9）</a> · <a target="_blank" rel="noopener" href="evidence/many-boxes.json">多台混播（12）</a> · <a target="_blank" rel="noopener" href="evidence/recovery.json">断声恢复（6）</a> · <a target="_blank" rel="noopener" href="evidence/pulse.json">长帧校时（3）</a> · <a target="_blank" rel="noopener" href="evidence/workers.json">后台任务占满（3）</a></td>
+</tr>
+<tr>
+<td>暂停和焦点</td>
+<td><a target="_blank" rel="noopener" href="evidence/pause.json">暂停（5）</a> · <a target="_blank" rel="noopener" href="evidence/focus-plain.json">基础环境（8）</a> · <a target="_blank" rel="noopener" href="evidence/focus.json">Dynamic FPS（8）</a> · <a target="_blank" rel="noopener" href="evidence/focus-pack.json">整合包（8）</a></td>
+</tr>
+<tr>
+<td>声音传播</td>
+<td><a target="_blank" rel="noopener" href="evidence/quality.json">格式与空间（13）</a> · <a target="_blank" rel="noopener" href="evidence/paths.json">门、墙与转角（8）</a> · <a target="_blank" rel="noopener" href="evidence/paths-hrtf.json">定向音频与长帧（3）</a> · <a target="_blank" rel="noopener" href="evidence/listeners.json">两名听众（6）</a> · <a target="_blank" rel="noopener" href="evidence/sound-cost.json">游戏声音线程（4）</a> · <a target="_blank" rel="noopener" href="evidence/path-examples.json">同位置录音（4）</a></td>
+</tr>
+<tr>
+<td>可选联动</td>
+<td><a target="_blank" rel="noopener" href="evidence/jade.json">精简 Jade（7）</a> · <a target="_blank" rel="noopener" href="evidence/jade-pack.json">整合包 Jade（6）</a> · <a target="_blank" rel="noopener" href="evidence/zstdnet.json">ZstdNet（6）</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>单元测试</h3>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>测试类与 XML</th>
+<th>通过数</th>
+<th>检查内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.CatalogTest.xml">CatalogTest</a></td>
+<td>12</td>
+<td>配置、权限和配方</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.EngraverReadoutTest.xml">EngraverReadoutTest</a></td>
+<td>3</td>
+<td>刻录显示与时间</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.MixPacketTest.xml">MixPacketTest</a></td>
+<td>6</td>
+<td>多人播放协议与体积</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.AcousticPathsTest.xml">AcousticPathsTest</a></td>
+<td>22</td>
+<td>三维射线、薄面、未加载区块、天花板反射、开关门、转角、七路远端更新与平台默认值</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.AudioPipeTest.xml">AudioPipeTest</a></td>
+<td>6</td>
+<td>音频页、异步解码和缺失数据时的静音</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.AudioSessionTest.xml">AudioSessionTest</a></td>
+<td>17</td>
+<td>错峰进度、缓冲共享、定位和长音频</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.DirectionalBassTest.xml">DirectionalBassTest</a></td>
+<td>4</td>
+<td>定位声道格式、低频响应、旁路、峰值与缓冲隔离</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.MaterialResponseTest.xml">MaterialResponseTest</a></td>
+<td>11</td>
+<td>厚度、粗糙度、液面、材质组合与穿透损耗</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.NativeReverbTest.xml">NativeReverbTest</a></td>
+<td>8</td>
+<td>平台选择、原生处理和 Java 对照</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.PersonalLibraryTest.xml">PersonalLibraryTest</a></td>
+<td>7</td>
+<td>本机收藏和历史</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.PlaybackClockTest.xml">PlaybackClockTest</a></td>
+<td>6</td>
+<td>游戏暂停、长帧与校时包排队时间</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.PlaybackQueueTest.xml">PlaybackQueueTest</a></td>
+<td>3</td>
+<td>长帧和短队列切换</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.PreviewQueueTest.xml">PreviewQueueTest</a></td>
+<td>3</td>
+<td>试听队列</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.QualityAudioTest.xml">QualityAudioTest</a></td>
+<td>8</td>
+<td>多档格式、音质、编码前导和跨格式定位</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.RoomReverbTest.xml">RoomReverbTest</a></td>
+<td>20</td>
+<td>空间、悬挂与嵌顶声源、材质、衰减与音效</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.SongFilterTest.xml">SongFilterTest</a></td>
+<td>3</td>
+<td>列表筛选</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.SubtitleLayoutTest.xml">SubtitleLayoutTest</a></td>
+<td>3</td>
+<td>紧凑界面的物品名和字幕避让、宽屏原位、多行边界</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.client.TunedAudioTest.xml">TunedAudioTest</a></td>
+<td>4</td>
+<td>同曲同轮校验、变长音频队列、断流与采样率转换</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.compat.ZstdNetLinkTest.xml">ZstdNetLinkTest</a></td>
+<td>3</td>
+<td>可选连接状态与缺失处理</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.music.NetEaseTest.xml">NetEaseTest</a></td>
+<td>8</td>
+<td>网易云曲目资料、授权与错误信息</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.music.PageRightsTest.xml">PageRightsTest</a></td>
+<td>2</td>
+<td>页面授权提示</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.music.RequestCacheTest.xml">RequestCacheTest</a></td>
+<td>7</td>
+<td>并发查询合并与缓存</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="evidence/junit/TEST-dev.limao.cloudvinyl.music.TransportTest.xml">TransportTest</a></td>
+<td>16</td>
+<td>音源传输、超时、分段响应与异常</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#contents">↑ 返回目录</a></article>
+<article id="build"><h1>开发、构建和测试复现</h1>
+<h2>从空目录构建</h2>
+<p>使用 JDK 25 和压缩包自带的 Gradle 9.5.1 Wrapper。在含有 <code>settings.gradle</code> 的工程根目录执行下列命令。首次构建需要联网解析 Minecraft 26.2、Fabric Loom 1.17.21、依赖和插件。</p>
+<pre><code class="language-bash">./gradlew build
+</code></pre>
+<p>Windows 使用 <code>gradlew.bat build</code>。正式包分别在 <code>client/build/libs/CloudVinyl-Client-1.0.3+mc26.2.jar</code> 与 <code>server/build/libs/CloudVinyl-Server-1.0.3+mc26.2.jar</code>。也可以单独执行 <code>./gradlew :client:build</code> 或 <code>./gradlew :server:build</code>。音频解码和流复用单元测试需要在 PATH 中能运行支持 MP3、AAC 和 FLAC 编码的 FFmpeg。找不到 FFmpeg 时会跳过依赖合成信号的用例。本次验收没有跳过用例。</p>
+<p>构建使用 Loader 0.20.1 和 API 0.161.2+26.2 编译，运行时最低 Loader 见两个模块各自的 <code>src/main/resources/fabric.mod.json</code>。本机洌泉目录可通过 <code>CV_INSTANCE</code> 指向另一个<strong>实例根目录</strong>。Gradle 还支持用 <code>-PmodsDir=/path/to/mods</code> 单独改变编译依赖目录。脚本使用的是 <code>CV_INSTANCE</code>。</p>
+<ul>
+<li>本地有 Mod Menu 20.0.5 时优先用该文件编译，否则解析 Mod Menu 20.0.0 作为编译依赖。</li>
+<li>优先使用本机 JEI 的 26.2 Fabric JAR。没有时用 JEI 30.35.0.223 的 common API 编译。JEI 通过独立的 <code>jei_mod_plugin</code> 入口发现联动类，未装时不加载该类。正式 JAR 未嵌入 JEI。</li>
+<li>优先使用实例中的 Jade 26.2 Fabric 编译，否则解析 Jade 26.2.11 对应的 Maven 构件。客户端保留可选的 <code>jade</code> 入口，服务端不引用 Jade 类型。</li>
+<li>ZstdNet 无需编译依赖。联动只按需读取 <code>LocalZstdNet.isLocalProxyEndpoint</code> 与 <code>ServerProxyBootstrap.currentHudSnapshot</code> 等公开方法，缺失或调用失败时保留原有游戏网络。</li>
+<li>发现洌泉的 FTB Library、Quests 和 Teams 三个 Fabric 26.2 文件时，使用真实 JAR 编译联动及测试。在没有它们的环境中，改用两个模块各自 <code>src/ftbApi/java/</code> 的最小接口签名，省略两项需要完整 FTB 实现的探针类。正式包里没有 FTB 类副本。</li>
+<li>要验证不依赖本地整合包的构建，可以使用 <code>./gradlew -PmodsDir=.work/no-mods build</code>，保持该目录为空或不存在。</li>
+<li><code>./gradlew exportTestClasspath :client:gameTestJar</code> 会生成测试模组以及 <code>client/build/test-runtime.txt</code> 与 <code>server/build/test-runtime.txt</code>。其中的绝对路径属于本机。<code>./gradlew prepareMatrix</code> 会额外解析各测试版本。不要将 <code>-gametest.jar</code> 或 <code>-sources.jar</code> 投入日常使用。</li>
+</ul>
+<p>解码器是随客户端包分发的 Java 库，许可和版本见 <code>META-INF/licenses/cloudvinyl/</code>。典藏混响有 Java 和可选 JNI 两条路径，普通 Gradle 构建使用源码树中的八份预编译库，无需本机安装 LLVM。运行游戏无需 FFmpeg。服务器包中没有音频解码器、原生库、客户端混入或渲染资源。</p>
+<p><code>server</code> 模块拥有双方共用的注册表、物品组件、游戏协议、曲目元数据和服务端权威逻辑。<code>client</code> 在编译时引用该模块，打包时复制其编译类和 <code>data/**</code>，供内置服务器与客户端共用。两个包各有独立 Fabric 描述、环境和混入清单，共用同一个模组 ID。安装时每个实例只装匹配的一份。双端共用的类和数据由发布脚本逐字节比对。</p>
+<h2>源码索引</h2>
+<p>Java 包根目录分别是 <code>server/src/main/java/dev/limao/cloudvinyl/</code> 与 <code>client/src/main/java/dev/limao/cloudvinyl/</code>，表内短路径均从相应包根目录起算。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>负责的功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>server/src/main/java/dev/limao/cloudvinyl/CloudVinyl.java</code></td>
+<td>注册物品、数据组件、方块、创造栏、网络与服务端事件</td>
+</tr>
+<tr>
+<td><code>BaseRecipe.java</code></td>
+<td>四项合成开关、九格配方和旧配置迁移。非正数标识与歌曲 ID 分开</td>
+</tr>
+<tr>
+<td><code>StationBlock.java</code>、<code>StationEntity.java</code></td>
+<td>铭刻台和调谐台的状态、托盘实物、操作者权限和随机工期</td>
+</tr>
+<tr>
+<td><code>Stamp.java</code>、<code>ChannelClocks.java</code></td>
+<td>独立的绑定和编组数据、同曲频道时钟、循环及延迟恢复</td>
+</tr>
+<tr>
+<td><code>client/TunedAudio.java</code>、<code>client/AudioPipe.java</code></td>
+<td>用原版声源的采样游标对齐同频道唱片，记录变长缓冲页并处理单路断流</td>
+</tr>
+<tr>
+<td><code>client/DirectionalBass.java</code></td>
+<td>原版定位音效和云胶唱片的低频补偿，独立缓冲和峰值保护</td>
+</tr>
+<tr>
+<td><code>client/AcousticResponse.java</code>、<code>client/AcousticMaterial.java</code>、<code>client/BlockAcoustics.java</code>、<code>client/AcousticGeometry.java</code></td>
+<td>材质参数、实际方块和流体采样、声路与薄面相交区间</td>
+</tr>
+<tr>
+<td><code>client/AcousticSketch.java</code></td>
+<td>仅在本地调试模式记录声路、反射点和阻挡位置</td>
+</tr>
+<tr>
+<td><code>Disc.java</code>、<code>music/Track.java</code></td>
+<td>物品保存的歌曲资料、版本、名称、模型、颜色</td>
+</tr>
+<tr>
+<td><code>Catalog.java</code>、<code>Workshop.java</code>、<code>Wire.java</code></td>
+<td>配置校验、权限、刻录事务、曲库同步、基础配方与指令</td>
+</tr>
+<tr>
+<td><code>VinylRecipe.java</code>、<code>Drops.java</code>、<code>EngraverBlock.java</code></td>
+<td>九宫格裁边与匹配、生成概率、工作方块</td>
+</tr>
+<tr>
+<td><code>EngraverBlockEntity.java</code></td>
+<td>绑定、单张输入或输出、截止游戏刻、工作状态和掉落实体</td>
+</tr>
+<tr>
+<td><code>music/PlaybackPlan.java</code>、<code>client/AudioIndex.java</code></td>
+<td>按权限选择实际编码与码率，不支持时回退，保存有限的容器定位信息</td>
+</tr>
+<tr>
+<td><code>client/RoomSampler.java</code>、<code>RoomReverb.java</code></td>
+<td>客户端空间采样、早期反射、扩散和水下滤波</td>
+</tr>
+<tr>
+<td><code>client/AcousticScene.java</code>、<code>AcousticField.java</code>、<code>AcousticPaths.java</code>、<code>VoxelRay.java</code></td>
+<td>分刻调度、共享反射路径、逐声源连通性和方块射线</td>
+</tr>
+<tr>
+<td><code>client/ClientPlatform.java</code>、<code>Preferences.java</code></td>
+<td>平台默认值与本机开关，Android 启动器标记独立于 CPU 架构</td>
+</tr>
+<tr>
+<td><code>client/PlaybackQueue.java</code>、<code>client/StreamSound.java</code>、<code>mixin/AcousticBlockMixin.java</code></td>
+<td>自适应音频队列、独立计时和已观测位置的几何更新通知</td>
+</tr>
+<tr>
+<td><code>Jukeboxes.java</code>、<code>mixin/</code></td>
+<td>原版唱片机状态、附近听众、村民交易与客户端播放事件</td>
+</tr>
+<tr>
+<td><code>music/NetEase.java</code>、<code>music/Music.java</code>、<code>music/RequestCache.java</code></td>
+<td>元数据、授权、并发请求合并、有界查询缓存和异步工作线程</td>
+</tr>
+<tr>
+<td><code>client/CollectionView.java</code>、<code>compat/JeiLink.java</code></td>
+<td>更新创造栏与搜索索引，按歌曲组件同步 JEI 子类型、物品及配方</td>
+</tr>
+<tr>
+<td><code>client/SongFilter.java</code>、<code>client/Covers.java</code></td>
+<td>用当前页面和详情缓存筛选，切换时禁止额外请求封面</td>
+</tr>
+<tr>
+<td><code>mixin/ChannelMixin.java</code>、<code>client/Listening.java</code></td>
+<td>按实际试听流区分音频通道，静音和恢复时沿用原版动态音量</td>
+</tr>
+<tr>
+<td><code>client/Listening.java</code>、<code>AudioPipe.java</code>、<code>StreamSound.java</code></td>
+<td>试听状态、缓冲、错误处理、播放进度、声音设备重载与原版唱片音量</td>
+</tr>
+<tr>
+<td><code>client/PlaybackClock.java</code>、<code>mixin/PauseMixin.java</code></td>
+<td>同步游戏真实暂停状态，冻结异步定位、播放与校时超时计时</td>
+</tr>
+<tr>
+<td><code>client/RecordCaptions.java</code>、<code>mixin/*Subtitle*Accessor.java</code></td>
+<td>原版隐藏式字幕的标题、位置更新、同曲合并和单独清理</td>
+</tr>
+<tr>
+<td><code>client/RecordPool.java</code>、<code>AudioSession.java</code>、<code>EncodedAudio.java</code></td>
+<td>同曲响应复用、独立解码进度、按需读取的滚动内存与定位索引</td>
+</tr>
+<tr>
+<td><code>client/InventoryLauncher.java</code>、<code>mixin/ContainerAccessor.java</code></td>
+<td>生存与创造物品栏中的 OP 按钮、配方书位置和动态权限</td>
+</tr>
+<tr>
+<td><code>client/PersonalLibrary.java</code>、<code>PreviewQueue.java</code></td>
+<td>按本机账号持久化收藏和历史、试听队列与切歌</td>
+</tr>
+<tr>
+<td><code>client/PolicyScreen.java</code>、<code>RecipeScreen.java</code></td>
+<td>管理设置、四种基础物品和每首典藏歌曲共用的配方编辑器</td>
+</tr>
+<tr>
+<td><code>CollectorJukebox.java</code>、<code>client/CollectorModel.java</code></td>
+<td>插拔唱片与区块载入时按物品版本更新 Fabric 附加数据，构建区块时选择唱片机外观</td>
+</tr>
+<tr>
+<td><code>client/ShopScreen.java</code>、<code>PixelScreen.java</code>、<code>SettingsScreen.java</code>、<code>CloudClient.java</code></td>
+<td>曲库、查询、控件、个人设置、快捷键与服务端回复</td>
+</tr>
+<tr>
+<td><code>compat/JadeLink.java</code>、<code>EngraverReadout.java</code></td>
+<td>Jade 可独立开关的四项提示、工作时钟与客户端播放状态</td>
+</tr>
+<tr>
+<td><code>compat/ZstdNetLink.java</code></td>
+<td>ZstdNet 本地代理识别、全服流量快照和接口缺失处理</td>
+</tr>
+<tr>
+<td><code>client/RoomEffect.java</code>、<code>NativeReverb.java</code>、<code>client/src/main/native/reverb.c</code></td>
+<td>运行中切换、JNI 自检和原生混响实现</td>
+</tr>
+<tr>
+<td><code>compat/</code></td>
+<td>FTB 物品奖励与选择器、Mod Menu 和 JEI 入口</td>
+</tr>
+<tr>
+<td>两个模块的 <code>src/main/resources/</code></td>
+<td>模型、纹理、翻译、原版数据包资源、元信息和第三方声明</td>
+</tr>
+<tr>
+<td>两个模块的 <code>src/test/</code> 与 <code>client/src/gametest/</code></td>
+<td>JUnit、Fabric GameTest、隔离客户端与专服探针</td>
+</tr>
+</tbody>
+</table></div>
+<h2>隔离验收环境</h2>
+<p>下方集成脚本按 Linux x86-64 环境编写。需要 Python 3、Java 25、FFmpeg、Xvfb、xauth、Mesa 软件渲染和可运行的 Minecraft 26.2 Loom 缓存。混音测量额外需要 NumPy。使用已获许可的游戏安装和测试环境。</p>
+<pre><code class="language-bash">./gradlew build prepareMatrix
+mkdir -p .work
+python3 tools/matrix.py servers --prefix demo --jobs 1
+</code></pre>
+<p>客户端使用 Loom 资源目录，默认位于 <code>~/.gradle/caches/fabric-loom/assets</code>，需要 26.2 对应的 <code>indexes/26.2-32.json</code> 与资源对象。如果尚未准备好，可以运行 <code>./gradlew downloadAssets</code>。Gradle 缓存位置可通过 <code>GRADLE_USER_HOME</code> 指定。脚本不复制启动器账号、个人配置或原世界。每轮把新实例放进 <code>.work/</code>，请为重复运行选择新的 <code>--prefix</code>，避免混用旧结果。</p>
+<pre><code class="language-bash">export LIBGL_ALWAYS_SOFTWARE=1 LP_NUM_THREADS=1
+xvfb-run -a -s &quot;-screen 0 1600x1024x24 -nolisten tcp&quot; python3 tools/matrix.py clients --prefix demo --full --jobs 1
+xvfb-run -a -s &quot;-screen 0 1600x1024x24 -nolisten tcp&quot; python3 tools/panels.py pack --prefix demo
+</code></pre>
+<p><code>--full</code> 遍历所有 32 组客户端组合，省略则抽查四组。矩阵默认串行运行，客户端测试实例的帧率上限设为 30。日常使用的电脑上建议一次只运行一组，双人检查会同时启动所需的一服两端。<code>pack</code> 会读取 <code>CV_INSTANCE/mods</code> 中的启用 JAR 并复制到临时客户端。对不带 <code>xvfb-run</code> 的发行版也可自行准备一台私有 Xvfb 并设置 <code>DISPLAY</code> 与 <code>XAUTHORITY</code>，直接运行 Python 命令。</p>
+<h3>回环专服和双客户端</h3>
+<p>以下步骤只用于已经同意 Minecraft EULA 的独立测试环境。将 <code>EULA_FILE</code> 指向该测试环境已有的 <code>eula.txt</code>。脚本以临时测试身份登录只监听 <code>127.0.0.1</code> 的离线平坦世界。FTB 联动和重启测试要求事先使用完整洌泉依赖编译测试模组。可用 <code>--port</code> 修改监听端口。如需给测试世界额外指定一名管理员，可以加上 <code>--owner 玩家名</code>。</p>
+<pre><code class="language-bash">export EULA_FILE=/path/to/test-instance/eula.txt
+python3 tools/multiplayer.py --basic --prefix bare --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/multiplayer.py --prefix pair --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/multiplayer.py --prefix direct --local --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/rejoin.py --source pair --prefix again
+xvfb-run -a python3 tools/pause_game.py --prefix solo --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/focus_audio.py --prefix switch --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/focus_audio.py --prefix plain --vanilla --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/focus_audio.py --prefix pack --pack --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/jade.py --prefix tip --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/jade.py --pack --prefix tipPack --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/zstdnet.py --prefix transport --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/engraver.py --prefix press --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/stations.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/station_restart.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/station_policy.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/master_transport.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/master_bank.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/wall_playback.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/wall_playback.py --directional --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/wall_start.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/wall_start.py --directional --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/wall_taps.py --prefix room --port 25862 --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/materials.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a -s &quot;-screen 0 1600x1024x24 -nolisten tcp&quot; python3 tools/path_keys_pack.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/ceiling.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/tuned_hall.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/low_end.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/renditions.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/path_tracing.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/path_hrtf.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/listener_paths.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/alignment.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/sound_cost.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/pulse_clock.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/worker_frames.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/platform_preferences.py --prefix room
+python3 tools/geometry_bench.py --prefix room
+python3 tools/room_lab.py --prefix room
+python3 tools/room_footprint.py --prefix room
+xvfb-run -a python3 tools/path_examples.py --prefix room --eula-file &quot;$EULA_FILE&quot;
+python3 tools/room_demo.py --prefix room
+java -cp &quot;client/build/libs/CloudVinyl-Client-1.0.3+mc26.2.jar:client/build/libs/CloudVinyl-Client-1.0.3+mc26.2-gametest.jar&quot; dev.limao.cloudvinyl.client.ReverbBenchmark
+xvfb-run -a python3 tools/preview_focus.py --prefix listen --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/recover_audio.py --prefix mixer --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/collector_look.py --prefix cabinet --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/collector_look.py --prefix sodium --pack --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/subtitles.py --prefix hud --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/spatial.py --prefix mix --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/spatial.py --directional --prefix hrtf --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/direction_toggle.py --prefix device --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/many_boxes.py --prefix dense --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/frame_stalls.py --prefix stall --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/mix_levels.py --prefix levels --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/mix_levels.py --directional --prefix ear --eula-file &quot;$EULA_FILE&quot;
+</code></pre>
+<ul>
+<li><code>multiplayer.py --basic</code> 使用只装正式包和 Fabric API 的专服。支持 <code>--owner 玩家名</code> 为临时世界另设离线管理员。不要沿用测试服的 UUID 或离线设置部署公网服。</li>
+<li><code>station_policy.py</code> 用双客户端验证标准版权限的四种组合、旧配置、重载、未授权修改、未开工退回和开工后收回权限。两项请求分别是 <code>allowStandardBinder</code> 与 <code>allowStandardTuner</code>。服务端在放入和开始时检查，试验不发起任何曲目或音频访问。</li>
+<li><code>stations.py</code> 在专服中用两名玩家检查输入、取消、绑定、循环、同频道后加入和 OP 取碟。通过真实交互检查创造破坏、漏斗、爆炸和 Jade 读数。需要本地 Jade。两名客户端各自记录授权和音频请求。</li>
+<li><code>station_restart.py</code> 将未完成的铭刻与只放一张的编组保存，重启后混编两种版本，实际卸载并重载区块。再按共用频道重启一次，服务器空跑超过歌曲时长后重新加载两台机器，检查非循环标准版主控过期后全组静止、重新插入同刻播放、跟随盘保留个人循环标记。</li>
+<li><code>master_transport.py</code> 将两张跟随唱片和一个独立频道放在主世界，使用原版指令在下界装入循环主控。对比两侧进度，卸载主控所在区块，恢复后再真正重启专服。只有测试脚本用原版指令临时加载下界的对照区块。</li>
+<li><code>master_bank.py</code> 逐张装满调谐台，尝试继续放入和背包空间不足时取出。用原版指令将实际取回的 31 张跟随盘放入一排唱片机。近端玩家手动插入和取出主控，另一玩家站在距主控 74 格的位置。逐台核对服务端进度、两人的实际声源位置、请求次数和停止后的缓冲池。</li>
+<li><code>wall_playback.py</code> 在相同声源与耳位下，从原版输出测量不同石墙厚度、通道、侧门、关闭追踪、Java 回退与拆墙。基准信号为固定种子的白噪声。<code>wall_start.py</code> 从七台同时插碟前就开始录音，按 25 毫秒分段。两个脚本加 <code>--directional</code> 各复测一次。</li>
+<li><code>wall_taps.py</code> 同时运行定向音频开和关的两个客户端，录下七种布局的合成噪声脉冲，用于<a href="隔墙试听.html">隔墙试听</a>。新旧包使用同一服务端、相同位置和相同输入，保留原始声级。试听用的脉冲频谱偏低，电平差与白噪声表格不同。</li>
+<li><code>materials.py</code> 在同一坐标替换介质，读取声路层数、透过距离及游戏输出高低频比。按原版调试修饰键和数字 8，检查按住、重复、关闭、快捷栏与标签数。液体测试比较相同玻璃夹层中的空气、水和熔岩。</li>
+<li><code>path_keys_pack.py</code> 在洌泉模组副本中使用 XTest 发送真实的 F3 和上排数字 8 键事件。需要独立的 Xvfb、libX11 和 libXtst。脚本检查显示器进程身份，拒绝向桌面会话发键。核验长按、再次切换、普通快捷栏选择、提示、声路图元和请求数。</li>
+<li><code>ceiling.py</code> 搭建净空 43 × 31 × 14 格的大厅。分别检查玩家在吊装唱片机前、地面、贴近天花板、嵌顶机器旁和正下方的空间读数，并以敞棚、露天和小屋作对照。使用本机白噪声的多个编码测量七台同频道、混合音质、进出范围、设备重载和单路停传。探针通过 OpenAL Soft 的 <code>AL_SAMPLE_LENGTH_SOFT</code> 和采样偏移独立读回声源进度，再检查左右输出的互相关峰。该扩展只用于测量。正式包使用普通 OpenAL 采样偏移。</li>
+<li><code>tuned_hall.py</code> 在带舞台的木质大厅中放五台吊装和两台地面唱片机。五张典藏版使用 48 kHz FLAC，两张标准版使用 44.1 kHz AAC。原版定向音频开启，每轮逐台检查 HRTF 和实际采样位置。第二轮移动听者并让渲染线程停顿 1750 毫秒，第三轮由所有者右键取回金冠主控，检查同一轮内另外六台立即停播，音频缓冲清空。</li>
+<li><code>low_end.py</code> 在游戏中逐次切换原版 HRTF 和补偿，测量八个方向、24 个固定频率的电平。用原版静态音效验证同一资源在世界声、界面与音乐分类之间的缓冲隔离。<code>listener_paths.py</code> 再核对门洞换边、补偿开关下的双耳声级差和到达时差。</li>
+<li><code>collector_look.py</code> 在贴图对照截图中减少粒子，避免唱片机上方的音符进入像素差分区。使用 Pillow 比较同一视角下两种唱片机的画面。双端分别用 Loader 0.20.1 和 0.19.3 进服，检查同曲换版、局部重绘、静音、权限、关服和重启。加 <code>--pack</code> 时改用一服一端验证洌泉副本中的钠渲染器。探针从渲染器直接读取各面的贴图名称和数量，核对原版粒子材质、同步标记，并核对切换前后两类 HTTP 请求数。</li>
+<li><code>multiplayer.py</code> 先在真实 FTB 中建立两个物品奖励，正常关服再启动，接着运行两台客户端。<code>rejoin.py</code> 复制已关服的测试世界和配置，保持奖励 ID 修正被拦截的物品，核对补领及移出曲库后物品的数据组件。</li>
+<li><code>--local</code> 使用本机生成的测试文件，默认模式经过回环 HTTP 授权和分块传输。<code>rejoin.py --upgrade-from-100</code> 可改用同名脚本在 1.0.0 下完成、正常保存的独立测试世界，核验历史 JAR 摘要、配置和奖励。需要提供旧测试目录、JSON 报告及日志。压缩包没有附带任何世界。</li>
+<li><code>pause_game.py</code> 先生成临时世界并正常关闭专服，再从副本进入单人游戏。探针使用真实暂停菜单，记录 OpenAL 采样位置、声音状态、读取字节数与播放进度，测量暂停期间输出的波形。覆盖延迟缓冲、双曲长暂停、连续短暂停和声音设备重载。正式验收不要加 <code>--basic</code>。该参数仅供旧包复现故障、保留未修复的对照数据。</li>
+<li><code>focus_audio.py</code> 在独立的 Xvfb 上创建第二个 GLFW 窗口，先暂停单人世界，再把焦点和鼠标移出游戏。比较前后台的波形、进度、采样偏移与解码读取量，并实际停止一条 OpenAL 通道，检查自动接回、指定声音的 <code>/stopsound</code> 和原位取放唱片。默认从 <code>CV_INSTANCE/mods</code> 复制 Dynamic FPS，<code>--vanilla</code> 只加载核心依赖和测试模组，<code>--pack</code> 使用整合包副本。仅复现旧版故障时使用 <code>--baseline</code>。</li>
+<li><code>jade.py</code> 在实际游戏中瞄准方块，从游戏界面进入 Jade 分组，按真实控件位置切换两个选项，验证计时、进度、两种版本、停止与弹出、配置保存、客户端及专服重启。需要本地 Jade。</li>
+<li><code>zstdnet.py</code> 从本机实例读取 ZstdNet JAR，只在隔离目录启动回环代理。分别测试两端未装、已装但关闭、ZSTD 玩家与普通连接共同在场、断开重进。m2.6 专用入口拒绝普通登录，因此第二个玩家从独立测试服的原版回环端口加入。测试模组用公开方法创建临时代理，发行包没有创建代理的代码。</li>
+<li><code>engraver.py</code> 用两个真实客户端同时操作同一台机器，核验过时令牌、持物潜行、绑定更换、工作锁、出料、拆机、权限撤销和服务端重启。机器只在服务端工作阶段使用方块实体 tick，其他状态和客户端不轮询。</li>
+<li><code>renditions.py</code> 为同一首测试信号提供多种授权和实际文件，检查按版本选档、合并、格式不兼容和损坏文件头。用命令在原地搭建或移除墙、屋顶和水池，记录两客户端收到的实际参数与 OpenAL Soft 立体声输出。全程只使用本地合成噪声及测量脉冲。</li>
+<li><code>path_tracing.py</code> 在真实隔离世界开关橡木门、封墙、左右移动门洞并封堵 L 形走廊，记录两声道 RMS 和高低频能量比。用同一条本机响应测试七路同曲、错时和重新对齐。另从 OpenAL 输出截取七段三秒的合成敲击，保存在 <code>.work/roompathstaps/</code>。这里的定向音频关闭，声道差来自原版立体声定位。</li>
+<li><code>path_hrtf.py</code> 打开游戏本身的定向音频，核实 OpenAL HRTF 状态和声源半径。低墙、天花板和整墙分别检查可反射和无连通路线的差异。用七路典藏唱片、三条合成信号在切换路径和混响开关时制造长帧，核对游标、请求次数和实际混音输出。</li>
+<li><code>listener_paths.py</code> 在同一个回环专服中，让一名使用 HRTF 的玩家和一名模拟 PojavLauncher 平台标记的玩家站在唱片机两侧。单独切换路径追踪、封闭一边和移动门洞，对照两份立体声输出、播放游标、几何距离和请求计数。两端都在 Linux 桌面上运行。</li>
+<li><code>alignment.py</code> 用同一张典藏唱片，测量首次播放和两人轮流晚到的 16 次重新进入。用两份 OpenAL 输出的左声道互相关对齐信号。原始值保留两个文件写入边界的差异，另用取样期间两个文件的增长量估算写入相位差，单列校正结果。两名玩家的游戏进度时间戳、实测波形时间差和网络请求量分别记录。</li>
+<li><code>sound_cost.py</code> 需要 Linux 能读取本次启动的隔离客户端 <code>/proc/&lt;pid&gt;/task/&lt;tid&gt;/schedstat</code>，并且原生库已通过自检。专服让七台唱片机同步播放三个本地测试信号。按四种顺序切换四种配置，每轮移动同样的 18 个位置，测量游戏声音线程消耗的 CPU 时间与主线程的几何采样耗时。两者分列，不包含解码线程与 OpenAL 设备混音线程。全程核对七个游标、原版定向音频、信号和网络计数。</li>
+<li><code>pulse_clock.py</code> 根据测试服的游戏刻计数，刻意在三次校时前卡住渲染线程 2.6 秒。声音线程照常工作。逐台比较播放进度增加量与单调时钟，检查七个游标、网络计数及实际混音中每个 20 毫秒窗口。旧对照保留当时版本的客户端、专服与测试模组摘要。旧客户端无法加载新方块，复现历史数据需配套旧版工程。</li>
+<li><code>worker_frames.py</code> 只在测试进程中设置两个公共池工作线程。使用等待信号让它们同时停住，并让渲染线程分别休眠 540、1750、2600 毫秒。检查普通的延时任务仍在排队，同时逐一读取原版声道、PCM 写入量和 20 毫秒混音窗口。完成后核实所有唱片机共用的计时线程已经退出。单人暂停超过 15 秒时的退出和恢复在 <code>pause_game.py</code> 中另测。</li>
+<li><code>platform_preferences.py</code> 依次启动四次桌面客户端。用普通环境及模拟的 PojavLauncher 标记，核对旧文件缺字段时的默认值、手动改动、重启及恢复默认设置。此项只验证平台判断和配置流程。</li>
+<li><code>geometry_bench.py</code> 预热后测 Java 首次碰撞和虚拟方块场景的调度开销。加 <code>--gpu</code> 时需要 C 编译器、OpenCL 库和兼容显卡，额外编译临时对照程序。对照使用相同射线逐次核对 C 与 OpenCL 的命中位置，记录 121 次采样的中位数和第 95 百分位。显存常驻组仍计入射线上传和结果读回，更新组另计 128 KiB 网格传输。几何基准不计从游戏区块提取网格的开销。正式模组无需 OpenCL。</li>
+<li><code>room_lab.py</code> 读取双客户端的环境参数，调用测试包中的 <code>RoomLab</code>，让同一段短噪声逐一通过正式混响器。在 <code>.work/roomtaps/</code> 留下 23 个单声道敲击样本，并输出 <code>.work/roomlab.json</code>。样本未经过游戏定位和声卡。试玩包的十种环境与大厅满强度参数和原始输出摘要在 <code>tools/dsp/hall-reference.json</code>，逐字节校验对照样本。</li>
+<li><code>path_examples.py</code> 以 <code>room_lab.py</code> 的无混响敲击为输入。关闭两名测试玩家的碰撞，重叠站位，同步录下原版定向音频开启与关闭的结果。八个场景分别测量追踪和轻量模式。房间净高八格，矮墙高三格。侧视图的反射点取自实际声路。记录每一段的原始双声道 SHA-256、声源半径、左右声道能量和转折点。每个客户端只取一次测试文件。</li>
+<li><code>room_demo.py</code> 将 23 段环境样本和 32 段双声道实机输出嵌入独立页面。为减小文件体积，只省去尾部连续静音的编码并记录原长度。播放器在内存中补回，发布脚本独立还原 55 个 WAV 并校验摘要。没有增益补偿或有损转换。门洞与转角显示俯视示意，天花板反射显示侧面示意。</li>
+<li><code>room_footprint.py</code> 在独立 JVM 中执行七路正式混响器。以十种实测参数循环驱动 Java 和原生处理，比较每页结果并在每个场景结束时核对仍引用的数组、直接缓冲和交叉淡化状态。需要原生自检通过。源码包复核可用 <code>python3 tools/room_footprint.py --prefix repeat --packaged</code>，无需启动游戏。</li>
+<li><code>ReverbBenchmark</code> 测量的是预热后同一线程内复制 PCM、执行满强度音乐厅混响的 CPU 时间，每轮处理 250 毫秒音频。该基准不含游戏渲染、方块读取、解码、网络与 OpenAL。</li>
+<li><code>preview_focus.py</code> 在两名玩家面前播放三台唱片机，同时运行原版循环音效。通过 OpenAL 查询各通道的实际增益、读取量和时钟，比较试听前、中及暂停后的立体声输出。核对设备重载、出错、重试和切换音量之后的请求数。</li>
+<li><code>recover_audio.py</code> 在专服环境切换窗口，测试两台同曲与一台不同曲混播。连续断开其中一个声源，再清空混音器。核对原有音频流和其他声源能否保留。另测断声后立即取出重放、静音清理与试听重试。此组也需要 Dynamic FPS。</li>
+<li><code>subtitles.py</code> 读取原版字幕层中的实际条目、声源位置与最近方向，核对游戏开关、转向、同曲多位置、混播、原版声音共存、音量归零、试听和取碟。专服中按 Esc 仍在播放。最后在两次服务端扫描之间完成维度往返，确认字幕和播放位置能恢复。</li>
+<li><code>spatial.py</code> 不需要 FTB。两客户端分别使用最低和本次开发版本。它关闭其余声音类别，将本地合成噪声通过 OpenAL Soft 写至各自临时目录，分析立体声输出后删除 WAV。需要带 Wave File Writer 和 HRTF 支持的 OpenAL Soft。<code>--directional</code> 仅在新建的测试实例中预设原版开关。两轮都检查实际设备状态、转身、距离、播放时差、静音、出界和取碟。</li>
+<li><code>direction_toggle.py</code> 在播放期间切换原版定向音频，包含对游戏「音乐和声音」页面的实际点击。核对 OpenAL 声源、另一客户端的独立选择、暂停状态和重载后的试听进度。正式模组不设置 HRTF，也不写入原版声音选项。</li>
+<li><code>many_boxes.py</code> 启动一个专服和一个隔离客户端。它统计曲库、授权和媒体 HTTP 请求次数，读取实际绑定的 OpenAL 通道、缓冲和解码器，分批摆放 4、7、14 和 40 台原版唱片机。测试同时取走前排 7 张，核对后排位置、播放进度和额外请求。校时中断通过把测试客户端的上次同步时间提前 16 秒模拟，随后等待真实服务端校时包。通道占满测试优先使用原版已占用的通道，若当时没有背景音乐，探针会临时占用一个无声的流式通道。以上操作只在独立测试模组内执行。</li>
+<li><code>AudioSessionTest</code> 使用内存中的合成噪声。错时检查会同时读两个相差约 8 秒的进度，核对较慢一端的采样位置没有跳跃。另一组构造 650 秒长信号，验证压缩缓存超过 8 MiB 后，较慢一端能补读并继续发声，向后定位可得到相同的采样。<code>TransportTest</code> 使用模拟响应检查 HTTP 206 分段读取、200 整条返回和不匹配的字节范围。</li>
+<li><code>frame_stalls.py</code> 让 6 台唱片机同时播放 3 首曲目。测试模组将客户端主线程暂停 1.75 秒，让服务器和声音设备继续工作。在普通立体声和原版定向音频下分别检查长帧期间的分段 RMS、恢复前后的实际通道、解码游标、进度和 HTTP 请求数。后一轮还同时播放独立试听。</li>
+<li><code>mix_levels.py</code> 在玩家位置不变时，依次测量单台、4 台同曲、7 台同曲、7 台混播 3 首及全部取走后的原版混音输出。各场景采样约 3 秒。混播时让不同的歌曲 ID 错时开始，使用本地合成噪声的不同片段。以同一设备设置下单台唱片机为参照，分别计算双声道均方根电平、相对分贝和峰值。测量结束后删除临时波形文件。</li>
+<li>每台唱片机固定使用原版唱片参数。多路混合后的总电平只作观测。不同机器数、相位和原版定向音频设置都可能改变总电平。测试直接验证每个声音的分类、音量、位置与实际增益。</li>
+</ul>
+<h3>从通用包过渡到分端包</h3>
+<p>如果保留了 1.0.1 通用试玩包，可将 <code>TRIAL_JAR</code> 指向该文件后运行下列测试。脚本要求该包与 <code>tools/dsp/hall-reference.json</code> 中记录的 SHA-256 一致。源码包和安装包均不附旧版程序。</p>
+<pre><code class="language-bash">xvfb-run -a python3 tools/trial_interop.py --prefix room --eula-file &quot;$EULA_FILE&quot; --trial-jar &quot;$TRIAL_JAR&quot;
+</code></pre>
+<p>脚本先验证旧客户端在进入新专服前因两个新方块、两个物品和一个方块实体类型缺失而被拒绝。另一方向用新客户端进入旧通用专服，检查管理员身份、两个原版声源、跨校时包的进度、各自的请求数与逐张取碟。请同时替换两端。</p>
+<h3>设备存档与同步边界</h3>
+<p>铭刻与调谐共用方块实体类型，使用 <code>cloudvinyl:binder</code>、<code>cloudvinyl:channel_station</code> 区分方块。托盘保存实际物品栈。工作时以世界游戏刻的截止时间判断完成，空闲和已完成的设备无需每刻轮询。同一频道以完整 UUID 和歌曲 ID 为键，短码只用于展示。活跃成员共用主世界的时间基准，不为频道加载远处区块。</p>
+<p><strong>频道主控</strong>　物品组件的 <code>stamp.role</code> 可取 <code>master</code> 或 <code>follower</code>。完成调谐时用托盘下标 0 标记主控，重新铭刻只改绑定者和循环位。服务端将本刻参与模拟的唱片机分两批，在同一个服务器刻结束时先推进主控，再按频道 UUID 和曲目 ID 驱动跟随者。每个播放中的唱片机只执行一次原版计时，跟随者不独立保存起始时刻。主控决定循环周期及本轮编号。等待时跳过原版播放事件，仍保留实体唱片、比较器输出与取出权限。旧唱片缺少角色字段，沿用旧时钟，重新调谐后使用新规则。</p>
+<p><strong>同频道的出声位置。</strong> 支持 <code>cloudvinyl:mix_v3</code> 的两端只在调谐唱片起播时传递本轮编号。循环切换编号，校时和停止沿用原协议。旧服没有提供编号时，客户端可读取已追踪唱片机的频道组件，不主动请求区块。客户端只为同曲、同频道且同轮的声音校准。每台的方向、原版增益、衰减和效果器仍然独立。</p>
+<p>在原版音频执行器上，每台记录最近四页的实际起点和长度。起播前从当前正在出声的成员读取 <code>AL_SAMPLE_OFFSET</code>，换算采样率并定位到已有 PCM。运行时约两秒复查一次，跳过一毫秒内的差异和跨越混音块的采样。遇到单路断流时优先跟随仍在播放的成员，恢复前计入剩余队列长度。没有可参考的成员时沿用服务端进度。此过程不产生新的音频请求。</p>
+<p>对于带 Xing 或 Info 的 MP3，先处理元数据帧。若附带有效 LAME、Lavc 或 Lavf 延迟与填充信息，再扣除编码前导及 JLayer 合成延迟。只在文件起点应用一次，按索引跳转时沿用已校正的时间轴。未标注的编码延迟、不同母带的留白和独立设备的输出延迟仍会影响结果。</p>
+<p><strong>低频补偿。</strong> 游戏定向音频和输出设备 HRTF 同时开启时处理 16 位有符号单声道。采用 152 Hz 低架滤波，标称增益 11.5 dB。对新增分量做峰值保护，流式缓冲过渡约 18 毫秒。定位声与界面共享同一文件时分开保留原始和补偿缓冲。测试的八方向默认 HRTF 结果不代表用户自选的耳机或 HRTF。</p>
+<ul>
+<li><code>launch.py</code> 生成 166 秒固定种子的微弱粉红噪声。双端测试通过各客户端自己的本机 HTTP 服务模拟授权，使用正式代码解析授权、请求分块 MP3、解码、混音。部署用的正式包不含探针、测试音源、HTTP 测试服务或存档。</li>
+</ul>
+<h3>混响实现与测量边界</h3>
+<p>采样只在客户端游戏线程读取已加载区块，缺失时停止该条射线。声源只包括进入混音器的典藏唱片。普通试听、标准版、关闭混响、强度为零和试听独占时不计算声路。来自方块变化的通知只查已访问位置的循环位图。两张位图一共 32 KiB，位置重叠可能引起额外复查。</p>
+<p><strong>基础环境。</strong> 听者共享 14 条探测射线，取上下、水平和斜向尺寸。向下八格仍为空且上方有屋顶时延长探测，未命中则以已知净空作为下限。邻面连续性用于排除孤立吊顶设备和立柱，天窗和横梁用四个邻近位置复核。嵌顶或嵌地唱片机可从暴露面测量空间，实际声源坐标保持不变。音乐厅内的水平探测最多延长至 48 格。</p>
+<p>听者跨格移动或相关方块变化时最短间隔 150 毫秒，静止时约 1.25 秒复核一次。发声处各有六条射线，定期复核间隔 2.3 秒，相关方块变化时最短 450 毫秒。每刻读取听者浸水状态。轻量模式使用这组结果。批量搭建房间后，测量脚本会等听者、声源和实际音频处理都进入音乐厅，再对比重置前后的混响比例。</p>
+<p><strong>共享反射。</strong> 追踪开启时，用低差异方向在听者周围发出 24 条路径，每条最多三次反弹。每刻推进四条，通常六刻得到一组结果。按开口逸散、材料反射和传播距离估算混响尾部。吸收、粗糙度和高频响应按累计路程平方倒数加权，分母最小为一。每次反弹按剩余能量乘以一减吸收率。音乐厅内超过 42 毫秒的孤立反射按粗糙度逐渐散入尾音，直达声不附加传播延时。听者移出原点 1.5 格或方块发生变化时，旧的反弹位置不再用于接通绕墙路径。</p>
+<p><strong>材质数据和播放参考</strong>　使用 USS-Shenzhou/Channel 提交 <code>257ba0c2a2787f78df7703f6d6333be6add574f7</code> 的 <code>BlockSoundProperty.java</code>，按原值抽取 121 组 SoundType 的吸收率、粗糙度、高频响应及默认行。客户端随包提供可编辑的 <code>dev/limao/cloudvinyl/acoustics/channel.csv</code>。表内的 EMPTY 别名已展开。命中表外类型时采用上游默认值。水、熔岩和含水体积沿用云胶的独立模型。原项目地址、署名、数据修改说明、GPL-3.0-or-later 及附加条款见客户端 <code>META-INF/licenses/cloudvinyl/Channel.txt</code> 和 <code>GPL-3.0.txt</code>。使用已有上游检出时，运行 <code>python3 tools/channel_materials.py /path/to/Channel --check</code> 离线比对。没有引入 Channel 的网络、语音或运行时依赖。</p>
+<p><strong>直达和反射</strong>　播放处理参考 <code>RayTraceCalculator</code> 和 <code>SpeakerAudio</code>。以实际穿过的实体总长 t 计算，空气中石墙直达增益为 <code>0.5^t × (0.25^t)^0.1</code>，高频通过比例以 <code>0.25^t</code> 为基准，再按材质相对石头的频响调整。听者在水下时底数从 0.25 改为 0.5，并叠加水下高频衰减。强度低于 65% 时按比例缩短有效厚度。只由原版负责距离衰减。具备连通性的反射按各条路径能量除以总长度平方加权，第一处反射点决定虚拟来向。直达方向权重以空气中的 <code>10 × 0.1^t</code> 或水下的 <code>10 × 0.25^t</code> 为基准。方向变化后投影回原声源半径。</p>
+<p><strong>混响发送</strong>　反射平均权重为 w，发送增益按 <code>3 × (1 − 0.001^w)^0.25</code> 计算，限制为 1。独立延时的门洞路径不改变直达部分的滤波。封闭隔墙没有连通路径时停止送入扩散网络。房间高频响应按 <code>sqrt(0.99^平均累计路程 × 加权高频响应)</code> 计算。洞穴额外测量累计路程超过 17 格至 34 格的反射，按命中比例和反射强度补入后段能量。客户端用 Java 或本地 SIMD 处理每台独立的音频页，再交给原版混音器。</p>
+<p><strong>介质。</strong> 声线按穿过的实际厚度累计传播损耗。材质控制透射、高频吸收、反射强度和粗糙散射。含水状态分别处理实体和液体占据的区间，避免半砖被按整格实心墙累计。F3 + 8 只在本机调试打开时采集路径，重复按键不切快捷栏，受原版简化调试信息约束。</p>
+<p><strong>逐台声路。</strong> 有限三维 DDA 沿体素边界步进，检查门扇、活板门、半砖和地毯占用区间。先查直达段，再核实门洞、转角、墙面镜像反射和共享反射点到声源的末段。声路比直线多走的距离按每秒 343 格换算时间，用于塑造反射和到达方向。每台最多保留五个早期反射抽头，用两组固定延时交叉淡化，随后经扩散器和八路反馈网络生成尾音。水下另对直达声低通。原版给每台机器分配一个声源，主要到达方向平滑变化并投影回原始半径。各反射不单独占用 OpenAL 通道。该近似没有完整求解波动方程，多重转角、复杂碰撞形状和超远反射可能遗漏。</p>
+<p><strong>每刻预算。</strong> 整个声场共用 2048 次方块读取上限。新声源在获取授权时预先检查直达段，未完成时推迟首批音频入队，按服务端进度起播。每刻最多两台声源完成详细追踪、一台复查周围环境。调度按最早更新时间优先。每 64 次读取检查一次 0.30 毫秒目标，超过时只保留已完成的结果，下一刻再尝试。单次读取、线程调度和垃圾回收可能使实际用时超过目标。实机时钟记录覆盖 <code>AcousticScene.update</code> 内的采样和计算，排除解码、混音、网络与游戏渲染。单独的 Java 虚拟体素基准按线程 CPU 时间计，两种数值不可相加。</p>
+<p><code>AcousticPathsTest</code> 还用固定的虚拟方块场景检查调度和几何。七台远端唱片机连续运行 600 刻，听者往返移动，每刻改变声源遍历顺序并发送方块变化通知。测试保留方块读取上限、关闭计时截止，逐刻检查是否有声源长期得不到更新。另一组在同一面三格墙前改变房间高度。六格高时镜像路线会撞到墙的远端，八格高时反射成功，额外延迟与几何距离吻合。开关门测试专门在共享反射路径尚未算完时改变门的状态。</p>
+<p><strong>播放。</strong> 音频按实际文件共用下载与解码缓冲，每台独立处理已复制的 PCM。原版管理四个缓冲和唱片音量，选择原版 HRTF 时沿用同一输出设备。路径追踪时每页约 71 毫秒，慢帧时临时提高到约 125 毫秒。轻量混响每页最多约 167 毫秒，原声约 250 毫秒。补音检查依据 PCM 实际写入时间，退出短队列后再保留 750 毫秒快速检查。开关门响应的实测值包括命令、回环同步、采样、已排队音频和输出检测。</p>
+<p><strong>长帧与校时。</strong> 游戏解码同步包时记录本机的单调时钟。客户端主线程处理包时，按解包时刻推算当前应在的位置，扣除单人暂停的时间。同一批唱片使用同一个基准时刻。原有 1.5 秒偏差阈值不变。该时刻只在本机有效，编码器不写入它，也不会比较两台电脑的时钟。原版网络入口与 ZstdNet 共用这一处理。</p>
+<h3>原生混响验证</h3>
+<p>运行时只尝试加载本平台库。JNI 对每个音频块调用一次，延迟线用 JVM 持有的直接缓冲。x86 在检查 CPU 和操作系统的向量状态支持后选择 SSE2 或 AVX2。ARM64 使用 NEON。加载前核对资源摘要和写出文件，加载后验证 ABI 并对照 Java 输出。运行中切换会短暂交叉淡化，原有解码器、声源位置和进度不变。</p>
+<p>以下命令针对带 AVX2 的 Linux x86-64 开发机。按需安装 Clang、LLVM、LLD、G++、JDK、QEMU 和 Wine。第一条只核验重建结果，省略 <code>--check</code> 才会更新二进制与 Java 摘要表。最后一条的路径需要按本机交叉工具位置调整。</p>
+<pre><code class="language-bash">python3 tools/build_native.py --check
+python3 tools/native_health.py --prefix dsp
+python3 tools/native_bench.py --prefix dsp --repeats 3
+python3 tools/path_bench.py --prefix room --repeats 3
+python3 tools/native_cross.py --prefix dsp --wine \
+  --qemu-arm /path/to/qemu-aarch64-static --ld-arm /path/to/ld-linux-aarch64.so.1 \
+  --qemu-x86 /path/to/qemu-i386-static --ld-x86 /path/to/ld-linux.so.2
+</code></pre>
+<p><code>native_health.py</code> 覆盖个人关闭、正常加载、JVM 拒绝、本地目录不可用和损坏资源。<code>native_bench.py</code> 用同一信号对比 Java、仅供测试的标量 C++ 和两个随包内核，计入复制与 JNI 的线程 CPU 时间。<code>native_cross.py</code> 使用实际库和本地测试用 JNI 函数表，对比固定的 65,536 个输出采样。Wine 和 QEMU 的结果只说明库执行结果。macOS 仅检查架构、导出、指令和可重建性，其他平台的游戏实机情况见测试报告。</p>
+<p><code>path_bench.py</code> 使用 <code>path_tracing.py</code> 和 <code>path_hrtf.py</code> 记录的 12 组实测参数。调用正式包的 <code>PlaybackQueue</code> 选取缓冲长度，分别在 71 和 125 毫秒的缓冲中用 <code>RoomEffect</code> 处理噪声并逐字节比较。要求本机可启用内置加速。若已经从发布源码复建出与报告相同的两份 JAR，加上 <code>--packaged</code> 可以直接读取随包实测参数，无需启动游戏。</p>
+<h3>界面与物品列表</h3>
+<p>以下命令使用独立的虚构曲目和测试信号。需要已复制到本机的 JEI、ModernFix 和完整整合包时，脚本从 <code>CV_INSTANCE/mods</code> 只读复制所需文件，用当前构建替换隔离副本中的旧版。为避免端口冲突，以下命令按顺序运行。</p>
+<pre><code class="language-bash">xvfb-run -a python3 tools/song_filter.py --prefix view
+xvfb-run -a python3 tools/interactions.py --prefix ui
+xvfb-run -a python3 tools/library_ui.py --prefix personal --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/admin_ui.py --prefix edit --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/workbench.py --prefix table --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/browser_items.py --prefix jei --eula-file &quot;$EULA_FILE&quot;
+xvfb-run -a python3 tools/browser_items.py --pack --prefix packjei --eula-file &quot;$EULA_FILE&quot;
+</code></pre>
+<ul>
+<li><code>song_filter.py</code> 用完整、片段、受限和待确认的本机样本，核对默认设置、筛选与恢复、已选条目被隐藏、队列、窄屏和重置。HTTP 计数来自本机回环。测试封面使用在建立连接前就会被拒绝的地址，以检测是否尝试额外加载。</li>
+<li><code>interactions.py</code> 向当前屏幕实际显示的控件发送鼠标和按键事件。覆盖未授权、403、410、503、超时、空流、解码失败、截断、延迟授权、慢速恢复和静音。额外模拟 390 毫秒渲染卡顿，检查播放恢复时无需重新请求。</li>
+<li><code>library_ui.py</code> 以管理员和普通玩家进入独立测试服，验证背包入口、动态权限、刻录机与 OP 面板共用收藏和历史、键盘焦点、播放队列和音源复用。重连并检查账号文件，比较服务端保存前后的配置内容。该组需要完整 FTB 依赖。</li>
+<li><code>admin_ui.py</code> 用两名等级 2 管理员编辑同一首歌和四项基础配方。覆盖按物品名或 ID 选材、中键取样、九宫格拖画、撤销、名单、数值校验、配方冲突、独立恢复默认、关闭时保存以及并发修改。</li>
+<li><code>workbench.py</code> 用 OP 与普通玩家保持同一个生存工作台打开。检查实时修改和开关对输出格的影响，点击旧结果验证无法领取，重新启用后不动原有材料直接取货。通过服务器读取背包核对四种产物和材料消耗。</li>
+<li><code>basicRecipes</code> GameTest 用原版工作台合成两种自定义输出。验证耗材、旧配方失效、保留内空格、形状平移、重复配方与未知材料被拒绝、配置重载和独立恢复默认。<code>multiplayer.py</code> 还会发送未授权的两种配方修改请求，并核验普通玩家收到的有效配方。<code>rejoin.py</code> 会比较重启后的配方和旧配置的内存默认值。</li>
+<li><code>JeiProbe</code> 通过 JEI 的配方查询和原版 <code>ShapedCraftingRecipeDisplay</code> 读取实际展示的行列与每格材料。自定义 3×1 和 2×2 的基础配方、开关、恢复默认均要求只有预期配方可见。</li>
+<li><code>browser_items.py</code> 在创造栏和 JEI 都已打开时增删歌曲。核验可见物品、过滤结果和可用配方，再用新实例连接同一服务器。若已缓存对应 Fabric JAR，可在精简模式加 <code>--jei-version 30.35.0.223</code>。完整模式使用洌泉的 JEI，测试探针只在退出世界、确认网络已断开后结束该测试进程内 Baritone 1.19.0 留下的缓存线程池。此操作不进入正式包。</li>
+</ul>
+<h3>联网查询</h3>
+<pre><code class="language-bash">xvfb-run -a python3 tools/panels.py metadata --prefix live
+xvfb-run -a python3 tools/live_metadata.py --prefix live --eula-file &quot;$EULA_FILE&quot;
+</code></pre>
+<p>这两项只检查公开资料、封面、榜单、歌单、查询和刻录发放，不启动外部歌曲播放。平台的回答会随时段、地区和网络而改变。输出包括 <code>.work/*.json</code>、各实例日志、游戏截图和 GameTest 的 <code>report.xml</code>。本次结果已整理到<a href="#tests">测试报告</a>。</p>
+<p>还可以在工程根目录独立验证正式 JAR 对匿名授权 JSON 的解析。先运行 <code>./gradlew exportTestClasspath :client:gameTestJar</code>，再在 Linux 下执行以下命令。参数是测试时可以匿名完整播放的曲目 ID，平台权限变化时可换成当前可用的 ID。测试程序只请求歌曲资料和授权 JSON，不访问实际音频地址，也不记录临时链接。</p>
+<pre><code class="language-bash">java -cp &quot;client/build/libs/CloudVinyl-Client-1.0.3+mc26.2.jar:client/build/libs/CloudVinyl-Client-1.0.3+mc26.2-gametest.jar:$(cat client/build/test-runtime.txt)&quot; dev.limao.cloudvinyl.music.GrantCheck 3472139655
+</code></pre>
+<h2>像素资源和发布</h2>
+<p>模型、唱片、刻录机、典藏唱片机、工作动画、40 个界面图标和六套默认封套均为本项目绘制。源 PNG 已随工程提供。需要重绘时可在根目录使用带 Pillow 的 Python 执行 <code>python3 tools/art.py</code>。联网展示的封面由平台提供，未作为模组资源打包。</p>
+<p>典藏模型 <code>assets/cloudvinyl/models/block/collector_jukebox.json</code> 继承 <code>minecraft:block/jukebox</code>，使用游戏当前的侧面、顶部和粒子材质。铆钉和槽边单独取自 <code>assets/cloudvinyl/textures/block/collector_inlay.png</code>，资源包可以覆盖这张 64 × 64 贴图。以左上角为原点，每根轴上的铆钉起点为第 4 或第 56 像素，每颗 4 × 4 像素。顶部包边外框为 [26, 38) × [10, 54)，内部黑槽保留游戏材质。若资源包改变了唱片机的几何形状或槽口位置，也可以覆盖该模型或在播放设置中关闭本功能。</p>
+<p>模型将六个面分区绘制，同一区域只有一层。打包检查按半个原版像素逐格核对六面共 6144 个位置，检查四个侧面各四颗铆钉和顶部半像素宽的槽边，防止缺面、重叠或覆盖格栅。标准版和空机使用原模型。服务端只在版本变化或开始跟踪区块时同步典藏标记。Jade 复用正在播放的同步事件，停播且唱片仍在时额外保存一份瞬时元数据，取出即清除。不会每帧轮询或另建播放会话。</p>
+<p>JLayer 1.0.1.4、JAAD 0.9.4 与 jFLAC 1.5.2 分别处理 MP3、AAC、FLAC。正式包内 <code>META-INF/licenses/cloudvinyl/</code> 包含对应的 LGPL 2.1、Apache 2.0 许可与 <code>NOTICE.txt</code>，其中列出 Maven 坐标和源码获取地址。第三方库不会合并进模组自己的类文件。</p>
+<h3>生成与复核交付物</h3>
+<p>根目录的 <code>README.md</code> 和 <code>docs/</code> 中的 Markdown 是手册原稿。源码包已附本次的截图、XML、读数和结果。保留这些证据，在重建出相同 JAR 的情况下，可按以下顺序重新生成报告和离线手册，核验后打包。需 Python 3、Markdown 和 Pillow。图文手册不会请求网络资源。</p>
+<pre><code class="language-bash">python3 tools/readme_art.py
+python3 tools/report.py
+python3 tools/handbook.py
+python3 tools/release.py
+cd dist/1.0.3+mc26.2 &amp;&amp; sha256sum -c SHA256SUMS
+</code></pre>
+<p><code>readme_art.py</code> 从版本号和客户端依赖声明生成本地徽章，从实机截图裁出首页横图。升级时同步更新 README 的安装表、徽章说明和下载链接。发布校验会按当前版本核对 GitHub 标签及三个下载地址。离线手册省略 README 中标为 <code>github:start</code> 至 <code>github:end</code> 的下载区块。</p>
+<p><code>tools/offline_ui.py all</code> 是独立的页面测试。需要可执行的 Chromium 和匹配的 chromedriver，可通过 <code>CV_CHROMIUM</code> 指定浏览器。运行 <code>python3 tools/offline_ui.py all</code> 后会在 <code>.work/offline-ui/</code> 留下多种宽度的画面。它使用临时浏览器配置，检查连听、停止、标签切换、深链接、文档导航、看图和控制台错误，并把每个性能对照按钮的数值和条形长度与实测文件比对。分别测试环境试听、隔墙试听或手册时，将 <code>all</code> 换成 <code>demo</code>、<code>walls</code> 或 <code>guide</code>。隔墙试听检查六种宽度、全部 28 段原始录音、连听、音量和切换中断。</p>
+<p>在没有本地完整 FTB 依赖的干净工作目录，测试模组会省略 <code>RewardProbe</code> 和 <code>SelectorProbe</code> 两个探针。汇总时逐项核对其余文件，并在<a target="_blank" rel="noopener" href="evidence/gametest/probes.json">测试模组清单</a>记录两次构建的摘要。发布校验只接受这两份测试模组，专服和客户端的发行 JAR 必须逐字节一致。</p>
+<p>发布脚本逐一核对 JAR 内的依赖、共用服务端类与资源、原生库摘要、测试结果和手册链接。修改正式代码后要运行匹配新包的验收，再使用 <code>tools/gather.py</code> 汇总本机生成的独立目录。脚本的 <code>--prefix</code> 对应本次验收的公用目录前缀，<code>--ui</code>、<code>--older-jei</code>、<code>--pack-jei</code> 指向三次特定界面测试的实例前缀，<code>--verify</code> 指向独立构建的 <code>.work/</code>，<code>--verify-prefix</code> 指定独立构建实际使用的矩阵前缀。历史故障和存档升级实验使用保留的隔离测试目录。发布件只带经过筛选的结果，不含旧游戏存档或整个实例。</p>
+<p>重跑历史故障时，用 <code>--stalls-baseline</code>、<code>--pause-baseline</code> 和 <code>--focus-baseline</code> 分别指定三套旧故障测试的前缀。长帧校时故障使用 <code>--pulse-baseline /path/to/previous/.work/prefixpulse.json</code>，公共池阻塞使用 <code>--worker-baseline /path/to/previous/.work/prefixworkers.json</code>。这两个文件来自对应的旧客户端、服务端和各自对照实验的同一份测试探针，运行 <code>pulse_clock.py --baseline</code> 或 <code>worker_frames.py --baseline</code> 获得。旁边需要保留相应轮次的临时专服和客户端目录，便于核对 JAR 与故障记录。墙体与七台起播的旧数据用 <code>--wall-baseline</code> 和 <code>--start-baseline</code> 分别指向先前试验的 <code>.work</code> 文件夹。墙体基准目录对应 originalwall、originalhrtfwall 和 originalwalltaps，起播基准对应 beforewallstart 和 beforehrtfwallstart。重新生成试听页可运行 <code>python3 tools/wall_demo.py --prefix room --wall-baseline /path/to/previous/.work</code>，需保留两次实录的 WAV 和 JSON。复核源码包内的试听页只需本版 JAR、已嵌入的波形和 <code>docs/evidence/</code>。</p>
+<p><code>dist/1.0.3+mc26.2/</code> 中提供 Client 和 Server 两个 JAR、安装 ZIP、完整源码 ZIP 及校验文件。安装包中分别放在 <code>client/</code> 和 <code>server/</code> 目录。源码包包含 Gradle Wrapper、模块、测试和资源的生成工具，不包含游戏本体、第三方模组实例、Gradle 缓存或生产配置。</p><a class="back" href="#contents">↑ 返回目录</a></article></main>
+<dialog aria-label="查看实机截图与图表"><img alt="">
+<footer><span aria-live="polite"></span><a target="_blank" rel="noopener">打开原图</a>
+<button type="button" data-prev>上一张</button><button type="button" data-next>下一张</button>
+<button type="button" autofocus data-close>关闭</button></footer></dialog>
+<script>
+const menu=[...document.querySelectorAll('nav a')];
+const chapters=menu.map(a=>document.querySelector(a.hash));
+function highlight(){
+ let current=0;
+ for(let i=0;i<chapters.length;i++)if(chapters[i].getBoundingClientRect().top<innerHeight*.35)current=i;
+ menu.forEach((a,i)=>a.classList.toggle('current',i===current));
+}
+addEventListener('scroll',highlight,{passive:true});highlight();
+for(const box of document.querySelectorAll('.perf-box')){
+ const buttons=box.querySelectorAll('button');
+ const rows=box.querySelectorAll('.perf-row');
+ for(const button of buttons) button.onclick=()=>{
+  const values=button.dataset.points.split(' ').map(Number);
+  const max=Math.max(...values);
+  buttons.forEach(b=>b.setAttribute('aria-pressed',b===button?'true':'false'));
+  rows.forEach((r,i)=>{
+   r.querySelector('i').style.width=(values[i]/max*100)+'%';
+   r.querySelector('b').textContent=values[i].toFixed(3)+box.dataset.unit;
+  });
+ };
+}
+const trace=document.querySelector('.trace');
+if(trace){
+ const chooser=trace.querySelector('select');
+ const steps=trace.querySelectorAll('[data-step]');
+ const jumps=trace.querySelectorAll('[data-seek]');
+ const cells=trace.querySelector('.trace-slots');
+ const labels={'+':'其他','*':'试听','-':'空闲'};
+ function showStep(i){
+  const row=chooser.options[i];
+  if(!row) return;
+  chooser.selectedIndex=i;
+  const counts=row.dataset.metrics.split(' ');
+  trace.querySelectorAll('dd').forEach((v,j)=>v.textContent=counts[j]);
+  trace.querySelector('.trace-note').textContent=row.dataset.note;
+  const slots=[...row.dataset.slots];
+  cells.setAttribute('aria-label','原版流式通道占用情况，'+slots.map(k=>labels[k]||'歌曲 '+k).join('，'));
+  cells.replaceChildren(...slots.map(k=>{
+   const view=document.createElement('span');
+   view.dataset.part=k;
+   view.textContent=labels[k]||k;
+   return view;
+  }));
+  steps.forEach(btn=>btn.disabled=!chooser.options[i+Number(btn.dataset.step)]);
+  jumps.forEach(btn=>btn.setAttribute('aria-pressed',String(chooser.value===btn.dataset.seek)));
+ }
+ steps.forEach(btn=>btn.onclick=()=>showStep(chooser.selectedIndex+Number(btn.dataset.step)));
+ jumps.forEach(btn=>btn.onclick=()=>{chooser.value=btn.dataset.seek;showStep(chooser.selectedIndex);});
+ chooser.onchange=()=>showStep(chooser.selectedIndex);
+ showStep(1);
+ trace.hidden=false;
+}
+const viewer=document.querySelector('dialog');
+const cabinet=document.querySelector('.cabinet-switch');
+if(cabinet){
+ const figure=cabinet.nextElementSibling, photo=figure.querySelector('img');
+ const caption=figure.querySelector('figcaption');
+ const on=photo.alt;
+ caption.setAttribute('aria-live','polite');
+ const buttons=cabinet.querySelectorAll('button');
+ for(const button of buttons)button.onclick=()=>{
+  const which=button.dataset.image;
+  const alt=which==='collector-cabinet'?on:'左边仍放着典藏唱片，关闭材质后两台唱片机外观相同';
+  const path='screenshots/'+which+'.png';
+  photo.src=path;photo.alt=alt;
+  figure.querySelector('a').href=path;
+  caption.textContent=alt;
+  for(const b of buttons)b.setAttribute('aria-pressed',String(b===button));
+ };
+ cabinet.hidden=false;
+}
+if(typeof viewer.showModal==='function'){
+ const links=[...document.querySelectorAll('main a[href$=".png"],main a[href$=".svg"]')];
+ const gallery=new Map();
+ for(const a of links){
+  const src=a.getAttribute('href');
+  if(!gallery.has(src)) gallery.set(src,a.querySelector('img')?.alt||a.textContent);
+ }
+ const sources=[...gallery.keys()];
+ const frame=viewer.querySelector('img'), label=viewer.querySelector('span');
+ let index=0;
+ function openPicture(at){
+  index=(at+sources.length)%sources.length;
+  const src=sources[index];
+  frame.src=src;
+  frame.alt=gallery.get(src);
+  label.textContent=(index+1)+' / '+sources.length+'　'+frame.alt;
+  viewer.querySelector('a').href=src;
+  if(!viewer.open) viewer.showModal();
+ }
+ for(const a of links) a.addEventListener('click',e=>{
+  if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey) return;
+  e.preventDefault();
+  openPicture(sources.indexOf(a.getAttribute('href')));
+ });
+ viewer.querySelector('[data-prev]').onclick=()=>openPicture(index-1);
+ viewer.querySelector('[data-next]').onclick=()=>openPicture(index+1);
+ viewer.querySelector('[data-close]').onclick=()=>viewer.close();
+ viewer.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   e.preventDefault();
+   openPicture(index+(e.key==='ArrowLeft'?-1:1));
+  }
+ });
+ viewer.addEventListener('click',e=>{if(e.target===viewer) viewer.close()});
+}
+</script></body></html>

@@ -1,0 +1,171 @@
+{
+  "backend": "AVX2",
+  "voices": 7,
+  "runs": [
+    {
+      "rate": 44100,
+      "pages": 420,
+      "checked": 9261000,
+      "cycles": 3,
+      "seconds": 30.0,
+      "javaOpen": {
+        "arrays": 458752,
+        "direct": 0,
+        "total": 458752
+      },
+      "nativeOpen": {
+        "arrays": 1456,
+        "direct": 462336,
+        "total": 463792
+      },
+      "javaWet": {
+        "arrays": 948416,
+        "direct": 0,
+        "total": 948416
+      },
+      "nativeWet": {
+        "arrays": 1456,
+        "direct": 953792,
+        "total": 955248
+      },
+      "javaSwitch": {
+        "arrays": 949872,
+        "direct": 1008126,
+        "total": 1957998
+      },
+      "nativeSwitch": {
+        "arrays": 949872,
+        "direct": 1008126,
+        "total": 1957998
+      }
+    },
+    {
+      "rate": 48000,
+      "pages": 2520,
+      "checked": 60469920,
+      "cycles": 18,
+      "seconds": 179.97,
+      "javaOpen": {
+        "arrays": 458752,
+        "direct": 0,
+        "total": 458752
+      },
+      "nativeOpen": {
+        "arrays": 1456,
+        "direct": 462336,
+        "total": 463792
+      },
+      "javaWet": {
+        "arrays": 991088,
+        "direct": 0,
+        "total": 991088
+      },
+      "nativeWet": {
+        "arrays": 1456,
+        "direct": 996464,
+        "total": 997920
+      },
+      "javaSwitch": {
+        "arrays": 992544,
+        "direct": 1055600,
+        "total": 2048144
+      },
+      "nativeSwitch": {
+        "arrays": 992544,
+        "direct": 1055600,
+        "total": 2048144
+      }
+    },
+    {
+      "rate": 96000,
+      "pages": 420,
+      "checked": 20159580,
+      "cycles": 3,
+      "seconds": 29.999375,
+      "javaOpen": {
+        "arrays": 917504,
+        "direct": 0,
+        "total": 917504
+      },
+      "nativeOpen": {
+        "arrays": 1456,
+        "direct": 921088,
+        "total": 922544
+      },
+      "javaWet": {
+        "arrays": 1980496,
+        "direct": 0,
+        "total": 1980496
+      },
+      "nativeWet": {
+        "arrays": 1456,
+        "direct": 1985872,
+        "total": 1987328
+      },
+      "javaSwitch": {
+        "arrays": 1981952,
+        "direct": 2104144,
+        "total": 4086096
+      },
+      "nativeSwitch": {
+        "arrays": 1981952,
+        "direct": 2104144,
+        "total": 4086096
+      }
+    },
+    {
+      "rate": 192000,
+      "pages": 420,
+      "checked": 40319160,
+      "cycles": 3,
+      "seconds": 29.999375,
+      "javaOpen": {
+        "arrays": 1835008,
+        "direct": 0,
+        "total": 1835008
+      },
+      "nativeOpen": {
+        "arrays": 1456,
+        "direct": 1838592,
+        "total": 1840048
+      },
+      "javaWet": {
+        "arrays": 3958920,
+        "direct": 0,
+        "total": 3958920
+      },
+      "nativeWet": {
+        "arrays": 1456,
+        "direct": 3964296,
+        "total": 3965752
+      },
+      "javaSwitch": {
+        "arrays": 3960376,
+        "direct": 4200840,
+        "total": 8161216
+      },
+      "nativeSwitch": {
+        "arrays": 3960376,
+        "direct": 4200840,
+        "total": 8161216
+      }
+    }
+  ],
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "inputSha256": "1cdc5b761b919383439a5885a49c23221ea851304c0e355a7c6a4845e7317685",
+  "order": [
+    "outside",
+    "forest",
+    "cliff",
+    "wool",
+    "wood",
+    "stone",
+    "hall",
+    "cave",
+    "tunnel",
+    "dive"
+  ],
+  "method": "Array element payload and direct buffer capacities reachable from seven RoomEffect objects. Identical noise and ten measured profiles, 14 PCM pages per profile. Each Java sample matched against the native output. Measure every 14 pages. Check both transition directions on the first and second page, then bypass. Excludes JVM overhead, dead objects pending GC, PCM pages, decoder, source data, native library and mixer.",
+  "result": "pass"
+}

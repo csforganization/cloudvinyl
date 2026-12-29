@@ -1,0 +1,181 @@
+[cvsipress-before]
+[04:25:05] [Server thread/INFO]: CV_TEST machine phase=EMPTY bound=0 remaining=0 phaseState=EMPTY
+[04:25:05] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:05] [Server thread/INFO]: CV_TEST hand VinylTest 5 cloudvinyl:blank_record
+[04:25:05] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:12] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[04:25:12] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:12] [Server thread/INFO]: CV_TEST hand VinylTest 5 cloudvinyl:blank_record
+[04:25:12] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:15] [Server thread/INFO]: CV_TEST machine phase=EMPTY bound=0 remaining=0 phaseState=EMPTY
+[04:25:15] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:15] [Server thread/INFO]: CV_TEST hand VinylTest 5 cloudvinyl:blank_record
+[04:25:15] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:17] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900002 remaining=0 phaseState=BOUND
+[04:25:17] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:17] [Server thread/INFO]: CV_TEST hand VinylTest 5 cloudvinyl:blank_record
+[04:25:17] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:17] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[04:25:17] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:17] [Server thread/INFO]: CV_TEST hand VinylTest 5 cloudvinyl:blank_record
+[04:25:17] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:21] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=117 phaseState=WORKING
+[04:25:21] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:21] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:21] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:25] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=19 phaseState=WORKING
+[04:25:25] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:25] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:25] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:26] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=11 phaseState=WORKING
+[04:25:26] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:26] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:26] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:26] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=3 phaseState=WORKING
+[04:25:26] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:26] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:26] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:27] [Server thread/INFO]: CV_TEST machine phase=READY bound=900001 remaining=0 phaseState=READY
+[04:25:27] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:27] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:27] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:30] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[04:25:30] [Server thread/INFO]: CV_TEST drops blank=0 standard=1 collector=0 song=900001
+[04:25:30] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:30] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:30] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[04:25:30] [Server thread/INFO]: CV_TEST drops blank=0 standard=1 collector=0 song=900001
+[04:25:30] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:30] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:31] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[04:25:31] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:31] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:31] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:33] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=198 phaseState=WORKING
+[04:25:33] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:33] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:33] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:33] [Server thread/INFO]: CV_TEST drops blank=1 standard=0 collector=0 song=0
+[04:25:33] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:33] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:34] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:34] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:34] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:37] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[04:25:37] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:37] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:37] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:37] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=98 phaseState=WORKING
+[04:25:37] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:37] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:37] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:38] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=81 phaseState=WORKING
+[04:25:38] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:38] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:38] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:38] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=73 phaseState=WORKING
+[04:25:38] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:38] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:38] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:39] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=65 phaseState=WORKING
+[04:25:39] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:39] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:39] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:39] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=57 phaseState=WORKING
+[04:25:39] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:39] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:39] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:40] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=49 phaseState=WORKING
+[04:25:40] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:40] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:40] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:40] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=41 phaseState=WORKING
+[04:25:40] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:40] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:40] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:40] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=33 phaseState=WORKING
+[04:25:40] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:40] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:40] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:41] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=25 phaseState=WORKING
+[04:25:41] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:41] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:41] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:41] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=17 phaseState=WORKING
+[04:25:41] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:41] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:41] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:42] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=9 phaseState=WORKING
+[04:25:42] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:42] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:42] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:42] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=1 phaseState=WORKING
+[04:25:42] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:42] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:42] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:42] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[04:25:42] [Server thread/INFO]: CV_TEST drops blank=1 standard=0 collector=0 song=0
+[04:25:42] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:42] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:43] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[04:25:43] [Server thread/INFO]: CV_TEST drops blank=1 standard=0 collector=0 song=0
+[04:25:43] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:43] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:43] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[04:25:43] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:43] [Server thread/INFO]: CV_TEST hand VinylTest 4 cloudvinyl:blank_record
+[04:25:43] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+[04:25:45] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=236 phaseState=WORKING
+[04:25:45] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:25:45] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:25:45] [Server thread/INFO]: CV_TEST hand GuestTest 5 cloudvinyl:blank_record
+
+[cvsipress]
+[04:26:25] [Server thread/INFO]: CV_TEST machine phase=READY bound=900001 remaining=0 phaseState=READY
+[04:26:25] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:26:25] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:26:25] [Server thread/INFO]: CV_TEST drops blank=0 standard=1 collector=0 song=900001
+[04:26:25] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+[04:26:26] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[04:26:26] [Server thread/INFO]: CV_TEST hand VinylTest 3 cloudvinyl:blank_record
+
+[cvsipressa]
+[04:24:59] [Render thread/INFO]: CV_TEST screen none world=true loaded=true
+[04:25:05] [Render thread/INFO]: CV_TEST DO use
+[04:25:07] [Render thread/INFO]: CV_TEST DO sneakuse
+[04:25:12] [Render thread/INFO]: CV_TEST DO tap bind
+[04:25:12] [Render thread/INFO]: CV_TEST PASS pointer bind at 533,334
+[04:25:14] [Render thread/INFO]: CV_TEST DO tap unbind
+[04:25:14] [Render thread/INFO]: CV_TEST PASS pointer unbind at 600,311
+[04:25:15] [Render thread/INFO]: CV_TEST DO tap unbind
+[04:25:15] [Render thread/INFO]: CV_TEST PASS pointer unbind at 600,311
+[04:25:17] [Render thread/INFO]: CV_TEST DO tap bind
+[04:25:17] [Render thread/INFO]: CV_TEST PASS pointer bind at 533,334
+[04:25:18] [Render thread/INFO]: CV_TEST page=HOT start=0 cursor=1 pending= machine=BenchInfo[bound=Track[id=900001, title=松林夜航, artist=青苔电台, durationMs=165000], phase=BOUND, ticks=0] detail=
+[04:25:19] [Render thread/INFO]: CV_TEST screen none world=true loaded=true
+[04:25:20] [Render thread/INFO]: CV_TEST DO use
+[04:25:30] [Render thread/INFO]: CV_TEST DO use
+[04:25:30] [Render thread/INFO]: CV_TEST DO use
+[04:25:33] [Render thread/INFO]: CV_TEST DO use
+[04:25:35] [Render thread/INFO]: CV_TEST DO sneakuse
+[04:25:36] [Render thread/INFO]: CV_TEST DO tap bind
+[04:25:36] [Render thread/INFO]: CV_TEST PASS pointer bind at 533,334
+[04:25:37] [Render thread/INFO]: CV_TEST screen none world=true loaded=true
+[04:25:37] [Render thread/INFO]: CV_TEST DO use
+[04:25:45] [Render thread/INFO]: CV_TEST DO use
+
+[cvsipressb]
+[04:24:59] [Render thread/INFO]: CV_TEST screen none world=true loaded=true
+[04:25:08] [Render thread/INFO]: CV_TEST DO sneakuse
+[04:25:14] [Render thread/INFO]: CV_TEST page=HOT start=0 cursor=0 pending= machine=BenchInfo[bound=Track[id=900001, title=松林夜航, artist=青苔电台, durationMs=165000], phase=BOUND, ticks=0] detail=
+[04:25:15] [Render thread/INFO]: CV_TEST page=HOT start=0 cursor=0 pending= machine=BenchInfo[bound=null, phase=EMPTY, ticks=0] detail=
+[04:25:17] [Render thread/INFO]: CV_TEST page=HOT start=0 cursor=0 pending= machine=BenchInfo[bound=Track[id=900002, title=琥珀色车站, artist=WINDMILL, durationMs=162000], phase=BOUND, ticks=0] detail=
+[04:25:21] [Render thread/INFO]: CV_TEST page=HOT start=0 cursor=0 pending= machine=BenchInfo[bound=Track[id=900001, title=松林夜航, artist=青苔电台, durationMs=165000], phase=WORKING, ticks=120] detail=
+[04:25:22] [Render thread/INFO]: CV_TEST screen none world=true loaded=true
+[04:25:22] [Render thread/INFO]: CV_TEST DO use
+[04:25:24] [Render thread/INFO]: CV_TEST DO sneakuse
+[04:25:27] [Render thread/INFO]: CV_TEST page=HOT start=0 cursor=0 pending= machine=BenchInfo[bound=Track[id=900001, title=松林夜航, artist=青苔电台, durationMs=165000], phase=READY, ticks=0] detail=
+[04:25:29] [Render thread/INFO]: CV_TEST screen none world=true loaded=true
+
+[cvsipressresume]
+[04:26:24] [Render thread/INFO]: CV_TEST screen none world=true loaded=true

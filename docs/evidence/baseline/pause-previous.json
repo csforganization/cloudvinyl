@@ -1,0 +1,290 @@
+{
+  "instance": "chbasepause",
+  "sha256": "226de6f4566569c841fd56959bb13d495f6296c28a198d1842f620e98078b928",
+  "checks": [],
+  "bufferingPause": {
+    "begin": {
+      "900022": {
+        "pos": 8,
+        "epoch": 1798439641540,
+        "bytes": 0,
+        "pipe": "1451015431",
+        "start": 0,
+        "state": "none",
+        "sample": 0
+      }
+    },
+    "wave": {
+      "frames": 153600,
+      "rms": 17.9315,
+      "stereo": [
+        17.9315,
+        17.9315
+      ],
+      "minSectionRms": 0.0,
+      "peak": 88
+    },
+    "end": {
+      "900022": {
+        "pos": 4505,
+        "epoch": 1798439645108,
+        "bytes": 286650,
+        "pipe": "1451015431",
+        "start": 2230,
+        "state": "playing",
+        "sample": 969
+      }
+    },
+    "resume": {
+      "900022": {
+        "pos": 5146,
+        "epoch": 1798439645749,
+        "bytes": 330750,
+        "pipe": "1451015431",
+        "start": 2230,
+        "state": "playing",
+        "sample": 7614
+      }
+    },
+    "after": {
+      "frames": 114688,
+      "rms": 22.2106,
+      "stereo": [
+        22.2106,
+        22.2106
+      ],
+      "minSectionRms": 20.9934,
+      "peak": 100
+    }
+  },
+  "playing": {
+    "frames": 114688,
+    "rms": 35.0102,
+    "stereo": [
+      43.6195,
+      23.4258
+    ],
+    "minSectionRms": 31.7922,
+    "peak": 187
+  },
+  "playingPause": {
+    "before": {
+      "900001": {
+        "pos": 2834,
+        "epoch": 1798439651619,
+        "bytes": 330750,
+        "pipe": "1939684780",
+        "start": 32,
+        "state": "playing",
+        "sample": 2439
+      },
+      "900002": {
+        "pos": 2595,
+        "epoch": 1798439651621,
+        "bytes": 308700,
+        "pipe": "1052461380",
+        "start": 25,
+        "state": "playing",
+        "sample": 2645
+      }
+    },
+    "begin": {
+      "900001": {
+        "pos": 3938,
+        "epoch": 1798439652723,
+        "bytes": 374850,
+        "pipe": "1939684780",
+        "start": 32,
+        "state": "paused",
+        "sample": 1087
+      },
+      "900002": {
+        "pos": 3697,
+        "epoch": 1798439652723,
+        "bytes": 352800,
+        "pipe": "1052461380",
+        "start": 25,
+        "state": "paused",
+        "sample": 1293
+      }
+    },
+    "wave": {
+      "frames": 116736,
+      "rms": 0.0,
+      "stereo": [
+        0.0,
+        0.0
+      ],
+      "minSectionRms": 0.0,
+      "peak": 0
+    },
+    "middle": {
+      "900001": {
+        "pos": 8116,
+        "epoch": 1798439656901,
+        "bytes": 374850,
+        "pipe": "1939684780",
+        "start": 32,
+        "state": "paused",
+        "sample": 1087
+      },
+      "900002": {
+        "pos": 7876,
+        "epoch": 1798439656902,
+        "bytes": 352800,
+        "pipe": "1052461380",
+        "start": 25,
+        "state": "paused",
+        "sample": 1293
+      }
+    },
+    "end": {
+      "900001": {
+        "pos": 17900,
+        "epoch": 1798439670316,
+        "bytes": 0,
+        "pipe": "0",
+        "start": 0,
+        "state": "none",
+        "sample": 0
+      },
+      "900002": {
+        "pos": 17659,
+        "epoch": 1798439670316,
+        "bytes": 0,
+        "pipe": "0",
+        "start": 0,
+        "state": "none",
+        "sample": 0
+      }
+    },
+    "resume": {
+      "900001": {
+        "pos": 8461,
+        "epoch": 1798439675928,
+        "bytes": 110250,
+        "pipe": "1460078396",
+        "start": 7970,
+        "state": "playing",
+        "sample": 10613
+      },
+      "900002": {
+        "pos": 8259,
+        "epoch": 1798439675928,
+        "bytes": 110250,
+        "pipe": "1411816074",
+        "start": 7768,
+        "state": "playing",
+        "sample": 10613
+      }
+    },
+    "after": {
+      "frames": 114688,
+      "rms": 36.0607,
+      "stereo": [
+        44.7225,
+        24.508
+      ],
+      "minSectionRms": 32.6926,
+      "peak": 210
+    },
+    "checked": {
+      "900001": {
+        "pos": 14177,
+        "epoch": 1798439681644,
+        "bytes": 617400,
+        "pipe": "1460078396",
+        "start": 7970,
+        "state": "playing",
+        "sample": 9171
+      },
+      "900002": {
+        "pos": 13975,
+        "epoch": 1798439681644,
+        "bytes": 617400,
+        "pipe": "1411816074",
+        "start": 7768,
+        "state": "playing",
+        "sample": 9171
+      }
+    }
+  },
+  "devicePause": {
+    "begin": {
+      "900001": {
+        "pos": 23220,
+        "epoch": 1798439690687,
+        "bytes": 882000,
+        "pipe": "1460078396",
+        "start": 7970,
+        "state": "paused",
+        "sample": 3409
+      },
+      "900002": {
+        "pos": 23018,
+        "epoch": 1798439690687,
+        "bytes": 882000,
+        "pipe": "1411816074",
+        "start": 7768,
+        "state": "paused",
+        "sample": 3409
+      }
+    },
+    "during": {
+      "900001": {
+        "pos": 24510,
+        "epoch": 1798439692293,
+        "bytes": 154350,
+        "pipe": "603635821",
+        "start": 23545,
+        "state": "playing",
+        "sample": 9731
+      },
+      "900002": {
+        "pos": 24310,
+        "epoch": 1798439692294,
+        "bytes": 154350,
+        "pipe": "1317064894",
+        "start": 23344,
+        "state": "playing",
+        "sample": 9731
+      }
+    },
+    "wave": {
+      "frames": 114688,
+      "rms": 33.506,
+      "stereo": [
+        41.4864,
+        22.8949
+      ],
+      "minSectionRms": 31.64,
+      "peak": 181
+    },
+    "after": {
+      "900001": {
+        "pos": 27512,
+        "epoch": 1798439695488,
+        "bytes": 0,
+        "pipe": "0",
+        "start": 0,
+        "state": "none",
+        "sample": 0
+      },
+      "900002": {
+        "pos": 27311,
+        "epoch": 1798439695488,
+        "bytes": 0,
+        "pipe": "0",
+        "start": 0,
+        "state": "none",
+        "sample": 0
+      }
+    }
+  },
+  "requests": {
+    "900022": 1,
+    "900001": 2,
+    "900002": 2
+  },
+  "result": "baseline"
+}

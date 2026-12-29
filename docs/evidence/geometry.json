@@ -1,0 +1,223 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "testSha256": "437fe1fa0628a14adb567384509c665cb1a76490cf8cca81c38886a75931badc",
+  "result": "pass",
+  "system": "Linux x86_64",
+  "method": "Packed 64x32x64 synthetic volume. First-hit rays only. GPU wall time includes returning cell indices to host. Scheduler uses thread CPU time without Minecraft or PCM.",
+  "hardware": {
+    "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "gridBytes": 131072,
+    "samples": 121,
+    "unit": "us",
+    "tests": [
+      {
+        "rays": 4,
+        "cpu": {
+          "median": 0.357,
+          "p95": 0.493
+        },
+        "resident": {
+          "median": 42.835,
+          "p95": 86.255
+        },
+        "updated": {
+          "median": 74.235,
+          "p95": 2158.727
+        }
+      },
+      {
+        "rays": 24,
+        "cpu": {
+          "median": 2.483,
+          "p95": 2.524
+        },
+        "resident": {
+          "median": 50.45,
+          "p95": 565.25
+        },
+        "updated": {
+          "median": 83.092,
+          "p95": 819.887
+        }
+      },
+      {
+        "rays": 84,
+        "cpu": {
+          "median": 7.559,
+          "p95": 7.874
+        },
+        "resident": {
+          "median": 48.335,
+          "p95": 243.215
+        },
+        "updated": {
+          "median": 85.795,
+          "p95": 1142.717
+        }
+      },
+      {
+        "rays": 256,
+        "cpu": {
+          "median": 23.689,
+          "p95": 39.041
+        },
+        "resident": {
+          "median": 54.99,
+          "p95": 221.515
+        },
+        "updated": {
+          "median": 88.315,
+          "p95": 493.264
+        }
+      },
+      {
+        "rays": 1024,
+        "cpu": {
+          "median": 191.675,
+          "p95": 202.898
+        },
+        "resident": {
+          "median": 58.034,
+          "p95": 61.45
+        },
+        "updated": {
+          "median": 92.524,
+          "p95": 372.906
+        }
+      },
+      {
+        "rays": 2048,
+        "cpu": {
+          "median": 395.655,
+          "p95": 2404.791
+        },
+        "resident": {
+          "median": 61.607,
+          "p95": 468.651
+        },
+        "updated": {
+          "median": 98.876,
+          "p95": 477.034
+        }
+      }
+    ],
+    "result": "pass"
+  },
+  "java": {
+    "firstHits": [
+      {
+        "rays": 4,
+        "medianUs": 2.345,
+        "p95Us": 2.514
+      },
+      {
+        "rays": 24,
+        "medianUs": 11.203,
+        "p95Us": 12.879
+      },
+      {
+        "rays": 84,
+        "medianUs": 35.614,
+        "p95Us": 70.386
+      },
+      {
+        "rays": 256,
+        "medianUs": 116.621,
+        "p95Us": 128.761
+      },
+      {
+        "rays": 1024,
+        "medianUs": 589.58,
+        "p95Us": 3679.445
+      },
+      {
+        "rays": 2048,
+        "medianUs": 1224.748,
+        "p95Us": 3412.749
+      }
+    ],
+    "scheduler": [
+      {
+        "sources": 1,
+        "moving": false,
+        "tracing": false,
+        "cpuUsPerTick": 0.7171,
+        "oneCorePercentAt20Tps": 0.00143,
+        "meanReads": 9.6,
+        "maxReads": 276,
+        "idleFraction": 0.939
+      },
+      {
+        "sources": 1,
+        "moving": false,
+        "tracing": true,
+        "cpuUsPerTick": 2.1647,
+        "oneCorePercentAt20Tps": 0.00433,
+        "meanReads": 70.9,
+        "maxReads": 883,
+        "idleFraction": 0.793
+      },
+      {
+        "sources": 1,
+        "moving": true,
+        "tracing": false,
+        "cpuUsPerTick": 1.402,
+        "oneCorePercentAt20Tps": 0.0028,
+        "meanReads": 52.9,
+        "maxReads": 276,
+        "idleFraction": 0.68
+      },
+      {
+        "sources": 1,
+        "moving": true,
+        "tracing": true,
+        "cpuUsPerTick": 6.4992,
+        "oneCorePercentAt20Tps": 0.013,
+        "meanReads": 290.0,
+        "maxReads": 765,
+        "idleFraction": 0.177
+      },
+      {
+        "sources": 7,
+        "moving": false,
+        "tracing": false,
+        "cpuUsPerTick": 1.5941,
+        "oneCorePercentAt20Tps": 0.00319,
+        "meanReads": 20.6,
+        "maxReads": 303,
+        "idleFraction": 0.814
+      },
+      {
+        "sources": 7,
+        "moving": false,
+        "tracing": true,
+        "cpuUsPerTick": 6.1186,
+        "oneCorePercentAt20Tps": 0.01224,
+        "meanReads": 263.6,
+        "maxReads": 1254,
+        "idleFraction": 0.529
+      },
+      {
+        "sources": 7,
+        "moving": true,
+        "tracing": false,
+        "cpuUsPerTick": 1.5513,
+        "oneCorePercentAt20Tps": 0.0031,
+        "meanReads": 82.8,
+        "maxReads": 303,
+        "idleFraction": 0.43
+      },
+      {
+        "sources": 7,
+        "moving": true,
+        "tracing": true,
+        "cpuUsPerTick": 12.7738,
+        "oneCorePercentAt20Tps": 0.02555,
+        "meanReads": 592.5,
+        "maxReads": 958,
+        "idleFraction": 0.0
+      }
+    ],
+    "result": "pass"
+  }
+}

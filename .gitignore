@@ -1,0 +1,36 @@
+# Gradle and local development
+.gradle/
+build/
+run/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Releases, local game instances and test fixtures
+/dist/
+/preview/
+/.work/
+/mods/
+/config/
+/saves/
+/world/
+logs/
+crash-reports/
+*.log
+*.hprof
+*.zip
+*.tar.zst
+.env
+.env.*
+local.properties
+
+# Editor and scripting files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/

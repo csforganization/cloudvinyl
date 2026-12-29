@@ -1,0 +1,21 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "cloudvinyl:item/collector_master",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      },
+      {
+        "type": "minecraft:custom_model_data",
+        "index": 0,
+        "default": 7653074
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "instance": "cvsisolo",
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "checks": [
+    "only the preview has nonzero gain on the first client, even for the same song, with no effect on the second",
+    "new native effect, existing loop and live category changes stay masked until pause, all three world pipes advance in place",
+    "mute, unmute, seek and stop restore live settings without reconnecting or fetching another grant",
+    "directional audio reload preserves isolation, returning through settings and closing the shop releases it",
+    "a pending grant, cancellation, failed HTTP request and natural end all leave the background audible",
+    "guest engraver preview is isolated locally, no server audio, mixer loss and retry release and reacquire the correct stream"
+  ],
+  "gains": {
+    "before": {
+      "AMBIENT": [
+        0.3
+      ],
+      "baseAMBIENT": [
+        0.75
+      ],
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "solo": {
+      "AMBIENT": [
+        0.0
+      ],
+      "baseAMBIENT": [
+        0.75
+      ],
+      "preview": [
+        0.65
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "peer": {
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "liveChanges": {
+      "AMBIENT": [
+        0.0
+      ],
+      "WEATHER": [
+        0.0
+      ],
+      "baseAMBIENT": [
+        0.75
+      ],
+      "baseWEATHER": [
+        0.6
+      ],
+      "preview": [
+        0.325
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "paused": {
+      "AMBIENT": [
+        0.112500004
+      ],
+      "WEATHER": [
+        0.16800001
+      ],
+      "baseAMBIENT": [
+        0.75
+      ],
+      "baseWEATHER": [
+        0.6
+      ],
+      "world": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "resumed": {
+      "AMBIENT": [
+        0.0
+      ],
+      "WEATHER": [
+        0.0
+      ],
+      "baseAMBIENT": [
+        0.75
+      ],
+      "baseWEATHER": [
+        0.6
+      ],
+      "preview": [
+        0.325
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "silentPreview": {
+      "AMBIENT": [
+        0.112500004
+      ],
+      "WEATHER": [
+        0.16800001
+      ],
+      "baseAMBIENT": [
+        0.75
+      ],
+      "baseWEATHER": [
+        0.6
+      ],
+      "preview": [
+        0.0
+      ],
+      "world": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "seek": {
+      "AMBIENT": [
+        0.0
+      ],
+      "WEATHER": [
+        0.0
+      ],
+      "baseAMBIENT": [
+        0.75
+      ],
+      "baseWEATHER": [
+        0.6
+      ],
+      "preview": [
+        0.325
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "stopped": {
+      "AMBIENT": [
+        0.112500004
+      ],
+      "WEATHER": [
+        0.16800001
+      ],
+      "baseAMBIENT": [
+        0.75
+      ],
+      "baseWEATHER": [
+        0.6
+      ],
+      "world": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "newPreview": {
+      "preview": [
+        0.65
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "deviceReload": {
+      "preview": [
+        0.65
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "closed": {
+      "other": [
+        0.0
+      ],
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "buffering": {
+      "other": [
+        0.0
+      ],
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "cancelled": {
+      "other": [
+        0.0
+      ],
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "failure": {
+      "other": [
+        0.0
+      ],
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "clip": {
+      "other": [
+        0.0
+      ],
+      "preview": [
+        0.65
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "ended": {
+      "other": [
+        0.0
+      ],
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "bench": {
+      "other": [
+        0.0
+      ],
+      "preview": [
+        0.65
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "otherPlayer": {
+      "other": [
+        0.0
+      ],
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "benchClosed": {
+      "other": [
+        0.0
+      ],
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "beforeLoss": {
+      "other": [
+        0.0
+      ],
+      "preview": [
+        0.65
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "afterLoss": {
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "retry": {
+      "preview": [
+        0.65
+      ],
+      "world": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "afterRetry": {
+      "world": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "requests": {
+    "before": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 2,
+      "/signal/900001": 1,
+      "/signal/900002": 1
+    },
+    "solo": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 3,
+      "/signal/900001": 2,
+      "/signal/900002": 1
+    },
+    "peer": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 2,
+      "/signal/900001": 1,
+      "/signal/900002": 1
+    },
+    "liveChanges": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 3,
+      "/signal/900001": 2,
+      "/signal/900002": 1
+    },
+    "paused": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 3,
+      "/signal/900001": 2,
+      "/signal/900002": 1
+    },
+    "resumed": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 3,
+      "/signal/900001": 2,
+      "/signal/900002": 1
+    },
+    "silentPreview": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 3,
+      "/signal/900001": 2,
+      "/signal/900002": 1
+    },
+    "seek": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 3,
+      "/signal/900001": 2,
+      "/signal/900002": 1
+    },
+    "stopped": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 3,
+      "/signal/900001": 2,
+      "/signal/900002": 1
+    },
+    "newPreview": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 4,
+      "/signal/900001": 3,
+      "/signal/900002": 1
+    },
+    "deviceReload": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 4,
+      "/signal/900001": 3,
+      "/signal/900002": 1
+    },
+    "closed": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 4,
+      "/signal/900001": 3,
+      "/signal/900002": 1
+    },
+    "buffering": {
+      "/api/v3/song/detail": 3,
+      "/api/song/enhance/player/url": 5,
+      "/signal/900001": 3,
+      "/signal/900002": 1,
+      "/signal/900022": 1
+    },
+    "cancelled": {
+      "/api/v3/song/detail": 3,
+      "/api/song/enhance/player/url": 5,
+      "/signal/900001": 3,
+      "/signal/900002": 1,
+      "/signal/900022": 1
+    },
+    "failure": {
+      "/api/v3/song/detail": 4,
+      "/api/song/enhance/player/url": 6,
+      "/signal/900001": 3,
+      "/signal/900002": 1,
+      "/signal/900022": 1,
+      "/signal/900011": 1
+    },
+    "clip": {
+      "/api/v3/song/detail": 5,
+      "/api/song/enhance/player/url": 7,
+      "/signal/900001": 3,
+      "/signal/900002": 1,
+      "/signal/900022": 1,
+      "/signal/900011": 1,
+      "/signal/900009": 1
+    },
+    "ended": {
+      "/api/v3/song/detail": 5,
+      "/api/song/enhance/player/url": 7,
+      "/signal/900001": 3,
+      "/signal/900002": 1,
+      "/signal/900022": 1,
+      "/signal/900011": 1,
+      "/signal/900009": 1
+    },
+    "bench": {
+      "/api/v3/song/detail": 3,
+      "/api/song/enhance/player/url": 3,
+      "/signal/900001": 2,
+      "/signal/900002": 1
+    },
+    "otherPlayer": {
+      "/api/v3/song/detail": 5,
+      "/api/song/enhance/player/url": 7,
+      "/signal/900001": 3,
+      "/signal/900002": 1,
+      "/signal/900022": 1,
+      "/signal/900011": 1,
+      "/signal/900009": 1
+    },
+    "benchClosed": {
+      "/api/v3/song/detail": 3,
+      "/api/song/enhance/player/url": 3,
+      "/signal/900001": 2,
+      "/signal/900002": 1
+    },
+    "beforeLoss": {
+      "/api/v3/song/detail": 6,
+      "/api/song/enhance/player/url": 8,
+      "/signal/900001": 4,
+      "/signal/900002": 1,
+      "/signal/900022": 1,
+      "/signal/900011": 1,
+      "/signal/900009": 1
+    },
+    "afterLoss": {
+      "/api/v3/song/detail": 6,
+      "/api/song/enhance/player/url": 8,
+      "/signal/900001": 4,
+      "/signal/900002": 1,
+      "/signal/900022": 1,
+      "/signal/900011": 1,
+      "/signal/900009": 1
+    },
+    "retry": {
+      "/api/v3/song/detail": 6,
+      "/api/song/enhance/player/url": 8,
+      "/signal/900001": 4,
+      "/signal/900002": 1,
+      "/signal/900022": 1,
+      "/signal/900011": 1,
+      "/signal/900009": 1
+    },
+    "afterRetry": {
+      "/api/v3/song/detail": 6,
+      "/api/song/enhance/player/url": 8,
+      "/signal/900001": 4,
+      "/signal/900002": 1,
+      "/signal/900022": 1,
+      "/signal/900011": 1,
+      "/signal/900009": 1
+    }
+  },
+  "clocks": {
+    "before": {
+      "1859176138": {
+        "id": 900001,
+        "pos": 2160,
+        "epoch": 1798488859290,
+        "bytes": 220500
+      },
+      "643668711": {
+        "id": 900002,
+        "pos": 2179,
+        "epoch": 1798488859296,
+        "bytes": 220500
+      },
+      "881521267": {
+        "id": 900001,
+        "pos": 2154,
+        "epoch": 1798488859299,
+        "bytes": 174816
+      }
+    },
+    "during": {
+      "1859176138": {
+        "id": 900001,
+        "pos": 12829,
+        "epoch": 1798488869960,
+        "bytes": 1168650
+      },
+      "643668711": {
+        "id": 900002,
+        "pos": 12843,
+        "epoch": 1798488869960,
+        "bytes": 1168650
+      },
+      "881521267": {
+        "id": 900001,
+        "pos": 12815,
+        "epoch": 1798488869960,
+        "bytes": 1156012
+      }
+    },
+    "after": {
+      "1859176138": {
+        "id": 900001,
+        "pos": 17152,
+        "epoch": 1798488874282,
+        "bytes": 1543500
+      },
+      "643668711": {
+        "id": 900002,
+        "pos": 17165,
+        "epoch": 1798488874282,
+        "bytes": 1543500
+      },
+      "881521267": {
+        "id": 900001,
+        "pos": 17137,
+        "epoch": 1798488874283,
+        "bytes": 1497760
+      }
+    }
+  },
+  "output": {
+    "before": {
+      "frames": 118784,
+      "rms": 511.4116,
+      "stereo": [
+        511.7984,
+        511.0245
+      ],
+      "minSectionRms": 390.172,
+      "peak": 2095
+    },
+    "solo": {
+      "frames": 120832,
+      "rms": 25.901,
+      "stereo": [
+        25.901,
+        25.901
+      ],
+      "minSectionRms": 23.7843,
+      "peak": 103
+    },
+    "restored": {
+      "frames": 120832,
+      "rms": 285.7871,
+      "stereo": [
+        285.913,
+        285.6611
+      ],
+      "minSectionRms": 230.4524,
+      "peak": 1315
+    }
+  },
+  "result": "pass"
+}

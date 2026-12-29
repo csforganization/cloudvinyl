@@ -1,0 +1,10 @@
+sha256 92a942a925ca302baae23a67b30737a235a64d7a718a5dcb73990c3907eca736
+[cvahqualitya]
+[02:13:01] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900031
+[02:13:01] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900031
+[02:13:01] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900031
+[02:13:01] [/INFO]: CV_TEST HTTP /signal/900031/low.m4a 200 id=900031
+[02:13:01] [/INFO]: CV_TEST HTTP /signal/900031/lossless.flac 200 id=900031
+[02:14:20] [Render thread/INFO]: CV_TEST roomTick gap=644 pipe=1922115437 closed=false active=true base=523 position=70762 server=69050 backend=AVX2
+[02:14:20] [Render thread/INFO]: CV_TEST roomTick gap=6 pipe=1774818413 closed=false active=true base=70779 position=70785 server=69050 backend=AVX2
+[02:15:43] [Render thread/INFO]: CV_TEST roomTick gap=388 pipe=1774818413 closed=false active=true base=70779 position=154474 server=154050 backend=AVX2

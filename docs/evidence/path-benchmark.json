@@ -1,0 +1,192 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "system": "Linux x86_64",
+  "hz": 48000,
+  "warmup": 84,
+  "iterations": 240,
+  "backend": "AVX2",
+  "inputs": {
+    "paths-hrtf": "888ffbe87c1fe8192974c3d2510ccc3ebe2cbfa40152068cab54c8e6f9dc0481",
+    "paths": "f04ffee7dd463af838d9a4538ca3295e7e4dd5d322c53d4181b43918bf789df9"
+  },
+  "order": [
+    "paths-hrtf/open",
+    "paths-hrtf/over",
+    "paths-hrtf/closed",
+    "paths-hrtf/east",
+    "paths-hrtf/west",
+    "paths/open",
+    "paths/closed",
+    "paths/solid",
+    "paths/east",
+    "paths/west",
+    "paths/corner",
+    "paths/blockedCorner"
+  ],
+  "repeats": 3,
+  "result": "pass",
+  "runs": [
+    {
+      "voices": 1,
+      "moving": false,
+      "reserve": false,
+      "frames": 3428,
+      "checked": 3332016,
+      "java": {
+        "oneCorePercent": 0.27189,
+        "medianUs": 161.323,
+        "p95Us": 364.359,
+        "p99Us": 379.309,
+        "heapBytesPerBatch": 0.0,
+        "trials": [
+          0.27189,
+          0.26869,
+          0.27948
+        ]
+      },
+      "native": {
+        "oneCorePercent": 0.10312,
+        "medianUs": 72.195,
+        "p95Us": 77.223,
+        "p99Us": 81.188,
+        "heapBytesPerBatch": 0.0,
+        "trials": [
+          0.10055,
+          0.10312,
+          0.10403
+        ]
+      },
+      "speedup": 2.637
+    },
+    {
+      "voices": 1,
+      "moving": true,
+      "reserve": false,
+      "frames": 3428,
+      "checked": 3332016,
+      "java": {
+        "oneCorePercent": 0.21504,
+        "medianUs": 157.855,
+        "p95Us": 171.902,
+        "p99Us": 178.98,
+        "heapBytesPerBatch": 3199.33,
+        "trials": [
+          0.21448,
+          0.22072,
+          0.21504
+        ]
+      },
+      "native": {
+        "oneCorePercent": 0.12255,
+        "medianUs": 87.663,
+        "p95Us": 108.495,
+        "p99Us": 142.467,
+        "heapBytesPerBatch": 5.67,
+        "trials": [
+          0.12129,
+          0.1273,
+          0.12255
+        ]
+      },
+      "speedup": 1.755
+    },
+    {
+      "voices": 7,
+      "moving": false,
+      "reserve": false,
+      "frames": 3428,
+      "checked": 23324112,
+      "java": {
+        "oneCorePercent": 1.53764,
+        "medianUs": 1093.096,
+        "p95Us": 1138.467,
+        "p99Us": 1368.407,
+        "heapBytesPerBatch": 0.0,
+        "trials": [
+          1.56472,
+          1.52868,
+          1.53764
+        ]
+      },
+      "native": {
+        "oneCorePercent": 0.72492,
+        "medianUs": 508.573,
+        "p95Us": 546.489,
+        "p99Us": 594.947,
+        "heapBytesPerBatch": 0.0,
+        "trials": [
+          0.72713,
+          0.71304,
+          0.72492
+        ]
+      },
+      "speedup": 2.121
+    },
+    {
+      "voices": 7,
+      "moving": true,
+      "reserve": false,
+      "frames": 3428,
+      "checked": 23324112,
+      "java": {
+        "oneCorePercent": 1.58597,
+        "medianUs": 1122.715,
+        "p95Us": 1372.708,
+        "p99Us": 1586.897,
+        "heapBytesPerBatch": 22395.33,
+        "trials": [
+          1.58597,
+          1.58841,
+          1.54977
+        ]
+      },
+      "native": {
+        "oneCorePercent": 0.90732,
+        "medianUs": 634.246,
+        "p95Us": 830.409,
+        "p99Us": 1101.81,
+        "heapBytesPerBatch": 39.67,
+        "trials": [
+          0.92908,
+          0.90732,
+          0.88433
+        ]
+      },
+      "speedup": 1.748
+    },
+    {
+      "voices": 7,
+      "moving": true,
+      "reserve": true,
+      "frames": 6000,
+      "checked": 40824000,
+      "java": {
+        "oneCorePercent": 1.4807,
+        "medianUs": 1814.355,
+        "p95Us": 2070.135,
+        "p99Us": 2498.025,
+        "heapBytesPerBatch": 66999.33,
+        "trials": [
+          1.61157,
+          1.47343,
+          1.4807
+        ]
+      },
+      "native": {
+        "oneCorePercent": 0.83947,
+        "medianUs": 1026.924,
+        "p95Us": 1237.639,
+        "p99Us": 1604.999,
+        "heapBytesPerBatch": 123.3,
+        "trials": [
+          0.9233,
+          0.83003,
+          0.83947
+        ]
+      },
+      "speedup": 1.764
+    }
+  ],
+  "method": "Independent JVMs. Measured in-game profiles, seeded noise, RoomEffect processing and PCM copy. Thread CPU time per batch of voices. Median across trials. Heap allocations exclude direct buffers. Moving test changes profile every two pages with staggered voice offsets. All samples compared including warmup."
+}

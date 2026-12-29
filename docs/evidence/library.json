@@ -1,0 +1,29 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsilibrary",
+  "checks": [
+    "survival button, recipe book position, no slot overlap, carrying protection, return to inventory",
+    "creative button, narrow UI, only OP, tab restored, runtime deop and reop with inventory open",
+    "local favorites via row, detail and Ctrl+D, Chinese filter, separate history, no audio request on browse",
+    "selection independent of playback, nested searches, child screens, locate, next up, A-B-A with two streams",
+    "queue edit and clear, remove a visit, recording opt-out, confirm clear without changing favorites or interrupting playback",
+    "personal tabs on engraver and OP panel share the client profile, guest uses own list for a real burn",
+    "four world copies give one visit, client profiles isolated, server has no library and unchanged server configuration",
+    "restart restores only the current profile, compact context menu, removal persisted on client exit"
+  ],
+  "samples": {
+    "browseAndReturn": {
+      "/api/v3/song/detail": 2,
+      "/api/song/enhance/player/url": 2,
+      "/signal/900001": 1,
+      "/signal/900005": 1
+    },
+    "metadataKeys": [
+      "favorites",
+      "history",
+      "version"
+    ]
+  },
+  "result": "pass"
+}

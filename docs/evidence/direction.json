@@ -1,0 +1,27 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsidevicedirection",
+  "checks": [
+    "default-disabled HRTF and world-relative OpenAL source on both clients",
+    "enabling vanilla HRTF during playback resumes continuously at track position",
+    "disabling vanilla HRTF during playback resumes continuously on conventional stereo",
+    "actual vanilla sound screen toggle takes effect, local panel is read-only and reset preserves the game setting",
+    "stereo preview resumes at its own seek point; a paused preview stays paused on mixer reload",
+    "zero additional grants or audio requests on pause, seek, HRTF toggles and sound engine reload"
+  ],
+  "requests": {
+    "cvsideviceVinylTest": {
+      "detail": 1,
+      "grant": 2,
+      "audio": 2
+    },
+    "cvsideviceGuestTest": {
+      "detail": 1,
+      "grant": 1,
+      "audio": 1
+    }
+  },
+  "toggleDriftMs": 2,
+  "result": "pass"
+}

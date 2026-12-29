@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="dev.limao.cloudvinyl.client.NativeReverbTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:42.640Z" time="1.667">
+  <properties />
+  <testcase name="nativeStartsSealedAndRemainsBitExactAcrossWallAndOpening()" classname="dev.limao.cloudvinyl.client.NativeReverbTest" time="0.035" />
+  <testcase name="multipleCursorsNeverShareState()" classname="dev.limao.cloudvinyl.client.NativeReverbTest" time="0.003" />
+  <testcase name="toggleDoesNotMoveOrClearAudioAndReleasesAfterDry()" classname="dev.limao.cloudvinyl.client.NativeReverbTest" time="0.014" />
+  <testcase name="platformsAreExplicitAndUnknownArchitecturesUseJava()" classname="dev.limao.cloudvinyl.client.NativeReverbTest" time="0.0" />
+  <testcase name="badBuffersCannotReachAudioMemory()" classname="dev.limao.cloudvinyl.client.NativeReverbTest" time="0.002" />
+  <testcase name="everyBundledLibraryMatchesItsCompiledDigest()" classname="dev.limao.cloudvinyl.client.NativeReverbTest" time="0.006" />
+  <testcase name="enabledNativeMatchesAllEnvironmentsIncludingDryAndRapidTransitions()" classname="dev.limao.cloudvinyl.client.NativeReverbTest" time="0.855" />
+  <testcase name="baselineVectorPathAlsoMatchesWhenAvx2Available()" classname="dev.limao.cloudvinyl.client.NativeReverbTest" time="0.749" />
+  <system-out />
+  <system-err>Dec 29, 2026 4:09:42 AM dev.limao.cloudvinyl.client.NativeReverb enable
+INFO: 云胶唱片 · 环境混响自检通过，使用 AVX2
+</system-err>
+</testsuite>

@@ -1,0 +1,16 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "source": "r2ds",
+  "instance": "cvsilegacyrestore",
+  "checks": [
+    "older files get both original recipes in memory without rewriting server.json",
+    "1.0.0 catalogue, two collector entries, natural list, policies, trade prices and probabilities unchanged",
+    "both collector stacks still identical after delisting and server restart",
+    "FTB previously rejected reward corrected with same ID, available and claimed once",
+    "previously granted FTB reward still claimed, all components persisted",
+    "ordinary record still identical after delisting and server restart"
+  ],
+  "result": "pass",
+  "originalSha256": "e62d721a0af9a7b44fd23e0a45d04c1546534687e04a371bb53dbe70912cca70"
+}

@@ -1,0 +1,104 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsipulse",
+  "description": "Seven collector voices, three pink-noise requests, vanilla HRTF. A 2600 ms render stall spans a real server pulse.",
+  "checks": [
+    "seven positioned HRTF voices, three signals",
+    "real server pulses aligned to a render stall",
+    "stable cursors, clocks, signal and request counts"
+  ],
+  "runs": [
+    {
+      "stallMs": 2600,
+      "receiptAfterStartMs": 426,
+      "queuedMs": 2174,
+      "positionErrorsMs": {
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "intervalMs": 4275,
+      "windows": 200,
+      "replaced": 0,
+      "silentWindows": 0,
+      "minRms": 42.09,
+      "progress": true,
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900001": 1,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    {
+      "stallMs": 2600,
+      "receiptAfterStartMs": 545,
+      "queuedMs": 2055,
+      "positionErrorsMs": {
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "intervalMs": 4234,
+      "windows": 200,
+      "replaced": 0,
+      "silentWindows": 0,
+      "minRms": 40.481,
+      "progress": true,
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900001": 1,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    {
+      "stallMs": 2601,
+      "receiptAfterStartMs": 514,
+      "queuedMs": 2087,
+      "positionErrorsMs": {
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "intervalMs": 4233,
+      "windows": 200,
+      "replaced": 0,
+      "silentWindows": 0,
+      "minRms": 53.33,
+      "progress": true,
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900001": 1,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    }
+  ],
+  "windowMs": 20,
+  "stallMs": 2600,
+  "requests": {
+    "/api/v3/song/detail": 3,
+    "/api/song/enhance/player/url": 3,
+    "/signal/900001": 1,
+    "/signal/900002": 1,
+    "/signal/900003": 1
+  },
+  "result": "pass"
+}

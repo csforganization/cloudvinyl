@@ -1,0 +1,44 @@
+{
+  "instance": "cvsipackcabinet",
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "pack": true,
+  "checks": [
+    "switching editions of the same track in an occupied jukebox changes only that block",
+    "personal texture switch immediately rebuilds the rendered section and persists to client.json",
+    "OP toggles the public rule both ways without changing an active audio stream",
+    "the edition remains after playback ends, clears on extraction and can be applied again",
+    "unloading the chunk, replacing the block and disconnecting clear the matching client entries"
+  ],
+  "states": {
+    "ordinary": "cabinet server=true personal=true tracked=0 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}",
+    "collector": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}",
+    "personalOff": "cabinet server=true personal=false tracked=1 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}",
+    "personalOn": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}",
+    "serverOff": "cabinet server=false personal=true tracked=1 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}",
+    "serverOn": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}",
+    "ended": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}",
+    "empty": "cabinet server=true personal=true tracked=0 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}",
+    "both": "cabinet server=true personal=true tracked=2 originLoaded=true\nbox x=0 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}",
+    "again": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}",
+    "chunkReturn": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}",
+    "replaced": "cabinet server=true personal=true tracked=0 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}",
+    "saved": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}\nbox x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}"
+  },
+  "sodium": "0.9.2+mc26.2",
+  "changedPixels": {
+    "collector": 798,
+    "ordinary": 0
+  },
+  "requests": {
+    "before": [
+      1,
+      1
+    ],
+    "after": [
+      1,
+      1
+    ]
+  },
+  "result": "pass"
+}

@@ -1,0 +1,72 @@
+{
+  "revision": 1,
+  "crafting": false,
+  "blankCrafting": false,
+  "engraverCrafting": false,
+  "binderCrafting": false,
+  "channelCrafting": false,
+  "binderRecipe": [
+    "minecraft:iron_block",
+    "minecraft:ender_pearl",
+    "minecraft:iron_block",
+    "minecraft:copper_block",
+    "minecraft:jukebox",
+    "minecraft:copper_block",
+    "minecraft:gold_ingot",
+    "minecraft:diamond",
+    "minecraft:gold_ingot"
+  ],
+  "channelRecipe": [
+    "minecraft:copper_block",
+    "minecraft:amethyst_shard",
+    "minecraft:copper_block",
+    "minecraft:comparator",
+    "minecraft:jukebox",
+    "minecraft:comparator",
+    "minecraft:iron_block",
+    "minecraft:ender_eye",
+    "minecraft:iron_block"
+  ],
+  "blankRecipe": [
+    "minecraft:resin_clump",
+    "minecraft:obsidian",
+    "minecraft:resin_clump",
+    "minecraft:obsidian",
+    "minecraft:amethyst_shard",
+    "minecraft:obsidian",
+    "minecraft:resin_clump",
+    "minecraft:obsidian",
+    "minecraft:resin_clump"
+  ],
+  "engraverRecipe": [
+    "minecraft:iron_block",
+    "minecraft:diamond",
+    "minecraft:iron_block",
+    "minecraft:copper_block",
+    "minecraft:jukebox",
+    "minecraft:copper_block",
+    "minecraft:redstone",
+    "minecraft:comparator",
+    "minecraft:redstone"
+  ],
+  "engraving": true,
+  "allowStandardBinder": false,
+  "allowStandardTuner": false,
+  "collectorJukebox": true,
+  "collectorReverb": true,
+  "allowListOnly": false,
+  "allow": [],
+  "deny": [],
+  "natural": {},
+  "collection": {},
+  "recipes": {},
+  "chances": [
+    1.0,
+    1.5,
+    0.25,
+    1.0,
+    2.0
+  ],
+  "emeralds": 32,
+  "stock": 1
+}

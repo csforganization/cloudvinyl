@@ -1,0 +1,43 @@
+{
+  id: "00000000EA002103",
+  type: "item",
+  item: {
+    id: "cloudvinyl:record",
+    count: 1,
+    components: {
+      "cloudvinyl:disc": {
+        song: {
+          id: 900001,
+          title: "松林夜航",
+          artist: "青苔电台",
+          duration_ms: 165000,
+        },
+        collector: true,
+      },
+      "minecraft:item_name": {
+        text: "✦ 松林夜航",
+        color: "gold",
+      },
+      "minecraft:lore": [
+        {
+          text: "青苔电台  ·  02:45",
+          color: "gray",
+        },
+        {
+          translate: "cloudvinyl.collector",
+          color: "gold",
+        },
+        {
+          text: "网易云音乐  #900001",
+          color: "dark_gray",
+        },
+      ],
+      "minecraft:item_model": "cloudvinyl:collector",
+      "minecraft:custom_model_data": {
+        colors: [
+          15827572,
+        ],
+      },
+    },
+  },
+}

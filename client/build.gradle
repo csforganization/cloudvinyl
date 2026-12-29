@@ -1,0 +1,70 @@
+base.archivesName = 'CloudVinyl-Client'
+evaluationDependsOn(':server')
+def host = project(':server').sourceSets.main
+
+// Standalone physical client, including singleplayer/LAN hosting. Embed the
+// compiled host classes and data, never its Fabric descriptor or a nested mod.
+sourceSets {
+    main {
+        compileClasspath += host.output.classesDirs
+        runtimeClasspath += host.output.classesDirs
+    }
+    test {
+        compileClasspath += host.output.classesDirs
+        runtimeClasspath += host.output.classesDirs
+    }
+    gametest {
+        if (!fullFtb) java.exclude '**/SelectorProbe.java', '**/RewardProbe.java'
+        compileClasspath += main.output + main.compileClasspath
+        runtimeClasspath += main.runtimeClasspath
+    }
+}
+processResources { from(host.resources) { include 'data/**' } }
+jar { from host.output.classesDirs }
+sourcesJar {
+    from host.allJava
+    from(host.resources) { include 'data/**' }
+}
+def localMenu = fileTree(modsDir) { include '*modmenu-20.0.5.jar' }
+def localJei = fileTree(modsDir) { include '*jei-26.2-fabric-*.jar' }
+def localJade = fileTree(modsDir) { include '*Jade-mc26.2-Fabric-*.jar' }
+dependencies {
+    ['com.googlecode.soundlibs:jlayer:1.0.1.4',
+     'com.tianscar.javasound:jaad:0.9.4',
+     'org.jflac:jflac-codec:1.5.2'].each { decoder ->
+        implementation(decoder) { transitive = false }
+        include(decoder) { transitive = false }
+    }
+    if (!localMenu.isEmpty()) compileOnly files(localMenu)
+    else compileOnly('maven.modrinth:modmenu:20.0.0') { transitive = false }
+    if (!localJei.isEmpty()) compileOnly files(localJei)
+    else compileOnly('mezz.jei:jei-26.2-common-api:30.35.0.223') { transitive = false }
+    if (!localJade.isEmpty()) compileOnly files(localJade)
+    // Modrinth build ID for 26.2.11 Fabric. Runtime integration is optional.
+    else compileOnly('maven.modrinth:jade:ue8CO97w') { transitive = false }
+}
+tasks.register('gameTestJar', Jar) {
+    archiveClassifier = 'gametest'
+    from sourceSets.gametest.output
+}
+// Resolve independently, otherwise Gradle would select only the greatest version.
+// Optional QA dependencies never enter the mod runtime or the published JAR.
+tasks.register('prepareMatrix') {
+    dependsOn 'exportTestClasspath', ':server:exportTestClasspath', 'gameTestJar'
+    doLast {
+        def fetch = { notation, transitives ->
+            def c = configurations.detachedConfiguration(dependencies.create(notation))
+            c.transitive = transitives
+            logger.lifecycle("QA: ${notation} (${c.resolve().size()} artifacts)")
+        }
+        ['0.19.2','0.19.3','0.19.4','0.19.5','0.20.1'].each {
+            fetch("net.fabricmc:fabric-loader:${it}", false)
+        }
+        ['0.154.0','0.161.2'].each {
+            fetch("net.fabricmc.fabric-api:fabric-api:${it}+26.2", true)
+        }
+        fetch('maven.modrinth:modmenu:20.0.0', false)
+        fetch('com.terraformersmc:modmenu:20.0.4', false)
+        if (localMenu.isEmpty()) fetch('com.terraformersmc:modmenu:20.0.5', false)
+    }
+}

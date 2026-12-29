@@ -1,0 +1,3 @@
+// The common registry, wire format and authoritative game code are also used
+// by the integrated server, without any dependency on the physical client.
+base.archivesName = 'CloudVinyl-Server'

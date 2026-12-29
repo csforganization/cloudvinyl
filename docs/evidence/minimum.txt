@@ -1,0 +1,2 @@
+[cvsig0192a01540]
+	 - Mod 'CloudVinyl · 云胶唱片' (cloudvinyl) 1.0.3+mc26.2 requires version 0.19.3 or later of mod 'Fabric Loader' (fabricloader), but only the wrong version is present: 0.19.2!

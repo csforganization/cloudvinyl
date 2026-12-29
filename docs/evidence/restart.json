@@ -1,0 +1,14 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "source": "cvsids",
+  "instance": "cvsirestore",
+  "checks": [
+    "custom blank and engraver grids restored intact after dedicated server restart",
+    "both collector stacks still identical after delisting and server restart",
+    "FTB previously rejected reward corrected with same ID, available and claimed once",
+    "previously granted FTB reward still claimed, all components persisted",
+    "ordinary record still identical after delisting and server restart"
+  ],
+  "result": "pass"
+}

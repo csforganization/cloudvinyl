@@ -1,0 +1,34 @@
+Channel acoustic material data (dev/limao/cloudvinyl/acoustics/channel.csv)
+https://github.com/USS-Shenzhou/Channel/blob/257ba0c2a2787f78df7703f6d6333be6add574f7/src/main/java/cn/ussshenzhou/channel/audio/client/rt/BlockSoundProperty.java
+Original SHA-256 dd44b3f26ec3b7f9b07528d4cae38fc8e831f8c3d419d31af9eebcb6d72913b6
+
+2026-12-29  CloudVinyl converted the table from Channel to an editable CSV,
+expanding the EMPTY alias. The numerical values are unchanged. This modified
+data is distributed under GPL-3.0-or-later with the terms below. The Channel
+developers provide no warranty for the modified version. See GPL-3.0.txt.
+The CSV is the source form used at runtime. tools/channel_materials.py can
+recreate it from a local checkout. No Channel runtime or audio is bundled.
+
+2026-12-29  云胶唱片将 Channel 的声学材质表改为可编辑的 CSV，展开 EMPTY
+别名并保留原数值。原开发者对修改后的版本不提供任何保证。完整许可见
+GPL-3.0.txt，原附加条款如下。
+
+Copyright (C) 2025 USS_Shenzhou
+
+本模组是自由软件：你可以根据自由软件基金会发布的GNU通用公共许可证的条款，即许可证的第3版或（您选择的）任何后来的版本重新发布它和/或修改它。
+
+本模组的发布是希望它能起到作用。但没有任何保证；甚至没有隐含的保证。本程序的分发是希望它是有用的，但没有任何保证，甚至没有隐含的适销对路或适合某一特定目的的保证。 参见GNU通用公共许可证了解更多细节。
+
+This mod is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or(at your option) any later version.
+
+This mod is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+#### 额外许可和附加条款 | Exceptions and Additional terms
+
+- a) 当你作为游戏玩家，加载本程序于Minecraft并游玩时，本许可证自动地授予你一切为正常加载本程序于Minecraft并游玩所必要的、不在GPL-3.0许可证内容中、或是GPL-3.0许可证所不允许的权利。如果GPL-3.0许可证内容与Minecraft EULA或其他Mojang/微软条款产生冲突，以后者为准；
+- b) 如果你对本软件进行了修改，你在转发修改后的版本时，应当明确说明其修改自本软件，并说明本软件开发者不对修改后的版本提供任何保证。不得使用本软件任一开发者或本软件的的名义来宣传修改后的版本。
+
+<P></P>
+
+- a) As a game player, when you load and play this program in Minecraft, this license automatically grants you all rights necessary, which are not covered in the GPL-3.0 license, or are prohibited by the GPL-3.0 license, for the normal loading and playing of this program in Minecraft. In case of conflicts between the GPL-3.0 license and the Minecraft EULA or other Mojang/Microsoft terms, the latter shall prevail.
+- b) If you modify this Program, you should clearly state that modified programs are modified from this Program when you propagate the modified version and that the Developers of this Software do not provide any warranty for the modified programs. You may not use the name of any of the developers of this Software or this Software to for publicity purposes.

@@ -1,0 +1,169 @@
+{
+  "instance": "cvsiworkers",
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "testSha256": "437fe1fa0628a14adb567384509c665cb1a76490cf8cca81c38886a75931badc",
+  "method": "Two parked common workers and sleeping render thread. Source state read on Sound engine before the next render tick. 20 ms non-overlapping stereo windows from the vanilla HRTF mixer.",
+  "runs": [
+    {
+      "targetMs": 540,
+      "heldMs": 540,
+      "workers": 2,
+      "waiting": 1,
+      "delayed": 1,
+      "threads": 1,
+      "collectors": 1,
+      "voices": 2,
+      "states": [
+        [
+          "900002",
+          "playing"
+        ],
+        [
+          "900001",
+          "playing"
+        ]
+      ],
+      "requests": {
+        "/api/v3/song/detail": 2,
+        "/api/song/enhance/player/url": 2,
+        "/signal/900001": 1,
+        "/signal/900002": 1
+      },
+      "bytesAdded": {
+        "0": 44100,
+        "3": 61420
+      },
+      "replaced": 0,
+      "windows": 110,
+      "silentWindows": 0,
+      "minRms": 23.381
+    },
+    {
+      "targetMs": 1750,
+      "heldMs": 1750,
+      "workers": 2,
+      "waiting": 1,
+      "delayed": 1,
+      "threads": 1,
+      "collectors": 7,
+      "voices": 7,
+      "states": [
+        [
+          "900002",
+          "playing"
+        ],
+        [
+          "900001",
+          "playing"
+        ],
+        [
+          "900002",
+          "playing"
+        ],
+        [
+          "900003",
+          "playing"
+        ],
+        [
+          "900001",
+          "playing"
+        ],
+        [
+          "900003",
+          "playing"
+        ],
+        [
+          "900002",
+          "playing"
+        ]
+      ],
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      },
+      "bytesAdded": {
+        "-3": 160636,
+        "-2": 160636,
+        "-1": 160636,
+        "0": 160636,
+        "1": 160636,
+        "2": 171660,
+        "3": 160636
+      },
+      "replaced": 0,
+      "windows": 168,
+      "silentWindows": 0,
+      "minRms": 57.332
+    },
+    {
+      "targetMs": 2600,
+      "heldMs": 2600,
+      "workers": 2,
+      "waiting": 1,
+      "delayed": 1,
+      "threads": 1,
+      "collectors": 7,
+      "voices": 7,
+      "states": [
+        [
+          "900002",
+          "playing"
+        ],
+        [
+          "900001",
+          "playing"
+        ],
+        [
+          "900002",
+          "playing"
+        ],
+        [
+          "900003",
+          "playing"
+        ],
+        [
+          "900001",
+          "playing"
+        ],
+        [
+          "900003",
+          "playing"
+        ],
+        [
+          "900002",
+          "playing"
+        ]
+      ],
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      },
+      "bytesAdded": {
+        "-3": 237804,
+        "-2": 237804,
+        "-1": 237804,
+        "0": 237804,
+        "1": 237804,
+        "2": 237804,
+        "3": 237804
+      },
+      "replaced": 0,
+      "windows": 215,
+      "silentWindows": 0,
+      "minRms": 54.098
+    }
+  ],
+  "checks": [
+    "Short frame with a standard voice and a tracked collector voice",
+    "Seven collector voices across two longer stalls",
+    "No remaining active refill thread after ejection"
+  ],
+  "result": "pass"
+}

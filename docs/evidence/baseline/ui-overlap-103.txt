@@ -1,0 +1,10 @@
+1.0.3 sha256 50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa
+[cvsiadminVinylTest]
+[04:22:20] [Render thread/INFO]: CV_TEST DO tap collection
+[04:22:21] [Render thread/INFO]: CV_TEST panel=移出后将删除此歌配方，再点一次确认 hud= failed=false duration=0
+[04:22:22] [Render thread/INFO]: CV_TEST DO shot remove-confirm
+[04:22:23] [Render thread/INFO]: CV_TEST DONE shot remove-confirm
+[04:22:25] [Render thread/INFO]: CV_TEST DO tap collection
+[cvsibankclient]
+[04:25:35] [Render thread/INFO]: CV_TEST mix tracked=7 ready=5 channels=5 feeds=3 windows=4 pool=3 failed=0 counts={900001=3, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game, cloudvinyl:stream] serials=[1, 2, 3, 4, 5, 6, 7]
+[04:25:51] [Render thread/INFO]: CV_TEST mix tracked=7 ready=5 channels=5 feeds=3 windows=4 pool=3 failed=0 counts={900001=3, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game, cloudvinyl:stream] serials=[1, 2, 3, 4, 5, 6, 7]

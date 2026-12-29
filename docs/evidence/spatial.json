@@ -1,0 +1,128 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsiplainacoustics",
+  "source": "local synthetic pink noise via loopback HTTP",
+  "device": "OpenAL Soft Wave File Writer",
+  "sampleRate": 48000,
+  "units": "signed 16-bit stereo PCM RMS",
+  "directionalAudio": false,
+  "alcHrtfStatus": 0,
+  "sourceRelative": false,
+  "listeners": {
+    "reference": "0.19.3 / 0.154.0",
+    "moving": "0.20.1 / 0.161.2"
+  },
+  "windows": {
+    "outside": {
+      "reference": [
+        22.424,
+        22.424
+      ],
+      "moving": [
+        0.0,
+        0.0
+      ]
+    },
+    "near": {
+      "reference": [
+        23.332,
+        23.332
+      ],
+      "moving": [
+        23.253,
+        23.253
+      ],
+      "relativeRms": 0.997,
+      "signalLagMs": 28.7,
+      "correlation": 0.9756
+    },
+    "middle": {
+      "reference": [
+        22.652,
+        22.652
+      ],
+      "moving": [
+        12.19,
+        12.19
+      ],
+      "relativeRms": 0.538,
+      "signalLagMs": 28.7,
+      "correlation": 0.9784
+    },
+    "far": {
+      "reference": [
+        22.723,
+        22.723
+      ],
+      "moving": [
+        3.05,
+        3.05
+      ],
+      "relativeRms": 0.134,
+      "signalLagMs": 28.7,
+      "correlation": 0.9623
+    },
+    "left": {
+      "reference": [
+        22.632,
+        22.632
+      ],
+      "moving": [
+        35.48,
+        0.058
+      ]
+    },
+    "turned": {
+      "reference": [
+        22.676,
+        22.676
+      ],
+      "moving": [
+        0.058,
+        35.47
+      ]
+    },
+    "right": {
+      "reference": [
+        23.237,
+        23.237
+      ],
+      "moving": [
+        0.07,
+        36.693
+      ]
+    },
+    "muted": {
+      "reference": [
+        22.029,
+        22.029
+      ],
+      "moving": [
+        0.0,
+        0.0
+      ]
+    },
+    "unmuted": {
+      "reference": [
+        21.748,
+        21.748
+      ],
+      "moving": [
+        0.048,
+        34.198
+      ]
+    },
+    "ejected": {
+      "reference": [
+        0.0,
+        0.0
+      ],
+      "moving": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "result": "pass"
+}

@@ -1,0 +1,592 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "cvsisoundcost",
+  "method": "Linux schedstat CPU time of the Minecraft Sound engine thread divided by elapsed time. Four balanced rounds, same seven collector streams in a moving scene, three local pink-noise IDs, HRTF, 30 FPS cap. Excludes OpenAL mixer, decoding, GPU and other JVM threads. Geometry timers are separate wall times on the client tick.",
+  "order": [
+    [
+      "native",
+      "light",
+      "dry",
+      "java"
+    ],
+    [
+      "light",
+      "java",
+      "native",
+      "dry"
+    ],
+    [
+      "java",
+      "dry",
+      "light",
+      "native"
+    ],
+    [
+      "dry",
+      "native",
+      "java",
+      "light"
+    ]
+  ],
+  "samples": [
+    {
+      "mode": "native",
+      "elapsedNs": 3605866647,
+      "soundCpuNs": 58070534,
+      "oneCorePercent": 1.61045,
+      "geometry": {
+        "ticks": 75,
+        "meanUs": 151.853,
+        "p95Us": 328.036,
+        "p99Us": 591.844,
+        "maxUs": 663.255,
+        "idle": 3,
+        "maxReads": 493,
+        "sumReads": 24223,
+        "deferred": 6,
+        "sources": 120,
+        "fields": 5,
+        "maxTickGapMs": 137
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 51.8992,
+        "stereo": [
+          51.9768,
+          51.8214
+        ],
+        "minSectionRms": 43.7726,
+        "peak": 209
+      },
+      "backend": "AVX2",
+      "routes": 7
+    },
+    {
+      "mode": "light",
+      "elapsedNs": 3606682717,
+      "soundCpuNs": 76571867,
+      "oneCorePercent": 2.12306,
+      "geometry": {
+        "ticks": 76,
+        "meanUs": 30.668,
+        "p95Us": 67.889,
+        "p99Us": 386.473,
+        "maxUs": 1300.688,
+        "idle": 58,
+        "maxReads": 142,
+        "sumReads": 1448,
+        "deferred": 1,
+        "sources": 0,
+        "fields": 0,
+        "maxTickGapMs": 103
+      },
+      "output": {
+        "frames": 172032,
+        "rms": 88.4588,
+        "stereo": [
+          89.3579,
+          87.5504
+        ],
+        "minSectionRms": 62.5269,
+        "peak": 345
+      },
+      "backend": "AVX2",
+      "routes": 0
+    },
+    {
+      "mode": "dry",
+      "elapsedNs": 3605234668,
+      "soundCpuNs": 35978340,
+      "oneCorePercent": 0.99795,
+      "geometry": {
+        "ticks": 76,
+        "meanUs": 0.0,
+        "p95Us": 0.0,
+        "p99Us": 0.0,
+        "maxUs": 0.0,
+        "idle": 76,
+        "maxReads": 0,
+        "sumReads": 0,
+        "deferred": 0,
+        "sources": 0,
+        "fields": 0,
+        "maxTickGapMs": 98
+      },
+      "output": {
+        "frames": 172032,
+        "rms": 81.6614,
+        "stereo": [
+          82.0217,
+          81.2995
+        ],
+        "minSectionRms": 68.2361,
+        "peak": 350
+      },
+      "backend": "",
+      "routes": 0
+    },
+    {
+      "mode": "java",
+      "elapsedNs": 3608256885,
+      "soundCpuNs": 87977183,
+      "oneCorePercent": 2.43822,
+      "geometry": {
+        "ticks": 75,
+        "meanUs": 106.074,
+        "p95Us": 224.314,
+        "p99Us": 552.084,
+        "maxUs": 1058.658,
+        "idle": 11,
+        "maxReads": 527,
+        "sumReads": 23331,
+        "deferred": 2,
+        "sources": 116,
+        "fields": 3,
+        "maxTickGapMs": 143
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 49.4077,
+        "stereo": [
+          49.5518,
+          49.2631
+        ],
+        "minSectionRms": 39.825,
+        "peak": 204
+      },
+      "backend": "Java",
+      "routes": 7
+    },
+    {
+      "mode": "light",
+      "elapsedNs": 3612556656,
+      "soundCpuNs": 90457099,
+      "oneCorePercent": 2.50396,
+      "geometry": {
+        "ticks": 76,
+        "meanUs": 24.267,
+        "p95Us": 47.602,
+        "p99Us": 284.058,
+        "maxUs": 931.156,
+        "idle": 54,
+        "maxReads": 147,
+        "sumReads": 1615,
+        "deferred": 0,
+        "sources": 0,
+        "fields": 0,
+        "maxTickGapMs": 118
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 79.3149,
+        "stereo": [
+          80.4575,
+          78.1556
+        ],
+        "minSectionRms": 66.3016,
+        "peak": 392
+      },
+      "backend": "AVX2",
+      "routes": 0
+    },
+    {
+      "mode": "java",
+      "elapsedNs": 3609147773,
+      "soundCpuNs": 83222304,
+      "oneCorePercent": 2.30587,
+      "geometry": {
+        "ticks": 76,
+        "meanUs": 119.263,
+        "p95Us": 195.478,
+        "p99Us": 1274.552,
+        "maxUs": 2048.115,
+        "idle": 7,
+        "maxReads": 540,
+        "sumReads": 23281,
+        "deferred": 3,
+        "sources": 114,
+        "fields": 4,
+        "maxTickGapMs": 115
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 58.3025,
+        "stereo": [
+          58.3698,
+          58.235
+        ],
+        "minSectionRms": 36.2969,
+        "peak": 256
+      },
+      "backend": "Java",
+      "routes": 7
+    },
+    {
+      "mode": "native",
+      "elapsedNs": 3607195356,
+      "soundCpuNs": 64431895,
+      "oneCorePercent": 1.7862,
+      "geometry": {
+        "ticks": 75,
+        "meanUs": 88.892,
+        "p95Us": 213.184,
+        "p99Us": 703.307,
+        "maxUs": 747.091,
+        "idle": 12,
+        "maxReads": 538,
+        "sumReads": 22914,
+        "deferred": 4,
+        "sources": 114,
+        "fields": 4,
+        "maxTickGapMs": 102
+      },
+      "output": {
+        "frames": 172032,
+        "rms": 55.4261,
+        "stereo": [
+          55.3762,
+          55.4759
+        ],
+        "minSectionRms": 39.4608,
+        "peak": 244
+      },
+      "backend": "AVX2",
+      "routes": 7
+    },
+    {
+      "mode": "dry",
+      "elapsedNs": 3606325373,
+      "soundCpuNs": 30240379,
+      "oneCorePercent": 0.83854,
+      "geometry": {
+        "ticks": 75,
+        "meanUs": 0.0,
+        "p95Us": 0.0,
+        "p99Us": 0.0,
+        "maxUs": 0.0,
+        "idle": 75,
+        "maxReads": 0,
+        "sumReads": 0,
+        "deferred": 0,
+        "sources": 0,
+        "fields": 0,
+        "maxTickGapMs": 152
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 77.8615,
+        "stereo": [
+          77.9038,
+          77.8191
+        ],
+        "minSectionRms": 59.5643,
+        "peak": 354
+      },
+      "backend": "",
+      "routes": 0
+    },
+    {
+      "mode": "java",
+      "elapsedNs": 3605322097,
+      "soundCpuNs": 85484836,
+      "oneCorePercent": 2.37107,
+      "geometry": {
+        "ticks": 74,
+        "meanUs": 75.324,
+        "p95Us": 134.912,
+        "p99Us": 333.941,
+        "maxUs": 613.324,
+        "idle": 10,
+        "maxReads": 560,
+        "sumReads": 23271,
+        "deferred": 1,
+        "sources": 116,
+        "fields": 4,
+        "maxTickGapMs": 139
+      },
+      "output": {
+        "frames": 172032,
+        "rms": 53.2455,
+        "stereo": [
+          53.027,
+          53.463
+        ],
+        "minSectionRms": 43.4202,
+        "peak": 228
+      },
+      "backend": "Java",
+      "routes": 7
+    },
+    {
+      "mode": "dry",
+      "elapsedNs": 3606457324,
+      "soundCpuNs": 30229723,
+      "oneCorePercent": 0.83821,
+      "geometry": {
+        "ticks": 76,
+        "meanUs": 0.0,
+        "p95Us": 0.0,
+        "p99Us": 0.0,
+        "maxUs": 0.0,
+        "idle": 76,
+        "maxReads": 0,
+        "sumReads": 0,
+        "deferred": 0,
+        "sources": 0,
+        "fields": 0,
+        "maxTickGapMs": 138
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 73.1206,
+        "stereo": [
+          73.5364,
+          72.7023
+        ],
+        "minSectionRms": 58.838,
+        "peak": 317
+      },
+      "backend": "",
+      "routes": 0
+    },
+    {
+      "mode": "light",
+      "elapsedNs": 3607611546,
+      "soundCpuNs": 87863931,
+      "oneCorePercent": 2.43552,
+      "geometry": {
+        "ticks": 75,
+        "meanUs": 13.37,
+        "p95Us": 48.185,
+        "p99Us": 69.664,
+        "maxUs": 103.471,
+        "idle": 51,
+        "maxReads": 135,
+        "sumReads": 1697,
+        "deferred": 0,
+        "sources": 0,
+        "fields": 0,
+        "maxTickGapMs": 125
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 80.9323,
+        "stereo": [
+          80.7626,
+          81.1017
+        ],
+        "minSectionRms": 64.1688,
+        "peak": 363
+      },
+      "backend": "AVX2",
+      "routes": 0
+    },
+    {
+      "mode": "native",
+      "elapsedNs": 3608714008,
+      "soundCpuNs": 66206147,
+      "oneCorePercent": 1.83462,
+      "geometry": {
+        "ticks": 75,
+        "meanUs": 64.035,
+        "p95Us": 123.094,
+        "p99Us": 199.793,
+        "maxUs": 212.361,
+        "idle": 7,
+        "maxReads": 505,
+        "sumReads": 24867,
+        "deferred": 0,
+        "sources": 123,
+        "fields": 3,
+        "maxTickGapMs": 135
+      },
+      "output": {
+        "frames": 172032,
+        "rms": 58.1362,
+        "stereo": [
+          58.6928,
+          57.5741
+        ],
+        "minSectionRms": 40.0387,
+        "peak": 236
+      },
+      "backend": "AVX2",
+      "routes": 7
+    },
+    {
+      "mode": "dry",
+      "elapsedNs": 3610120262,
+      "soundCpuNs": 35637449,
+      "oneCorePercent": 0.98715,
+      "geometry": {
+        "ticks": 74,
+        "meanUs": 0.0,
+        "p95Us": 0.0,
+        "p99Us": 0.0,
+        "maxUs": 0.0,
+        "idle": 74,
+        "maxReads": 0,
+        "sumReads": 0,
+        "deferred": 0,
+        "sources": 0,
+        "fields": 0,
+        "maxTickGapMs": 138
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 78.1778,
+        "stereo": [
+          79.0825,
+          77.2625
+        ],
+        "minSectionRms": 65.4013,
+        "peak": 326
+      },
+      "backend": "",
+      "routes": 0
+    },
+    {
+      "mode": "native",
+      "elapsedNs": 3609720031,
+      "soundCpuNs": 75600672,
+      "oneCorePercent": 2.09436,
+      "geometry": {
+        "ticks": 75,
+        "meanUs": 58.114,
+        "p95Us": 126.198,
+        "p99Us": 184.535,
+        "maxUs": 229.136,
+        "idle": 15,
+        "maxReads": 538,
+        "sumReads": 22386,
+        "deferred": 0,
+        "sources": 111,
+        "fields": 3,
+        "maxTickGapMs": 154
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 55.8922,
+        "stereo": [
+          55.9237,
+          55.8606
+        ],
+        "minSectionRms": 37.72,
+        "peak": 214
+      },
+      "backend": "AVX2",
+      "routes": 7
+    },
+    {
+      "mode": "java",
+      "elapsedNs": 3613605966,
+      "soundCpuNs": 87461730,
+      "oneCorePercent": 2.42034,
+      "geometry": {
+        "ticks": 76,
+        "meanUs": 58.778,
+        "p95Us": 119.022,
+        "p99Us": 250.116,
+        "maxUs": 545.893,
+        "idle": 12,
+        "maxReads": 535,
+        "sumReads": 23107,
+        "deferred": 1,
+        "sources": 114,
+        "fields": 3,
+        "maxTickGapMs": 119
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 52.5352,
+        "stereo": [
+          53.3308,
+          51.7274
+        ],
+        "minSectionRms": 40.5698,
+        "peak": 222
+      },
+      "backend": "Java",
+      "routes": 7
+    },
+    {
+      "mode": "light",
+      "elapsedNs": 3609337243,
+      "soundCpuNs": 86566176,
+      "oneCorePercent": 2.3984,
+      "geometry": {
+        "ticks": 76,
+        "meanUs": 9.14,
+        "p95Us": 35.749,
+        "p99Us": 43.728,
+        "maxUs": 45.859,
+        "idle": 51,
+        "maxReads": 129,
+        "sumReads": 1743,
+        "deferred": 0,
+        "sources": 0,
+        "fields": 0,
+        "maxTickGapMs": 155
+      },
+      "output": {
+        "frames": 174080,
+        "rms": 80.0367,
+        "stereo": [
+          80.4791,
+          79.5918
+        ],
+        "minSectionRms": 63.0851,
+        "peak": 360
+      },
+      "backend": "AVX2",
+      "routes": 0
+    }
+  ],
+  "checks": [
+    "Seven stable world-relative HRTF channels, three simultaneous signals",
+    "Warm up both backends and all four modes before timed runs",
+    "Sixteen measurements, each mode in each position, identical movements and active playback",
+    "Stable decoder cursors and unchanged HTTP after all transitions"
+  ],
+  "backend": "AVX2",
+  "cursors": {
+    "-1": 418023794,
+    "-2": 1180717605,
+    "-3": 1129194852,
+    "0": 805451451,
+    "1": 972867352,
+    "2": 1678521596,
+    "3": 935168091
+  },
+  "requests": {
+    "/api/v3/song/detail": 3,
+    "/api/song/enhance/player/url": 3,
+    "/signal/900001": 1,
+    "/signal/900003": 1,
+    "/signal/900002": 1
+  },
+  "summary": {
+    "dry": {
+      "oneCorePercent": 0.9128,
+      "sampleUs": 0.0,
+      "maxReads": 0
+    },
+    "light": {
+      "oneCorePercent": 2.417,
+      "sampleUs": 18.819,
+      "maxReads": 147
+    },
+    "java": {
+      "oneCorePercent": 2.3957,
+      "sampleUs": 90.699,
+      "maxReads": 560
+    },
+    "native": {
+      "oneCorePercent": 1.8104,
+      "sampleUs": 76.463,
+      "maxReads": 538
+    }
+  },
+  "result": "pass"
+}

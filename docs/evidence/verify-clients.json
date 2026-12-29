@@ -1,0 +1,34 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "runs": [
+    {
+      "loader": "0.19.3",
+      "api": "0.154.0",
+      "modmenu": null,
+      "instance": "cvsimenu0",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.4",
+      "api": "0.154.0",
+      "modmenu": "20.0.0",
+      "instance": "cvsimenu1",
+      "result": "pass"
+    },
+    {
+      "loader": "0.19.5",
+      "api": "0.161.2",
+      "modmenu": "20.0.4",
+      "instance": "cvsimenu2",
+      "result": "pass"
+    },
+    {
+      "loader": "0.20.1",
+      "api": "0.161.2",
+      "modmenu": "20.0.5",
+      "instance": "cvsimenu3",
+      "result": "pass"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "previous": "3235e0ae60a88d99b469be6e7cfd6605906eb5d20359014cc782c8aac981dfbf",
+  "method": "Independent old client and old server trials. Two loopback signals, normal and collector editions.",
+  "checks": [
+    "old client rejected before entering the world due to five new registry entries",
+    "universal server: join, OP status, two positioned sounds, heartbeat, two independent stops"
+  ],
+  "pairs": {
+    "client": {
+      "instance": "cvsitrialclient",
+      "compatibility": "rejected",
+      "missing": [
+        [
+          "cloudvinyl:binder",
+          "minecraft:block"
+        ],
+        [
+          "cloudvinyl:binder",
+          "minecraft:item"
+        ],
+        [
+          "cloudvinyl:channel_station",
+          "minecraft:block"
+        ],
+        [
+          "cloudvinyl:channel_station",
+          "minecraft:item"
+        ],
+        [
+          "cloudvinyl:station",
+          "minecraft:block_entity_type"
+        ]
+      ]
+    },
+    "server": {
+      "instance": "cvsitrialserver",
+      "compatibility": "joined",
+      "requests": {
+        "/api/v3/song/detail": 2,
+        "/api/song/enhance/player/url": 2,
+        "/signal/900002": 1,
+        "/signal/900001": 1
+      },
+      "start": {
+        "-1": {
+          "sync": 144297024,
+          "cursor": 466099409,
+          "bytes": 44100,
+          "offset": 0,
+          "pos": 644
+        },
+        "0": {
+          "sync": 144297024,
+          "cursor": 934803124,
+          "bytes": 44100,
+          "offset": 0,
+          "pos": 652
+        }
+      },
+      "end": {
+        "-1": {
+          "sync": 144301723,
+          "cursor": 466099409,
+          "bytes": 592200,
+          "offset": 4750,
+          "pos": 6815
+        },
+        "0": {
+          "sync": 144301723,
+          "cursor": 934803124,
+          "bytes": 592200,
+          "offset": 4750,
+          "pos": 6823
+        }
+      }
+    }
+  },
+  "result": "pass"
+}

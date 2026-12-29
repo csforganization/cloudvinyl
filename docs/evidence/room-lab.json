@@ -1,0 +1,264 @@
+{
+  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "result": "pass",
+  "sampleRate": 48000,
+  "source": "cvsiquality.json",
+  "description": "3-second synthetic filtered noise burst, recorded room parameters, identical input, mono before spatialization",
+  "estimate": "Reverse integrated energy 150-250 ms after onset, stopping above the 16-bit quantization floor. Extrapolated from -5 to -25 dB with at least 35 dB initial headroom. No external impulse responses.",
+  "samples": {
+    "personalOff": {
+      "space": "BYPASS",
+      "sha256": "d875d727dd08e3df9d96b1a310e9edb919bd90e8f740b8c5d8df0dd07b8245f2",
+      "firstReturnMs": null,
+      "deltaDb": null,
+      "lowSeconds": null,
+      "midSeconds": null,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "outside": {
+      "space": "FIELD",
+      "sha256": "6d65540de29b109c3bdb56659558e5256b9e11267ff753980a04fe5b40c57329",
+      "firstReturnMs": 1.208,
+      "deltaDb": -39.814,
+      "lowSeconds": null,
+      "midSeconds": null,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "forest": {
+      "space": "FOREST",
+      "sha256": "0ce28b7b86fbe8ffbc5e9c917a474374dc24b7d09d16d04e480ebb4fe2d11e09",
+      "firstReturnMs": 1.208,
+      "deltaDb": -32.523,
+      "lowSeconds": null,
+      "midSeconds": null,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "cliff": {
+      "space": "CLIFF",
+      "sha256": "82873bd2bde552675cdcd218920289b4ede73a1b13fb2c815c84c087817b79df",
+      "firstReturnMs": 1.208,
+      "deltaDb": -28.353,
+      "lowSeconds": 0.413,
+      "midSeconds": null,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "wool": {
+      "space": "ROOM",
+      "sha256": "941e64419b0931949a57cb2c76fbdcab136a89ecb14b11956c95d4ff1c2b8854",
+      "firstReturnMs": 13.646,
+      "deltaDb": -38.964,
+      "lowSeconds": null,
+      "midSeconds": null,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "wood": {
+      "space": "ROOM",
+      "sha256": "0b91a6f2f0789db90b935a6063a5017764e343ab5c63a4f58c8f2eabe78a9b78",
+      "firstReturnMs": 13.646,
+      "deltaDb": -18.45,
+      "lowSeconds": 0.789,
+      "midSeconds": 0.778,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "stone": {
+      "space": "ROOM",
+      "sha256": "9de234e9a24ab53646af3d89deb5cd4f67fd7c9d8056496ac33054d00205c072",
+      "firstReturnMs": 13.646,
+      "deltaDb": -14.542,
+      "lowSeconds": 0.869,
+      "midSeconds": 0.882,
+      "highSeconds": 0.478,
+      "peak": 14482
+    },
+    "hall": {
+      "space": "HALL",
+      "sha256": "e8863240c0fd19b9ca012bf73c06b22abdb3cb9c9934688742bde8ceebf36dd1",
+      "firstReturnMs": 28.0,
+      "deltaDb": -11.122,
+      "lowSeconds": 2.333,
+      "midSeconds": 1.559,
+      "highSeconds": 0.257,
+      "peak": 14482,
+      "lateEnergy": 285620928
+    },
+    "hallFull": {
+      "space": "HALL",
+      "sha256": "fd294b572cb6dd468afff9458864bb17a6953dbe2e5c56a6852d221f16888eab",
+      "firstReturnMs": 28.0,
+      "deltaDb": -7.38,
+      "lowSeconds": 2.333,
+      "midSeconds": 1.558,
+      "highSeconds": 0.261,
+      "peak": 14482,
+      "lateEnergy": 676058206
+    },
+    "hallOld": {
+      "space": "HALL",
+      "sha256": "d41f90c7fb38713ff7e9c75342d354ea0a9220409cdc95dd081e2968d8ac6f66",
+      "firstReturnMs": 28.0,
+      "deltaDb": -16.922,
+      "lowSeconds": 2.182,
+      "midSeconds": 1.854,
+      "highSeconds": 0.767,
+      "peak": 14482,
+      "lateEnergy": 30566025
+    },
+    "hallOldFull": {
+      "space": "HALL",
+      "sha256": "376e154e74da6aa1bed07cb48fd656ac2d34457e6bf88c684d146d6f10a7ad99",
+      "firstReturnMs": 28.0,
+      "deltaDb": -13.18,
+      "lowSeconds": 2.18,
+      "midSeconds": 1.85,
+      "highSeconds": 0.771,
+      "peak": 14482,
+      "lateEnergy": 72330419
+    },
+    "cave": {
+      "space": "CAVE",
+      "sha256": "2f74bfbf1e8b09d1a1163886ac9a40c2b72b19db76e2a7dfe04b9d3bbfdebabb",
+      "firstReturnMs": 48.0,
+      "deltaDb": -11.324,
+      "lowSeconds": 3.343,
+      "midSeconds": 2.076,
+      "highSeconds": 0.278,
+      "peak": 14482
+    },
+    "tunnel": {
+      "space": "TUNNEL",
+      "sha256": "e2c4c44d17be1a8def40ebb15cff34cc13b9b507260a17d124ab94c32811ce9d",
+      "firstReturnMs": 6.833,
+      "deltaDb": -14.21,
+      "lowSeconds": 1.623,
+      "midSeconds": 1.439,
+      "highSeconds": 0.623,
+      "peak": 14482
+    },
+    "dive": {
+      "space": "WATER",
+      "sha256": "da11fce8624aa68ad0507bdf662a3e0603e75e0996e8ac9a45f7e7cfc2fb6cd1",
+      "firstReturnMs": 0.833,
+      "deltaDb": -1.356,
+      "lowSeconds": 1.221,
+      "midSeconds": 1.074,
+      "highSeconds": null,
+      "peak": 6608
+    },
+    "outsideOld": {
+      "space": "FIELD",
+      "sha256": "49f30cdb7de5cc4caaeacd07109dc93f35e3ac21e48949169957ea05fceaeb5b",
+      "firstReturnMs": 1.208,
+      "deltaDb": -43.199,
+      "lowSeconds": null,
+      "midSeconds": null,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "forestOld": {
+      "space": "FOREST",
+      "sha256": "0579fd535f4b1ee62cb708e1b436d01db6a1e375052a25514d2ee16e5df5d38e",
+      "firstReturnMs": 1.208,
+      "deltaDb": -32.644,
+      "lowSeconds": null,
+      "midSeconds": null,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "cliffOld": {
+      "space": "CLIFF",
+      "sha256": "6c06062c8047be5eb96444d060ce0f7a3c87801f11345a68f3851cc958f9ae4f",
+      "firstReturnMs": 1.208,
+      "deltaDb": -30.552,
+      "lowSeconds": 0.441,
+      "midSeconds": null,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "woolOld": {
+      "space": "ROOM",
+      "sha256": "81b4f38857a261f4519c10623a08b4ee0d4cc342c13ddee53a6c2513cfd2feac",
+      "firstReturnMs": 14.958,
+      "deltaDb": -30.289,
+      "lowSeconds": null,
+      "midSeconds": null,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "woodOld": {
+      "space": "ROOM",
+      "sha256": "75748dca6da747c67fb6cd0729f5b539c43b369e8601a82c4ce53ebf4d65ce01",
+      "firstReturnMs": 14.958,
+      "deltaDb": -21.77,
+      "lowSeconds": 0.523,
+      "midSeconds": 0.577,
+      "highSeconds": null,
+      "peak": 14482
+    },
+    "stoneOld": {
+      "space": "ROOM",
+      "sha256": "5e96662006f85bea0617283d8d79c86091255dd746e0040011eb1195959cdbea",
+      "firstReturnMs": 14.958,
+      "deltaDb": -17.936,
+      "lowSeconds": 0.83,
+      "midSeconds": 0.842,
+      "highSeconds": 0.602,
+      "peak": 14482
+    },
+    "caveOld": {
+      "space": "CAVE",
+      "sha256": "f33ca14db7d74ebb26d4203c0caf9b23fdfc62a60a6b14cec9049922cce542bd",
+      "firstReturnMs": 48.0,
+      "deltaDb": -15.864,
+      "lowSeconds": 3.34,
+      "midSeconds": 2.799,
+      "highSeconds": 0.882,
+      "peak": 14482
+    },
+    "tunnelOld": {
+      "space": "TUNNEL",
+      "sha256": "10fcd6ae524bec87f0daeda71d645afb822d6600d1a9d1de4efcfa4d675f49f9",
+      "firstReturnMs": 6.979,
+      "deltaDb": -16.06,
+      "lowSeconds": 1.51,
+      "midSeconds": 1.404,
+      "highSeconds": 0.778,
+      "peak": 14482
+    },
+    "diveOld": {
+      "space": "WATER",
+      "sha256": "435e43973b66e06f2e4b9cbfd666fd8bc17cd078d4cb43b026d2c43ee2c96715",
+      "firstReturnMs": 0.833,
+      "deltaDb": -2.008,
+      "lowSeconds": 1.072,
+      "midSeconds": 1.016,
+      "highSeconds": null,
+      "peak": 7825
+    }
+  },
+  "comparison": {
+    "previousJar": "3235e0ae60a88d99b469be6e7cfd6605906eb5d20359014cc782c8aac981dfbf",
+    "windowMs": [
+      240,
+      580
+    ],
+    "synthetic65": {
+      "energyRatio": 9.3444,
+      "db": 9.706
+    },
+    "synthetic100": {
+      "energyRatio": 9.3468,
+      "db": 9.707
+    },
+    "inGame65": {
+      "energyRatio": 6.6201,
+      "db": 8.209
+    }
+  }
+}

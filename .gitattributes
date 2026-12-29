@@ -1,0 +1,14 @@
+# Preserve the same resources and release hashes on all platforms.
+* text=auto eol=lf
+*.png binary
+*.jar binary
+*.dll binary
+*.dylib binary
+*.so binary
+
+# Generated handbook, listening samples and measurements
+docs/*.html linguist-generated=true -diff
+docs/evidence/** linguist-generated=true
+docs/screenshots/** linguist-generated=true
+docs/badges/** linguist-generated=true
+gradle/wrapper/** linguist-vendored=true
