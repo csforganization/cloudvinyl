@@ -176,8 +176,37 @@ def test(mode,profile):
             assert run('return performance.getEntriesByType("resource").every(e=>!e.name.startsWith("http"))')
             print('PASS 3 widths, 55 embedded samples, 10 rooms, old/new, 65/100, dry, 8 geometries, 4 spatial modes, 6 sequences, stop, offline, deep link')
         else:
-            assert run('return document.querySelectorAll("article").length===6')
-            for name in ('mark-help','group-help','material-help','bass-help','paths-help','jade-help','zstd-help','native-help','reverb-help','mix-help'):
+            chapters=['start','guide','quests','gallery','stage','tuning','release','tests','build']
+            assert run('return [...document.querySelectorAll("article")].map(section=>section.id)')==chapters
+            assert run('return [...document.querySelectorAll("nav a")].map(link=>link.hash.slice(1))')==chapters
+            click('nav a[href="#release"]')
+            assert run('''return location.hash==='#release' && !!document.querySelector('#release h1') &&
+                !!document.querySelector('#tests a[href="#release"]')''')
+            for picture in ('retry-jade','workbench-spotlight','workbench-unsealer','jei-spotlightRecipe','jei-unsealerRecipe'):
+                path='screenshots/'+picture+'.png'
+                click(f'main a[href="{path}"]')
+                assert run('''const frame=document.querySelector("dialog img");
+                    return document.querySelector("dialog").open && frame.getAttribute("src")===arguments[0]
+                        && frame.complete && frame.naturalWidth>0 && frame.naturalHeight>0''',path),picture
+                click('dialog [data-close]')
+            click('nav a[href="#stage"]')
+            assert run("return location.hash==='#stage' && document.querySelector('#stage').textContent.includes('射灯')")
+            click('#stage figure a[href$=".jpg"]')
+            assert run('''const img=document.querySelector("#stage figure a[href$='.jpg'] img");
+                const enlarged=document.querySelector("dialog img");
+                return document.querySelector("dialog").open && enlarged.src===img.src &&
+                    enlarged.naturalWidth>0 && enlarged.naturalWidth===Number(img.getAttribute("width")) &&
+                    enlarged.naturalHeight===Number(img.getAttribute("height"))''')
+            click('dialog [data-close]')
+            click('nav a[href="#tuning"]')
+            assert run('''return location.hash==='#tuning' && document.querySelector('#tuning').textContent.includes('先右键取盘')
+                && !!document.querySelector('#tuning a[href="tuning/receiver-locks.json"]')''')
+            click('#tuning figure a')
+            assert run("return document.querySelector('dialog img').src.endsWith('lock-second.png')")
+            click('dialog [data-close]')
+            for name in ('stage-help','custom-help','unseal-help','graphics-help','mark-help','group-help',
+                         'material-help','bass-help','paths-help','jade-help','zstd-help','native-help',
+                         'reverb-help','mix-help','retry-help'):
                 click(f'.quick a[href="#{name}"]')
                 assert run('return location.hash')=='#'+name
             assert run('return [...document.links].filter(a=>a.hash && a.href.split("#")[0]===location.href.split("#")[0]).every(a=>document.getElementById(a.hash.slice(1)))')
@@ -261,7 +290,7 @@ def test(mode,profile):
                 run('document.getElementById("mixer-comparison").scrollIntoView()')
                 snap('mixer'+str(w))
             assert run('return performance.getEntriesByType("resource").every(e=>!e.name.startsWith("http"))')
-            print('PASS handbook navigation, 3 widths, gallery, both jukebox appearances, 27 playback steps, all measured GPU and DSP values, offline')
+            print(f'PASS {len(chapters)} handbook chapters, 3 widths, JPEG, retry and recipe screenshots, both jukebox appearances, 27 playback steps, all measured GPU and DSP values, offline')
         logs=call('POST','se/log',{'type':'browser'})
         print('severe',[r['message'][:192] for r in logs if r['level']=='SEVERE'][:5])
         assert not any(r['level']=='SEVERE' for r in logs)

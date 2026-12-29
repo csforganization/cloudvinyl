@@ -1,0 +1,96 @@
+{
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "expectAttenuation": false,
+  "backend": {
+    "api": "Vulkan",
+    "driver": "1.4.357 NVIDIA 620.73.04"
+  },
+  "requests": {
+    "/api/v3/song/detail": 1,
+    "/api/song/enhance/player/url": 1,
+    "/signal/900001": 1
+  },
+  "edgeX": [
+    634.0,
+    635.0,
+    635.0
+  ],
+  "bodyY": [
+    365,
+    440
+  ],
+  "modes": {
+    "analytic": {
+      "body": {
+        "x": [
+          631,
+          649
+        ],
+        "channel": "R",
+        "samples": 1350,
+        "clearGain": 95.159,
+        "gain": 95.484,
+        "ratio": 1.0034
+      },
+      "clearSide": {
+        "x": [
+          622,
+          631
+        ],
+        "channel": "R",
+        "samples": 675,
+        "clearGain": 40.526,
+        "gain": 40.83,
+        "ratio": 1.0075
+      },
+      "cloudSide": {
+        "x": [
+          640,
+          649
+        ],
+        "channel": "R",
+        "samples": 675,
+        "clearGain": 95.181,
+        "gain": 95.834,
+        "ratio": 1.0069
+      }
+    },
+    "layered": {
+      "body": {
+        "x": [
+          631,
+          649
+        ],
+        "channel": "R",
+        "samples": 1350,
+        "clearGain": 78.453,
+        "gain": 76.192,
+        "ratio": 0.9712
+      },
+      "clearSide": {
+        "x": [
+          622,
+          631
+        ],
+        "channel": "R",
+        "samples": 675,
+        "clearGain": 40.908,
+        "gain": 40.908,
+        "ratio": 1.0
+      },
+      "cloudSide": {
+        "x": [
+          640,
+          649
+        ],
+        "channel": "R",
+        "samples": 675,
+        "clearGain": 69.585,
+        "gain": 67.59,
+        "ratio": 0.9713
+      }
+    }
+  }
+}

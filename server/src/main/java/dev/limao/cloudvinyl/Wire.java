@@ -43,6 +43,13 @@ public final class Wire {
             (buf,p)->p.mix.write(buf,true),buf->new TunedMix(Mix.read(buf,true)));
         @Override public Type<TunedMix> type() {return TYPE;}
     }
+    /** Only starts containing non-platform songs negotiate the extended table. */
+    public record CustomMix(Mix mix) implements CustomPacketPayload {
+        public static final Type<CustomMix> TYPE=new Type<>(CloudVinyl.id("mix_v4"));
+        public static final StreamCodec<FriendlyByteBuf,CustomMix> CODEC=StreamCodec.of(
+            (buf,p)->p.mix.write(buf,true,true),buf->new CustomMix(Mix.read(buf,true,true)));
+        @Override public Type<CustomMix> type() {return TYPE;}
+    }
     /** Older clients have a song index but no edition bit. Never send them the new encoding. */
     public record LegacyMix(Mix mix) implements CustomPacketPayload {
         public static final Type<LegacyMix> TYPE = new Type<>(CloudVinyl.id("mix"));
@@ -62,7 +69,8 @@ public final class Wire {
         public static final StreamCodec<FriendlyByteBuf,Mix> CODEC = StreamCodec.of(
             (buf,p)->p.write(buf,false),buf->read(buf,false));
         @Override public Type<Mix> type() { return TYPE; }
-        private void write(FriendlyByteBuf buf,boolean tuned) {
+        private void write(FriendlyByteBuf buf,boolean tuned) { write(buf,tuned,false); }
+        private void write(FriendlyByteBuf buf,boolean tuned,boolean custom) {
             var songs = new LinkedHashMap<Track,Integer>();
             String dimension="";
             for (var e:events) if (e.track()!=null) {
@@ -75,6 +83,10 @@ public final class Wire {
                 buf.writeVarLong(t.id());
                 buf.writeUtf(t.title(),160); buf.writeUtf(t.artist(),160);
                 buf.writeVarInt(t.durationMs());
+                if (t.custom()) {
+                    if (!custom) throw new IllegalArgumentException("Custom track needs mix_v4");
+                    buf.writeUtf(Catalog.JSON.toJson(t.audio()),384);
+                }
             }
             buf.writeVarInt(events.size());
             for (var e:events) {
@@ -87,13 +99,18 @@ public final class Wire {
                 else buf.writeVarInt(ref);
             }
         }
-        private static Mix read(FriendlyByteBuf buf,boolean tuned) {
+        private static Mix read(FriendlyByteBuf buf,boolean tuned) { return read(buf,tuned,false); }
+        private static Mix read(FriendlyByteBuf buf,boolean tuned,boolean custom) {
             String dimension=buf.readUtf(256);
             int count=buf.readVarInt();
             if (count<0 || count>Jukeboxes.NEARBY) throw new IllegalArgumentException("Invalid song table");
             var songs=new Track[count+1];
-            for (int i=1;i<=count;i++)
-                songs[i]=new Track(buf.readVarLong(),buf.readUtf(160),buf.readUtf(160),buf.readVarInt());
+            for (int i=1;i<=count;i++) {
+                long id=buf.readVarLong();
+                songs[i]=new Track(id,buf.readUtf(160),buf.readUtf(160),buf.readVarInt(),
+                    custom && dev.limao.cloudvinyl.music.AudioRef.reserved(id)?
+                        Catalog.JSON.fromJson(buf.readUtf(384),dev.limao.cloudvinyl.music.AudioRef.class):null);
+            }
             int n=buf.readVarInt();
             if (n<0 || n>Jukeboxes.NEARBY*2) throw new IllegalArgumentException("Invalid mix size");
             var result=new ArrayList<Playback>(n);
@@ -114,6 +131,8 @@ public final class Wire {
     }
 
     public static void common() {
+        AudioWire.register();
+        PayloadTypeRegistry.clientboundPlay().register(CustomMix.TYPE, CustomMix.CODEC);
         PayloadTypeRegistry.clientboundPlay().register(Mix.TYPE, Mix.CODEC);
         PayloadTypeRegistry.clientboundPlay().register(TunedMix.TYPE, TunedMix.CODEC);
         PayloadTypeRegistry.clientboundPlay().register(LegacyMix.TYPE, LegacyMix.CODEC);

@@ -33,7 +33,7 @@ def run(o):
         ids=[900001+i for i in range(count)]
         if label in ('removed','restored'): ids=[900001,900003]
         values=re.escape('['+', '.join('c'+str(i) for i in ids)+']')
-        verify(c,label+'_tab','currenttab',r'tab=云胶唱片 size='+str(count+4)+' slots='+values)
+        verify(c,label+'_tab','currenttab',r'tab=云胶唱片 size='+str(count+6)+' slots='+values)
         verify(c,label+'_jei','jei','JEI all='+values+' filtered='+values+' visible='+values+' displayed=true')
     def join(tag):
         n=o.prefix+tag
@@ -114,7 +114,8 @@ def run(o):
                 change(c,'collect 900003')
                 observe(c,3,'trio'+str(round_id))
             ok('remove while searching, re-add without duplicate or stale items')
-            for code,action,part in [('-2','binderRecipe','ender_pearl'),('-3','channelRecipe','ender_eye')]:
+            for code,action,part in [('-2','binderRecipe','ender_pearl'),('-3','channelRecipe','ender_eye'),
+                                     ('-4','spotlightRecipe','spyglass'),('-5','unsealerRecipe','echo_shard')]:
                 c.check('jei recipe '+code,'count=0')
                 change(c,'toggleRecipe '+code)
                 verify(c,action+'_default','jei recipe '+code,'count=1 shape=3x3 .*minecraft:'+part)
@@ -124,8 +125,8 @@ def run(o):
                 verify(c,action+'_changed','jei recipe '+code,r'count=1 shape=3x1 grid=\[minecraft:diamond_block, -, minecraft:'+part+r'\]')
                 c.do('clear','creativetab')
                 change(c,'toggleRecipe '+code)
-                for id in ('0','-1','-2','-3'):c.check('jei recipe '+id,'count=0')
-            ok('Independent inscription and tuning table recipes added, edited and hidden live')
+                for id in ('0','-1','-2','-3','-4','-5'):c.check('jei recipe '+id,'count=0')
+            ok('Separate binder, tuner, spotlight and unsealer recipes added, edited and hidden live')
             change(c,'crafting 0')
             c.check('jei recipe 0','count=1')
             c.shot('blank-recipe')

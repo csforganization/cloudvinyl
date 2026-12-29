@@ -1,72 +1,72 @@
-[cvsihrtfpathsear]
-[04:26:37] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:26:37] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1]
-[04:26:37] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:26:38] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:26:38] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[1]
-[04:26:38] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:13] [Render thread/INFO]: CV_TEST mix tracked=7 ready=1 channels=1 feeds=1 windows=1 pool=3 failed=0 counts={900001=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:27:13] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:27:13] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003
-[04:27:13] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:27:13] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
-[04:27:13] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:27:13] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
-[04:27:13] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=3, 900002=2, 900003=2} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:27:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.534128, -59.487106, 1.9617743] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.1741574, -59.45497, 1.7928054] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:15] [Render thread/INFO]: CV_TEST DO longframe
-[04:27:17] [Render thread/INFO]: CV_TEST DONE longframe
-[04:27:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.53439, -59.4871, 1.961612] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.174588, -59.454952, 1.7925577] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:19] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 414,279
-[04:27:19] [Render thread/INFO]: CV_TEST DO longframe
-[04:27:21] [Render thread/INFO]: CV_TEST DONE longframe
-[04:27:23] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:23] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:23] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:23] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:23] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:23] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:23] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:23] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 414,279
-[04:27:24] [Render thread/INFO]: CV_TEST DO longframe
-[04:27:25] [Render thread/INFO]: CV_TEST DONE longframe
-[04:27:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.53439, -59.4871, 1.961612] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.174588, -59.454952, 1.7925577] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:28] [Render thread/INFO]: CV_TEST PASS pointer collectorReverb at 414,252
-[04:27:28] [Render thread/INFO]: CV_TEST DO longframe
-[04:27:30] [Render thread/INFO]: CV_TEST DONE longframe
-[04:27:32] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:32] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:32] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:32] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:32] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:32] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:32] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:32] [Render thread/INFO]: CV_TEST PASS pointer collectorReverb at 414,252
-[04:27:32] [Render thread/INFO]: CV_TEST DO longframe
-[04:27:34] [Render thread/INFO]: CV_TEST DONE longframe
-[04:27:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.53439, -59.4871, 1.961612] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.174588, -59.454952, 1.7925577] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:27:37] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 4/8 other=[cloudvinyl:stream, cloudvinyl:stream, minecraft:music.game, cloudvinyl:stream] serials=[]
+[fcorehrtfpathsear]
+[00:06:06] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23040941
+[00:06:06] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1]
+[00:06:06] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23040992
+[00:06:06] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23041103
+[00:06:06] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[1]
+[00:06:07] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:42] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=23076742
+[00:06:42] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=23076747
+[00:06:42] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23076752
+[00:06:42] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=23076757
+[00:06:42] [Render thread/INFO]: CV_TEST mix tracked=7 ready=3 channels=3 feeds=1 windows=2 pool=3 failed=0 counts={900001=3} device=Sounds: 0/247 + 4/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:06:42] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=23076856
+[00:06:42] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23076857
+[00:06:42] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=3, 900002=2, 900003=2} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:06:43] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:43] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:43] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:43] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:43] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:43] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.174523, -59.454956, 1.792595] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:43] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.534316, -59.487103, 1.9616576] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:44] [Render thread/INFO]: CV_TEST DO longframe
+[00:06:46] [Render thread/INFO]: CV_TEST DONE longframe
+[00:06:48] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:48] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:48] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:48] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:48] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:48] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.174588, -59.454952, 1.7925577] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:48] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.53439, -59.4871, 1.961612] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:48] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 414,260
+[00:06:48] [Render thread/INFO]: CV_TEST DO longframe
+[00:06:50] [Render thread/INFO]: CV_TEST DONE longframe
+[00:06:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:52] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 414,260
+[00:06:53] [Render thread/INFO]: CV_TEST DO longframe
+[00:06:54] [Render thread/INFO]: CV_TEST DONE longframe
+[00:06:56] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:56] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:56] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:56] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:56] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:56] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.174588, -59.454952, 1.7925577] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:56] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.53439, -59.4871, 1.961612] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:06:57] [Render thread/INFO]: CV_TEST PASS pointer collectorReverb at 414,235
+[00:06:57] [Render thread/INFO]: CV_TEST DO longframe
+[00:06:59] [Render thread/INFO]: CV_TEST DONE longframe
+[00:07:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:01] [Render thread/INFO]: CV_TEST PASS pointer collectorReverb at 414,235
+[00:07:01] [Render thread/INFO]: CV_TEST DO longframe
+[00:07:03] [Render thread/INFO]: CV_TEST DONE longframe
+[00:07:05] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:05] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:05] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:05] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:05] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:05] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.174588, -59.454952, 1.7925577] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:05] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-3.53439, -59.4871, 1.961612] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:07:05] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]

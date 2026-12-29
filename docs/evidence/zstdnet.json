@@ -1,7 +1,7 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "instance": "cvsizstd",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "instance": "fcorezstd",
   "checks": [
     "VANILLA route, OP panel, duplicate boxes share one media stream",
     "DIRECT route, OP panel, duplicate boxes share one media stream",
@@ -33,10 +33,10 @@
         "packets": "0",
         "events": "0",
         "mode": "ZSTD",
-        "rawUpBytes": "2090",
-        "rawDownBytes": "1336322",
-        "wireUpBytes": "1968",
-        "wireDownBytes": "59881"
+        "rawUpBytes": "2892",
+        "rawDownBytes": "1342108",
+        "wireUpBytes": "3065",
+        "wireDownBytes": "63759"
       },
       "requests": {}
     },
@@ -51,13 +51,13 @@
     "seven": {
       "network": {
         "route": "PROXY",
-        "packets": "3",
-        "events": "21",
+        "packets": "2",
+        "events": "14",
         "mode": "ZSTD",
-        "rawUpBytes": "4843",
-        "rawDownBytes": "1350915",
-        "wireUpBytes": "5856",
-        "wireDownBytes": "65332"
+        "rawUpBytes": "5704",
+        "rawDownBytes": "1510563",
+        "wireUpBytes": "7010",
+        "wireDownBytes": "69454"
       },
       "requests": {
         "/api/v3/song/detail": 3,
@@ -77,8 +77,8 @@
         "/api/v3/song/detail": 3,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "disconnected": {
@@ -87,10 +87,10 @@
         "packets": "0",
         "events": "0",
         "mode": "ZSTD",
-        "rawUpBytes": "5071",
-        "rawDownBytes": "1352068",
-        "wireUpBytes": "6177",
-        "wireDownBytes": "65621"
+        "rawUpBytes": "6041",
+        "rawDownBytes": "1513011",
+        "wireUpBytes": "7501",
+        "wireDownBytes": "70153"
       },
       "requests": {
         "/api/v3/song/detail": 3,
@@ -103,13 +103,13 @@
     "rejoined": {
       "network": {
         "route": "PROXY",
-        "packets": "1",
-        "events": "7",
+        "packets": "2",
+        "events": "14",
         "mode": "ZSTD",
-        "rawUpBytes": "1662",
-        "rawDownBytes": "1345138",
-        "wireUpBytes": "1332",
-        "wireDownBytes": "59895"
+        "rawUpBytes": "1792",
+        "rawDownBytes": "1347333",
+        "wireUpBytes": "1463",
+        "wireDownBytes": "60948"
       },
       "requests": {
         "/api/v3/song/detail": 3,
@@ -122,22 +122,23 @@
   },
   "server": [
     [
-      "云胶同步 · 0 台唱片机 · 0 名范围内玩家 · 音频由客户端直连",
+      "云胶同步 · 0 台唱片机 · 0 名范围内玩家",
       "ZstdNet · 服务端未安装"
     ],
     [
-      "云胶同步 · 0 台唱片机 · 0 名范围内玩家 · 音频由客户端直连",
+      "云胶同步 · 0 台唱片机 · 0 名范围内玩家",
       "ZstdNet · 服务端代理未运行"
     ],
     [
-      "云胶同步 · 0 台唱片机 · 0 名范围内玩家 · 音频由客户端直连",
-      "ZstdNet · 全服代理 1 个连接 · 原始 1.28 MiB · 传输 61.16 KiB"
+      "云胶同步 · 0 台唱片机 · 0 名范围内玩家",
+      "ZstdNet · 全服代理 1 个连接 · 原始 1.28 MiB · 传输 66.14 KiB"
     ],
     [
-      "云胶同步 · 7 台唱片机 · 2 名范围内玩家 · 音频由客户端直连",
-      "ZstdNet · 全服代理 1 个连接 · 原始 1.29 MiB · 传输 69.99 KiB"
+      "云胶同步 · 7 台唱片机 · 2 名范围内玩家",
+      "ZstdNet · 全服代理 1 个连接 · 原始 1.45 MiB · 传输 75.54 KiB"
     ]
   ],
+  "audioSource": "网易云与直链由客户端访问，上传文件经游戏连接读取",
   "addon": "zstdnet-26.2-fabric-1.4.2-m2.6.jar",
   "addonSha256": "09be25999ba30d2e7e1831f67e2f0e6768dc0c142bbbb54f47ce1a557c2ee225",
   "zstdOnly": true,

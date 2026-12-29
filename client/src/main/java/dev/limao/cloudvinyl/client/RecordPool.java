@@ -13,47 +13,68 @@ final class RecordPool {
     // one byte stream per actual rendition, even when two tiers fall back to it.
     private static final class Group {
         final long id;
+        final Track custom;
         final Music.Source source=Music.source;
         final Map<Long,Boolean> active=new HashMap<>();
         final LinkedHashMap<Long,Held> suspended=new LinkedHashMap<>(8,.75f,true);
         final Map<Boolean,CompletableFuture<AudioSession>> selections=new HashMap<>();
         final Map<PlaybackPlan.Encoding,AudioSession> sessions=new HashMap<>();
-        final CompletableFuture<PlaybackPlan> plan;
+        final Set<PlaybackPlan.Encoding> rejected=new HashSet<>();
+        CompletableFuture<PlaybackPlan> plan;
         private volatile boolean closed;
-        Group(long id) {
-            this.id=id;
-            plan=Music.async(()->source.plan(id,false));
-        }
+        Group(long id,Track custom) { this.id=id; this.custom=custom; }
         void suspend(long serial,boolean collector,long now) {
             suspended.put(serial,new Held(collector,now+GRACE_MS));
             if (suspended.size()>64) suspended.pollFirstEntry();
         }
         CompletableFuture<AudioSession> select(boolean collector) {
-            return selections.computeIfAbsent(collector,key->plan.thenCompose(p->Music.async(()->{
+            var existing=selections.get(collector);
+            if (existing!=null) return existing;
+            if (plan==null) plan=custom==null?Music.async(()->source.plan(id,false)):
+                CompletableFuture.completedFuture(CustomMedia.plan(custom,false));
+            var task=plan.thenCompose(p->Music.async(()->{
                 while (!closed) {
-                    var variant=p.select(key);
+                    var variant=p.select(collector);
                     synchronized (this) {
-                        // A different edition may have rejected this exact
-                        // profile while this worker waited for the group.
-                        if (!p.rejected(variant.encoding())) return session(variant);
+                        // A different edition may have rejected this profile
+                        // while this worker was waiting for its own grant.
+                        if (!rejected.contains(variant.encoding())) return session(variant);
+                        p.reject(variant.encoding());
                     }
                 }
                 throw new CancellationException();
-            })));
+            }));
+            selections.put(collector,task);
+            return task;
         }
         private AudioSession session(PlaybackPlan.Variant variant) {
             if (closed) throw new CancellationException();
             return sessions.computeIfAbsent(variant.encoding(),k->new AudioSession(source,id,variant));
         }
         private static AudioSession resolved(CompletableFuture<AudioSession> f) {
-            return f.isCompletedExceptionally()?null:f.getNow(null);
+            return f.state()==Future.State.SUCCESS?f.resultNow():null;
         }
         synchronized void reject(AudioSession audio) {
             if (sessions.remove(audio.variant.encoding(),audio)) {
-                plan.join().reject(audio.variant.encoding());
+                rejected.add(audio.variant.encoding());
                 selections.values().removeIf(f->resolved(f)==audio);
                 audio.close();
             }
+        }
+        // Called exactly once for the failing selection on the client thread.
+        // A failed future must not poison the next attempt when another tier
+        // or a suspended, out-of-range listener keeps this group alive.
+        synchronized boolean failed(boolean collector,AudioSession audio,Throwable cause) {
+            var other=selections.get(!collector);
+            boolean shared=audio!=null ? other!=null && resolved(other)==audio :
+                plan!=null && plan.isCompletedExceptionally() && (other==null || resolved(other)==null) ||
+                other!=null && other.state()==Future.State.FAILED && PlaybackRetry.cause(other.exceptionNow())==cause;
+            if (audio==null) {
+                selections.remove(collector);
+                if (shared) selections.remove(!collector);
+                plan=null; // the old PlaybackPlan also remembers exceptional grants
+            }
+            return shared;
         }
         // An unrelated edition must not keep a second, unused connection alive.
         synchronized void trim() {
@@ -84,6 +105,12 @@ final class RecordPool {
     RecordPool(int capacity) { this.capacity=capacity; }
 
     CompletableFuture<AudioSession> acquire(long id,long serial,boolean collector,long now) {
+        return acquire(id,null,serial,collector,now);
+    }
+    CompletableFuture<AudioSession> acquire(Track track,long serial,boolean collector,long now) {
+        return acquire(track.id(),track.custom()?track:null,serial,collector,now);
+    }
+    private CompletableFuture<AudioSession> acquire(long id,Track custom,long serial,boolean collector,long now) {
         expire(now);
         var g=groups.get(id);
         if (g!=null && g.active.isEmpty() && !g.suspended.containsKey(serial)) {
@@ -98,7 +125,7 @@ final class RecordPool {
                     if (old.active.isEmpty()) { old.close(); it.remove(); break; }
                 }
             }
-            g=new Group(id);
+            g=new Group(id,custom);
             groups.put(id,g);
         }
         g.active.put(serial,collector);
@@ -108,6 +135,10 @@ final class RecordPool {
     void reject(AudioSession audio) {
         var group=groups.get(audio.id);
         if (group!=null) group.reject(audio);
+    }
+    boolean failed(long id,boolean collector,AudioSession audio,Throwable error) {
+        var group=groups.get(id);
+        return group!=null && group.failed(collector,audio,PlaybackRetry.cause(error));
     }
     /** Remember still-playing copies even when no native channel was assigned. */
     void observe(long id,long serial,boolean collector,long now) {

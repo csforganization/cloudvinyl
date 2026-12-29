@@ -136,6 +136,24 @@ def run(o):
             ok('one authorization and one synthetic stream per song across all pauses')
         c.do('single break','single break 2')
         active(0)
+        if not o.basic:
+            (folder/'fault-900003-media').touch()
+            c.do('single array 0:-60:2:3:c:66:90000:master 1:-60:2:3:c:66:90000:follow')
+            c.check('mix','tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=2')
+            trigger()
+            c.check('clocks','paused=true integrated=true frozen=true tracked=2 voices=0')
+            held=sample(2.5)
+            assert held['peak']<=1 and c.read().count('CV_TEST HTTP /signal/900003 ')==1
+            c.do('clear')
+            active(2)
+            restart=c.do('clocks')
+            starts=list(map(int,re.findall(r'clock id=900003 pos=(\d+)',restart)))
+            assert len(starts)==2 and min(starts)>=1000 and max(starts)<2500,starts
+            assert c.read().count('CV_TEST HTTP /signal/900003 ')==2
+            result['retryPause']=dict(wave=held,restartPositions=starts,attempts=2)
+            ok('paused integrated server freezes the retry deadline, both tuned speakers recover at game time')
+            c.do('single array 0:-60:2 1:-60:2')
+            c.check('mix','tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0')
         trigger()
         clocks(True,0)
         c.do('savequit')

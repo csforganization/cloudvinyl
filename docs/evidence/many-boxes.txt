@@ -1,226 +1,229 @@
-[cvsibankclient]
-[04:33:06] [/INFO]: CV_TEST HTTP /api/v6/playlist/detail 200 id=900001
-[04:33:07] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:33:07] [/INFO]: CV_TEST HTTP /api/personalized/playlist 200 id=900001
-[04:33:09] [/INFO]: CV_TEST HTTP /api/search/get/web 200 id=900001
-[04:33:17] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[04:33:18] [Render thread/INFO]: CV_TEST mix tracked=4 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4]
-[04:33:18] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:33:18] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:33:18] [Render thread/INFO]: CV_TEST mix tracked=4 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4]
-[04:33:19] [Render thread/INFO]: CV_TEST mix tracked=4 ready=4 channels=4 feeds=1 windows=1 pool=1 failed=0 counts={900001=4} device=Sounds: 0/247 + 4/8 other=[] serials=[1, 2, 3, 4]
-[04:33:19] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=1051 epoch=1798489999231 decoded=132300 start=496 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:19] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=1049 epoch=1798489999235 decoded=69300 start=496 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:19] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=1051 epoch=1798489999235 decoded=69300 start=496 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:19] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=1050 epoch=1798489999236 decoded=132300 start=496 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:19] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:28] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:33:28] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003
-[04:33:28] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:33:28] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
-[04:33:28] [Render thread/INFO]: CV_TEST mix tracked=7 ready=5 channels=5 feeds=1 windows=2 pool=3 failed=0 counts={900001=5} device=Sounds: 0/247 + 5/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:28] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:33:28] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
-[04:33:28] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:28] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=10576 epoch=1798490008755 decoded=970200 start=496 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:28] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=639 epoch=1798490008756 decoded=63000 start=173 category=RECORDS channels=1 mode=LINEAR song=900003 gain=4.0
-[04:33:28] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=653 epoch=1798490008756 decoded=75600 start=76 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:28] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=635 epoch=1798490008756 decoded=110250 start=167 category=RECORDS channels=1 mode=LINEAR song=900002 gain=4.0
-[04:33:28] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:28] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=10570 epoch=1798490008756 decoded=907200 start=496 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:28] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=10572 epoch=1798490008756 decoded=907200 start=496 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:28] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=10570 epoch=1798490008756 decoded=970200 start=496 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:28] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:28] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:28] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:28] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:28] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:28] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:33:29] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 1/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:29] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=11247 epoch=1798490009427 decoded=110250 start=10948 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:29] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:29] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=1310 epoch=1798490009428 decoded=44100 start=1012 category=RECORDS channels=1 mode=LINEAR song=900003 gain=4.0
-[04:33:29] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=1245 epoch=1798490009428 decoded=37800 start=1055 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:29] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=1305 epoch=1798490009428 decoded=110250 start=1024 category=RECORDS channels=1 mode=LINEAR song=900002 gain=4.0
-[04:33:29] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=11241 epoch=1798490009428 decoded=44100 start=10962 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:29] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=11243 epoch=1798490009428 decoded=44100 start=10970 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:29] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=11242 epoch=1798490009428 decoded=110250 start=10970 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:29] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:29] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:29] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:29] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:29] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:29] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:30] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:33:30] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:33:31] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=12965 epoch=1798490011145 decoded=264600 start=10948 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:31] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:31] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=3030 epoch=1798490011147 decoded=248842 start=1012 category=RECORDS channels=1 mode=LINEAR song=900003 gain=4.0
-[04:33:31] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=2964 epoch=1798490011147 decoded=225216 start=1055 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:31] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=3025 epoch=1798490011148 decoded=242550 start=1024 category=RECORDS channels=1 mode=LINEAR song=900002 gain=4.0
-[04:33:31] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=12962 epoch=1798490011149 decoded=248842 start=10962 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:31] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=12964 epoch=1798490011149 decoded=231516 start=10970 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:31] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=12963 epoch=1798490011149 decoded=242550 start=10970 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:31] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:31] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:31] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:31] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:31] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:31] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:36] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:36] [Render thread/INFO]: CV_TEST reserved=true device=Sounds: 0/247 + 8/8
-[04:33:37] [Render thread/INFO]: CV_TEST mix tracked=7 ready=6 channels=6 feeds=3 windows=4 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[cloudvinyl:stream] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:38] [Render thread/INFO]: CV_TEST mix tracked=7 ready=6 channels=6 feeds=3 windows=4 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[cloudvinyl:stream] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:38] [Render thread/INFO]: CV_TEST reserved=false device=Sounds: 0/247 + 7/8
-[04:33:39] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:40] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:40] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:41] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[04:33:41] [Render thread/INFO]: CV_TEST mix tracked=4 ready=3 channels=3 feeds=3 windows=3 pool=3 failed=0 counts={900001=1, 900002=1, 900003=1} device=Sounds: 0/247 + 3/8 other=[] serials=[4, 5, 6, 7]
-[04:33:42] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:33:42] [Render thread/INFO]: CV_TEST mix tracked=5 ready=5 channels=5 feeds=3 windows=4 pool=3 failed=0 counts={900001=3, 900002=1, 900003=1} device=Sounds: 0/247 + 5/8 other=[] serials=[3, 4, 5, 6, 7]
-[04:33:42] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=13597 epoch=1798490022547 decoded=100800 start=12700 category=RECORDS channels=1 mode=LINEAR song=900003 gain=4.0
-[04:33:42] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=13521 epoch=1798490022549 decoded=94500 start=12722 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:42] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=13598 epoch=1798490022549 decoded=154350 start=12697 category=RECORDS channels=1 mode=LINEAR song=900002 gain=4.0
-[04:33:42] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=23598 epoch=1798490022549 decoded=154350 start=22696 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:42] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=23500 epoch=1798490022549 decoded=88200 start=22718 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:42] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:42] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:42] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:42] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:42] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:43] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900002=1, 900003=1} device=Sounds: 0/247 + 2/8 other=[] serials=[6, 7]
-[04:33:43] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:33:43] [Render thread/INFO]: CV_TEST mix tracked=14 ready=2 channels=2 feeds=2 windows=2 pool=3 failed=0 counts={900002=1, 900003=1} device=Sounds: 0/247 + 2/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
-[04:33:43] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:33:43] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:33:43] [Render thread/INFO]: CV_TEST mix tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
-[04:33:45] [Render thread/INFO]: CV_TEST mix tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
-[04:33:45] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[04:33:46] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900004
-[04:33:46] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:33:46] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900007
-[04:33:46] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900005
-[04:33:46] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
-[04:33:46] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:33:46] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900004
-[04:33:46] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900006
-[04:33:46] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005
-[04:33:46] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900006
-[04:33:46] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900007
-[04:33:46] [/INFO]: CV_TEST HTTP /signal/900004 200 id=900004
-[04:33:46] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005
-[04:33:46] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:33:46] [Render thread/INFO]: CV_TEST mix tracked=32 ready=0 channels=0 feeds=0 windows=0 pool=7 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
-[04:33:46] [/INFO]: CV_TEST HTTP /signal/900007 200 id=900007
-[04:33:46] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
-[04:33:46] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:33:46] [/INFO]: CV_TEST HTTP /signal/900006 200 id=900006
-[04:33:46] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=7 failed=0 counts={900001=1, 900002=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1} device=Sounds: 0/247 + 7/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
-[04:33:47] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900008
-[04:33:47] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900008
-[04:33:47] [/INFO]: CV_TEST HTTP /signal/900008 200 id=900008
-[04:33:48] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=8 failed=0 counts={900001=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1, 900008=1} device=Sounds: 0/247 + 7/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 46, 47, 48, 49, 50, 51, 58, 59]
-[04:33:50] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=8 failed=0 counts={900001=1, 900002=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1} device=Sounds: 0/247 + 7/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53]
-[04:33:50] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[04:33:51] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:33:51] [Render thread/INFO]: CV_TEST mix tracked=14 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73]
-[04:33:51] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:33:51] [Render thread/INFO]: CV_TEST mix tracked=14 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73]
-[04:33:52] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=791 epoch=1798490032160 decoded=132300 start=228 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:52] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=798 epoch=1798490032160 decoded=132300 start=228 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:52] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=796 epoch=1798490032160 decoded=83472 start=228 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:52] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=789 epoch=1798490032160 decoded=83472 start=228 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:52] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=798 epoch=1798490032161 decoded=83472 start=228 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:52] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=797 epoch=1798490032161 decoded=132300 start=228 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:52] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=791 epoch=1798490032161 decoded=83472 start=228 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:52] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:54] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
-[04:33:54] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=5} elapsed=3326 epoch=1798490034462 decoded=50400 start=3021 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:54] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:54] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=5} elapsed=3327 epoch=1798490034462 decoded=110250 start=3020 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:54] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=5} elapsed=3327 epoch=1798490034462 decoded=110250 start=3025 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:54] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=5} elapsed=3327 epoch=1798490034462 decoded=50400 start=3028 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:54] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=5} elapsed=3327 epoch=1798490034462 decoded=50400 start=3021 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:54] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=5} elapsed=3326 epoch=1798490034462 decoded=50400 start=3026 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:54] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:54] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=5} elapsed=3327 epoch=1798490034462 decoded=110250 start=3024 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
-[04:33:54] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:54] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:54] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:54] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:54] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:33:54] [Render thread/INFO]: CV_TEST PASS 7 live before clock gap
-[04:33:54] [Render thread/INFO]: CV_TEST PASS stale clocks silent with 7 descriptors retained
-[04:33:55] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
-[04:33:55] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
-[04:33:56] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
-[04:33:56] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
-[04:33:56] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
-[04:33:57] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
-[04:33:57] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
-[04:33:58] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[04:33:58] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900011
-[04:33:58] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:33:58] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:33:58] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900011
-[04:33:58] [Render thread/INFO]: CV_TEST mix tracked=21 ready=0 channels=0 feeds=0 windows=0 pool=2 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
-[04:33:58] [/INFO]: CV_TEST HTTP /signal/900011 503 id=900011
-[04:33:58] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=3, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=3, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=4, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=4, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=8} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=8} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=8} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=8} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:33:58] [Render thread/INFO]: CV_TEST mix tracked=21 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=20 counts={900002=1} device=Sounds: 0/247 + 1/8 other=[] serials=[74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=3, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=3, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=4, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=4, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=8} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=8} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=8} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=5} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=8} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=2} 音源暂不可用，请重试 (503)
-[04:34:04] [Render thread/INFO]: CV_TEST mix tracked=21 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=20 counts={900002=1} device=Sounds: 0/247 + 1/8 other=[] serials=[74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
-[04:34:04] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[04:34:05] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[fcorebankclient]
+[00:15:11] [/INFO]: CV_TEST HTTP /api/v6/playlist/detail 200 id=900001 at=23585463
+[00:15:12] [/INFO]: CV_TEST HTTP /api/personalized/playlist 200 id=900001 at=23586485
+[00:15:12] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23586486
+[00:15:14] [/INFO]: CV_TEST HTTP /api/search/get/web 200 id=900001 at=23588761
+[00:15:23] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[00:15:23] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23598000
+[00:15:23] [Render thread/INFO]: CV_TEST mix tracked=4 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4]
+[00:15:23] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23598127
+[00:15:24] [Render thread/INFO]: CV_TEST mix tracked=4 ready=4 channels=4 feeds=1 windows=1 pool=1 failed=0 counts={900001=4} device=Sounds: 0/247 + 4/8 other=[] serials=[1, 2, 3, 4]
+[00:15:24] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=641 epoch=1798560924188 decoded=88200 start=392 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:24] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=643 epoch=1798560924191 decoded=88200 start=392 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:24] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=644 epoch=1798560924191 decoded=44100 start=392 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:24] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=642 epoch=1798560924191 decoded=44100 start=392 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:24] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:24] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:24] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:24] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:33] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=23607478
+[00:15:33] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=23607476
+[00:15:33] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=23607483
+[00:15:33] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23607485
+[00:15:33] [Render thread/INFO]: CV_TEST mix tracked=7 ready=4 channels=4 feeds=1 windows=1 pool=3 failed=0 counts={900001=4} device=Sounds: 0/247 + 4/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:15:33] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=23607599
+[00:15:33] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23607600
+[00:15:33] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:15:33] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=10134 epoch=1798560933676 decoded=926100 start=392 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:33] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=574 epoch=1798560933676 decoded=50400 start=247 category=RECORDS channels=1 mode=LINEAR song=900003 gain=4.0
+[00:15:33] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:33] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:33] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=572 epoch=1798560933676 decoded=110250 start=247 category=RECORDS channels=1 mode=LINEAR song=900002 gain=4.0
+[00:15:33] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:33] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=575 epoch=1798560933677 decoded=63000 start=122 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:33] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:33] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=10130 epoch=1798560933678 decoded=926100 start=392 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:33] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=10131 epoch=1798560933678 decoded=882000 start=392 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:33] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:33] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:33] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=10129 epoch=1798560933678 decoded=882000 start=392 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:33] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:15:34] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 1/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:15:34] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=10966 epoch=1798560934509 decoded=110250 start=10561 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:34] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=1406 epoch=1798560934509 decoded=75596 start=1002 category=RECORDS channels=1 mode=LINEAR song=900003 gain=4.0
+[00:15:34] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=1402 epoch=1798560934509 decoded=110250 start=1021 category=RECORDS channels=1 mode=LINEAR song=900002 gain=4.0
+[00:15:34] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=1262 epoch=1798560934510 decoded=37800 start=1043 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:34] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=10961 epoch=1798560934510 decoded=110250 start=10586 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:34] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=10961 epoch=1798560934510 decoded=64572 start=10594 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:34] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=10960 epoch=1798560934510 decoded=66144 start=10601 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:35] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23609955
+[00:15:35] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23609963
+[00:15:36] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=13163 epoch=1798560936706 decoded=308700 start=10561 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:36] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=3603 epoch=1798560936706 decoded=307108 start=1002 category=RECORDS channels=1 mode=LINEAR song=900003 gain=4.0
+[00:15:36] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=3599 epoch=1798560936706 decoded=308700 start=1021 category=RECORDS channels=1 mode=LINEAR song=900002 gain=4.0
+[00:15:36] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=3459 epoch=1798560936706 decoded=277190 start=1043 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:36] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=13158 epoch=1798560936707 decoded=308700 start=10586 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:36] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=13158 epoch=1798560936707 decoded=307108 start=10594 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:36] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=13157 epoch=1798560936707 decoded=308680 start=10601 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=0.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:44] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:15:44] [Render thread/INFO]: CV_TEST reserved=true device=Sounds: 0/247 + 8/8
+[00:15:45] [Render thread/INFO]: CV_TEST mix tracked=7 ready=6 channels=6 feeds=3 windows=4 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[cloudvinyl:stream] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:15:47] [Render thread/INFO]: CV_TEST mix tracked=7 ready=6 channels=6 feeds=3 windows=4 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[cloudvinyl:stream] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:15:47] [Render thread/INFO]: CV_TEST reserved=false device=Sounds: 0/247 + 7/8
+[00:15:48] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:15:49] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:15:49] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[00:15:50] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[00:15:50] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:15:50] [Render thread/INFO]: CV_TEST mix tracked=5 ready=5 channels=5 feeds=3 windows=4 pool=3 failed=0 counts={900001=3, 900002=1, 900003=1} device=Sounds: 0/247 + 5/8 other=[] serials=[3, 4, 5, 6, 7]
+[00:15:51] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=27137 epoch=1798560951191 decoded=132300 start=26503 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:51] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=17676 epoch=1798560951191 decoded=81900 start=16921 category=RECORDS channels=1 mode=LINEAR song=900003 gain=4.0
+[00:15:51] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:51] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:51] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=17678 epoch=1798560951194 decoded=154350 start=16913 category=RECORDS channels=1 mode=LINEAR song=900002 gain=4.0
+[00:15:51] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=17583 epoch=1798560951194 decoded=75600 start=16942 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:51] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=27055 epoch=1798560951194 decoded=75600 start=26417 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:15:51] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:51] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:51] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:15:51] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900002=1, 900003=1} device=Sounds: 0/247 + 2/8 other=[] serials=[6, 7]
+[00:15:52] [Render thread/INFO]: CV_TEST mix tracked=14 ready=2 channels=2 feeds=2 windows=2 pool=3 failed=0 counts={900002=1, 900003=1} device=Sounds: 0/247 + 2/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+[00:15:52] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23626609
+[00:15:52] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23626619
+[00:15:52] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23626759
+[00:15:52] [Render thread/INFO]: CV_TEST mix tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+[00:15:54] [Render thread/INFO]: CV_TEST mix tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+[00:15:54] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[00:15:55] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900004 at=23629497
+[00:15:55] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=23629498
+[00:15:55] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900006 at=23629500
+[00:15:55] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900007 at=23629502
+[00:15:55] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900005 at=23629503
+[00:15:55] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23629501
+[00:15:55] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900006 at=23629504
+[00:15:55] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23629504
+[00:15:55] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900004 at=23629504
+[00:15:55] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900007 at=23629506
+[00:15:55] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=23629510
+[00:15:55] [Render thread/INFO]: CV_TEST mix tracked=32 ready=0 channels=0 feeds=0 windows=0 pool=7 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+[00:15:55] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005 at=23629651
+[00:15:55] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=23629656
+[00:15:55] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23629658
+[00:15:55] [/INFO]: CV_TEST HTTP /signal/900004 200 id=900004 at=23629660
+[00:15:55] [/INFO]: CV_TEST HTTP /signal/900006 200 id=900006 at=23629661
+[00:15:55] [/INFO]: CV_TEST HTTP /signal/900007 200 id=900007 at=23629663
+[00:15:55] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23629663
+[00:15:55] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=7 failed=0 counts={900001=1, 900002=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1} device=Sounds: 0/247 + 7/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+[00:15:55] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900008 at=23630333
+[00:15:55] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900008 at=23630342
+[00:15:56] [/INFO]: CV_TEST HTTP /signal/900008 200 id=900008 at=23630440
+[00:15:57] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=8 failed=0 counts={900001=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1, 900008=1} device=Sounds: 0/247 + 7/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 46, 47, 48, 49, 50, 51, 58, 59]
+[00:15:59] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=8 failed=0 counts={900001=1, 900002=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1} device=Sounds: 0/247 + 7/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53]
+[00:15:59] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[00:16:00] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23634625
+[00:16:00] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23634867
+[00:16:00] [Render thread/INFO]: CV_TEST mix tracked=14 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73]
+[00:16:01] [Render thread/INFO]: CV_TEST mix tracked=14 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73]
+[00:16:01] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=2} elapsed=936 epoch=1798560961277 decoded=86620 start=341 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:01] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=2} elapsed=944 epoch=1798560961279 decoded=86620 start=341 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:01] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=2} elapsed=942 epoch=1798560961280 decoded=132300 start=341 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:01] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=2} elapsed=947 epoch=1798560961280 decoded=132300 start=341 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:01] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=2} elapsed=942 epoch=1798560961281 decoded=86620 start=341 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:01] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=2} elapsed=945 epoch=1798560961281 decoded=132300 start=341 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:01] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=2} elapsed=946 epoch=1798560961281 decoded=92920 start=341 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:03] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
+[00:16:03] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=0, y=-60, z=5} elapsed=3377 epoch=1798560963490 decoded=88200 start=3216 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:03] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:03] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=1, y=-60, z=5} elapsed=3379 epoch=1798560963492 decoded=37800 start=3218 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:03] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=2, y=-60, z=5} elapsed=3379 epoch=1798560963492 decoded=88200 start=3221 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:03] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=3, y=-60, z=5} elapsed=3379 epoch=1798560963492 decoded=37800 start=3224 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:03] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-1, y=-60, z=5} elapsed=3380 epoch=1798560963493 decoded=37800 start=3216 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:03] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-3, y=-60, z=5} elapsed=3379 epoch=1798560963493 decoded=37800 start=3222 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:03] [Render thread/INFO]: CV_TEST sound pos=BlockPos{x=-2, y=-60, z=5} elapsed=3379 epoch=1798560963493 decoded=88200 start=3220 category=RECORDS channels=1 mode=LINEAR song=900001 gain=4.0
+[00:16:03] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[1.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:03] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[2.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:03] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:03] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:03] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-2.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:03] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-1.5, -59.5, 5.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:16:04] [Render thread/INFO]: CV_TEST PASS 7 live before clock gap
+[00:16:04] [Render thread/INFO]: CV_TEST PASS stale clocks silent with 7 descriptors retained
+[00:16:04] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
+[00:16:04] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
+[00:16:05] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
+[00:16:05] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
+[00:16:05] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
+[00:16:06] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
+[00:16:06] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
+[00:16:07] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]
+[00:16:07] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[00:16:07] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900011 at=23642215
+[00:16:07] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=23642219
+[00:16:07] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900011 at=23642229
+[00:16:07] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23642238
+[00:16:08] [Render thread/INFO]: CV_TEST mix tracked=21 ready=0 channels=0 feeds=0 windows=0 pool=2 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
+[00:16:08] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23642370
+[00:16:08] [/INFO]: CV_TEST HTTP /signal/900011 503 id=900011 at=23642373
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=3, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=4, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=4, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=8} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=3, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=8} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=8} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=8} 音源暂不可用，请重试 (503)
+[00:16:08] [Render thread/INFO]: CV_TEST mix tracked=21 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=20 counts={900002=1} device=Sounds: 0/247 + 1/8 other=[] serials=[74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
+[00:16:09] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900011 at=23643685
+[00:16:09] [/INFO]: CV_TEST HTTP /signal/900011 503 id=900011 at=23643803
+[00:16:11] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900011 at=23646014
+[00:16:11] [/INFO]: CV_TEST HTTP /signal/900011 503 id=900011 at=23646162
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=3, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=4, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=4, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=0, y=-60, z=8} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=3, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=1, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=2, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=8} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-3, y=-60, z=8} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=5} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-2, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=2} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST play failure BlockPos{x=-1, y=-60, z=8} 音源暂不可用，请重试 (503)
+[00:16:14] [Render thread/INFO]: CV_TEST mix tracked=21 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=20 counts={900002=1} device=Sounds: 0/247 + 1/8 other=[] serials=[74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
+[00:16:14] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[00:16:15] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
 
-[cvsibank]
-[04:33:52] [Server thread/INFO]: CV_TEST audience snapshot=1704741848 count=14
-[04:33:53] [Server thread/INFO]: CV_TEST audience snapshot=1704741848 count=14
+[fcorebank]
+[00:16:01] [Server thread/INFO]: CV_TEST audience snapshot=711910378 count=14
+[00:16:02] [Server thread/INFO]: CV_TEST audience snapshot=711910378 count=14

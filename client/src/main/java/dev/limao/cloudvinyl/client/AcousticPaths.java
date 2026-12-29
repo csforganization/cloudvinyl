@@ -152,8 +152,11 @@ final class AcousticPaths {
         if (redirect && (route==Route.TRANSMITTED || route==Route.REFLECTED))
             choose(Route.REFLECTED,length,x-dx,y-dy,z-dz);
     }
-    private void specular(Room ear) {
-        double x=Math.floor(ex)+.5,y=Math.floor(ey)+.5,z=Math.floor(ez)+.5;
+    private void specular(Room ear,int originX,int originY,int originZ) {
+        // Distances are relative to the cell where the room was surveyed.
+        // Paths update faster than surveys. Recentring them on the moving
+        // listener would move the physical walls by a block between scans.
+        double x=originX+.5,y=originY+.5,z=originZ+.5;
         var walls=ear.distances();
         if (walls.east()>0) mirror(1,x+walls.east(),false);
         if (walls.west()>0) mirror(1,x-walls.west(),false);
@@ -198,13 +201,19 @@ final class AcousticPaths {
     }
     Result trace(Surface surface,AcousticField field,Room ear,Profile base,float strength,
                  double x,double y,double z,int bx,int by,int bz,AcousticSketch drawing) {
-        return resolve(surface,field,ear,base,strength,x,y,z,bx,by,bz,drawing,false);
+        return trace(surface,field,ear,base,strength,x,y,z,bx,by,bz,drawing,
+            (int)Math.floor(x),(int)Math.floor(y),(int)Math.floor(z));
+    }
+    Result trace(Surface surface,AcousticField field,Room ear,Profile base,float strength,
+                 double x,double y,double z,int bx,int by,int bz,AcousticSketch drawing,int ox,int oy,int oz) {
+        return resolve(surface,field,ear,base,strength,x,y,z,bx,by,bz,drawing,false,ox,oy,oz);
     }
     Result firstPage(Surface surface,Profile base,float strength,double x,double y,double z,int bx,int by,int bz) {
-        return resolve(surface,null,Room.OPEN,base,strength,x,y,z,bx,by,bz,null,true);
+        return resolve(surface,null,Room.OPEN,base,strength,x,y,z,bx,by,bz,null,true,0,0,0);
     }
     private Result resolve(Surface surface,AcousticField field,Room ear,Profile base,float strength,
-                           double x,double y,double z,int bx,int by,int bz,AcousticSketch drawing,boolean directOnly) {
+                           double x,double y,double z,int bx,int by,int bz,AcousticSketch drawing,boolean directOnly,
+                           int ox,int oy,int oz) {
         blocks=surface;sketch=drawing;
         try {
             ex=x;ey=y;ez=z;
@@ -240,7 +249,7 @@ final class AcousticPaths {
                 if (ray.face!=0) around(ray.x,ray.y,ray.z,ray.face,ray.hitX,ray.hitY,ray.hitZ);
             }
             if (!directOnly) {
-                specular(ear);
+                specular(ear,ox,oy,oz);
                 connect(field);
             }
             float extra=Double.isFinite(via)?(float)((via-direct)*MS):0;
@@ -265,7 +274,9 @@ final class AcousticPaths {
             double reverb=Math.sqrt(-Math.expm1(Math.log(.001)*mean));
             if (submerged) reverb=Math.min(1,reverb*1.3);
             returnGain=(float)Math.min(1,3*Math.sqrt(reverb));
-            var usable=field!=null && field.ready && !field.moved(ex,ey,ez)?field:null;
+            // The scene may retain bulk material statistics during a sweep.
+            // connect() still requires nearby, verified reflection points.
+            var usable=field!=null && field.ready?field:null;
             returnHF=(usable==null?1:usable.hfGain)*(submerged?.15f:1);
             Profile result=shape(base,loss,usable,extra,effect);
             if (sketch!=null) sketch.point(sx,sy,sz);

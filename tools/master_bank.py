@@ -42,7 +42,7 @@ def run(o):
             tray('LOADED',count)
         server.do('stock VinylTest 0 1 c 55000')
         a.do('wait .16','sneakuse 0')
-        a.check('notice','已放满 32 张')
+        a.check('notice','已放满 32 件')
         tray('LOADED',32)
         before=server.check('stamps VinylTest',r'discs=1\b')
         assert 'slot=0 id=900001' in before and 'role=' not in before

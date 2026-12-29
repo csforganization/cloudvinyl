@@ -39,7 +39,7 @@ public final class RecipeScreen extends PixelScreen {
         this(parent,new Target(song.title(),"recipe",song.id(),new Disc(song,true).stack(),null,
             c->c.recipes.getOrDefault(song.id(),Collections.nCopies(9,""))));
     }
-    static RecipeScreen basic(PolicyScreen parent,BaseRecipe base) {
+    static RecipeScreen basic(PixelScreen parent,BaseRecipe base) {
         return new RecipeScreen(parent,new Target(base.label,base.action,base.id,
             new ItemStack(base.item()),base.defaults,base::pattern));
     }

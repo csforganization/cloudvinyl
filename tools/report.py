@@ -15,6 +15,15 @@ MODES={'DIRECT':'直达','EDGE':'绕行','REFLECTED':'反射','TRANSMITTED':'隔
 TIMES={'stationary':'七台，玩家静止','moving':'七台，玩家移动','doors':'七台，交替开关门',
        'light':'一台，关闭路径追踪','idle':'全部取碟'}
 SUITES={
+    'AacBitsTest':'AAC 位流边界、码表与短帧截断',
+    'AudioFilesTest':'文件配额、分块校验、重复上传、直链回滚和刻录权限',
+    'BeamViewTest':'六向射灯的视角摇晃、冲刺、手持物视野和无效投影',
+    'BeatTrackTest':'合成鼓点、变速、停顿、单向旋转和玩家跟拍',
+    'CustomMediaTest':'文件与直链解码、分片 M4A、断点续传、缓存和损坏文件',
+    'DanceStageTest':'舞池半径、脚下支撑、射灯变更和位置缓存',
+    'PlaybackLayoutTest':'播放设置中的滑杆、开关、网络状态和按钮避让',
+    'ReceiverPlaneTest':'射程边缘、斜射光斑、地面凹坑和未加载区块',
+    'StageOpticsTest':'射灯安装方向、光束遮挡、墙角接缝和采样预算',
     'TunedAudioTest':'同曲同轮校验、变长音频队列、断流与采样率转换',
     'SubtitleLayoutTest':'紧凑界面的物品名和字幕避让、宽屏原位、多行边界',
     'DirectionalBassTest':'定位声道格式、低频响应、旁路、峰值与缓冲隔离',
@@ -28,13 +37,14 @@ SUITES={
     'PersonalLibraryTest':'本机收藏和历史',
     'PlaybackClockTest':'游戏暂停、长帧与校时包排队时间',
     'PlaybackQueueTest':'长帧和短队列切换',
+    'PlaybackRetryTest':'故障分类、共享重试、退避、暂停与分段续传',
     'PreviewQueueTest':'试听队列',
     'QualityAudioTest':'多档格式、音质、编码前导和跨格式定位',
     'RequestCacheTest':'并发查询合并与缓存',
     'RoomReverbTest':'空间、悬挂与嵌顶声源、材质、衰减与音效',
     'SongFilterTest':'列表筛选',
     'TransportTest':'音源传输、超时、分段响应与异常',
-    'CatalogTest':'配置、权限和配方',
+    'CatalogTest':'六种基础配方、空白调谐、射灯半径和跟拍权限',
     'EngraverReadoutTest':'刻录显示与时间',
     'MixPacketTest':'多人播放协议与体积',
     'ZstdNetLinkTest':'可选连接状态与缺失处理',
@@ -47,6 +57,56 @@ def table(headers, rows):
 def link(report,label):
     return f'[{label}](evidence/{report}.json)'
 
+def unit_results():
+    units=[]
+    names=set()
+    for path in sorted((E/'junit').glob('TEST-*.xml')):
+        suite=ET.parse(path).getroot()
+        name=suite.get('name').rsplit('.',1)[-1]
+        assert not any(int(suite.get(k)) for k in ('failures','errors','skipped')),path
+        tested=int(suite.get('tests'))
+        assert tested==len(suite.findall('testcase'))>0 and name not in names,path
+        names.add(name)
+        units.append((f'[{name}](evidence/junit/{path.name})',tested,SUITES[name]))
+    assert names==SUITES.keys(),f'Missing test suites: {sorted(SUITES.keys()-names)}'
+    return units
+
+def matrix_results(results):
+    servers={}
+    cases=None
+    refused=[]
+    for row in results['servers']['runs']:
+        if row['result']=='expected rejection':
+            refused.append(row['loader'])
+            continue
+        assert row['result']=='pass',row
+        xml=row['instance']+'.xml'
+        entries=ET.parse(E/'gametest'/xml).findall('.//testcase')
+        names={entry.get('name') for entry in entries}
+        assert len(names)==len(entries)==row['total'] and all(not len(e) for e in entries),xml
+        own={n for n in names if n.startswith('cloudvinyl_test:')}
+        assert len(own)==row['cloudvinyl'] and names-own=={'minecraft:always_pass'},xml
+        assert cases is None or cases==own,xml
+        cases=own
+        key=(row['loader'],row['api'])
+        assert key not in servers,key
+        servers[key]=f"[{row['total']}/{row['total']}](evidence/gametest/{xml})"
+    assert refused==['0.19.2'] and len(servers)==8
+    clients=results['clients-full']['runs']
+    assert all(r['result']=='pass' for r in clients)
+    matrix=[]
+    menus={None,'20.0.0','20.0.4','20.0.5'}
+    for loader in ('0.19.3','0.19.4','0.19.5','0.20.1'):
+        row=[loader]
+        for api in ('0.154.0','0.161.2'):
+            row.append(servers[loader,api])
+            found=[r['modmenu'] for r in clients if (r['loader'],r['api'])==(loader,api)]
+            assert len(found)==len(menus) and set(found)==menus,(loader,api,found)
+            row.append(f'{len(found)}/{len(menus)}')
+        matrix.append(row)
+    assert len(clients)==len(servers)*len(menus)
+    return matrix,len(servers),len(clients),len(cases)
+
 def build():
     results={p.stem:json.loads(p.read_text()) for p in E.glob('*.json')}
     main=digest(JAR)
@@ -54,28 +114,15 @@ def build():
     for name,data in results.items():
         assert data['sha256']==main and data.get('serverSha256',host)==host,name
         assert data.get('result','pass')=='pass',name
-    units=[]
-    for path in sorted((E/'junit').glob('TEST-*.xml')):
-        suite=ET.parse(path).getroot()
-        name=suite.get('name').rsplit('.',1)[-1]
-        assert not any(int(suite.get(k)) for k in ('failures','errors','skipped'))
-        units.append((f'[{name}](evidence/junit/{path.name})',int(suite.get('tests')),SUITES[name]))
+    units=unit_results()
     count=sum(r[1] for r in units)
-    servers={}
-    for row in results['servers']['runs']:
-        if row['result']=='pass':
-            xml=row['instance']+'.xml'
-            assert len(ET.parse(E/'gametest'/xml).findall('.//testcase'))==row['total']
-            servers[row['loader'],row['api']]=f"[{row['total']}/{row['total']}](evidence/gametest/{xml})"
-    clients=results['clients-full']['runs']
-    assert all(r['result']=='pass' for r in clients)
-    matrix=[]
-    for loader in ('0.19.3','0.19.4','0.19.5','0.20.1'):
-        row=[loader]
-        for api in ('0.154.0','0.161.2'):
-            row.append(servers[loader,api])
-            row.append(str(sum(r['loader']==loader and r['api']==api for r in clients))+'/4')
-        matrix.append(row)
+    matrix,server_count,client_count,game_count=matrix_results(results)
+    verify_servers=results['verify-servers']['runs']
+    verify_clients=results['verify-clients']['runs']
+    verified=sum(row['result']=='pass' for row in verify_servers)
+    rejected_count=sum(row['result']=='expected rejection' for row in verify_servers)
+    assert verified==server_count and rejected_count==1
+    assert verify_clients and all(row['result']=='pass' for row in verify_clients)
     shots=len(results['screenshots']['images'])
     files=table(('安装位置','文件','字节','SHA-256'),
         ((where,f'`{jar.name}`',jar.stat().st_size,f'`{digest(jar)}`') for where,jar in
@@ -136,7 +183,7 @@ def build():
                              ('corner','L 形转角'),('blockedCorner','转角封路'))]
     perspectives=results['listeners']['scenes']
     listener_rows=[]
-    for key,label in [('defaults','沿用平台默认值'),('both','两端都开追踪'),('oneClosed','只封甲侧开口'),
+    for key,label in [('defaults','两端默认开启追踪'),('phoneOff','乙关闭追踪'),('both','乙重新开启追踪'),('oneClosed','只封甲侧开口'),
                       ('swapped','两侧门洞换边'),('rawWest','甲关闭补偿'),('rawEast','只把甲侧门洞换回'),
                       ('localOnly','甲恢复补偿并关闭追踪')]:
         a,b=(perspectives[key][p] for p in ('desktop','pojav'))
@@ -145,12 +192,22 @@ def build():
                               MODES[b['route']],db(b['audio']['panDb'])])
     trial_info=results['trial']
     rejected=trial_info['pairs']['client']['missing']
+    migration=results['tuning-upgrade']['observations']
+    new_registry=migration['missing']
+    assert len(rejected)==12 and len(new_registry)==7
     pair=trial_info['pairs']['server']
     deltas=[pair['end'][k]['pos']-pair['start'][k]['pos'] for k in ('-1','0')]
     trial_rows=[['旧通用客户端与新专服','注册同步被拒绝','—','—','—'],
                 ['新客户端与旧通用专服','进服、播放与取碟通过',*deltas,
                  sum(n for url,n in pair['requests'].items() if url.startswith('/signal/'))]]
     station=results['stations']['readings']
+    receivers=results['receiver-hall']
+    receiver_spread=max(row['maxSpreadMs'] for row in receivers['listeners'].values())
+    receiver_pack=results['receiver-pack']
+    traffic=receiver_pack['network']
+    requests=[n for url,n in traffic['stopped']['requests'].items() if url.startswith('/signal/')]
+    assert requests==[1,1] and not traffic['waiting']['requests'] and not traffic['stopped']['active']
+    assert traffic['first']['active']==traffic['second']['active']==receiver_pack['receivers']+1
     jobs=results['station-restart']['decks']
     durations=[int(re.search(r'total=(\d+)',station[k])[1])//20 for k in ('binding','grouping')]
     restore_rows=[['先插入跟随盘，等待主控','0','未插入']]
@@ -227,6 +284,7 @@ def build():
     state_samples=sum(r['checked'] for r in footprint['runs'])
     live=results['sound-cost']
     saving=100*(1-live['summary']['native']['oneCorePercent']/live['summary']['java']['oneCorePercent'])
+    change=f'降低 {saving:.1f}%' if saving>0 else f'增加 {-saving:.1f}%' if saving<0 else '保持不变'
     live_rows=[]
     for mode,label in [('dry','关闭混响'),('light','轻量混响'),('java','路径追踪与 Java 混响'),
                        ('native','路径追踪与原生混响')]:
@@ -253,6 +311,20 @@ def build():
     rooms=[[title,show(r['firstReturnMs']),show(r['lowSeconds']),show(r['midSeconds']),show(r['highSeconds']),
         r['deltaDb'],lab['samples'][k+'Old']['deltaDb']] for k,title in ROOMS.items() for r in (lab['samples'][k],)]
     old=lab['comparison']['previousJar']
+    history=lab['history']
+    replay=history['replay']
+    assert set(replay)=={key+'Old' for key in ROOMS}|{'hallOldFull'}
+    replay_delta=max(r['maxDeltaLsb'] for r in replay.values())
+    replay_ppm=max(abs(r['energyDeltaPpm']) for r in replay.values())
+    archive='用 1.0.3 正式客户端重算' if history['referenceClientSha256'] else '从离线试听页还原'
+    cross=results['native-cross']
+    matching=sum(r['matchingSamples'] for r in cross['checks'].values())
+    assert cross.get('totalMatchingSamples',matching)==matching and cross.get('mismatchingSamples',0)==0
+    for device in ('desktop','pojav'):
+        settings=results['platforms']['runs'][device]
+        assert all(settings[step]['pathTracing'] for step in ('fresh','migrate','reset')),device
+        assert not settings['saved']['pathTracing'] and not settings['reopen']['pathTracing'],device
+        assert settings['reset']['beamShader']==(device=='desktop'),device
     mp=results['http-multiplayer']
     add=results['zstdnet']
     jade=results['jade']
@@ -263,6 +335,9 @@ def build():
     before,start,clock=map(int,re.search(r'previous JSON=(\d+), start=(\d+), timing=(\d+)',code).groups())
     frames=results['frame-stalls']
     loss=results['recovery']
+    retry=results['retry']
+    assert set(results['workbench']['finalInventory'])=={
+        'cloudvinyl:'+name for name in ('blank_record','engraver','binder','channel_station','spotlight','unsealer')}
     prior=json.loads((E/'baseline/items-1.0.0.json').read_text())
     versions=[results[k]['jei'] for k in ('items-older','items')]
     def checkset(title,keys):
@@ -270,37 +345,53 @@ def build():
     features=[
         checkset('操作与本机资料',[('interactions','交互与报错'),('library','收藏与历史'),('song-filter','过滤'),('preview-focus','试听独占')]),
         checkset('物品和配方',[('admin','OP 编辑'),('workbench','工作台'),('engraver','刻录机'),('cabinet','典藏外观'),('cabinet-pack','整合包材质')]),
+        checkset('接收盘与频道换歌',[('tuner-panel','调谐面板'),('receiver-hall','双人换歌'),('receiver-locks','绑定与掉落'),('receiver-restart','跨维度重启'),('receiver-pack','整合包接收盘'),('tuning-upgrade','1.0.3 频道升级'),('pack-retry','整合包重试')]),
         checkset('设备与声音',[('stations','铭刻与调谐'),('station-policy','标准版权限'),('station-restart','频道恢复'),('master-bank','32 张满组'),('master-transport','跨维度主控'),('ceiling','吊装与旧频道实测'),('hall-loops','七台混合音质循环'),('materials','材质与调试线'),('path-keys-pack','整合包按键'),('bass','原版低频补偿')]),
         checkset('隔墙与起播',[('wall','普通立体声'),('wall-hrtf','定向音频'),('wall-start','七台同时起播'),('wall-start-hrtf','七台定向起播'),('wall-taps','试听录音')]),
         checkset('物品索引',[('items-older','较早的 JEI'),('items','当前实例的 JEI'),('items-pack','整合包 JEI')]),
         checkset('多人状态',[('http-multiplayer','回环传输'),('local-multiplayer','本地输入'),('restart','重启补领'),('upgrade','旧存档升级'),('trial','旧包兼容边界')]),
-        checkset('播放',[('direction','设备切换'),('subtitles','原版字幕'),('many-boxes','多台混播'),('recovery','断声恢复'),('pulse','长帧校时'),('workers','后台任务占满')]),
+        checkset('播放',[('direction','设备切换'),('subtitles','原版字幕'),('many-boxes','多台混播'),('recovery','断声恢复'),('retry','调谐组自动重试'),('pulse','长帧校时'),('workers','后台任务占满')]),
         checkset('暂停和焦点',[('pause','暂停'),('focus-plain','基础环境'),('focus','Dynamic FPS'),('focus-pack','整合包')]),
         checkset('声音传播',[('quality','格式与空间'),('paths','门、墙与转角'),('paths-hrtf','定向音频与长帧'),('listeners','两名听众'),('sound-cost','游戏声音线程'),('path-examples','同位置录音')]),
         checkset('可选联动',[('jade','精简 Jade'),('jade-pack','整合包 Jade'),('zstdnet','ZstdNet')])]
     text=f'''# CloudVinyl {VERSION} 验收报告
 
-本次用 Linux x86-64、Java 25、Minecraft Java 26.2 进行隔离测试。游戏客户端在独立的 Xvfb 显示器中运行，使用软件渲染和 30 帧上限。游戏截图里的帧率受测试环境影响。显卡只参与单独的射线基准。每个实例只装下面对应的一份，客户端含单人和局域网房主需要的服务端逻辑。专服包不包含桌面界面、解码器或本机混响库。
+本次在 Linux x86-64、Java 25 和 Minecraft Java 版 26.2 的隔离环境中测试。单人游戏和局域网房主使用客户端包，独立服务器使用专服包。每个实例只装一份。下表列出本次核对的两个文件。
 
 {files}
 
-**{count} 项单元测试通过**，共 {len(units)} 个测试类。8 组受支持的专服组合每组通过 21 项云胶唱片 GameTest 和 1 项原版自检，32 组无头客户端组合通过。Loader 0.19.2 如期拒绝启动。另有 {shots} 张正式版本的[游戏截图](实机截图.md)，可用[截图清单](evidence/screenshots.json)核对来源和摘要。
+**{count} 项单元测试通过**，共 {len(units)} 个测试类。{server_count} 组专服组合每组通过 {game_count} 项云胶唱片 GameTest 和 1 项原版自检。{client_count} 组客户端组合通过。Loader 0.19.2 按预期拒绝启动。可在[截图清单](evidence/screenshots.json)核对 {shots} 张[游戏截图](实机截图.md)的来源和摘要。
+
+客户端兼容性与界面测试使用独立显示环境。测试环境的帧率上限和渲染设备会影响截图中的帧率。显卡上的 Vulkan 射灯复测和软件渲染的历史对照分别列在[演出验收](演出验收.md)。其他正式包复测见[发布验证](发布验证.md)。[调谐验收](调谐验收.md)保留了预览版的操作画面，当前包的调谐数据见下文。
+
+## 自定义音乐、射灯和解印台
+
+- **上传文件和直链**　[服务端测试](evidence/junit/TEST-dev.limao.cloudvinyl.AudioFilesTest.xml)检查两类刻录权限、上传配额、分块次序、摘要校验、同文件复用和替换失败时恢复旧地址。[客户端测试](evidence/junit/TEST-dev.limao.cloudvinyl.client.CustomMediaTest.xml)用合成样本检查 MP3、M4A、Ogg、WAV、FLAC、分片 AAC、损坏文件、续传和重复读取。回环服务只能验证已设置的响应条件，外站链接的有效期与可达性仍取决于提供方。
+- **同曲跟随盘**　GameTest 让旧标准版跟随盘在播放中加入典藏主控。上传文件用例的旧时长为 5.2 秒，直链用例为 0.5 秒，主控均为 1.5 秒。两台按主控的时长同步停播。发给新听众的曲目信息保留原音源和版本，盘上的原始数据不变。
+- **射灯与动作**　GameTest 检查调谐、拆装后保留频道、主控换曲、默认亮度 5 和取出主控后熄灯。[鼓点测试](evidence/junit/TEST-dev.limao.cloudvinyl.client.BeatTrackTest.xml)用合成信号检查变速、停顿、摆动与单向旋转。实际歌曲的节拍识别和不同设备的音画延迟仍需分别试听。
+- **解印台**　GameTest 检查他人不能抹掉绑定、工作中保存和恢复、完成后保留歌曲与自定义名称。成叠的接收盘每次处理一张，得到一张空白唱片。
 
 ## 铭刻台与调谐台
 
-**调谐顺序决定主控。** 服务端在调谐完成时把第一张唱片标记为主控，其余标记为跟随。测试先插入跟随盘，检查没有声音请求、播放红石信号或播放进度。插入主控后全组起播，中途加入的唱片跟随当前进度。主控停止时跟随盘归零，留在唱片机内。另测了同歌异组、异歌、重复主控、换位置、破坏机器和存档编解码。旧频道没有调谐顺序，保留旧行为，重新调谐即可指定主控。
+**接收盘和取盘权限**　[调谐面板](evidence/tuner-panel.json)测试覆盖背包变更、权限重载和解除确认。[两人联机](evidence/receiver-hall.json)时，插入新曲目的主控立即接管，取走旧主控不会打断播放。两位听众共记录 {len(receivers['listeners'])} 组读数，单个客户端内同时出声的位置之间最大进度差为 {receiver_spread} 毫秒。换掉播放失败的主控后，两端都停止对旧曲目的重试。[跨维度重启](evidence/receiver-restart.json)后旧主控没有抢播。
+
+[生存挖掘和爆炸](evidence/receiver-locks.json)实测中，绑定期间只有绑定者或 OP 可以取盘。直接拆除时，绑定主控盘和随主控绑定的接收盘都不会掉出。生存模式用斧头拆机仍会掉出机身。停播解锁后再拆接收盘所在的唱片机，机身和接收盘各掉一件。
+
+[整合包测试](evidence/receiver-pack.json)布置 {receiver_pack['receivers']} 个接收位置。等待主控时没有音频请求。起播后服务端记录 {traffic['first']['active']} 台活跃唱片机，客户端跟踪 32 台，同时播放 7 个声源。切换两首曲目时每首只请求一次合成音频。[整合包故障恢复](evidence/pack-retry.json)中，同一曲目的 32 个位置共享一次重试。
+
+**同曲编组**　新建同曲频道时，第一张有曲唱片成为主控，其余同曲唱片为跟随盘。测试先插入跟随盘，检查没有声音请求、播放红石信号或播放进度。插入主控后全组起播，中途加入的唱片跟随当前进度。主控停止时跟随盘归零，留在唱片机内。另测了同歌异组、异歌、重复主控、换位置、破坏机器和存档编解码。旧频道没有调谐顺序，保留旧行为，重新调谐即可指定主控。
 
 [主控背包金冠](screenshots/station-master-item.png) · [跟随唱片](screenshots/station-follower-item.png) · [Jade 等待提示](screenshots/station-waiting.png) · [唱片机标记](screenshots/station-locked.png)
 
-**标准版设备权限。** 云胶唱片对旧配置缺失的两项权限均按关闭处理。已测试铭刻台与调谐台的四种开关组合、重载、普通玩家无权修改、关停后退回未开工的混合批次，以及已开工的批次仍能完成。权限与工作台合成开关独立。[默认设置](screenshots/station-policy-default.png) · [权限测试](evidence/station-policy.json) · [拒绝与退回记录](evidence/station-policy.txt)
+**标准版设备权限**　标准版铭刻、调谐和解印各有独立开关，默认关闭。空白唱片调谐默认开启。铭刻台与调谐台另测了两项权限的四种组合、旧配置迁移和重载。普通玩家无法改动开关。关闭权限后可以退回未开工的混合批次，已开工的批次仍能完成。设备使用权限与工作台合成开关独立。[默认设置](screenshots/station-policy-default.png) · [权限测试](evidence/station-policy.json) · [拒绝与退回记录](evidence/station-policy.txt)
 
-本次操作中，铭刻耗时 **{durations[0]} 秒**，两张同曲唱片编组耗时 **{durations[1]} 秒**。两项均在 15–30 秒内。第二张唱片接入时，服务端读到同一进度 {station['joinedTicks']} 刻。两轮跨越循环边界时各自保持同步，两位玩家各请求一次授权和一份合成音频。测试还覆盖不同歌曲被拒绝、取消退回、非所有者取碟、创造破坏、爆炸和漏斗保护。
+本次操作中，铭刻耗时 **{durations[0]} 秒**，两张同曲唱片编组耗时 **{durations[1]} 秒**。两项均在 15–30 秒内。第二张唱片接入时，服务端读到同一进度 {station['joinedTicks']} 刻。两轮跨越循环边界时各自保持同步，两位玩家各请求一次授权和一份合成音频。测试还覆盖纯有曲盘首次编组时拒绝混曲、取消退回、禁止非所有者及漏斗取碟。绑定唱片机可以拆除，直接拆除会销毁绑定唱片。
 
 在独立临时世界中进行两次保存、关服和重启。先放未绑定的标准版，再放带个人循环标记的同曲典藏版，实际卸载过设备所在区块。恢复后标准版仍是主控。重启后让无人在线的服务器快进 600 刻，再登入时两台都停止，未请求音频。重新插入主控后两台同时播完。跟随盘上的个人循环标记不会延长主控播放时间。
 
 {table(('观测点','典藏跟随盘（刻）','标准主控盘（刻）'),restore_rows)}
 
-[设备与权限](evidence/stations.json) · [Jade 与播放记录](evidence/stations.txt) · [重启数据](evidence/station-restart.json) · [区块和服务器日志](evidence/station-restart.txt) · [四项 Jade 设置](screenshots/station-options.png)
+[设备与权限](evidence/stations.json) · [Jade 与播放记录](evidence/stations.txt) · [重启数据](evidence/station-restart.json) · [区块和服务器日志](evidence/station-restart.txt) · [Jade 方块设置](screenshots/station-options.png)
 
 ### 32 张满组与收听范围
 
@@ -410,7 +501,7 @@ def build():
 
 甲的高频列取 1.2–6 kHz。右耳延迟来自 48 kHz 双声道互相关，正值表示左耳先到。恢复近似居中的低频会缩小全频声级差。早期测量在右侧门洞录得 0.77 dB，低于旧的全频 1 dB 判据。为区分低频能量和方向变化，复测追加同一开口关闭补偿的对照，保留未补偿时双侧全频差大于 1 dB 的要求。开启补偿时另核对全频方向、两个频段和双耳时差。两侧门洞的高频差与各自关闭补偿时相差均小于 0.6 dB，时差变化不超过一个采样。
 
-两人朝向相反，打开追踪后同侧门洞会把声音分别引向两人的左耳和右耳。只封一边时，另一人仍能听到来自门洞的声音。每人全程各用一次授权和一次音频请求，改变个人设置、封墙和换边均保留播放游标与音量衰减距离。[双客户端录音读数](evidence/listeners.json) · [设备和请求记录](evidence/listeners.txt)
+两人朝向相反，首次进入时都已开启路径追踪，同侧门洞把声音分别引向两人的左耳和右耳。乙关闭追踪时，甲仍听到绕过门洞的声音。只封一边时，另一人仍能听到来自门洞的声音。每人全程各用一次授权和一次音频请求，改变个人设置、封墙和换边均保留播放游标与音量衰减距离。[双客户端录音读数](evidence/listeners.json) · [设备和请求记录](evidence/listeners.txt)
 
 ### 同一站位比较两项开关
 
@@ -426,7 +517,7 @@ def build():
 
 本机移动时平均 {moving['meanUs']/1000:.4f} 毫秒每刻，P95 即第 95 百分位为 {moving['p95Us']/1000:.4f} 毫秒。计时只覆盖游戏线程内的声学采样和几何求解，排除解码、混音、网络和渲染。表内零读取包括没有新采样任务的游戏刻。0.30 毫秒为目标，每 64 次读取检查一次，硬性限制为每刻最多 2048 次读取。该结果不能预测所有机器的帧率。
 
-**并发压测的例外。** 同机并行启动多组游戏与兼容性测试时，首次移动 P95 为 676.207 微秒，超过 600 微秒的验收线。降低测试并发数后，对相同 JAR 保留原场景与判据复测，结果见上表。首次结果未并入复测数据。CPU 繁忙时仍可能超出目标。[首次计时](evidence/baseline/paths-load-103.txt)
+**1.0.3 历史记录**　当时并行启动多组游戏与兼容性测试，移动 P95 曾达到 676.207 微秒，超过 600 微秒的验收线。该次记录未计入上表。CPU 繁忙时仍可能超出目标。[历史计时](evidence/baseline/paths-load-103.txt)
 
 七台同曲错开播放时，一次授权和一次数据传输支持两份解码窗口。重新对齐后七台共用一份解码窗口，各自在本机进行空间处理。门洞变化、关闭追踪和重新启用均未新增请求。最后取碟后不再读取方块。[查看回环请求和切换记录](evidence/paths.txt)
 
@@ -436,7 +527,7 @@ def build():
 
 {table(('模式','混响后端','声音线程单核中位数','四次观测范围','游戏线程采样 μs/刻','每刻最多读取'),live_rows)}
 
-追踪开启时，启用原生加速后声音线程单核占用的中位数降低了 {saving:.1f}%。数据取自 Linux 对 Minecraft `Sound engine` 线程的 CPU 计时，包含该线程的其他游戏任务。游戏线程一栏为四次平均采样耗时的中位数，两者单位不同。音频解码、OpenAL 设备混音、渲染和整机功耗均不在声音线程计时内。无头客户端限帧 30，不能用这些数据推算游戏帧率。[16 次原始观测](evidence/sound-cost.json) · [设备和开关记录](evidence/sound-cost.txt)
+启用路径追踪后，从 Java 混响切到原生混响，声音线程单核占用的中位数{change}。数据取自 Linux 对 Minecraft `Sound engine` 线程的 CPU 计时，包含该线程的其他游戏任务。游戏线程一栏为四次平均采样耗时的中位数，两者单位不同。音频解码、OpenAL 设备混音、渲染和整机功耗均不在声音线程计时内。不能用这些数据推算游戏帧率。[16 次原始观测](evidence/sound-cost.json) · [设备和开关记录](evidence/sound-cost.txt)
 
 ### CPU 和 GPU 对照
 
@@ -444,7 +535,7 @@ def build():
 
 {table(('射线数','Java DDA','C 对照','GPU 网格常驻','GPU 更新网格'),device_rows)}
 
-本实现将听者周围的 24 条共享路径拆到多刻，每刻推进四条。四条射线的首次碰撞，Java 为 {step[1]} 微秒，显卡网格常驻为 {step[3]} 微秒。即使一口气处理 24 条，Java 也只用 {small[1]} 微秒，显卡往返需要 {small[3]} 微秒。大批量射线可以摊薄提交和读回的成本。游戏里采用客户端 CPU，无需 OpenCL。
+本实现将听者周围的 24 条共享路径拆到多刻，每刻推进四条。四条射线的首次碰撞，Java 为 {step[1]} 微秒，显卡网格常驻为 {step[3]} 微秒。即使一口气处理 24 条，Java 也只用 {small[1]} 微秒，显卡往返需要 {small[3]} 微秒。大批量射线可以摊薄提交和读回的成本。游戏中的声学射线由客户端 CPU 计算，无需 OpenCL。射灯的体积散射和地面投影另用图形管线，开销见[演出验收](演出验收.md)。
 
 C 与 GPU 以相同输入逐次核对命中格，测量 {hw['samples']} 次。GPU 网格常驻一栏包含射线传入和结果读回，更新组另含 128 KiB 网格传输，均不含从游戏区块整理网格的时间。Java 使用正式射线代码和双精度坐标。完整反射路径还会检查材质、薄面和连通性。该对照只能描述这台设备和本次工作量。[几何对照原始数据](evidence/geometry.json)
 
@@ -452,15 +543,15 @@ C 与 GPU 以相同输入逐次核对命中格，测量 {hw['samples']} 次。GP
 
 [55 段离线对照](环境试听.html) · [双客户端实测](evidence/quality.json) · [混响器单独测量](evidence/room-lab.json) · [授权和声音开关记录](evidence/quality.txt)
 
-**高负载下的例外。** 1.0.2 在环境切换时曾记录到 644 毫秒的帧间隔。1.0.3 第三次试玩包在并发压测中也出现过 528 毫秒的间隔，随后重建了播放游标，沿用原授权和音频响应。两次均未通过全程保持同一游标的检查，未计入下表。本次正式包通过相同检查。极端负载下仍可能听到短暂断续。[1.0.2 日志](evidence/baseline/quality-overload.txt) · [第三次试玩包日志](evidence/baseline/quality-overload-103.txt)
+**旧版高负载记录**　1.0.2 在环境切换时曾记录到 644 毫秒的帧间隔。1.0.3 第三次试玩包在并发压测中也出现过 528 毫秒的间隔，随后重建了播放游标，沿用原授权和音频响应。两次均未通过全程保持同一游标的检查，未计入下表。本次正式包通过相同检查。极端负载下仍可能听到短暂断续。[1.0.2 日志](evidence/baseline/quality-overload.txt) · [第三次试玩包日志](evidence/baseline/quality-overload-103.txt)
 
-大厅在默认 65% 强度下，原版混音器中 240–580 毫秒窗口的尾音能量是试玩版的 **{factor['energyRatio']:.2f} 倍**，提高 {factor['db']:.2f} dB。切到 100% 后，这段能量再提高到默认值的 {game['hallFull']['lateEnergy']/game['hall']['lateEnergy']:.2f} 倍。两档直达声的峰值分别为 {game['hall']['peak']} 和 {game['hallFull']['peak']}。尾音能量不能直接换算成人感知的响度倍数。天窗、低梁和玻璃墙带开口仍能识别高厅，靠近侧墙后第一组早期反射提前。
+大厅在默认 65% 强度下，原版混音器中 240–580 毫秒窗口的尾音能量是 1.0.1 通用试玩版的 **{factor['energyRatio']:.2f} 倍**，提高 {factor['db']:.2f} dB。切到 100% 后，这段能量再提高到默认值的 {game['hallFull']['lateEnergy']/game['hall']['lateEnergy']:.2f} 倍。两档直达声的峰值分别为 {game['hall']['peak']} 和 {game['hallFull']['peak']}。尾音能量不能直接换算成人感知的响度倍数。天窗、低梁和玻璃墙带开口仍能识别高厅，靠近侧墙后第一组早期反射提前。
 
 {table(('环境','首个返回 ms','低频 s','中频 s','高频 s','新版差值 dB','试玩版差值 dB'),rooms)}
 
 三频段按合成脉冲 110–325 Hz、430–1250 Hz、3–6.4 kHz 分析，从下降 5 到 25 dB 的斜率外推衰减 60 dB 所需时间。短声没有足够拟合区间时用横线表示。差值为处理后波形减去同一原声后的能量相对于原声能量的分贝值，水下包含低通带来的变化。这组单声道对照来自游戏内实测环境参数，未经过声卡和原版空间定位。
 
-离线页面使用同一个合成敲击。23 段单声道样本包括十种环境的新旧对照、两份满强度大厅和原声，另有八种场景各四段实际游戏双声道输出。试玩版对照以 `{old}` 为基准，11 段历史样本均按原始 SHA-256 核对。没有嵌入歌曲或商业空间脉冲响应。
+离线页面使用同一个合成敲击。23 段单声道样本包括十种环境的新旧对照、两份满强度大厅和原声，另有八种场景各四段实际游戏双声道输出。1.0.1 通用试玩版的对照基准为 `{old}`。本轮{archive} {len(replay)} 段历史 WAV，逐份核对原始 SHA-256。当前客户端另用相同的输入和历史参数重放，首个反射的位置一致，单点最大差异为 {replay_delta} 个 16 位采样最低有效位，单段总能量的最大相对偏差为 {replay_ppm:g} ppm。试听页保留原始历史样本，未嵌入歌曲或商业空间脉冲响应。
 
 ### SIMD 开销
 
@@ -478,8 +569,8 @@ C 与 GPU 以相同输入逐次核对命中格，测量 {hw['samples']} 次。GP
 
 - [原生基准](evidence/native-benchmark.json) · [Java 混响压力测量](evidence/reverb-benchmark.json)。在同一游戏场景内切换 Java 和原生处理，实测大厅尾音能量相差 {100*abs(game['hallJava']['lateEnergy']/game['hall']['lateEnergy']-1):.3f}%，音频会话、解码窗口和游标均保留。
 - [加载与故障回退](evidence/native-health.json)。加速关闭、JNI 访问受限、临时路径不可写和文件损坏时均使用 Java，每种情况核对 96,000 个样本。
-- [跨架构测试](evidence/native-cross.json)。Linux x86-64 运行游戏，Linux x86 与 x86-64 执行数值测试。Windows 两种 x86 架构通过 Wine，Linux 与 Android 的 ARM64 库通过 QEMU 和 Linux 加载器。另测仅支持 SSE2 的模拟环境。macOS 两种库仅核对构建、格式和导出，没有在 Mac 上运行。Windows 和手机没有真机游戏实测。
-- [平台偏好](evidence/platforms.json)。桌面默认开启路径追踪，模拟 PojavLauncher 标记时默认关闭。用缺字段旧设置进入游戏、修改、重启和恢复默认设置，核对两种平台值。原生加速独立默认开启。
+- [跨架构测试](evidence/native-cross.json)直接从客户端 JAR 取出原生库，用相同输入和 Java 对照。{len(cross["checks"])} 组执行路径共匹配 {matching:,} 个采样点。Linux x86 与 x86-64 在本机执行，另用 QEMU 模拟仅支持 SSE2 的处理器。Windows 两种 x86 架构通过 Wine，Linux 与 Android 的 ARM64 库通过 QEMU 和 Linux 加载器。macOS 两种库只检查构建、格式和导出。未在 Windows、macOS 或 Android 真机运行游戏。
+- [平台偏好](evidence/platforms.json)使用两个 Linux 桌面环境，其中一个模拟 PojavLauncher 的 Android 标记。手机和桌面在新装、旧配置缺少该项或恢复默认时都开启声学路径追踪，已保存为关闭的设置在重启后仍为关闭。原生加速独立默认开启。射灯「内置着色器」在桌面默认开启，在 Android 默认关闭。
 
 ### 七路混响缓冲占用
 
@@ -516,7 +607,7 @@ C 与 GPU 以相同输入逐次核对命中格，测量 {hw['samples']} 次。GP
 
 ### 同曲与混播
 
-**通道占用和界面复测。** 首次混播测试中，原版背景音乐在预留声道后启动。八个流式声道被背景音乐、测试预留、试听和五个世界声源用满，未满足测试预期的六个世界声源。原条件复测时只有预留和试听占用两个声道，六个世界声源正常出声。另一次双管理员测试在移出典藏的两次点击间隔了约五秒，超过四秒确认时限，条目和配方保留。保持相同操作重测，在时限内确认后双方均收到更新。[首次日志节选](evidence/baseline/ui-overlap-103.txt) · [混播复测](evidence/many-boxes.txt) · [双管理员复测](evidence/admin.json)
+**1.0.3 历史记录**　旧版一次混播测试中，背景音乐、测试预留与试听占了三个流式声道，剩下五个供世界音源使用。另一次测试中，两次点击移出典藏的间隔约五秒，超过四秒确认时限，条目和配方均保留。[历史日志节选](evidence/baseline/ui-overlap-103.txt) · [本版混播记录](evidence/many-boxes.txt) · [本版双管理员操作](evidence/admin.json)
 
 同曲同档四台共用一条流、一个解码窗口。七台三曲按文件共用三条流，错峰进度使用独立窗口。十四台同时取出前排七张，后排接上进度。四十台八曲时跟踪最多 32 台，优先播放七首，移动后只增加一首，折返复用数据。试听单独申请授权并临时静音本机外界声音。其他玩家仍能听到原有内容。[逐步查看请求变化](index.html#mix-help) · [原始数据](evidence/many-boxes.json) · [试听独占](evidence/preview-focus.json)
 
@@ -546,16 +637,21 @@ C 与 GPU 以相同输入逐次核对命中格，测量 {hw['samples']} 次。GP
 
 单人游戏在暂停、切出窗口、切回、再切出、再切回期间维持静音，未出现读头倒退。实测包含普通环境、Dynamic FPS 及洌泉副本。多人游戏切出窗口继续按服务器时间走。单独停止声道或释放整个混音器后能重建丢失的声音。显式停止、取碟和破坏仍终止播放。试听通道丢失后点击重试，从 {loss['previewRetry']['stopped']} 毫秒附近的 {loss['previewRetry']['resumed']} 毫秒重新开始，没有新增媒体请求。[暂停记录](evidence/pause.json) · [窗口焦点](evidence/focus.json) · [断声恢复](evidence/recovery.json)
 
+32 台调谐唱片机共用的音源首次返回 503，{retry['initialDelayMs']} 毫秒后只发出一次媒体重试。恢复时七路实际采样位置最大相差 {retry['snapshots']['full']['maxSpreadMs']} 毫秒。已知文件在第 114688 字节断流时，从相同位置继续传输，七个通道均保留。单人游戏暂停时重试倒计时冻结。[故障与恢复记录](evidence/retry.json) · [请求顺序](evidence/retry.txt) · [Jade 倒计时](screenshots/retry-jade.png)
+
 ![暂停后切换窗口的历史对照](evidence/pause-focus.svg)
 
-**ZstdNet。** 使用 `{add['addon']}`。在隔离回环网络分别测试未安装、安装后直连、代理压缩、普通玩家与压缩玩家同服、断线重进。该版本的压缩端口拒绝普通登录，未装者通过同一世界的原版入口进入。七台三曲每名玩家各请求三份音频响应，代理计数只反映游戏连接。正式包不创建代理，也不转发音频。[联动数据](evidence/zstdnet.json) · [日志](evidence/zstdnet.txt)
+**ZstdNet**　使用 `{add['addon']}`。在隔离回环网络分别测试未安装、安装后直连、代理压缩、普通玩家与压缩玩家同服、断线重进。该版本的压缩端口拒绝普通登录，未装者通过同一世界的原版入口进入。七台三曲每名玩家各请求三份音频响应，代理计数只反映游戏连接。云胶唱片不创建代理。网易云与直链由客户端访问，上传文件经游戏连接读取。[联动数据](evidence/zstdnet.json) · [日志](evidence/zstdnet.txt)
 
-未调谐的同曲七台协议样本由此前 {before} 字节 JSON 缩至首次 {start} 字节，后续校时 {clock} 字节。两端都支持 `mix_v3` 时，每个调谐起播条目额外发送一个 1–5 字节的本轮编号，后续校时和停止不附加该编号。以上均为编解码器的负载长度，不包括网络封装或其他模组的数据。[数据包测试](evidence/junit/TEST-dev.limao.cloudvinyl.MixPacketTest.xml)
+七台未调谐唱片机播放同一首歌时，逐台 JSON 样本合计 {before} 字节。`mix_v2` 合并后的起播消息为 {start} 字节，后续校时为 {clock} 字节。这些数字只统计编解码器的负载长度，不包含传输封装、音频或其他模组的数据。[数据包测试](evidence/junit/TEST-dev.limao.cloudvinyl.MixPacketTest.xml)
+
+调谐起播使用 `mix_v3` 时，每个调谐条目额外携带 1–5 字节的本轮编号。含自定义音乐的起播消息使用 `mix_v4`，同一曲目的音源信息只在曲目表中写一次。后续校时和停止条目不重复发送歌曲资料或本轮编号。[自定义音源编解码](evidence/junit/TEST-dev.limao.cloudvinyl.AudioFilesTest.xml)
 
 ## 界面、物品与整合包
 
 - 在精简客户端和洌泉副本测试 Jade {jade['jade']}。点击播放设置的 Jade 入口，切换「刻录机状态」和「唱片机播放信息」。检查空机、绑定、刻录进度、成品、标准版、典藏版、处理后端、取碟和正常播完。重启后仍能识别未取出的成品和结束的唱片。两种提示产生的额外授权与音频请求均为零。[设置](screenshots/jade-config.png) · [刻录中](screenshots/jade-working.png) · [唱片机](screenshots/jade-collector.png) · [洌泉副本](evidence/jade-pack.json)
-- 潜行绑定不扣碟，手持空白唱片开始一次工作。5–15 秒的服务端计时内拒绝并发重复操作，完成后右键掉出一张标准版。覆盖中途拆机、重启、权限变化、网络超时和黑白名单。默认关闭基础配方，OP 分别编辑四种基础物品的配方与开关，工作台与 JEI 跟随服务端更新。[四态对比](evidence/engraver-detail.png) · [刻录日志](evidence/engraver.txt) · [配方日志](evidence/recipes.txt)
+- 潜行绑定不扣碟，手持空白唱片开始一次工作。5–15 秒的服务端计时内拒绝并发重复操作，完成后右键掉出一张标准版。覆盖中途拆机、重启、权限变化、网络超时和黑白名单。[四态对比](evidence/engraver-detail.png) · [刻录日志](evidence/engraver.txt)
+- 六种基础配方默认关闭。两位 OP 在面板上测试了空白唱片、刻录机、铭刻台和调谐台的配方与开关。另在同一个生存工作台依次制作这四件物品、[射灯](screenshots/workbench-spotlight.png)和[解印台](screenshots/workbench-unsealer.png)，检查材料消耗与背包成品。JEI 另测了[射灯默认配方](screenshots/jei-spotlightRecipe.png)和[解印台默认配方](screenshots/jei-unsealerRecipe.png)的显示、修改与关闭。[工作台记录](evidence/workbench.json) · [工作台日志](evidence/workbench.txt) · [面板日志](evidence/recipes.txt)
 - JEI {versions[0]}、{versions[1]} 及完整整合包检查在线加入与移出曲库、创造搜索、JEI 项目和有序配方。旧版 `{prior['sha256']}` 的缺失结果作为[历史基线](evidence/baseline/items-1.0.0.json)。典藏唱片机沿用原版模型、格栅四角小铆钉与槽口细边，测试同位置切换和重载。[JEI 记录](evidence/jei.txt) · [材质比较](evidence/cabinet-detail.png)
 - FTB Quests 实机建立奖励、保存并重启，在选择器识别独立歌曲。误配的标准版不能领取，改为典藏版后原资格仍可领取。移出曲库、重进和从 1.0.0 测试世界升级后，已发物品保留资料和版本。以实际写出的物品片段核对[奖励示例](examples/ftb-collector.json5)。[FTB 日志](evidence/ftb.txt) · [重启](evidence/restart.json) · [升级](evidence/upgrade.json)
 - 搜索、双击、按键、队列、试听失败提示、重试和最小界面尺寸均在真实画面操作。收藏与历史只写入客户端。过滤默认关闭，按本次页面和已有详情判断。切换筛选不逐首联网探测。[报错记录](evidence/interactions.json) · [本机曲库](evidence/library.json) · [筛选计数](evidence/song-filter.json)
@@ -573,13 +669,19 @@ C 与 GPU 以相同输入逐次核对命中格，测量 {hw['samples']} 次。GP
 
 {table(('Loader','API 0.154.0 专服','客户端','API 0.161.2 专服','客户端'),matrix)}
 
-每份专服 XML 包含 21 个本模组用例和 1 项原版自检。另启仅装正式模组与 Fabric API 的专服，检查初次加载和配置重载。版本下限在 Loader 0.19.2 的真实启动日志中验证。[最低版本提示](evidence/minimum.txt) · [基础专服](evidence/minimal-server.json) · [完整客户端矩阵](evidence/clients-full.json) · [控件记录](evidence/controls-full.txt)
+每份专服 XML 包含 {game_count} 个本模组用例和 1 项原版自检。另启仅装正式模组与 Fabric API 的专服，检查初次加载和配置重载。版本下限在 Loader 0.19.2 的真实启动日志中验证。[最低版本提示](evidence/minimum.txt) · [基础专服](evidence/minimal-server.json) · [完整客户端矩阵](evidence/clients-full.json) · [控件记录](evidence/controls-full.txt)
 
-源码在新的工作目录重建，指定空模组目录和不存在的游戏实例，客户端和服务端发行 JAR 分别与上表逐字节一致。独立重建重复 8 组专服、1 组拒绝和 4 组代表性客户端组合。集成用例另使用洌泉现有依赖。离线构建使用已准备好的 Gradle 缓存。[复建专服](evidence/verify-servers.json) · [复建客户端](evidence/verify-clients.json) · [复现方法](开发与测试.md)
+在独立工作目录重建源码，分别比对两次构建的客户端 JAR 和两次构建的专服 JAR，两组文件各自逐字节一致。独立重建复测 {verified} 组专服、{rejected_count} 组低版本拒绝启动和 {len(verify_clients)} 组客户端组合。集成用例另使用洌泉现有依赖。[测试模组清单](evidence/gametest/probes.json) · [复建专服](evidence/verify-servers.json) · [复建客户端](evidence/verify-clients.json) · [复现方法](开发与测试.md)
 
-### 旧通用试玩包兼容边界
+### 从 1.0.3 升级
 
-旧通用包的 SHA-256 为 `{trial_info['previous']}`。旧客户端缺少 {len(rejected)} 个注册项，包括两台设备的方块、物品和共用方块实体类型。进服时 Fabric 拒绝同步。另一方向实际进入了世界，下面记录跨校时包的进度增量。
+[旧世界升级测试](evidence/tuning-upgrade.json)先在 1.0.3 正式版保存一张已绑定且循环的主控、一张同曲跟随盘和调谐台中尚未处理的唱片。升级专服后，1.0.3 客户端缺少 {len(new_registry)} 个注册项，包括接收盘组件、射灯及其频道组件、解印台相关条目，Fabric 在注册表同步时拒绝进服。
+
+换用新版客户端后，原来的频道、角色、绑定、循环和托盘内容保留。新加入的接收盘与主控同步并沿用主控绑定，未额外请求音频。再次保存并重启后，绑定者取出主控，跟随盘停止，接收盘解除临时绑定。升级时请按[安装说明](安装与管理.md)备份数据并同步更新两端。
+
+### 1.0.1 通用试玩包兼容边界
+
+旧通用包的 SHA-256 为 `{trial_info['previous']}`。该客户端缺少 **{len(rejected)} 个注册项**。铭刻台、调谐台、解印台和射灯各有一个方块和一个物品，另有两种方块实体类型，以及接收盘和射灯频道两种数据组件。Fabric 在注册表同步时拒绝进服。反向组合能进入测试世界，下面记录两台唱片机跨过一次校时的播放进度增量。
 
 {table(('组合','结果','标准版 ms','典藏版 ms','音频请求数'),trial_rows)}
 
@@ -596,6 +698,6 @@ C 与 GPU 以相同输入逐次核对命中格，测量 {hw['samples']} 次。GP
 {table(('测试类与 XML','通过数','检查内容'),units)}
 '''
     (DOCS/'测试报告.md').write_text(text,encoding='utf-8')
-    print('Report',count,'unit tests,',len(servers),'dedicated combinations,',len(clients),'clients,',shots,'images')
+    print('Report',count,'unit tests,',server_count,'dedicated combinations,',client_count,'clients,',shots,'images')
 
 if __name__=='__main__':build()

@@ -135,8 +135,7 @@ def run(o):
         report['decks']['expired']=row
         a.check('mix','tracked=0 ready=0 channels=0')
         assert 'CV_TEST HTTP ' not in a.read()
-        s.do('blastbox 0')
-        assert 'code='+code in s.do('boxes 0')
+        assert 'owner=VinylTest code='+code in s.do('boxes 0')
         hand(7)
         a.do('use 2')
         s.check('boxes 2','disc=empty')

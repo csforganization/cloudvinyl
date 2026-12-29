@@ -2,6 +2,8 @@ package dev.limao.cloudvinyl;
 
 import com.mojang.brigadier.arguments.LongArgumentType;
 import dev.limao.cloudvinyl.music.Music;
+import dev.limao.cloudvinyl.music.AudioRef;
+import java.util.concurrent.CompletableFuture;
 import dev.limao.cloudvinyl.music.Track;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
@@ -79,6 +81,12 @@ public final class Workshop {
     }
     private static void engravingAllowed(long song) {
         ensure(Catalog.current().engraving,"服务器已暂停玩家刻录");
+        if (AudioRef.reserved(song)) {
+            var t=Catalog.current().custom.get(song);
+            ensure(t!=null,"此曲已移出自定义音乐列表，请重新绑定");
+            ensure(t.audio().direct()?Catalog.current().allowDirectEngraving:Catalog.current().allowFileEngraving,
+                "服务器未开启"+t.sourceLabel()+"刻录");
+        }
         ensure(Catalog.current().accepts(song),"服务器未允许刻录此曲目");
     }
     public static void useBench(ServerPlayer player,BlockPos pos,InteractionHand hand) {
@@ -101,6 +109,7 @@ public final class Workshop {
             reply(player,"已绑定「"+song.title()+"」· 手持空白唱片右键刻录");
             return;
         }
+        if (Receiver.channel(stack)!=null) { reply(player,"这是调谐接收盘，请换用未调谐的空白唱片");return; }
         try { engravingAllowed(song.id()); }
         catch (IllegalArgumentException ex) { reply(player,ex.getMessage());return; }
         var server=player.level().getServer();
@@ -128,13 +137,16 @@ public final class Workshop {
         ServerPlayConnectionEvents.DISCONNECT.register((connection, server) -> {
             var id = connection.getPlayer().getUUID();
             BENCHES.remove(id);
+            TuningPanel.disconnect(id);
             LAST.remove(id);
             ADMINS.remove(id);
             SENT.remove(id);
             PENDING.remove(id);
         });
         net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents.END_SERVER_TICK.register(server -> {
-            if (server.getTickCount()%20==0) for (var player:server.getPlayerList().getPlayers()) {
+            if (server.getTickCount()%20!=0) return;
+            TuningPanel.refresh(server,null,false);
+            for (var player:server.getPlayerList().getPlayers()) {
                 if (!Objects.equals(ADMINS.get(player.getUUID()),operator(player))) state(player,"sync",0,"");
             }
         });
@@ -177,8 +189,8 @@ public final class Workshop {
                         return 1;
                     }))))));
     }
-    public static void clear() { BENCHES.clear(); PENDING.clear(); LAST.clear(); ADMINS.clear(); SENT.clear(); }
-    private static boolean online(ServerPlayer player) {
+    public static void clear() { TuningPanel.clear(); BENCHES.clear(); PENDING.clear(); LAST.clear(); ADMINS.clear(); SENT.clear(); }
+    static boolean online(ServerPlayer player) {
         return !player.hasDisconnected() && player.level().getServer().getPlayerList().getPlayer(player.getUUID()) == player;
     }
     private static boolean compact(ServerPlayer player) {
@@ -186,6 +198,7 @@ public final class Workshop {
             || net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking.canSend(player,Wire.LegacyMix.TYPE);
     }
     private static void sync(MinecraftServer server, boolean privateChange) {
+        if (!privateChange) TuningPanel.refresh(server,null,true);
         // Serialize each view at most once, even on a busy dedicated server.
         var packets = new HashMap<Boolean,Wire.Reply>();
         for (var p : server.getPlayerList().getPlayers()) {
@@ -205,6 +218,11 @@ public final class Workshop {
         p.getInventory().placeItemBackInInventory(new Disc(track, true).stack());
     }
     private static java.util.concurrent.CompletableFuture<Track> full(long id) {
+        if (AudioRef.reserved(id)) {
+            var track=Catalog.current().findCustom(id);
+            if (track==null) return CompletableFuture.failedFuture(new IllegalArgumentException("本服没有这首自定义音乐"));
+            return AudioStore.available(track);
+        }
         return Music.lookup(id).thenApply(result -> {
             if (result.track().id() != id || result.access() != Music.Access.FULL)
                 throw new IllegalArgumentException("仅能制作获完整播放授权的曲目");
@@ -217,15 +235,25 @@ public final class Workshop {
     private static void reply(ServerPlayer p, String message) {
         Wire.send(p, "message", message);
     }
-    private static void edit(ServerPlayer p, long revision, Consumer<Catalog> change) {
+    static void edit(ServerPlayer p, long revision, Consumer<Catalog> change) {
+        edit(p,revision,change,()->{});
+    }
+    static void edit(ServerPlayer p,long revision,Consumer<Catalog> change,Runnable saved) {
         ensure(operator(p), "需要 OP 等级 2");
         var previous=Catalog.current();
         Catalog.change(revision, change);
+        saved.run();
         var next=Catalog.current();
         boolean samePublic=previous.engraving==next.engraving && previous.collectorJukebox==next.collectorJukebox
             && previous.allowStandardBinder==next.allowStandardBinder && previous.allowStandardTuner==next.allowStandardTuner
+            && previous.allowBlankTuner==next.allowBlankTuner
+            && previous.allowStandardUnsealer==next.allowStandardUnsealer && previous.allowDirectEngraving==next.allowDirectEngraving
+            && previous.allowFileEngraving==next.allowFileEngraving
+            && previous.spotlights==next.spotlights && previous.dancing==next.dancing
+            && previous.spinDancers==next.spinDancers && previous.playerMotion==next.playerMotion
+            && previous.spotlightRange==next.spotlightRange && previous.spotlightBrightness==next.spotlightBrightness
             && previous.collectorReverb==next.collectorReverb && previous.collection.equals(next.collection)
-            && previous.sameRecipes(next);
+            && previous.custom.equals(next.custom) && previous.sameRecipes(next);
         sync(p.level().getServer(),samePublic);
         reply(p, "配置已保存");
     }
@@ -234,6 +262,10 @@ public final class Workshop {
     public static void handle(ServerPlayer p, Wire.Request r) {
         UUID uuid = p.getUUID();
         var server = p.level().getServer();
+        if (r.action().equals("tune") || r.action().equals("closeTuner")) {
+            TuningPanel.handle(p,r);
+            return;
+        }
         if (r.action().equals("closeBench")) {
             var active=BENCHES.get(uuid);
             if (active!=null && active.token()==r.revision()) BENCHES.remove(uuid);
@@ -263,6 +295,7 @@ public final class Workshop {
                             if (!bind) ensure(operator(p), "权限已变更");
                             switch (r.action()) {
                                 case "bind" -> {
+                                    ensure(Catalog.current().accepts(track),"歌曲或刻录权限已变化，请重试");
                                     ensure(ready(p,r).bind(track),"刻录机正在使用");
                                     reply(p,"已绑定「"+track.title()+"」· 手持空白唱片右键刻录");
                                 }
@@ -273,8 +306,8 @@ public final class Workshop {
                         } catch (IllegalArgumentException ex) { state(p, "sync", 0, ex.getMessage()); }
                     }));
                 }
-                case "remove", "unlist", "recipe", "blankRecipe", "engraverRecipe", "binderRecipe", "channelRecipe", "toggleRecipe",
-                     "crafting", "engraving", "allowStandardBinder", "allowStandardTuner",
+                case "removeCustom", "remove", "unlist", "recipe", "blankRecipe", "engraverRecipe", "binderRecipe", "channelRecipe", "unsealerRecipe", "allowStandardUnsealer", "allowDirectEngraving", "allowFileEngraving", "spotlightRecipe", "spotlights", "dancing", "spotlightBrightness", "spotlightRange", "toggleRecipe",
+                     "spinDancers", "playerMotion", "crafting", "engraving", "allowStandardBinder", "allowStandardTuner", "allowBlankTuner",
                      "collectorJukebox", "collectorReverb", "allowOnly", "allow", "deny", "chances" ->
                     edit(p, r.revision(), c -> update(c, r));
                 default -> reply(p,"未知操作");
@@ -287,11 +320,18 @@ public final class Workshop {
     static void update(Catalog c, Wire.Request r) {
         switch (r.action()) {
             case "crafting" -> {
-                if (r.id()==4) {
+                if (r.id()==BaseRecipe.ALL.size()) {
                     boolean enable=!BaseRecipe.ALL.stream().allMatch(b->b.enabled(c));
                     for (var base:BaseRecipe.ALL) base.enable(c,enable);
                     c.crafting=enable;
                 } else {
+                    // Old four-recipe panels must never enable newer items.
+                    if (r.id()==4) {
+                        var original=BaseRecipe.ALL.subList(0,4);
+                        boolean enable=!original.stream().allMatch(b->b.enabled(c));
+                        for (var base:original) base.enable(c,enable);
+                        return;
+                    }
                     // Older management clients only know blank discs and engravers.
                     c.crafting=!c.crafting;
                     c.blankCrafting=c.engraverCrafting=null;
@@ -302,12 +342,30 @@ public final class Workshop {
                 target.enable(c,!target.enabled(c));
             }
             case "binderRecipe" -> c.binderRecipe=parseGrid(r.value());
+            case "unsealerRecipe" -> c.unsealerRecipe=parseGrid(r.value());
+            case "allowStandardUnsealer" -> c.allowStandardUnsealer=!c.allowStandardUnsealer;
+            case "allowFileEngraving" -> c.allowFileEngraving=!c.allowFileEngraving;
+            case "allowDirectEngraving" -> c.allowDirectEngraving=!c.allowDirectEngraving;
+            case "spotlightRecipe" -> c.spotlightRecipe=parseGrid(r.value());
+            case "spotlights" -> c.spotlights=!c.spotlights;
+            case "dancing" -> c.dancing=!c.dancing;
+            case "spinDancers" -> c.spinDancers=!c.spinDancers;
+            case "playerMotion" -> c.playerMotion=!c.playerMotion;
+            case "spotlightBrightness" -> {
+                try { c.spotlightBrightness=Integer.parseInt(r.value().trim()); }
+                catch (NumberFormatException ex) { throw new IllegalArgumentException("请输入 0–15 的整数亮度"); }
+            }
+            case "spotlightRange" -> {
+                try { c.spotlightRange=Integer.parseInt(r.value().trim()); }
+                catch (NumberFormatException ex) { throw new IllegalArgumentException("请输入 1–128 格的整数半径"); }
+            }
             case "channelRecipe" -> c.channelRecipe=parseGrid(r.value());
             case "blankRecipe" -> c.blankRecipe = parseGrid(r.value());
             case "engraverRecipe" -> c.engraverRecipe = parseGrid(r.value());
             case "engraving" -> c.engraving = !c.engraving;
             case "allowStandardBinder" -> c.allowStandardBinder = !c.allowStandardBinder;
             case "allowStandardTuner" -> c.allowStandardTuner = !c.allowStandardTuner;
+            case "allowBlankTuner" -> c.allowBlankTuner = !c.allowBlankTuner;
             case "collectorJukebox" -> c.collectorJukebox = !c.collectorJukebox;
             case "collectorReverb" -> c.collectorReverb = !c.collectorReverb;
             case "allowOnly" -> c.allowListOnly = !c.allowListOnly;
@@ -319,6 +377,7 @@ public final class Workshop {
                     list.add(r.id());
                 }
             }
+            case "removeCustom" -> ensure(c.custom.remove(r.id())!=null,"曲目已移出自定义音乐");
             case "remove" -> { c.collection.remove(r.id()); c.recipes.remove(r.id()); }
             case "unlist" -> c.natural.remove(r.id());
             case "recipe" -> {

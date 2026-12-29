@@ -1,31 +1,92 @@
 """Build a self-contained comparison from two sets of unscaled OpenAL recordings."""
 import argparse, base64, json, wave
+from hashlib import sha256
+from io import BytesIO
 from pathlib import Path
-from artifacts import JAR, SERVER_JAR, ROOT, VERSION
+from artifacts import JAR, PROBE, SERVER_JAR, ROOT, VERSION
 from qa import digest, WORK
 from wall_taps import BASELINE, CASES, FRAMES, RATE
 
 
-def build(prefix, reference, work=WORK):
+MODES=('plain','hrtf')
+# The published pre-fix run used an older server. Pin its entire report,
+# including both artifact identities, the synthetic signal and every clip.
+PUBLISHED_REPORT='63f0d829515c150ce4121fa413032cae52c83c9519fc4e16d52790ec1c9c227d'
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def published_clips(path):
+    text=(ROOT/'docs/evidence/baseline/wall-taps-previous.json').read_text(encoding='utf-8')
+    require(sha256(text.encode('utf-8')).hexdigest()==PUBLISHED_REPORT, 'Unexpected published baseline report')
+    old=json.loads(text)
+    # Read the JSON literal only. Never execute the page or reuse its "new" rows.
+    page=path.read_text(encoding='utf-8')
+    marker='const rows='
+    require(page.count(marker)==1 and f'<code>{BASELINE}</code>' in page, 'Unrecognized wall demo')
+    rows,end=json.JSONDecoder().raw_decode(page,page.index(marker)+len(marker))
+    require(isinstance(rows,list) and page[end:end+1]==';', 'Malformed wall demo rows')
+    clips={}
+    for row in rows:
+        if row['version']!='old':continue
+        key=mode,scene=row['mode'],row['scene']
+        require(mode in MODES and scene in CASES and key not in clips, f'Unexpected or repeated old clip {key}')
+        ref=old['clips'][mode][scene]
+        require((row['db'],row['peak'])==(ref['deltaDb'],ref['peak']), f'Unexpected old levels {key}')
+        clips[key]=base64.b64decode(row['wav'],validate=True)
+    require(len(clips)==len(MODES)*len(CASES), 'Incomplete published baseline')
+    return old,clips
+
+
+def checked_wav(payload, row, label):
+    require(sha256(payload).hexdigest()==row['sha256'], f'WAV digest mismatch: {label}')
+    with wave.open(BytesIO(payload),'rb') as w:
+        params=(w.getframerate(),w.getnchannels(),w.getsampwidth(),w.getnframes(),w.getcomptype())
+        require(params==(RATE,2,2,FRAMES,'NONE') and row['frames']==FRAMES, f'Unexpected WAV format: {label}')
+        require(len(w.readframes(FRAMES))==FRAMES*4, f'Truncated WAV: {label}')
+    return base64.b64encode(payload).decode('ascii')
+
+
+def build(prefix, reference=None, work=WORK, *, published=None):
+    require((reference is None)!=(published is None), 'Select exactly one baseline source')
     rows=[]
-    new=json.loads((work/(prefix+'walltaps.json')).read_text())
-    old=json.loads((reference/'originalwalltaps.json').read_text())
-    assert new['sha256']==digest(JAR) and new['result']=='pass'
-    assert old['sha256']==BASELINE and old['result']=='baseline'
-    assert old['serverSha256']==new['serverSha256']==digest(SERVER_JAR)
+    name=prefix+'walltaps'
+    new=json.loads((work/(name+'.json')).read_text(encoding='utf-8'))
+    require(new['instance']==name and new['result']=='pass', 'Expected a successful run for this prefix')
+    require(new['sha256']==digest(JAR) and new['serverSha256']==digest(SERVER_JAR), 'Unexpected current build')
+    note=''
+    if published is None:
+        old=json.loads((reference/'originalwalltaps.json').read_text(encoding='utf-8'))
+        require(old['serverSha256']==new['serverSha256'], 'Baseline and current servers differ')
+    else:
+        require(new['testSha256']==digest(PROBE), 'Unexpected current test probe')
+        old,embedded=published_clips(published)
+        note=('<p>改动前的 14 段录音取自已发布的隔墙试听页，已按历史报告逐段校验。'
+              '新版 14 段录音来自本次测试。两次测试使用相同的合成脉冲和房间布局。</p>'
+              f'<p>改动前的服务端 SHA-256<br><code>{old["serverSha256"]}</code></p>'
+              f'<p>新版服务端 SHA-256<br><code>{new["serverSha256"]}</code></p>')
+    require(old['sha256']==BASELINE and old['result']=='baseline', 'Unexpected baseline build')
+    require(new['sampleRate']==RATE, 'Unexpected sample rate')
     for field in ('sourceSha256','signalSha256','geometry','strength','sampleRate','requests'):
-        assert old[field]==new[field],field
+        require(old[field]==new[field], f'Unmatched comparison field: {field}')
     for tag,doc,folder in [('old',old,reference),('new',new,work)]:
-        for mode in ('plain','hrtf'):
+        require(set(doc['clips'])==set(MODES), f'Unexpected {tag} listening modes')
+        for mode in MODES:
+            require(set(doc['clips'][mode])==set(CASES), f'Unexpected {tag} {mode} scenes')
             for scene in CASES:
                 row=doc['clips'][mode][scene]
-                path=folder/(doc['instance']+'clips')/(scene+'-'+mode+'.wav')
-                assert digest(path)==row['sha256'],path
-                with wave.open(str(path)) as w:
-                    assert (w.getframerate(),w.getnchannels(),w.getsampwidth(),w.getnframes())==(RATE,2,2,FRAMES)
+                if tag=='old' and published is not None:
+                    payload=embedded[mode,scene]
+                else:
+                    path=folder/(doc['instance']+'clips')/(scene+'-'+mode+'.wav')
+                    payload=path.read_bytes()
                 rows.append(dict(scene=scene,mode=mode,version=tag,db=row['deltaDb'],peak=row['peak'],
-                                 wav=base64.b64encode(path.read_bytes()).decode('ascii')))
+                                 wav=checked_wav(payload,row,f'{tag} {mode} {scene}')))
     page=PAGE.replace('__VERSION__',VERSION.partition('+')[0]).replace('__BASE__',BASELINE)
+    page=page.replace('__ARCHIVE_NOTE__',note)
     page=page.replace('__CURRENT__',new['sha256']).replace('__ROWS__',json.dumps(rows,separators=(',',':')))
     output=ROOT/'docs/隔墙试听.html'
     tmp=output.with_suffix('.html.tmp')
@@ -89,7 +150,7 @@ figcaption,.caption{font-size:13px;letter-spacing:.04em}.map figcaption{color:#f
 <p>两个隔离客户端在同一位置听 48 kHz 合成噪声脉冲，一个使用普通立体声，另一个开启原版定向音频。选用对应客户端的双声道 OpenAL 实录，建议戴耳机试听。所有录音共用一根音量滑杆，未单独放大、限幅或归一化。</p>
 <p>上方的分贝数取自 0.20 至 0.95 秒的双声道均方根电平，相对于各自版本、各自模式下的无遮挡录音。下方各场景标注新版的变化量。脉冲偏低频，和测试报告中宽带白噪声的结果不同。</p>
 <p>房间内部为 17 × 19 格，高 8 格。图中每个方格对应一个方块，路线仅标出主要传播方向。唱片机与玩家水平相距 11 格，耳朵比唱片机中心高 1.12 格。</p>
-<p>改动前的客户端 SHA-256<br><code>__BASE__</code></p><p>新版客户端 SHA-256<br><code>__CURRENT__</code></p></details>
+<p>改动前的客户端 SHA-256<br><code>__BASE__</code></p><p>新版客户端 SHA-256<br><code>__CURRENT__</code></p>__ARCHIVE_NOTE__</details>
 <footer class="row"><span>CLOUDVINYL　__VERSION__</span>28 段离线录音</footer>
 <noscript>请开启 JavaScript 播放内嵌录音。</noscript>
 </main>
@@ -194,6 +255,9 @@ if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--work',type=Path,default=WORK)
     ap.add_argument('--prefix',required=True)
-    ap.add_argument('--wall-baseline',type=Path,required=True)
+    sources=ap.add_mutually_exclusive_group(required=True)
+    sources.add_argument('--wall-baseline',type=Path,help='Original work directory with report and WAVs')
+    sources.add_argument('--published-baseline',nargs='?',type=Path,metavar='HTML',const=ROOT/'docs/隔墙试听.html',
+                         help='Reuse only the 14 verified old WAVs from a local published page (default: docs/隔墙试听.html)')
     args=ap.parse_args()
-    build(args.prefix,args.wall_baseline,args.work)
+    build(args.prefix,args.wall_baseline,args.work,published=args.published_baseline)

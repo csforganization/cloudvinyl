@@ -22,10 +22,11 @@ public final class NativeComparison {
     private static float[] pack(int hz,Profile p) {
         var pattern=p.pattern();
         float[] out=new float[50];
-        out[0]=p.wet();out[1]=p.immersion();out[2]=alpha(hz,p.toneHz());out[3]=alpha(hz,p.cutoffHz());
+        out[0]=p.wet()>0?1:0;out[1]=p.immersion();out[2]=alpha(hz,p.toneHz());out[3]=alpha(hz,p.cutoffHz());
         float[] times={pattern.a(),pattern.b(),pattern.c(),pattern.d(),pattern.e(),pattern.pre()};
         for (int i=0;i<times.length;i++) out[4+i]=samples(hz,times[i]);
         System.arraycopy(new float[]{pattern.g1(),pattern.g2(),pattern.g3(),pattern.g4(),pattern.g5(),pattern.tail()},0,out,10,6);
+        for (int i=10;i<=15;i++) out[i]*=p.wet();
         for (int i=0;i<TIMES.length;i++) out[36+i]=samples(hz,TIMES[i])|1;
         for (int i=0;i<8;i++) {
             float seconds=out[36+i]/hz;

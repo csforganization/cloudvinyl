@@ -41,7 +41,10 @@ public final class VinylRecipe extends CustomRecipe {
             indexed = config;
         }
         List<String> shape = new ArrayList<>(10);
-        for (ItemStack s : input.items()) shape.add(s.isEmpty() ? "" : BuiltInRegistries.ITEM.getKey(s.getItem()).toString());
+        for (ItemStack s : input.items()) {
+            if (Receiver.channel(s)!=null || SpotlightEntity.channel(s)!=null) return ItemStack.EMPTY;
+            shape.add(s.isEmpty() ? "" : BuiltInRegistries.ITEM.getKey(s.getItem()).toString());
+        }
         if (input.size() != 9) shape.add("#" + input.width());
         Long key = shapes.get(shape);
         if (key!=null && key<=0) {

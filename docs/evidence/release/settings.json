@@ -1,0 +1,909 @@
+{
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "cases": [
+    {
+      "screen": "offline-640x480",
+      "scale": 2,
+      "rects": {
+        "stageSettings": [
+          208,
+          93,
+          102,
+          20
+        ],
+        "close": [
+          491,
+          93,
+          20,
+          20
+        ],
+        "jadeSettings": [
+          417,
+          136,
+          58,
+          18
+        ],
+        "reset": [
+          483,
+          136,
+          20,
+          18
+        ],
+        "speaker.1": [
+          134,
+          171,
+          19,
+          16
+        ],
+        "bar.1": [
+          216,
+          172,
+          250,
+          14
+        ],
+        "reverbStrength": [
+          216,
+          194,
+          250,
+          14
+        ],
+        "listen": [
+          134,
+          215,
+          183,
+          21
+        ],
+        "covers": [
+          323,
+          215,
+          183,
+          21
+        ],
+        "history": [
+          134,
+          240,
+          183,
+          21
+        ],
+        "sounds": [
+          323,
+          240,
+          183,
+          21
+        ],
+        "collectorJukebox": [
+          134,
+          265,
+          183,
+          21
+        ],
+        "collectorReverb": [
+          323,
+          265,
+          183,
+          21
+        ],
+        "nativeAcceleration": [
+          134,
+          290,
+          183,
+          21
+        ],
+        "pathTracing": [
+          323,
+          290,
+          183,
+          21
+        ],
+        "bassCompensation": [
+          134,
+          315,
+          183,
+          21
+        ],
+        "done": [
+          323,
+          362,
+          183,
+          21
+        ]
+      },
+      "sha256": "e6350a57a3baafcb52757f34fef4fe292509164968b8088a2a9696b056791300"
+    },
+    {
+      "screen": "offline-320x240",
+      "scale": 4,
+      "rects": {
+        "stageSettings": [
+          92,
+          11,
+          102,
+          20
+        ],
+        "close": [
+          287,
+          11,
+          20,
+          20
+        ],
+        "jadeSettings": [
+          234,
+          45,
+          37,
+          18
+        ],
+        "reset": [
+          279,
+          45,
+          20,
+          18
+        ],
+        "speaker.1": [
+          18,
+          71,
+          19,
+          16
+        ],
+        "bar.1": [
+          100,
+          72,
+          162,
+          14
+        ],
+        "reverbStrength": [
+          100,
+          89,
+          162,
+          14
+        ],
+        "listen": [
+          18,
+          106,
+          139,
+          15
+        ],
+        "covers": [
+          163,
+          106,
+          139,
+          15
+        ],
+        "history": [
+          18,
+          123,
+          139,
+          15
+        ],
+        "sounds": [
+          163,
+          123,
+          139,
+          15
+        ],
+        "collectorJukebox": [
+          18,
+          140,
+          139,
+          15
+        ],
+        "collectorReverb": [
+          163,
+          140,
+          139,
+          15
+        ],
+        "nativeAcceleration": [
+          18,
+          157,
+          139,
+          15
+        ],
+        "pathTracing": [
+          163,
+          157,
+          139,
+          15
+        ],
+        "bassCompensation": [
+          18,
+          174,
+          139,
+          15
+        ],
+        "done": [
+          163,
+          206,
+          139,
+          21
+        ]
+      },
+      "sha256": "bac4f2a2abdddcc7d2f8c0f71bb5bcd301b4049a45fb0cc35939d745037a5d67"
+    },
+    {
+      "screen": "offline-427x320",
+      "scale": 3,
+      "rects": {
+        "stageSettings": [
+          101,
+          13,
+          102,
+          20
+        ],
+        "close": [
+          384,
+          13,
+          20,
+          20
+        ],
+        "jadeSettings": [
+          310,
+          56,
+          58,
+          18
+        ],
+        "reset": [
+          376,
+          56,
+          20,
+          18
+        ],
+        "speaker.1": [
+          27,
+          91,
+          19,
+          16
+        ],
+        "bar.1": [
+          109,
+          92,
+          250,
+          14
+        ],
+        "reverbStrength": [
+          109,
+          114,
+          250,
+          14
+        ],
+        "listen": [
+          27,
+          135,
+          183,
+          21
+        ],
+        "covers": [
+          216,
+          135,
+          183,
+          21
+        ],
+        "history": [
+          27,
+          160,
+          183,
+          21
+        ],
+        "sounds": [
+          216,
+          160,
+          183,
+          21
+        ],
+        "collectorJukebox": [
+          27,
+          185,
+          183,
+          21
+        ],
+        "collectorReverb": [
+          216,
+          185,
+          183,
+          21
+        ],
+        "nativeAcceleration": [
+          27,
+          210,
+          183,
+          21
+        ],
+        "pathTracing": [
+          216,
+          210,
+          183,
+          21
+        ],
+        "bassCompensation": [
+          27,
+          235,
+          183,
+          21
+        ],
+        "done": [
+          216,
+          282,
+          183,
+          21
+        ]
+      },
+      "sha256": "d7563baaa8fdc1dea8504982ca0f867c5b98e08738e67ffe29cc5b7bf230fc5f"
+    },
+    {
+      "screen": "online-640x480",
+      "scale": 2,
+      "rects": {
+        "stageSettings": [
+          208,
+          93,
+          102,
+          20
+        ],
+        "close": [
+          491,
+          93,
+          20,
+          20
+        ],
+        "jadeSettings": [
+          417,
+          136,
+          58,
+          18
+        ],
+        "reset": [
+          483,
+          136,
+          20,
+          18
+        ],
+        "speaker.1": [
+          134,
+          171,
+          19,
+          16
+        ],
+        "bar.1": [
+          216,
+          172,
+          250,
+          14
+        ],
+        "reverbStrength": [
+          216,
+          194,
+          250,
+          14
+        ],
+        "listen": [
+          134,
+          215,
+          183,
+          21
+        ],
+        "covers": [
+          323,
+          215,
+          183,
+          21
+        ],
+        "history": [
+          134,
+          240,
+          183,
+          21
+        ],
+        "sounds": [
+          323,
+          240,
+          183,
+          21
+        ],
+        "collectorJukebox": [
+          134,
+          265,
+          183,
+          21
+        ],
+        "collectorReverb": [
+          323,
+          265,
+          183,
+          21
+        ],
+        "nativeAcceleration": [
+          134,
+          290,
+          183,
+          21
+        ],
+        "pathTracing": [
+          323,
+          290,
+          183,
+          21
+        ],
+        "bassCompensation": [
+          134,
+          315,
+          183,
+          21
+        ],
+        "admin": [
+          134,
+          362,
+          183,
+          21
+        ],
+        "done": [
+          323,
+          362,
+          183,
+          21
+        ]
+      },
+      "sha256": "68d02947480f7aa6c50031af2d2fe7aa58cfd1c653bd8605f05c682b9c7deeba"
+    },
+    {
+      "screen": "online-320x240",
+      "scale": 4,
+      "rects": {
+        "stageSettings": [
+          92,
+          11,
+          102,
+          20
+        ],
+        "close": [
+          287,
+          11,
+          20,
+          20
+        ],
+        "jadeSettings": [
+          234,
+          45,
+          37,
+          18
+        ],
+        "reset": [
+          279,
+          45,
+          20,
+          18
+        ],
+        "speaker.1": [
+          18,
+          71,
+          19,
+          16
+        ],
+        "bar.1": [
+          100,
+          72,
+          162,
+          14
+        ],
+        "reverbStrength": [
+          100,
+          89,
+          162,
+          14
+        ],
+        "listen": [
+          18,
+          106,
+          139,
+          15
+        ],
+        "covers": [
+          163,
+          106,
+          139,
+          15
+        ],
+        "history": [
+          18,
+          123,
+          139,
+          15
+        ],
+        "sounds": [
+          163,
+          123,
+          139,
+          15
+        ],
+        "collectorJukebox": [
+          18,
+          140,
+          139,
+          15
+        ],
+        "collectorReverb": [
+          163,
+          140,
+          139,
+          15
+        ],
+        "nativeAcceleration": [
+          18,
+          157,
+          139,
+          15
+        ],
+        "pathTracing": [
+          163,
+          157,
+          139,
+          15
+        ],
+        "bassCompensation": [
+          18,
+          174,
+          139,
+          15
+        ],
+        "admin": [
+          18,
+          206,
+          139,
+          21
+        ],
+        "done": [
+          163,
+          206,
+          139,
+          21
+        ]
+      },
+      "sha256": "654c87436ee93dd3e14057bee6de943865c11e566706e092a367f51b417ea381"
+    },
+    {
+      "screen": "online-427x320",
+      "scale": 3,
+      "rects": {
+        "stageSettings": [
+          101,
+          13,
+          102,
+          20
+        ],
+        "close": [
+          384,
+          13,
+          20,
+          20
+        ],
+        "jadeSettings": [
+          310,
+          56,
+          58,
+          18
+        ],
+        "reset": [
+          376,
+          56,
+          20,
+          18
+        ],
+        "speaker.1": [
+          27,
+          91,
+          19,
+          16
+        ],
+        "bar.1": [
+          109,
+          92,
+          250,
+          14
+        ],
+        "reverbStrength": [
+          109,
+          114,
+          250,
+          14
+        ],
+        "listen": [
+          27,
+          135,
+          183,
+          21
+        ],
+        "covers": [
+          216,
+          135,
+          183,
+          21
+        ],
+        "history": [
+          27,
+          160,
+          183,
+          21
+        ],
+        "sounds": [
+          216,
+          160,
+          183,
+          21
+        ],
+        "collectorJukebox": [
+          27,
+          185,
+          183,
+          21
+        ],
+        "collectorReverb": [
+          216,
+          185,
+          183,
+          21
+        ],
+        "nativeAcceleration": [
+          27,
+          210,
+          183,
+          21
+        ],
+        "pathTracing": [
+          216,
+          210,
+          183,
+          21
+        ],
+        "bassCompensation": [
+          27,
+          235,
+          183,
+          21
+        ],
+        "admin": [
+          27,
+          282,
+          183,
+          21
+        ],
+        "done": [
+          216,
+          282,
+          183,
+          21
+        ]
+      },
+      "sha256": "771fdf0eb486351e6deccdba82a29f62bbc40c6364d62090efcd89880db0322b"
+    },
+    {
+      "screen": "offline-427x300",
+      "scale": 3,
+      "rects": {
+        "stageSettings": [
+          101,
+          11,
+          102,
+          20
+        ],
+        "close": [
+          384,
+          11,
+          20,
+          20
+        ],
+        "jadeSettings": [
+          310,
+          52,
+          58,
+          18
+        ],
+        "reset": [
+          376,
+          52,
+          20,
+          18
+        ],
+        "speaker.1": [
+          27,
+          85,
+          19,
+          16
+        ],
+        "bar.1": [
+          109,
+          86,
+          250,
+          14
+        ],
+        "reverbStrength": [
+          109,
+          107,
+          250,
+          14
+        ],
+        "listen": [
+          27,
+          127,
+          183,
+          20
+        ],
+        "covers": [
+          216,
+          127,
+          183,
+          20
+        ],
+        "history": [
+          27,
+          150,
+          183,
+          20
+        ],
+        "sounds": [
+          216,
+          150,
+          183,
+          20
+        ],
+        "collectorJukebox": [
+          27,
+          173,
+          183,
+          20
+        ],
+        "collectorReverb": [
+          216,
+          173,
+          183,
+          20
+        ],
+        "nativeAcceleration": [
+          27,
+          196,
+          183,
+          20
+        ],
+        "pathTracing": [
+          216,
+          196,
+          183,
+          20
+        ],
+        "bassCompensation": [
+          27,
+          219,
+          183,
+          20
+        ],
+        "done": [
+          216,
+          265,
+          183,
+          21
+        ]
+      },
+      "sha256": "6e3c0ed9faf9073c8b458cfb979d00e2e2fc08d81f29a3b09bf8ba8bfcd306ca"
+    },
+    {
+      "screen": "online-427x300",
+      "scale": 3,
+      "rects": {
+        "stageSettings": [
+          101,
+          11,
+          102,
+          20
+        ],
+        "close": [
+          384,
+          11,
+          20,
+          20
+        ],
+        "jadeSettings": [
+          310,
+          52,
+          58,
+          18
+        ],
+        "reset": [
+          376,
+          52,
+          20,
+          18
+        ],
+        "speaker.1": [
+          27,
+          85,
+          19,
+          16
+        ],
+        "bar.1": [
+          109,
+          86,
+          250,
+          14
+        ],
+        "reverbStrength": [
+          109,
+          107,
+          250,
+          14
+        ],
+        "listen": [
+          27,
+          127,
+          183,
+          20
+        ],
+        "covers": [
+          216,
+          127,
+          183,
+          20
+        ],
+        "history": [
+          27,
+          150,
+          183,
+          20
+        ],
+        "sounds": [
+          216,
+          150,
+          183,
+          20
+        ],
+        "collectorJukebox": [
+          27,
+          173,
+          183,
+          20
+        ],
+        "collectorReverb": [
+          216,
+          173,
+          183,
+          20
+        ],
+        "nativeAcceleration": [
+          27,
+          196,
+          183,
+          20
+        ],
+        "pathTracing": [
+          216,
+          196,
+          183,
+          20
+        ],
+        "bassCompensation": [
+          27,
+          219,
+          183,
+          20
+        ],
+        "admin": [
+          27,
+          265,
+          183,
+          21
+        ],
+        "done": [
+          216,
+          265,
+          183,
+          21
+        ]
+      },
+      "sha256": "ec45c61daad86800d523610121f6d79f4735408ec1ee75fa81c72fc188555d3a"
+    }
+  ],
+  "checks": [
+    "960px window, navigation pixels identical offline and online, both pages have disjoint controls",
+    "960px window, both sliders, speaker and bottom switch work and reset without media requests",
+    "900px window, navigation pixels identical offline and online, both pages have disjoint controls",
+    "900px window, both sliders, speaker and bottom switch work and reset without media requests"
+  ]
+}

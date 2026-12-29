@@ -33,7 +33,7 @@ public final class JeiProbe implements IModPlugin {
             var id=Long.parseLong(args.substring(7));
             var item = switch((int)id) {
                 case 0 -> new ItemStack(CloudVinyl.BLANK);
-                case -1,-2,-3 -> new ItemStack(BaseRecipe.of(id).item());
+                case -1,-2,-3,-4,-5 -> new ItemStack(BaseRecipe.of(id).item());
                 default -> new Disc(CloudClientData.song(id),true).stack();
             };
             var focus=runtime.getJeiHelpers().getFocusFactory().createFocus(RecipeIngredientRole.OUTPUT,VanillaTypes.ITEM_STACK,item);

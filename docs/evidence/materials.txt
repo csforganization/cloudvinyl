@@ -1,19 +1,19 @@
-[cvsimaterialsear]
-[04:22:51] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900031
-[04:22:51] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900031
-[04:22:51] [/INFO]: CV_TEST HTTP /signal/900031/lossless.flac 200 id=900031
-[04:22:51] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=0 labels=0 overlay=false
-[04:22:54] [Render thread/INFO]: CV_TEST DO pathKey
-[04:22:54] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=72 labels=0 overlay=false
-[04:22:55] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=72 labels=0 overlay=false
-[04:22:55] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=85 labels=1 overlay=false
-[04:23:12] [Render thread/INFO]: CV_TEST DO pathKey
-[04:23:12] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=78 labels=1 overlay=false
-[04:23:12] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=0 labels=0 overlay=false
-[04:23:47] [Render thread/INFO]: CV_TEST DO pathKey
-[04:23:48] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=73 labels=1 overlay=false
-[04:23:50] [Render thread/INFO]: CV_TEST DO pathKey
-[04:24:00] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 414,319
-[04:24:01] [Render thread/INFO]: CV_TEST DO pathKey
-[04:24:01] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=0 labels=0 overlay=false
-[04:24:01] [Render thread/INFO]: CV_TEST DO pathKey
+[fcorematerialsear]
+[00:11:21] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900031 at=23355437
+[00:11:21] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900031 at=23355499
+[00:11:21] [/INFO]: CV_TEST HTTP /signal/900031/lossless.flac 200 id=900031 at=23355600
+[00:11:21] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=0 labels=0 overlay=false
+[00:11:24] [Render thread/INFO]: CV_TEST DO pathKey
+[00:11:24] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=72 labels=0 overlay=false
+[00:11:24] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=72 labels=0 overlay=false
+[00:11:25] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=85 labels=1 overlay=false
+[00:11:41] [Render thread/INFO]: CV_TEST DO pathKey
+[00:11:42] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=78 labels=1 overlay=false
+[00:11:42] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=0 labels=0 overlay=false
+[00:12:15] [Render thread/INFO]: CV_TEST DO pathKey
+[00:12:16] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=73 labels=1 overlay=false
+[00:12:17] [Render thread/INFO]: CV_TEST DO pathKey
+[00:12:28] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 414,300
+[00:12:29] [Render thread/INFO]: CV_TEST DO pathKey
+[00:12:29] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=0 labels=0 overlay=false
+[00:12:29] [Render thread/INFO]: CV_TEST DO pathKey

@@ -1,7 +1,7 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "instance": "cvsipermissions",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "instance": "fcorepermissions",
   "states": [
     {
       "binder": false,
@@ -66,9 +66,9 @@
     "A loaded mixed tray is checked again at start and cancellation returns the original records",
     "Started jobs finish with access disabled. Both standard records retain their different marks"
   ],
-  "blockedHint": "jade station=1 count=2 length=0 name=GuestTest loop=false text=调谐台.  已装入 2 张 · 含标准版，无法开始.  仅限典藏版唱片.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  GuestTest · 2 张唱片.  潜行空手右键取消并退回.  云胶唱片. ",
+  "blockedHint": "jade station=1 count=2 length=0 name=GuestTest loop=false text=调谐台.  已装入 2 张 · 含标准版，无法开始.  仅限典藏版唱片.  松林夜航 · 青苔电台.  GuestTest · 2 张唱片.  潜行空手右键取消并退回.  云胶唱片. ",
   "cancelled": "slot=0 id=900001 edition=true owner= loop=false code=\nslot=1 id=900001 edition=false owner= loop=false code=\ndiscs=2 hand=6",
   "bound": "slot=0 id=900001 edition=true owner= loop=false code=\nslot=1 id=900001 edition=false owner= loop=false code=\nslot=2 id=900001 edition=false owner=GuestTest loop=true code=\ndiscs=3 hand=6",
-  "grouped": "slot=0 id=900001 edition=true owner= loop=false code=\nslot=1 id=900001 edition=false owner= loop=false code=65B3801C role=MASTER\nslot=2 id=900001 edition=false owner=GuestTest loop=true code=65B3801C role=FOLLOWER\ndiscs=3 hand=6",
+  "grouped": "slot=0 id=900001 edition=true owner= loop=false code=\nslot=1 id=900001 edition=false owner= loop=false code=C25138CC role=MASTER\nslot=2 id=900001 edition=false owner=GuestTest loop=true code=C25138CC role=FOLLOWER\ndiscs=3 hand=6",
   "result": "pass"
 }

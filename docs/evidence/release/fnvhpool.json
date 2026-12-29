@@ -1,0 +1,249 @@
+{
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "checks": [
+    "analytic: far water, plain and stained glass, close glass and water, half pane, multiple layers, wall and recovery",
+    "layered: far water, plain and stained glass, close glass and water, half pane, multiple layers, wall and recovery"
+  ],
+  "views": {
+    "dry": {
+      "analytic": {
+        "red": 72.95,
+        "upper": 72.35,
+        "lower": 61.96,
+        "background": [
+          18.96,
+          19.23,
+          21.4
+        ]
+      },
+      "layered": {
+        "red": 52.02,
+        "upper": 46.46,
+        "lower": 37.21,
+        "background": [
+          18.96,
+          19.23,
+          21.4
+        ]
+      }
+    },
+    "pond": {
+      "analytic": {
+        "red": 72.98,
+        "upper": 73.27,
+        "lower": 61.75,
+        "background": [
+          13.7,
+          14.57,
+          17.04
+        ]
+      },
+      "layered": {
+        "red": 53.23,
+        "upper": 46.94,
+        "lower": 37.42,
+        "background": [
+          13.7,
+          14.57,
+          17.04
+        ]
+      }
+    },
+    "window": {
+      "analytic": {
+        "red": 73.0,
+        "upper": 74.25,
+        "lower": 61.61,
+        "background": [
+          18.83,
+          19.49,
+          21.7
+        ]
+      },
+      "layered": {
+        "red": 52.02,
+        "upper": 46.41,
+        "lower": 37.15,
+        "background": [
+          18.83,
+          19.49,
+          21.7
+        ]
+      }
+    },
+    "stained": {
+      "analytic": {
+        "red": 73.06,
+        "upper": 74.55,
+        "lower": 61.52,
+        "background": [
+          15.85,
+          16.99,
+          19.37
+        ]
+      },
+      "layered": {
+        "red": 52.72,
+        "upper": 47.05,
+        "lower": 37.14,
+        "background": [
+          15.85,
+          16.99,
+          19.37
+        ]
+      }
+    },
+    "front": {
+      "analytic": {
+        "red": 41.06,
+        "upper": 41.74,
+        "lower": 33.98,
+        "background": [
+          13.54,
+          14.95,
+          17.12
+        ]
+      },
+      "layered": {
+        "red": 30.83,
+        "upper": 27.48,
+        "lower": 22.21,
+        "background": [
+          13.54,
+          14.95,
+          17.12
+        ]
+      }
+    },
+    "both": {
+      "analytic": {
+        "red": 41.07,
+        "upper": 41.74,
+        "lower": 33.98,
+        "background": [
+          10.43,
+          12.21,
+          14.86
+        ]
+      },
+      "layered": {
+        "red": 31.36,
+        "upper": 27.65,
+        "lower": 22.41,
+        "background": [
+          10.43,
+          12.21,
+          14.86
+        ]
+      }
+    },
+    "edge": {
+      "analytic": {
+        "red": 64.59,
+        "upper": 41.46,
+        "lower": 61.5,
+        "background": [
+          12.63,
+          13.76,
+          16.27
+        ]
+      },
+      "layered": {
+        "red": 47.36,
+        "upper": 27.61,
+        "lower": 37.57,
+        "background": [
+          12.63,
+          13.76,
+          16.27
+        ]
+      }
+    },
+    "waterfront": {
+      "analytic": {
+        "red": 41.19,
+        "upper": 41.14,
+        "lower": 34.05,
+        "background": [
+          6.83,
+          8.47,
+          11.24
+        ]
+      },
+      "layered": {
+        "red": 32.09,
+        "upper": 28.16,
+        "lower": 22.51,
+        "background": [
+          6.83,
+          8.47,
+          11.24
+        ]
+      }
+    },
+    "wall": {
+      "analytic": {
+        "red": 0.0,
+        "upper": 0.02,
+        "lower": 0.0,
+        "background": [
+          10.29,
+          10.61,
+          11.85
+        ]
+      },
+      "layered": {
+        "red": 0.0,
+        "upper": 0.0,
+        "lower": 0.0,
+        "background": [
+          10.29,
+          10.61,
+          11.85
+        ]
+      }
+    },
+    "restored": {
+      "analytic": {
+        "red": 72.99,
+        "upper": 71.33,
+        "lower": 61.97,
+        "background": [
+          19.01,
+          19.28,
+          21.44
+        ]
+      },
+      "layered": {
+        "red": 51.98,
+        "upper": 46.41,
+        "lower": 37.15,
+        "background": [
+          19.01,
+          19.28,
+          21.44
+        ]
+      }
+    }
+  },
+  "backend": {
+    "api": "Vulkan",
+    "driver": "1.4.357 NVIDIA 620.73.04"
+  },
+  "pack": {
+    "name": "ComplementaryReimagined_r5.10.1.zip",
+    "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928"
+  },
+  "mods": {
+    "sodium": "0.9.2+mc26.2",
+    "vitrail": "0.13.0-beta"
+  },
+  "improvedTransparency": false,
+  "requests": {
+    "/api/v3/song/detail": 1,
+    "/api/song/enhance/player/url": 1,
+    "/signal/900001": 1
+  }
+}

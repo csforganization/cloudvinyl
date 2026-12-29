@@ -21,11 +21,11 @@ def server(versions):
         assert result.returncode!=0 and 'cloudvinyl' in text and 'requires version 0.19.3 or later' in text,text[-1300:]
         row.update(result='expected rejection')
     else:
-        assert result.returncode==0 and 'All 22 required tests passed' in text and 'fabric-api '+api in text,text[-1800:]
+        assert result.returncode==0 and 'All 38 required tests passed' in text and 'fabric-api '+api in text,text[-1800:]
         tree=ET.parse(d/'report.xml')
         cases=tree.findall('.//testcase')
         own=[c for c in cases if c.attrib['name'].startswith('cloudvinyl_test:')]
-        assert len(own)==21 and len(cases)==22 and all(len(c)==0 for c in cases)
+        assert len(own)==37 and len(cases)==38 and all(len(c)==0 for c in cases)
         row.update(result='pass',cloudvinyl=len(own),total=len(cases))
     print(row,flush=True)
     return row

@@ -1,26 +1,28 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.RoomReverbTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:46.896Z" time="0.236">
+<testsuite name="dev.limao.cloudvinyl.client.RoomReverbTest" tests="22" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:46:08.856Z" time="0.267">
   <properties />
-  <testcase name="hallHasAnAudibleDiffuseReturnAtCloseRangeWithoutChangingTheAttack()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.011" />
-  <testcase name="tunnelHasAudibleLongitudinalRepeatsAndCaveAnIrregularLateCluster()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.018" />
-  <testcase name="disablingReleasesHistoryWithoutChangingTheSharedPageOrAnotherVoice()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.003" />
+  <testcase name="hallHasAnAudibleDiffuseReturnAtCloseRangeWithoutChangingTheAttack()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.008" />
+  <testcase name="tunnelHasAudibleLongitudinalRepeatsAndCaveAnIrregularLateCluster()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.014" />
+  <testcase name="disablingReleasesHistoryWithoutChangingTheSharedPageOrAnotherVoice()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.002" />
   <testcase name="hallSurvivesSkylightChandelierSmallDoorAndHighWindows()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.001" />
-  <testcase name="highListenerSeesTheWholeHallBesideUnderAndInFrontOfASuspendedRecord()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.021" />
+  <testcase name="shorterPagesKeepBothEarlyArrivalsUntilThePreviousFadeCompletes()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.138" />
+  <testcase name="highListenerSeesTheWholeHallBesideUnderAndInFrontOfASuspendedRecord()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.01" />
   <testcase name="cornersKeepTheirHallWhileSideWallArrivalsMoveCloser()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.001" />
-  <testcase name="hallHasDistinctEarlyReflectionsAndASmoothLateDecay()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.025" />
-  <testcase name="outdoorsKeepsTheDirectSoundAndHasNoRoomTail()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.016" />
+  <testcase name="hallHasDistinctEarlyReflectionsAndASmoothLateDecay()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.012" />
+  <testcase name="outdoorsKeepsTheDirectSoundAndHasNoRoomTail()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.007" />
   <testcase name="disabledStrengthAndUnloadedAirAreExactlyDry()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.001" />
-  <testcase name="fullScaleSignalsDoNotWrapAndPartialBuffersKeepTheirTail()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.013" />
+  <testcase name="fullScaleSignalsDoNotWrapAndPartialBuffersKeepTheirTail()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.008" />
+  <testcase name="aClosingWallDoesNotWaitForAPendingReflection()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.002" />
   <testcase name="anEmbeddedRecordSamplesTheAirAtItsExposedFaceWithoutMovingTheSource()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.001" />
   <testcase name="listenerDistanceAndMaterialsChangeTheProfile()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.0" />
-  <testcase name="clientProbesStopAtUnloadedChunksAndHaveStrictBounds()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.002" />
+  <testcase name="clientProbesStopAtUnloadedChunksAndHaveStrictBounds()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.001" />
   <testcase name="unavailableFloorDoesNotProbePastMissingWorldOrFakeAShortCeiling()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.0" />
-  <testcase name="impulseStaysAtItsPositionWithDecayingReflections()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.085" />
+  <testcase name="impulseStaysAtItsPositionWithDecayingReflections()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.041" />
   <testcase name="aRoofWithFourIsolatedPostsIsNotAnEnclosedRoom()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.001" />
   <testcase name="naturalRoofThicknessAndShapeMatterMoreThanAltitude()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.001" />
-  <testcase name="environmentCrossfadeDoesNotStepAtPageBoundaries()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.014" />
-  <testcase name="immersionFiltersTheDirectHighEndWithoutMutingTheBass()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.006" />
-  <testcase name="caveSurveyAtTheEmitterReachesTheSameWallsAsTheListener()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.001" />
+  <testcase name="environmentCrossfadeDoesNotStepAtPageBoundaries()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.008" />
+  <testcase name="immersionFiltersTheDirectHighEndWithoutMutingTheBass()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.003" />
+  <testcase name="caveSurveyAtTheEmitterReachesTheSameWallsAsTheListener()" classname="dev.limao.cloudvinyl.client.RoomReverbTest" time="0.0" />
   <system-out />
   <system-err />
 </testsuite>

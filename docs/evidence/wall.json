@@ -1,8 +1,8 @@
 {
-  "instance": "cvsiwall",
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "testSha256": "437fe1fa0628a14adb567384509c665cb1a76490cf8cca81c38886a75931badc",
+  "instance": "fcorewall",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
   "directional": false,
   "fixture": "anoisesrc=d=100:sample_rate=48000:amplitude=0.21:seed=765864:color=white",
   "signalSha256": "b88769cf74dc2d5adf8317772773394298cc33e9c45d8eb5bbdf9801ac1ba4f8",
@@ -12,10 +12,10 @@
       "absorption": 0.0,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 239960,
+      "bytes": 281096,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 1.0,
       "directHF": 1.0,
       "dsp": true,
@@ -56,7 +56,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 2637,
+      "position": 2977,
       "processedSpace": "HALL",
       "radius": 11.056871155243348,
       "reason": "",
@@ -89,14 +89,14 @@
         "directHz": 1650.0
       },
       "route": "DIRECT",
-      "session": 1100068421,
-      "sourceSample": 143884026,
+      "session": 1118265177,
+      "sourceSample": 24242171,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 0.0,
-      "window": 914693627,
+      "window": 360148500,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -105,10 +105,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 620496,
+      "bytes": 665032,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 0.43340746,
       "directHF": 0.24821459,
       "dsp": true,
@@ -149,7 +149,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 6610,
+      "position": 6997,
       "processedSpace": "HALL",
       "radius": 11.056871155243348,
       "reason": "",
@@ -182,14 +182,14 @@
         "directHz": 1611.1903
       },
       "route": "TRANSMITTED",
-      "session": 1100068421,
-      "sourceSample": 143886190,
+      "session": 1118265177,
+      "sourceSample": 24244963,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0051701,
-      "window": 914693627,
+      "window": 360148500,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -198,10 +198,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 1004432,
+      "bytes": 1042112,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 0.18784203,
       "directHF": 0.06161048,
       "dsp": true,
@@ -242,7 +242,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 10600,
+      "position": 10974,
       "processedSpace": "HALL",
       "radius": 11.056871155243348,
       "reason": "",
@@ -275,14 +275,14 @@
         "directHz": 1139.2836
       },
       "route": "TRANSMITTED",
-      "session": 1100068421,
-      "sourceSample": 143890134,
+      "session": 1118265177,
+      "sourceSample": 24248687,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 2.0103402,
-      "window": 914693627,
+      "window": 360148500,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -291,10 +291,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 1407264,
+      "bytes": 1460328,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 0.08141213,
       "directHF": 0.015292619,
       "dsp": true,
@@ -335,7 +335,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 14701,
+      "position": 15315,
       "processedSpace": "ROOM",
       "radius": 11.056871155243348,
       "reason": "",
@@ -368,14 +368,14 @@
         "directHz": 930.2212
       },
       "route": "TRANSMITTED",
-      "session": 1100068421,
-      "sourceSample": 143893976,
+      "session": 1118265177,
+      "sourceSample": 24255025,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 3.0155103,
-      "window": 914693627,
+      "window": 360148500,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -384,10 +384,10 @@
       "absorption": 0.050000004,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 1777504,
+      "bytes": 1871688,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 0.0066279355,
       "directHF": 0.00023386421,
       "dsp": true,
@@ -428,7 +428,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 18707,
+      "position": 19612,
       "processedSpace": "TUNNEL",
       "radius": 11.056871155243348,
       "reason": "",
@@ -461,14 +461,14 @@
         "directHz": 657.7657
       },
       "route": "TRANSMITTED",
-      "session": 1100068421,
-      "sourceSample": 143898232,
+      "session": 1118265177,
+      "sourceSample": 24259277,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 6.0310206,
-      "window": 914693627,
+      "window": 360148500,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -477,10 +477,10 @@
       "absorption": 0.0,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 2168296,
+      "bytes": 2296760,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 1.0,
       "directHF": 1.0,
       "dsp": true,
@@ -521,7 +521,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 22770,
+      "position": 24014,
       "processedSpace": "HALL",
       "radius": 11.056871155243348,
       "reason": "",
@@ -554,14 +554,14 @@
         "directHz": 1650.0
       },
       "route": "DIRECT",
-      "session": 1100068421,
-      "sourceSample": 143902258,
+      "session": 1118265177,
+      "sourceSample": 24263651,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 0.0,
-      "window": 914693627,
+      "window": 360148500,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -570,10 +570,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 2595128,
+      "bytes": 2714976,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 0.43340746,
       "directHF": 0.24821459,
       "dsp": true,
@@ -589,9 +589,9 @@
         -8.5
       ],
       "located": [
-        3.3603571112293698,
-        -59.46331535565306,
-        2.125402817213539
+        3.360357111237236,
+        -59.463315355652846,
+        2.1254028172114428
       ],
       "loss": 0.7517854,
       "materialRoom": {
@@ -614,7 +614,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 27198,
+      "position": 28334,
       "processedSpace": "HALL",
       "radius": 11.056871155243346,
       "reason": "",
@@ -647,14 +647,14 @@
         "directHz": 1611.1903
       },
       "route": "EDGE",
-      "session": 1100068421,
-      "sourceSample": 143906730,
+      "session": 1118265177,
+      "sourceSample": 24266225,
       "steer": 0.77182406,
       "virtualX": 3.5,
       "virtualY": -59.24545454437082,
       "virtualZ": -0.015000000000000013,
       "wallMetres": 1.0051701,
-      "window": 914693627,
+      "window": 360148500,
       "x": 3.5,
       "y": -59.24545454437082,
       "z": -0.015000000000000013
@@ -663,10 +663,10 @@
       "absorption": 0.05,
       "backend": "Java",
       "bitrate": 999000,
-      "bytes": 3095656,
+      "bytes": 3189792,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 0.08141213,
       "directHF": 0.015292619,
       "dsp": true,
@@ -707,7 +707,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 32378,
+      "position": 33284,
       "processedSpace": "ROOM",
       "radius": 11.056871155243348,
       "reason": "",
@@ -740,14 +740,14 @@
         "directHz": 930.2212
       },
       "route": "TRANSMITTED",
-      "session": 1100068421,
-      "sourceSample": 143913148,
+      "session": 1118265177,
+      "sourceSample": 24272350,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 3.0155103,
-      "window": 914693627,
+      "window": 360148500,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -755,10 +755,10 @@
     "off": {
       "backend": "Java",
       "bitrate": 999000,
-      "bytes": 3655624,
+      "bytes": 3673192,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "dsp": true,
       "failed": false,
       "id": 900031,
@@ -792,7 +792,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 37931,
+      "position": 38002,
       "processedSpace": "ROOM",
       "radius": 11.056871155243348,
       "reason": "",
@@ -821,18 +821,18 @@
         "directGain": 1.0,
         "directHz": 1650.0
       },
-      "session": 1100068421,
-      "sourceSample": 143917838,
-      "window": 914693627
+      "session": 1118265177,
+      "sourceSample": 24277006,
+      "window": 360148500
     },
     "restored3": {
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 4172760,
+      "bytes": 4156608,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 0.08141213,
       "directHF": 0.015292619,
       "dsp": true,
@@ -873,7 +873,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 43707,
+      "position": 43419,
       "processedSpace": "ROOM",
       "radius": 11.056871155243348,
       "reason": "",
@@ -906,14 +906,14 @@
         "directHz": 930.2212
       },
       "route": "TRANSMITTED",
-      "session": 1100068421,
-      "sourceSample": 143925123,
+      "session": 1118265177,
+      "sourceSample": 24281685,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 3.0155103,
-      "window": 914693627,
+      "window": 360148500,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -922,10 +922,10 @@
       "absorption": 0.0,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 4594432,
+      "bytes": 4581680,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 546089625,
+      "cursor": 864388761,
       "directGain": 1.0,
       "directHF": 1.0,
       "dsp": true,
@@ -966,7 +966,7 @@
         }
       },
       "physical": 11.056871155243348,
-      "position": 47789,
+      "position": 47781,
       "processedSpace": "HALL",
       "radius": 11.056871155243348,
       "reason": "",
@@ -999,14 +999,14 @@
         "directHz": 1650.0
       },
       "route": "DIRECT",
-      "session": 1100068421,
-      "sourceSample": 143927196,
+      "session": 1118265177,
+      "sourceSample": 24287418,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 0.0,
-      "window": 914693627,
+      "window": 360148500,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -1015,18 +1015,18 @@
   "levels": {
     "air": {
       "frames": 69632,
-      "rms": 1995.78,
+      "rms": 1996.62,
       "stereo": [
-        1995.78,
-        1995.78
+        1996.62,
+        1996.62
       ],
       "panDb": 0.0,
-      "highLowDb": -1.47,
-      "minRms": 1967.63,
+      "highLowDb": -1.24,
+      "minRms": 1969.42,
       "spectrum": {
-        "bass": 96.957,
-        "middle": 96.345,
-        "treble": 95.371
+        "bass": 96.404,
+        "middle": 96.246,
+        "treble": 95.332
       },
       "deltaDb": {
         "bass": 0.0,
@@ -1036,223 +1036,223 @@
       }
     },
     "stone1": {
-      "frames": 69632,
-      "rms": 273.58,
+      "frames": 71680,
+      "rms": 273.78,
       "stereo": [
-        273.58,
-        273.58
+        273.78,
+        273.78
       ],
       "panDb": 0.0,
-      "highLowDb": -9.94,
-      "minRms": 263.06,
+      "highLowDb": -10.29,
+      "minRms": 261.69,
       "spectrum": {
-        "bass": 87.459,
-        "middle": 84.12,
-        "treble": 75.956
+        "bass": 87.517,
+        "middle": 83.927,
+        "treble": 75.907
       },
       "deltaDb": {
-        "bass": -9.5,
-        "middle": -12.22,
-        "treble": -19.41,
+        "bass": -8.89,
+        "middle": -12.32,
+        "treble": -19.42,
         "rms": -17.26
       }
     },
     "stone2": {
       "frames": 69632,
-      "rms": 71.89,
+      "rms": 72.24,
       "stereo": [
-        71.89,
-        71.89
+        72.24,
+        72.24
       ],
       "panDb": 0.0,
-      "highLowDb": -21.26,
-      "minRms": 68.47,
+      "highLowDb": -21.49,
+      "minRms": 68.27,
       "spectrum": {
-        "bass": 80.51,
-        "middle": 74.615,
-        "treble": 56.624
+        "bass": 80.043,
+        "middle": 74.408,
+        "treble": 56.541
       },
       "deltaDb": {
-        "bass": -16.45,
-        "middle": -21.73,
-        "treble": -38.75,
-        "rms": -28.87
+        "bass": -16.36,
+        "middle": -21.84,
+        "treble": -38.79,
+        "rms": -28.83
       }
     },
     "stone3": {
       "frames": 69632,
-      "rms": 27.99,
+      "rms": 27.87,
       "stereo": [
-        27.99,
-        27.99
+        27.87,
+        27.87
       ],
       "panDb": 0.0,
-      "highLowDb": -31.8,
-      "minRms": 25.73,
+      "highLowDb": -31.19,
+      "minRms": 25.18,
       "spectrum": {
-        "bass": 73.643,
-        "middle": 65.474,
-        "treble": 38.489
+        "bass": 73.467,
+        "middle": 65.535,
+        "treble": 38.54
       },
       "deltaDb": {
-        "bass": -23.31,
-        "middle": -30.87,
-        "treble": -56.88,
-        "rms": -37.06
+        "bass": -22.94,
+        "middle": -30.71,
+        "treble": -56.79,
+        "rms": -37.1
       }
     },
     "stone6": {
       "frames": 69632,
-      "rms": 1.82,
+      "rms": 1.8,
       "stereo": [
-        1.82,
-        1.82
+        1.8,
+        1.8
       ],
       "panDb": 0.0,
-      "highLowDb": -26.33,
-      "minRms": 1.62,
+      "highLowDb": -26.39,
+      "minRms": 1.56,
       "spectrum": {
-        "bass": 49.919,
-        "middle": 39.638,
-        "treble": 19.407
+        "bass": 49.071,
+        "middle": 39.721,
+        "treble": 19.474
       },
       "deltaDb": {
-        "bass": -47.04,
-        "middle": -56.71,
-        "treble": -75.96,
-        "rms": -60.8
+        "bass": -47.33,
+        "middle": -56.52,
+        "treble": -75.86,
+        "rms": -60.9
       }
     },
     "bore": {
       "frames": 69632,
-      "rms": 1999.22,
+      "rms": 1992.84,
       "stereo": [
-        1999.22,
-        1999.22
+        1992.84,
+        1992.84
       ],
       "panDb": 0.0,
-      "highLowDb": -0.8,
-      "minRms": 1973.1,
+      "highLowDb": -0.81,
+      "minRms": 1964.72,
       "spectrum": {
-        "bass": 96.552,
-        "middle": 96.1,
-        "treble": 95.552
+        "bass": 96.812,
+        "middle": 96.11,
+        "treble": 95.342
       },
       "deltaDb": {
-        "bass": -0.4,
-        "middle": -0.25,
-        "treble": 0.18,
-        "rms": 0.01
+        "bass": 0.41,
+        "middle": -0.14,
+        "treble": 0.01,
+        "rms": -0.02
       }
     },
     "side": {
       "frames": 69632,
-      "rms": 1049.84,
+      "rms": 1050.12,
       "stereo": [
-        1323.09,
-        673.62
+        1323.44,
+        673.79
       ],
       "panDb": -5.86,
-      "highLowDb": -4.84,
-      "minRms": 1013.75,
+      "highLowDb": -4.93,
+      "minRms": 1028.57,
       "spectrum": {
-        "bass": 94.697,
-        "middle": 94.02,
-        "treble": 89.746
+        "bass": 95.057,
+        "middle": 93.952,
+        "treble": 89.709
       },
       "deltaDb": {
-        "bass": -2.26,
-        "middle": -2.33,
+        "bass": -1.35,
+        "middle": -2.29,
         "treble": -5.62,
         "rms": -5.58
       }
     },
     "java3": {
       "frames": 69632,
-      "rms": 27.88,
+      "rms": 27.26,
       "stereo": [
-        27.88,
-        27.88
+        27.26,
+        27.26
       ],
       "panDb": 0.0,
-      "highLowDb": -31.44,
-      "minRms": 25.68,
+      "highLowDb": -31.23,
+      "minRms": 24.53,
       "spectrum": {
-        "bass": 72.869,
-        "middle": 65.59,
-        "treble": 38.593
+        "bass": 72.863,
+        "middle": 65.37,
+        "treble": 38.607
       },
       "deltaDb": {
-        "bass": -24.09,
-        "middle": -30.75,
-        "treble": -56.78,
-        "rms": -37.1
+        "bass": -23.54,
+        "middle": -30.88,
+        "treble": -56.72,
+        "rms": -37.3
       }
     },
     "off": {
       "frames": 69632,
-      "rms": 1975.27,
+      "rms": 1974.37,
       "stereo": [
-        1975.27,
-        1975.27
+        1974.37,
+        1974.37
       ],
       "panDb": 0.0,
-      "highLowDb": -0.02,
-      "minRms": 1934.35,
+      "highLowDb": -0.14,
+      "minRms": 1950.16,
       "spectrum": {
-        "bass": 94.42,
-        "middle": 95.41,
-        "treble": 95.545
+        "bass": 95.225,
+        "middle": 95.563,
+        "treble": 95.442
       },
       "deltaDb": {
-        "bass": -2.54,
-        "middle": -0.94,
-        "treble": 0.17,
-        "rms": -0.09
+        "bass": -1.18,
+        "middle": -0.68,
+        "treble": 0.11,
+        "rms": -0.1
       }
     },
     "restored3": {
       "frames": 69632,
-      "rms": 27.7,
+      "rms": 27.89,
       "stereo": [
-        27.7,
-        27.7
+        27.89,
+        27.89
       ],
       "panDb": 0.0,
-      "highLowDb": -31.38,
-      "minRms": 25.94,
+      "highLowDb": -30.97,
+      "minRms": 25.59,
       "spectrum": {
-        "bass": 72.967,
-        "middle": 65.54,
-        "treble": 38.32
+        "bass": 72.302,
+        "middle": 65.335,
+        "treble": 38.559
       },
       "deltaDb": {
-        "bass": -23.99,
-        "middle": -30.8,
-        "treble": -57.05,
-        "rms": -37.15
+        "bass": -24.1,
+        "middle": -30.91,
+        "treble": -56.77,
+        "rms": -37.1
       }
     },
     "clear": {
       "frames": 69632,
-      "rms": 1995.27,
+      "rms": 1995.45,
       "stereo": [
-        1995.27,
-        1995.27
+        1995.45,
+        1995.45
       ],
       "panDb": 0.0,
       "highLowDb": -1.03,
-      "minRms": 1966.13,
+      "minRms": 1973.85,
       "spectrum": {
-        "bass": 97.38,
-        "middle": 96.385,
-        "treble": 95.43
+        "bass": 97.583,
+        "middle": 96.274,
+        "treble": 95.521
       },
       "deltaDb": {
-        "bass": 0.42,
-        "middle": 0.04,
-        "treble": 0.06,
-        "rms": -0.0
+        "bass": 1.18,
+        "middle": 0.03,
+        "treble": 0.19,
+        "rms": -0.01
       }
     }
   },

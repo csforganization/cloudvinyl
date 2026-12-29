@@ -49,7 +49,10 @@ def run(o):
         found=re.search(r'云胶同步 · [^\n]+',log)[0]
         row=re.search(r'ZstdNet · [^\n]+',log)[0]
         print(found,row)
-        assert '127.0.0.1' not in row and '客户端直连' in found
+        note='网易云与直链由客户端访问，上传文件经游戏连接读取'
+        assert '127.0.0.1' not in row+found and note in log
+        assert re.fullmatch(r'云胶同步 · [0-9]+ 台唱片机 · [0-9]+ 名范围内玩家',found)
+        report['audioSource']=note
         report['server'].append([found,row])
         return found
     def join(c,port,mode='direct',count=0):

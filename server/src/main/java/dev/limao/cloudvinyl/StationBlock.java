@@ -21,23 +21,26 @@ import net.minecraft.world.level.block.state.*;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.phys.BlockHitResult;
 
-/** Two workstations share their job lifecycle. Only running machines need a server ticker. */
+/** Three workstations share their job lifecycle. Only running machines need a server ticker. */
 public final class StationBlock extends HorizontalDirectionalBlock implements EntityBlock {
     public enum Phase implements StringRepresentable {
         EMPTY, LOADED, WORKING, READY;
         @Override public String getSerializedName() {return name().toLowerCase(java.util.Locale.ROOT);}
     }
     public static final EnumProperty<Phase> PHASE=EnumProperty.create("phase",Phase.class);
-    private static final MapCodec<StationBlock> BIND=simpleCodec(p->new StationBlock(p,false));
-    private static final MapCodec<StationBlock> TUNE=simpleCodec(p->new StationBlock(p,true));
-    private final boolean channel;
-    StationBlock(Properties props,boolean channel) {
+    public enum Kind { BINDER, CHANNEL, UNSEALER }
+    private static final MapCodec<StationBlock> BIND=simpleCodec(p->new StationBlock(p,Kind.BINDER));
+    private static final MapCodec<StationBlock> TUNE=simpleCodec(p->new StationBlock(p,Kind.CHANNEL));
+    private static final MapCodec<StationBlock> UNSEAL=simpleCodec(p->new StationBlock(p,Kind.UNSEALER));
+    private final Kind kind;
+    StationBlock(Properties props,Kind kind) {
         super(props);
-        this.channel=channel;
+        this.kind=kind;
         registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH).setValue(PHASE,Phase.EMPTY));
     }
-    public boolean channel() {return channel;}
-    @Override protected MapCodec<StationBlock> codec() {return channel?TUNE:BIND;}
+    public boolean channel() {return kind==Kind.CHANNEL;}
+    public boolean unsealer() {return kind==Kind.UNSEALER;}
+    @Override protected MapCodec<StationBlock> codec() {return channel()?TUNE:unsealer()?UNSEAL:BIND;}
     @Override public BlockEntity newBlockEntity(BlockPos pos,BlockState state) {return new StationEntity(pos,state);}
     @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> builder) {builder.add(FACING,PHASE);}
     @Override public BlockState getStateForPlacement(BlockPlaceContext ctx) {

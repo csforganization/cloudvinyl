@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.PersonalLibraryTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:44.311Z" time="0.445">
+<testsuite name="dev.limao.cloudvinyl.client.PersonalLibraryTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:46:07.241Z" time="0.057">
   <properties />
-  <testcase name="favoritesPersistInNewestFirstOrderAndStayOnThisProfile()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.396" />
-  <testcase name="historyIsDistinctAndBoundedAndReloadable()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.028" />
-  <testcase name="corruptedFileIsBackedUpBeforeAutosaving()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.008" />
+  <testcase name="favoritesPersistInNewestFirstOrderAndStayOnThisProfile()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.025" />
+  <testcase name="historyIsDistinctAndBoundedAndReloadable()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.019" />
+  <testcase name="corruptedFileIsBackedUpBeforeAutosaving()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.006" />
   <testcase name="futureSchemaIsNeverOverwritten()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.001" />
   <testcase name="duplicateWorldSourcesDoNotTouchDiskOrReorderTheList()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.001" />
-  <testcase name="removingAndClearingHistoryNeverChangesFavorites()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.002" />
-  <testcase name="storesOnlyNecessaryMetadata()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.004" />
-  <system-out>[04:09:44] [Test worker/WARN]: 个人曲库损坏，已在原目录保留备份
-[04:09:44] [Test worker/WARN]: 无法读取个人曲库，本次修改仅在内存中生效
+  <testcase name="removingAndClearingHistoryNeverChangesFavorites()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.001" />
+  <testcase name="storesOnlyNecessaryMetadata()" classname="dev.limao.cloudvinyl.client.PersonalLibraryTest" time="0.002" />
+  <system-out>[23:46:07] [Test worker/WARN]: 个人曲库损坏，已在原目录保留备份
+[23:46:07] [Test worker/WARN]: 无法读取个人曲库，本次修改仅在内存中生效
 </system-out>
   <system-err />
 </testsuite>

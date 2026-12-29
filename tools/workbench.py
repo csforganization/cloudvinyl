@@ -92,21 +92,22 @@ def run(opt):
             unchanged()
             results=['cloudvinyl:blank_record','cloudvinyl:engraver']
             assert inventory()==results
-            for code,action,part,station in [('-2','binderRecipe','ender_pearl','binder'),('-3','channelRecipe','ender_eye','channel_station')]:
+            for code,action,part,station in [('-2','binderRecipe','ender_pearl','binder'),('-3','channelRecipe','ender_eye','channel_station'),
+                    ('-4','spotlightRecipe','spyglass','spotlight'),('-5','unsealerRecipe','echo_shard','unsealer')]:
                 server.console('item replace entity GuestTest hotbar.0 with minecraft:gold_ingot')
                 server.console('item replace entity GuestTest hotbar.1 with minecraft:'+part)
                 move((37,4),(38,6))
                 change(action+' '+code+' ,,,gold_ingot,,'+part+',,,')
-                move((0,43 if code=='-2' else 42))
+                move((0,45+int(code)))
                 assert inventory()==results
                 change('toggleRecipe '+code)
                 guest.shot('workbench-'+station)
-                move((0,43 if code=='-2' else 42))
+                move((0,45+int(code)))
                 results=sorted(results+['cloudvinyl:'+station])
                 assert inventory()==results
                 unchanged()
                 change('toggleRecipe '+code)
-            ok('Both new tables consume their respective materials once with switches independent of the old pair')
+            ok('All four additional devices consume their own materials once behind independent recipe switches')
             guest.do('close','wait 0.6')
             assert inventory()==results
             info['finalInventory']=results

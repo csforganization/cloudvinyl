@@ -1,7 +1,7 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "instance": "cvsids",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "instance": "fcoreds",
   "checks": [
     "real FTB Quests save, clean dedicated server shutdown",
     "FTB reload, ordinary rejected without claim, collector claimed",
@@ -15,7 +15,7 @@
     "vanilla record volume zero closes both streams locally, unmute resumes at next sync",
     "independent radius, eject and break stop the correct source",
     "interactive custom recipe, policy edits, three independent FTB and creative entries",
-    "visible CloudVinyl creative tab contains only two tools and three collector items",
+    "visible CloudVinyl creative tab contains six base items and three collector items",
     "operator command opens panel, loss of permission cancels pending grant",
     "sneak opens panel, seek and bind for free, use blank, take standard drop",
     "blacklist, preview-only, unavailable and invalid metadata preserve materials",
@@ -51,14 +51,14 @@
       ""
     ]
   },
-  "lateJoinMs": 10631,
-  "clockSkewMs": 194,
+  "lateJoinMs": 13730,
+  "clockSkewMs": 283,
   "mixedOpenALGain": {
-    "cvsilead": [
+    "fcorelead": [
       1.0,
       1.0
     ],
-    "cvsipeer": [
+    "fcorepeer": [
       1.0,
       1.0
     ]
@@ -67,10 +67,10 @@
     0.5,
     0.5
   ],
-  "chunkResumeMs": 25425,
+  "chunkResumeMs": 25865,
   "localHttpRequests": {
-    "cvsilead": 6,
-    "cvsipeer": 6
+    "fcorelead": 6,
+    "fcorepeer": 6
   },
   "result": "pass"
 }

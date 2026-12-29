@@ -1,11 +1,87 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
   "result": "pass",
   "sampleRate": 48000,
-  "source": "cvsiquality.json",
+  "source": "fcorequality.json",
   "description": "3-second synthetic filtered noise burst, recorded room parameters, identical input, mono before spatialization",
   "estimate": "Reverse integrated energy 150-250 ms after onset, stopping above the 16-bit quantization floor. Extrapolated from -5 to -25 dB with at least 35 dB initial headroom. No external impulse responses.",
+  "inputSha256": "03c06ff72a05259f03d54072313ac80617fa4772badf8f57b670a2459774371a",
+  "history": {
+    "source": "1.0.3 replay",
+    "referenceSha256": "91dc093d43242edcf6b8744423c751c047a0df297373c39b757571b5114a98a1",
+    "dryPcmSha256": "00b76541130a596eb6943109e4aceb3828aa322b7f30cceefc32e3ecde9726ec",
+    "referenceClientSha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+    "method": "Historical WAVs verified against hall-reference.json. Current client also replays the same profiles. First return must match the historical impulse, sample error at most 1 LSB, relative energy error at most 1/32768.",
+    "replay": {
+      "hallOld": {
+        "pcmSha256": "ad61a27e0bb62147bbc1f1a41425b8019ad990f2c385756fcd88f0e46dc7ce12",
+        "changedSamples": 20,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": 0.414429
+      },
+      "hallOldFull": {
+        "pcmSha256": "ec157c06edb47727635faa8598a06639374c697a96884503c0b5e2ca000fd9e5",
+        "changedSamples": 58,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": 2.296528
+      },
+      "outsideOld": {
+        "pcmSha256": "24b2f97b56ddad2f53d72186fbb8a3d66f835fc256bf1d44c91fd7009a0aff84",
+        "changedSamples": 2,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": 0.302148
+      },
+      "forestOld": {
+        "pcmSha256": "99aec8d6c37f602723dc65cacf48454bbafcb139d62591589c3e83b5c9903b73",
+        "changedSamples": 5,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": -0.145097
+      },
+      "cliffOld": {
+        "pcmSha256": "31455e1ceefeca94c814e118b0efb7c1aac03a3e38b432d795f19b5fdd68ae7f",
+        "changedSamples": 5,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": -0.669498
+      },
+      "woolOld": {
+        "pcmSha256": "581415e9b30f789e507c60f4b02c6608ac047971604be3599f5b15dcf84864f1",
+        "changedSamples": 0,
+        "maxDeltaLsb": 0,
+        "energyDeltaPpm": 0.0
+      },
+      "woodOld": {
+        "pcmSha256": "0ea9eafb0c1f916fe9faad892bf284f8eb0888e07356f159fcfb1e989d2b952a",
+        "changedSamples": 16,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": 0.540652
+      },
+      "stoneOld": {
+        "pcmSha256": "770ec19d5ae189d4f9186a0dfcb437869bdce4b5c9374e387d356d3848849086",
+        "changedSamples": 12,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": 0.691111
+      },
+      "caveOld": {
+        "pcmSha256": "c35b623a42147d9d2f064065573f99da94392fd6c7b3f4658384b74d304be51a",
+        "changedSamples": 23,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": 0.254223
+      },
+      "tunnelOld": {
+        "pcmSha256": "7f91ea5713f4208a90c218e0b66e13b6d80a238c07fd761225e9092be303b25f",
+        "changedSamples": 10,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": 0.773488
+      },
+      "diveOld": {
+        "pcmSha256": "1f168ac53caa8bd3c5a8f3b5e3524b5e63231b7011775ce75678448fb0f7c2f1",
+        "changedSamples": 10,
+        "maxDeltaLsb": 1,
+        "energyDeltaPpm": -0.860342
+      }
+    }
+  },
   "samples": {
     "personalOff": {
       "space": "BYPASS",
@@ -19,9 +95,9 @@
     },
     "outside": {
       "space": "FIELD",
-      "sha256": "6d65540de29b109c3bdb56659558e5256b9e11267ff753980a04fe5b40c57329",
+      "sha256": "aa031dcd6b366f99a9739126bef2eb321df22a08960f1fbdce078074863e53cb",
       "firstReturnMs": 1.208,
-      "deltaDb": -39.814,
+      "deltaDb": -39.813,
       "lowSeconds": null,
       "midSeconds": null,
       "highSeconds": null,
@@ -39,7 +115,7 @@
     },
     "cliff": {
       "space": "CLIFF",
-      "sha256": "82873bd2bde552675cdcd218920289b4ede73a1b13fb2c815c84c087817b79df",
+      "sha256": "b4064c6c25e659b275776fbb2bdf3a07a35609b2635ecb250c1b25f6ca2848b3",
       "firstReturnMs": 1.208,
       "deltaDb": -28.353,
       "lowSeconds": 0.413,
@@ -59,7 +135,7 @@
     },
     "wood": {
       "space": "ROOM",
-      "sha256": "0b91a6f2f0789db90b935a6063a5017764e343ab5c63a4f58c8f2eabe78a9b78",
+      "sha256": "9d084119123bb9d0755351939f7e9dbeb3f8d0a9aa40df477d9df906cf45cc71",
       "firstReturnMs": 13.646,
       "deltaDb": -18.45,
       "lowSeconds": 0.789,
@@ -69,7 +145,7 @@
     },
     "stone": {
       "space": "ROOM",
-      "sha256": "9de234e9a24ab53646af3d89deb5cd4f67fd7c9d8056496ac33054d00205c072",
+      "sha256": "38dee81e557029b6013b3a82c2a7a9fe10e40af1384c7321469d043d3b654a7e",
       "firstReturnMs": 13.646,
       "deltaDb": -14.542,
       "lowSeconds": 0.869,
@@ -79,25 +155,25 @@
     },
     "hall": {
       "space": "HALL",
-      "sha256": "e8863240c0fd19b9ca012bf73c06b22abdb3cb9c9934688742bde8ceebf36dd1",
+      "sha256": "7235f0e68e2769461de53647630dfa9ef40f232bb7404f926f0cde1e1b27b5b5",
       "firstReturnMs": 28.0,
-      "deltaDb": -11.122,
+      "deltaDb": -11.121,
       "lowSeconds": 2.333,
       "midSeconds": 1.559,
-      "highSeconds": 0.257,
+      "highSeconds": 0.256,
       "peak": 14482,
-      "lateEnergy": 285620928
+      "lateEnergy": 285637227
     },
     "hallFull": {
       "space": "HALL",
-      "sha256": "fd294b572cb6dd468afff9458864bb17a6953dbe2e5c56a6852d221f16888eab",
+      "sha256": "a13997c0227759a44f119df42f54b116677fe1ccd874ce405e1710a591c016fd",
       "firstReturnMs": 28.0,
       "deltaDb": -7.38,
       "lowSeconds": 2.333,
       "midSeconds": 1.558,
       "highSeconds": 0.261,
       "peak": 14482,
-      "lateEnergy": 676058206
+      "lateEnergy": 676069564
     },
     "hallOld": {
       "space": "HALL",
@@ -123,7 +199,7 @@
     },
     "cave": {
       "space": "CAVE",
-      "sha256": "2f74bfbf1e8b09d1a1163886ac9a40c2b72b19db76e2a7dfe04b9d3bbfdebabb",
+      "sha256": "9af429159553562cfada717ef56d7c1fd45df5128e70323d19a7c33d668a93ba",
       "firstReturnMs": 48.0,
       "deltaDb": -11.324,
       "lowSeconds": 3.343,
@@ -133,7 +209,7 @@
     },
     "tunnel": {
       "space": "TUNNEL",
-      "sha256": "e2c4c44d17be1a8def40ebb15cff34cc13b9b507260a17d124ab94c32811ce9d",
+      "sha256": "e2102b0cc4561b3d1482dc3b29ee093fda4cecb141b5b7b90d21379229ae852e",
       "firstReturnMs": 6.833,
       "deltaDb": -14.21,
       "lowSeconds": 1.623,
@@ -143,11 +219,11 @@
     },
     "dive": {
       "space": "WATER",
-      "sha256": "da11fce8624aa68ad0507bdf662a3e0603e75e0996e8ac9a45f7e7cfc2fb6cd1",
+      "sha256": "5031eb05514f33f22dcbdcc1320262a3c70cb7c383e7c2aafd765bd81ecdad6a",
       "firstReturnMs": 0.833,
-      "deltaDb": -1.356,
-      "lowSeconds": 1.221,
-      "midSeconds": 1.074,
+      "deltaDb": -1.363,
+      "lowSeconds": 1.1,
+      "midSeconds": 1.838,
       "highSeconds": null,
       "peak": 6608
     },
@@ -249,15 +325,15 @@
       580
     ],
     "synthetic65": {
-      "energyRatio": 9.3444,
+      "energyRatio": 9.3449,
       "db": 9.706
     },
     "synthetic100": {
-      "energyRatio": 9.3468,
+      "energyRatio": 9.347,
       "db": 9.707
     },
     "inGame65": {
-      "energyRatio": 6.6201,
+      "energyRatio": 6.6205,
       "db": 8.209
     }
   }

@@ -53,6 +53,18 @@ for name in ['record','collector','blank_record']:
         model['tints']=[{'type':'minecraft:constant','value':-1},{'type':'minecraft:custom_model_data','index':0,'default':7653074}]
     write(A/f'models/item/{name}.json',{'parent':'minecraft:item/generated','textures':tex})
     write(A/f'items/{name}.json',{'model':model})
+# Keep the blank disc's pale centre. Two lilac links identify a receiver
+# even at the default 16 px inventory scale.
+link=Image.new('RGBA',(32,32))
+brush=ImageDraw.Draw(link)
+for y,row in enumerate(['   dddd ','  d+++#d','  d#dd#d',' dd#dd#d','d+#dd#d ','d#dd#dd ','d#dd#d  ','d#++d   ',' ddd    ']):
+    for x,pixel in enumerate(row):
+        if pixel!=' ':
+            brush.rectangle((16+2*x,2*y,17+2*x,2*y+1),{'d':'#2c184d','#':'#b384ff','+':'#efe4ff'}[pixel])
+png(link,T/'item/receiver.png')
+write(A/'models/item/receiver.json',{'parent':'minecraft:item/generated','textures':{
+    'layer0':'cloudvinyl:item/blank_record','layer1':'cloudvinyl:item/receiver'}})
+write(A/'items/receiver.json',{'model':{'type':'minecraft:model','model':'cloudvinyl:item/receiver'}})
 # A two-pixel grid keeps the little brass crown legible in 16 px slots.
 crown=Image.new('RGBA',(32,32))
 brush=ImageDraw.Draw(crown)
@@ -361,9 +373,11 @@ png(sheet,T/'gui/controls.png')
 # presses a brass seal. The channel machine aligns two violet-centred platters.
 def station(kind,phase):
     tune=kind=='channel_station'
+    unseal=kind=='unsealer'
     working=phase=='working'
     frames=16 if working else 1
     colors=['#49385b','#8568ba','#c59bee','#f1dcff'] if tune else ['#654026','#ae7134','#e4a247','#ffdd8e']
+    if unseal:colors=['#1e403e','#30766b','#58bcab','#beffe4']
     lamp={'empty':'#6d473b','loaded':'#e5a84e','working':colors[3],'ready':'#92edaa'}[phase]
     occupied=phase!='empty'
     front=Image.new('RGB',(16,16*frames))
@@ -376,7 +390,13 @@ def station(kind,phase):
         f.line((4,4,9,4),'#58402f')
         if occupied:f.line((4,3,(4+(k*6//16)) if working else 9,3),lamp)
         f.rectangle((5,7,10,12),'#362422')
-        if tune:
+        if unseal:
+            # Open lock and a horizontal status lamp.
+            f.line((7,9,7,8,8,7,9,7,10,8),colors[3])
+            f.rectangle((5,9,9,11),colors[1]);f.line((5,9,9,9),colors[2])
+            f.point((7,10),'#162425')
+            if working:f.point((5+k//4,11),colors[3])
+        elif tune:
             for i,h in enumerate([2,4,3,1]):
                 if working:h=1+int(3.9*(1+math.sin(k*math.pi/4+i))/2)
                 f.line((6+i,11,6+i,12-h),colors[2] if i%2 else colors[1])
@@ -412,7 +432,17 @@ def station(kind,phase):
                             if a<r*.42:col=lamp if phase=='ready' else colors[2]
                     if a==0:col=colors[3] if not occupied else '#372531'
                     d.point((cx+dx,cy+dy),col)
-        if tune:
+        if unseal:
+            disc(7,8,6)
+            for x in (2,13):
+                d.line((x,3,x,12),'#381f1d');d.line((x,4,x,11),colors[1])
+            sweep=4+round((1-math.cos(k*math.pi/8))*3.5) if working else 3
+            d.rectangle((2,sweep-1,13,sweep+1),colors[0])
+            d.line((3,sweep-1,12,sweep-1),colors[2])
+            d.line((4,sweep,11,sweep),colors[3] if working else colors[1])
+            d.point((2,sweep),lamp);d.point((13,sweep),lamp)
+            if phase=='ready': d.line((6,8,7,9,9,7),colors[3])
+        elif tune:
             disc(5,6,4);disc(10,9,4)
             for x,y in [(10,3),(11,3),(12,4),(12,5),(3,10),(3,11),(4,12),(5,12)]:
                 d.point((x,y),lamp if occupied else colors[0])
@@ -437,18 +467,21 @@ def station(kind,phase):
     tex=template['textures']
     for part in ('front','deck'):tex[part]=f'cloudvinyl:block/{kind}_{part}_{phase}'
     tex['rim']='minecraft:block/amethyst_block' if tune else 'minecraft:block/cut_copper'
+    if unseal:tex['rim']='minecraft:block/oxidized_cut_copper'
     parts=template['elements'][:5]
     def raised(x,z,x1,z1,h):
         parts.append({'from':[x,15,z],'to':[x1,h,z1],'faces':{s:{'texture':'#deck' if s=='up' else '#rim'} for s in ['north','east','south','west','up']}})
     h=15.8 if occupied else 15.4
-    if tune:
+    if unseal:
+        raised(2,3,3,13,15.9);raised(13,3,14,13,15.9);raised(3,3,13,13,h)
+    elif tune:
         raised(2,3,9,9,h); raised(7,9,14,13,h); raised(9,6,14,9,h)
         raised(2,10,6,13,15.55);raised(10,2,14,6,15.55)
     else:
         raised(5,2,11,5,16);raised(3,5,13,12,h);raised(5,12,10,14,h)
     template['elements']=parts
     write(A/f'models/block/{name}.json',template)
-for kind in ('binder','channel_station'):
+for kind in ('binder','channel_station','unsealer'):
     stages=('empty','loaded','working','ready')
     for stage in stages:station(kind,stage)
     write(A/f'blockstates/{kind}.json',{'variants':{
@@ -457,7 +490,7 @@ for kind in ('binder','channel_station'):
     write(A/f'items/{kind}.json',{'model':{'type':'minecraft:model','model':'cloudvinyl:block/'+kind}})
     write(S/f'data/cloudvinyl/loot_table/blocks/{kind}.json',{'type':'minecraft:block','pools':[{'rolls':1,'conditions':[{'condition':'minecraft:survives_explosion'}],'entries':[{'type':'minecraft:item','name':'cloudvinyl:'+kind}]}]})
 for tag in ['mineable/pickaxe','needs_iron_tool']:
-    write(S/f'data/minecraft/tags/block/{tag}.json',{'replace':False,'values':['cloudvinyl:engraver','cloudvinyl:binder','cloudvinyl:channel_station']})
+    write(S/f'data/minecraft/tags/block/{tag}.json',{'replace':False,'values':['cloudvinyl:engraver','cloudvinyl:binder','cloudvinyl:channel_station','cloudvinyl:spotlight','cloudvinyl:unsealer']})
 
 # Inlaid plaques, one square per mark. Partition the cabinet sides so the
 # pack's wood still supplies every other pixel and no layer can z-fight.

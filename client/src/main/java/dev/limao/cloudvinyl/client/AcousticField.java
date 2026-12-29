@@ -41,8 +41,11 @@ final class AcousticField {
         ready=false;
     }
     boolean moved(double x,double y,double z) {
+        return !within(x,y,z,1.5);
+    }
+    boolean within(double x,double y,double z,double radius) {
         double dx=x-originX,dy=y-originY,dz=z-originZ;
-        return dx*dx+dy*dy+dz*dz>2.25;
+        return dx*dx+dy*dy+dz*dz<=radius*radius;
     }
     boolean done() {return complete==PATHS;}
     void advance(Surface surface,int count) {

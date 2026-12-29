@@ -1,15 +1,15 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
   "previous": "3235e0ae60a88d99b469be6e7cfd6605906eb5d20359014cc782c8aac981dfbf",
   "method": "Independent old client and old server trials. Two loopback signals, normal and collector editions.",
   "checks": [
-    "old client rejected before entering the world due to five new registry entries",
+    "old client rejected before entering the world due to twelve new registry entries",
     "universal server: join, OP status, two positioned sounds, heartbeat, two independent stops"
   ],
   "pairs": {
     "client": {
-      "instance": "cvsitrialclient",
+      "instance": "fcoretrialclient",
       "compatibility": "rejected",
       "missing": [
         [
@@ -29,13 +29,41 @@
           "minecraft:item"
         ],
         [
+          "cloudvinyl:receiver",
+          "minecraft:data_component_type"
+        ],
+        [
+          "cloudvinyl:spotlight",
+          "minecraft:block"
+        ],
+        [
+          "cloudvinyl:spotlight",
+          "minecraft:block_entity_type"
+        ],
+        [
+          "cloudvinyl:spotlight",
+          "minecraft:item"
+        ],
+        [
+          "cloudvinyl:spotlight_channel",
+          "minecraft:data_component_type"
+        ],
+        [
           "cloudvinyl:station",
           "minecraft:block_entity_type"
+        ],
+        [
+          "cloudvinyl:unsealer",
+          "minecraft:block"
+        ],
+        [
+          "cloudvinyl:unsealer",
+          "minecraft:item"
         ]
       ]
     },
     "server": {
-      "instance": "cvsitrialserver",
+      "instance": "fcoretrialserver",
       "compatibility": "joined",
       "requests": {
         "/api/v3/song/detail": 2,
@@ -45,34 +73,34 @@
       },
       "start": {
         "-1": {
-          "sync": 144297024,
-          "cursor": 466099409,
-          "bytes": 44100,
-          "offset": 0,
-          "pos": 644
+          "pos": 762,
+          "sync": 22850538,
+          "cursor": 2119778401,
+          "bytes": 63000,
+          "offset": 200
         },
         "0": {
-          "sync": 144297024,
-          "cursor": 934803124,
-          "bytes": 44100,
-          "offset": 0,
-          "pos": 652
+          "pos": 766,
+          "sync": 22850538,
+          "cursor": 670163037,
+          "bytes": 63000,
+          "offset": 200
         }
       },
       "end": {
         "-1": {
-          "sync": 144301723,
-          "cursor": 466099409,
-          "bytes": 592200,
-          "offset": 4750,
-          "pos": 6815
+          "pos": 6893,
+          "sync": 22855486,
+          "cursor": 2119778401,
+          "bytes": 604800,
+          "offset": 5200
         },
         "0": {
-          "sync": 144301723,
-          "cursor": 934803124,
-          "bytes": 592200,
-          "offset": 4750,
-          "pos": 6823
+          "pos": 6897,
+          "sync": 22855486,
+          "cursor": 670163037,
+          "bytes": 604800,
+          "offset": 5200
         }
       }
     }

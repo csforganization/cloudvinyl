@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,phase=empty": {
+      "model": "cloudvinyl:block/unsealer",
+      "y": 0
+    },
+    "facing=north,phase=loaded": {
+      "model": "cloudvinyl:block/unsealer_loaded",
+      "y": 0
+    },
+    "facing=north,phase=working": {
+      "model": "cloudvinyl:block/unsealer_working",
+      "y": 0
+    },
+    "facing=north,phase=ready": {
+      "model": "cloudvinyl:block/unsealer_ready",
+      "y": 0
+    },
+    "facing=east,phase=empty": {
+      "model": "cloudvinyl:block/unsealer",
+      "y": 90
+    },
+    "facing=east,phase=loaded": {
+      "model": "cloudvinyl:block/unsealer_loaded",
+      "y": 90
+    },
+    "facing=east,phase=working": {
+      "model": "cloudvinyl:block/unsealer_working",
+      "y": 90
+    },
+    "facing=east,phase=ready": {
+      "model": "cloudvinyl:block/unsealer_ready",
+      "y": 90
+    },
+    "facing=south,phase=empty": {
+      "model": "cloudvinyl:block/unsealer",
+      "y": 180
+    },
+    "facing=south,phase=loaded": {
+      "model": "cloudvinyl:block/unsealer_loaded",
+      "y": 180
+    },
+    "facing=south,phase=working": {
+      "model": "cloudvinyl:block/unsealer_working",
+      "y": 180
+    },
+    "facing=south,phase=ready": {
+      "model": "cloudvinyl:block/unsealer_ready",
+      "y": 180
+    },
+    "facing=west,phase=empty": {
+      "model": "cloudvinyl:block/unsealer",
+      "y": 270
+    },
+    "facing=west,phase=loaded": {
+      "model": "cloudvinyl:block/unsealer_loaded",
+      "y": 270
+    },
+    "facing=west,phase=working": {
+      "model": "cloudvinyl:block/unsealer_working",
+      "y": 270
+    },
+    "facing=west,phase=ready": {
+      "model": "cloudvinyl:block/unsealer_ready",
+      "y": 270
+    }
+  }
+}

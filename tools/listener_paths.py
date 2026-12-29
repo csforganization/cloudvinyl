@@ -100,7 +100,7 @@ def run(o):
                 out=entries[key]['audio']=sample(c.d/'mix.wav',spans[key])
                 if key=='desktop':
                     out.update(localization(c.d/'mix.wav',spans[key]))
-                    sign={'defaults':-1,'both':-1,'swapped':1,'rawEast':-1,'rawWest':1}.get(label,0)
+                    sign={'defaults':-1,'phoneOff':-1,'both':-1,'swapped':1,'rawEast':-1,'rawWest':1}.get(label,0)
                     if sign:
                         assert (out['panDb']*sign>0 and out['treblePanDb']*sign>3 and
                                 out['midPanDb']*sign>1 and out['rightDelayFrames']*sign<=-3),out
@@ -110,16 +110,22 @@ def run(o):
                 assert http(c)==initial[key]
             print(label,entries,flush=True)
             return [r['audio']['panDb'] for r in entries.values()]
-        left,center=record('defaults',['EDGE',None])
-        assert left<0 and abs(center)<.6
-        data['checks'].append('Desktop HRTF follows left opening, second client defaults to lightweight centered stereo')
+        left,first_right=record('defaults',['EDGE','EDGE'])
+        assert left<0 and first_right>2
+        data['checks'].append('Both defaults follow their own doorway, including the simulated Android launcher')
         for key,c in clients.items():
             c.do('focus','menu','wait .4','mouse 6 6')
             c.shot('listener-'+key)
             c.do('tap done')
-        b.do('focus','menu','wait .4','tap pathTracing','wait .4','tap done')
+        def toggle_phone():
+            b.do('focus','menu','wait .4','tap pathTracing','wait .4','tap done')
+        toggle_phone()
+        other,center=record('phoneOff',['EDGE',None])
+        assert abs(other-left)<1 and abs(center)<.6
+        data['checks'].append('Mobile listener can opt out without changing the desktop route')
+        toggle_phone()
         other,right=record('both',['EDGE','EDGE'])
-        assert abs(other-left)<1 and right>2
+        assert abs(other-left)<1 and right>2 and abs(right-first_right)<1
         data['checks'].append('Same source and facing centerline, opposite arrival angles with both paths enabled')
         wall(0,None)
         closed,unchanged=record('oneClosed',['TRANSMITTED','EDGE'])

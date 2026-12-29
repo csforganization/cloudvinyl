@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.MixPacketTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:48.933Z" time="0.11">
+<testsuite name="dev.limao.cloudvinyl.MixPacketTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:46:10.364Z" time="0.012">
   <properties />
-  <testcase name="onlyTunedStartsCarryAClockAndOldClientsKeepTheirEdition()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.096" />
+  <testcase name="onlyTunedStartsCarryAClockAndOldClientsKeepTheirEdition()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.004" />
   <testcase name="editionsShareTheTrackTableAndOlderClientsSeeTheExistingShape()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.001" />
-  <testcase name="deduplicatesEqualTracksAndOmitsMetadataFromTimingAndStops()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.006" />
-  <testcase name="rejectsTunedClocksWithoutASongOrWithExcessBits()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.002" />
+  <testcase name="deduplicatesEqualTracksAndOmitsMetadataFromTimingAndStops()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.004" />
+  <testcase name="rejectsTunedClocksWithoutASongOrWithExcessBits()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.001" />
   <testcase name="rejectsOversizedBatchBeforeAllocatingEntries()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.001" />
-  <testcase name="localArrivalUsesTheReceivingClockAndDoesNotChangeTheWireFormat()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.001" />
+  <testcase name="localArrivalUsesTheReceivingClockAndDoesNotChangeTheWireFormat()" classname="dev.limao.cloudvinyl.MixPacketTest" time="0.0" />
   <system-out>Seven boxes: previous JSON=1358, start=131, timing=87
 </system-out>
   <system-err />

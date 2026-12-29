@@ -154,6 +154,8 @@ public final class Fixture implements ModInitializer, Source {
                 int slot=Integer.parseInt(words[2]);
                 int n=Integer.parseInt(words[3]);
                 if (n==0) inv.setItem(slot,ItemStack.EMPTY);
+                else if (words[4].equals("l")) inv.setItem(slot,new ItemStack(CloudVinyl.SPOTLIGHT_ITEM,n));
+                else if (words[4].equals("b")) inv.setItem(slot,new ItemStack(CloudVinyl.BLANK,n));
                 else {
                     var t=sample(n-1).track();
                     if (words.length>5) t=new Track(t.id(),t.title(),t.artist(),Integer.parseInt(words[5]));
@@ -167,6 +169,11 @@ public final class Fixture implements ModInitializer, Source {
                 int n=0;
                 for (int i=0;i<36;i++) {
                     var disc=Disc.read(inv.getItem(i));
+                    if (inv.getItem(i).getItem()==CloudVinyl.BLANK) {
+                        var group=Receiver.channel(inv.getItem(i));
+                        log("blank slot="+i+" count="+inv.getItem(i).getCount()+" code="+(group==null?"":Receiver.mark(group).code())
+                            +" playable="+inv.getItem(i).has(net.minecraft.core.component.DataComponents.JUKEBOX_PLAYABLE));
+                    }
                     if (disc==null) continue;
                     n++;
                     log("slot="+i+" id="+disc.track().id()+" edition="+disc.collector()+" owner="+disc.stamp().ownerLabel()+
@@ -174,23 +181,54 @@ public final class Fixture implements ModInitializer, Source {
                 }
                 log("discs="+n+" hand="+inv.getSelectedSlot());
             }
+            case "install" -> {
+                // Move real receivers one at a time, using vanilla jukebox insertion.
+                var inv=p.getInventory();
+                for (int i=1;i<words.length;i++) {
+                    var at=new BlockPos(Integer.parseInt(words[i]),-60,2);
+                    var stack=inv.getNonEquipmentItems().stream().filter(item->Receiver.channel(item)!=null).findFirst().orElseThrow();
+                    int before=stack.getCount();
+                    net.minecraft.world.item.JukeboxPlayable.tryInsertIntoJukebox(level,at,stack,p);
+                    var box=(JukeboxBlockEntity)level.getBlockEntity(at);
+                    check(stack.getCount()==before-1 && Receiver.channel(box.getTheItem())!=null && box.getTheItem().getCount()==1,
+                        "one tuned blank inserted at "+at);
+                }
+                inv.setChanged();
+            }
             case "boxes" -> {
                 for (int i=1;i<words.length;i++) {
                     var at=new BlockPos(Integer.parseInt(words[i]),-60,2);
                     if (level.getBlockEntity(at) instanceof JukeboxBlockEntity box) {
                         var disc=Disc.read(box.getTheItem());
-                        log("deck="+words[i]+" disc="+(disc==null?"empty":disc.track().id())+" playing="+box.getSongPlayer().isPlaying()+
-                            " ticks="+box.getSongPlayer().getTicksSinceSongStarted()+(disc==null?"":" loop="+disc.stamp().loop()+
+                        var group=Receiver.channel(box.getTheItem());
+                        log("deck="+words[i]+" disc="+(group!=null?"blank":disc==null?"empty":disc.track().id())+" playing="+box.getSongPlayer().isPlaying()+
+                            " ticks="+box.getSongPlayer().getTicksSinceSongStarted()+(group!=null?" code="+Receiver.mark(group).code()+" role=RECEIVER locked="+DiscProtection.locked(box)+" owner="+DiscProtection.effective(box).ownerLabel():disc==null?"":" loop="+disc.stamp().loop()+
                             " owner="+disc.stamp().ownerLabel()+" code="+disc.stamp().code()+(disc.stamp().channel().isPresent()?" role="+disc.stamp().role():"")));
                     } else log("deck="+words[i]+" missing");
                 }
             }
             case "blastbox" -> {
                 var at=new BlockPos(Integer.parseInt(words[1]),-60,2);
+                check(DiscProtection.locked(level.getBlockEntity(at)),"bound disc inside before explosion");
+                var loot=new ArrayList<ItemStack>();
                 level.getBlockState(at).onExplosionHit(level,at,new net.minecraft.world.level.ServerExplosion(
                     level,null,null,null,net.minecraft.world.phys.Vec3.atCenterOf(at),3,false,net.minecraft.world.level.Explosion.BlockInteraction.DESTROY),
-                    (item,point)->{throw new AssertionError("locked jukebox dropped loot");});
-                check(DiscProtection.locked(level.getBlockEntity(at)),"bound box survives explosion without drops");
+                    (item,point)->loot.add(item));
+                check(level.getBlockState(at).isAir() && loot.stream().allMatch(stack->stack.is(net.minecraft.world.item.Items.JUKEBOX)),
+                    "cabinet destroyed without disc in explosion loot");
+            }
+            case "floor" -> {
+                var at=new BlockPos(Integer.parseInt(words[1]),-60,2);
+                int box=0,disc=0,blank=0;
+                var items=level.getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class,
+                    new net.minecraft.world.phys.AABB(at).expandTowards(0,2,0).inflate(1.5));
+                for (var item:items) {
+                    var stack=item.getItem();
+                    if (stack.is(net.minecraft.world.item.Items.JUKEBOX)) box+=stack.getCount();
+                    if (stack.is(CloudVinyl.RECORD)) disc+=stack.getCount();
+                    if (stack.is(CloudVinyl.BLANK)) blank+=stack.getCount();
+                }
+                log("drops cabinets="+box+" discs="+disc+" blanks="+blank);
             }
             case "pulsetick" -> log("ticksToPulse="+(100-s.getTickCount()%100));
             case "stand" -> s.getCommands().performPrefixedCommand(s.createCommandSourceStack(),"tp VinylTest 0.5 -60 -1.5 0 16");
@@ -228,6 +266,36 @@ public final class Fixture implements ModInitializer, Source {
                         Block.UPDATE_CLIENTS|Block.UPDATE_KNOWN_SHAPE);
                 }
                 log("acousticDoor="+door.getValue(DoorBlock.OPEN));
+            }
+            case "lights" -> {
+                for (int i=1;i<words.length;i++) {
+                    var spec=words[i].split(":");
+                    var at=new BlockPos(Integer.parseInt(spec[0]),Integer.parseInt(spec[1]),Integer.parseInt(spec[2]));
+                    var mount=net.minecraft.core.Direction.valueOf(spec[3]);
+                    var light=new ItemStack(CloudVinyl.SPOTLIGHT_ITEM);
+                    light.set(CloudVinyl.SPOTLIGHT_CHANNEL,new UUID(18,Long.parseLong(spec[4])));
+                    level.setBlockAndUpdate(at,CloudVinyl.SPOTLIGHT.defaultBlockState().setValue(SpotlightBlock.FACING,mount));
+                    ((SpotlightEntity)level.getBlockEntity(at)).applyComponentsFromItemStack(light);
+                }
+                log("lights="+(words.length-1));
+            }
+            case "lamp" -> {
+                var at=new BlockPos(Integer.parseInt(words[1]),Integer.parseInt(words[2]),Integer.parseInt(words[3]));
+                if (level.getBlockEntity(at) instanceof SpotlightEntity lamp)
+                    log("lamp="+lamp.code()+" run="+lamp.run()+" mode="+lamp.mode()+" light="+lamp.getBlockState().getLightEmission());
+                else log("no spotlight");
+            }
+            case "customPlay" -> {
+                var entry=Catalog.current().findCustom(Long.parseLong(words[1]));
+                int copies=Integer.parseInt(words[2]);
+                var group=new UUID(18,77);
+                for (int i=0;i<copies;i++) {
+                    var at=new BlockPos(3+i,-60,2);
+                    level.setBlockAndUpdate(at,Blocks.JUKEBOX.defaultBlockState());
+                    var box=(JukeboxBlockEntity)level.getBlockEntity(at);
+                    var mark=Stamp.NONE.tune(group,i==0?Stamp.Role.MASTER:Stamp.Role.FOLLOWER);
+                    box.setTheItem(new Disc(entry,i%2==0,mark).stack());
+                }
             }
             case "array" -> {
                 // Absolute positions for ceiling mounts and widely spaced, tuned arrays.

@@ -1,9 +1,9 @@
-[cvsipathkeysear]
-[04:48:24] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+[fcorepathkeysear]
+[00:34:08] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
 	- architectury 21.2.15
 	- baritone 1.19.0
 	- betterf3 19.0.1
-	- cloudvinyl 1.0.3+mc26.2
+	- cloudvinyl 1.0.4+mc26.2
 	- cloudvinyl_test 1.0.2
 	- fabric-api 0.161.2+26.2
 	- ftblibrary 26.2.0.12
@@ -17,13 +17,13 @@
 	- quest_enhance 26.2-fabric-3.21
 	- sodium 0.9.2+mc26.2
 	- zstdnet 1.4.2-m2.6
-[04:49:29] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900031
-[04:49:29] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900031
-[04:49:29] [/INFO]: CV_TEST HTTP /signal/900031/lossless.flac 200 id=900031
-[04:49:30] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=0 labels=0 overlay=false
-[04:49:43] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=77 labels=1 overlay=false
-[04:49:43] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 声路显示已开启 · 绿直达 黄绕行 红穿透 紫反射 蓝流体 failed=false duration=0
-[04:49:43] [Render thread/INFO]: CV_TEST DO shot acoustic-pack
-[04:49:44] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=0 labels=0 overlay=false
-[04:49:44] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 声路显示已关闭 failed=false duration=0
-[04:49:45] [Render thread/INFO]: CV_TEST debug=false slot=7 lines=0 labels=0 overlay=false
+[00:35:26] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900031 at=24801275
+[00:35:26] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900031 at=24801298
+[00:35:26] [/INFO]: CV_TEST HTTP /signal/900031/lossless.flac 200 id=900031 at=24801357
+[00:35:27] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=0 labels=0 overlay=false
+[00:35:40] [Render thread/INFO]: CV_TEST debug=true slot=2 lines=77 labels=1 overlay=false
+[00:35:40] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 声路显示已开启 · 绿直达 黄绕行 红穿透 紫反射 蓝流体 failed=false duration=0
+[00:35:40] [Render thread/INFO]: CV_TEST DO shot acoustic-pack
+[00:35:41] [Render thread/INFO]: CV_TEST debug=false slot=2 lines=0 labels=0 overlay=false
+[00:35:41] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 声路显示已关闭 failed=false duration=0
+[00:35:42] [Render thread/INFO]: CV_TEST debug=false slot=7 lines=0 labels=0 overlay=false

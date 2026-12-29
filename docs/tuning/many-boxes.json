@@ -1,0 +1,460 @@
+{
+  "instance": "reg8bank",
+  "sha256": "b78c9d0c5cbd25d81e4156aad2318fa77d1fdb41feaacc61894f24b14f94874d",
+  "serverSha256": "2c3fbb6d135d9237b27a1a1c58a797b1436398c9c7988242eb7e0116145220ab",
+  "checks": [
+    "repeat charts, recommendations, keyword, ID and share links: four distinct metadata requests, no grant",
+    "four simultaneous ordinary and collector copies: one grant, one response, one decoder, four positions, vanilla per-source volume",
+    "one delayed copy plus two different songs: independent positions and times with three total media requests",
+    "seven channels follow HRTF; stereo preview, four seeks, pause, reload and resume add no repeats; one external stream plus preview leaves six world positions",
+    "short mute and crossing the 64-block radius stop output and resume the same serial without a reconnect",
+    "removing one copy never stops its siblings; removing the last frees just its own stream",
+    "14 boxes sharing three tracks: nearest seven channels retain each distinct track while moving; a new play gets a fresh grant",
+    "40 boxes, eight unique songs: only 32 tracked, seven fetched, one new request on handoff, zero on return",
+    "14 identical discs: stationary listener selection reused, all seven audible positions replaced without reconnect or restart",
+    "simulated 16s clock gap silences seven channels; a real subsequent timing-only packet resumes all seven with no additional media request",
+    "20 copies share one 503 per attempt, back off across a heartbeat and leave the unrelated song playing",
+    "all listener and audio state released on final eject and disconnect; no server media requests"
+  ],
+  "samples": {
+    "catalog": {
+      "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 1,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1
+      }
+    },
+    "fourDuplicates": {
+      "state": "tracked=4 ready=4 channels=4 feeds=1 windows=1 pool=1 failed=0 counts={900001=4} device=Sounds: 0/247 + 5/8 other=[minecraft:music.game] serials=[1, 2, 3, 4]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 1,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "gains": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    },
+    "mixed": {
+      "state": "tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900001": 1,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      },
+      "sameSongPlayheadsMs": [
+        10195,
+        572,
+        10188,
+        10189,
+        10188
+      ]
+    },
+    "hrtf": {
+      "state": "tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 1/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900001": 1,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "pausedWorld": {
+      "state": "tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "plusPreview": {
+      "state": "tracked=7 ready=6 channels=6 feeds=3 windows=4 pool=3 failed=0 counts={900001=4, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[cloudvinyl:stream] serials=[1, 2, 3, 4, 5, 6, 7]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      },
+      "heldByProbe": true
+    },
+    "muted": {
+      "state": "tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "unmuted": {
+      "state": "tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "outside": {
+      "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "reentered": {
+      "state": "tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "ejected": {
+      "state": "tracked=5 ready=5 channels=5 feeds=3 windows=4 pool=3 failed=0 counts={900001=3, 900002=1, 900003=1} device=Sounds: 0/247 + 5/8 other=[] serials=[3, 4, 5, 6, 7]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "lastCopyRemoved": {
+      "state": "tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900002=1, 900003=1} device=Sounds: 0/247 + 2/8 other=[] serials=[6, 7]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 3,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "dense": {
+      "state": "tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 4,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 5,
+        "/signal/900001": 3,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "denseMoved": {
+      "state": "tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 4,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 5,
+        "/signal/900001": 3,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "empty": {
+      "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 4,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 5,
+        "/signal/900001": 3,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "forty": {
+      "state": "tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=7 failed=0 counts={900001=1, 900002=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1} device=Sounds: 0/247 + 7/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 8,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 12,
+        "/signal/900001": 4,
+        "/signal/900002": 2,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1
+      }
+    },
+    "fortyMoved": {
+      "state": "tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=8 failed=0 counts={900001=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1, 900008=1} device=Sounds: 0/247 + 7/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 46, 47, 48, 49, 50, 51, 58, 59]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 9,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 13,
+        "/signal/900001": 4,
+        "/signal/900002": 2,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1
+      }
+    },
+    "fortyBack": {
+      "state": "tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=8 failed=0 counts={900001=1, 900002=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1} device=Sounds: 0/247 + 7/8 other=[] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 9,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 13,
+        "/signal/900001": 4,
+        "/signal/900002": 2,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1
+      }
+    },
+    "emptyAfterForty": {
+      "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 9,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 13,
+        "/signal/900001": 4,
+        "/signal/900002": 2,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1
+      }
+    },
+    "frontRow": {
+      "state": "tracked=14 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 9,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 14,
+        "/signal/900001": 5,
+        "/signal/900002": 2,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1
+      },
+      "stableListener": true
+    },
+    "backRow": {
+      "state": "tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 9,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 14,
+        "/signal/900001": 5,
+        "/signal/900002": 2,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1
+      },
+      "playheadsMs": [
+        2904,
+        2903,
+        2903,
+        2903,
+        2903,
+        2903,
+        2903
+      ]
+    },
+    "afterClock": {
+      "state": "tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[67, 68, 69, 70, 71, 72, 73]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 9,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 14,
+        "/signal/900001": 5,
+        "/signal/900002": 2,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1
+      }
+    },
+    "emptyAfterRows": {
+      "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 9,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 14,
+        "/signal/900001": 5,
+        "/signal/900002": 2,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1
+      }
+    },
+    "failedGroup": {
+      "state": "tracked=21 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=20 counts={900002=1} device=Sounds: 0/247 + 1/8 other=[] serials=[74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 10,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 16,
+        "/signal/900001": 5,
+        "/signal/900002": 3,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1,
+        "/signal/900011": 1
+      }
+    },
+    "failedAfterHeartbeat": {
+      "state": "tracked=21 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=20 counts={900002=1} device=Sounds: 0/247 + 1/8 other=[] serials=[74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 10,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 18,
+        "/signal/900001": 5,
+        "/signal/900002": 3,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1,
+        "/signal/900011": 3
+      },
+      "attemptsMs": [
+        180802818,
+        180804029,
+        180806324
+      ]
+    },
+    "stopped": {
+      "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 10,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 18,
+        "/signal/900001": 5,
+        "/signal/900002": 3,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1,
+        "/signal/900011": 3
+      }
+    },
+    "disconnected": {
+      "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+      "requests": {
+        "/api/v6/playlist/detail": 1,
+        "/api/v3/song/detail": 10,
+        "/api/personalized/playlist": 1,
+        "/api/search/get/web": 1,
+        "/api/song/enhance/player/url": 18,
+        "/signal/900001": 5,
+        "/signal/900002": 3,
+        "/signal/900003": 2,
+        "/signal/900004": 1,
+        "/signal/900006": 1,
+        "/signal/900005": 1,
+        "/signal/900007": 1,
+        "/signal/900008": 1,
+        "/signal/900011": 3
+      }
+    }
+  },
+  "fixture": "loopback HTTP, generated pink noise",
+  "result": "pass"
+}

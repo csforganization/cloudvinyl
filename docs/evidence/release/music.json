@@ -1,0 +1,19 @@
+{
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "probe": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "checks": [
+    "Local file drop, title, full decoder inspection and preview before confirmation. Chunked upload matches SHA-256.",
+    "Private addresses refused. A named public link uses one fixture GET for inspection and preview. Both source types survive GUI resize.",
+    "file: exact 19-digit ID prefilled, denied, restored, allowed and removed via the OP panel. Invalid input did not change server.json.",
+    "direct: exact 19-digit ID prefilled, denied, restored, allowed and removed via the OP panel. Invalid input did not change server.json.",
+    "Source selector, search, OP giveaway, command, creative collection and loot list work without enabling player burning.",
+    "Second client can preview both types with burning closed, but only the enabled type binds and yields a standard disc. Non-OP unlisting rejected.",
+    "Two listeners, four tuned mixed-edition jukeboxes, one decoder per client for either source. No extra direct GET on master playback.",
+    "Server restart restores the custom list, unlisted item metadata, four installed discs and audio for a client with an empty cache."
+  ],
+  "requests": [
+    "/signal.mp3",
+    "/signal.mp3"
+  ]
+}

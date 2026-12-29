@@ -294,6 +294,55 @@ class RoomReverbTest {
         }
     }
 
+    private static Profile echo(float amount,float gain,float delay) {
+        return new Profile(Space.HALL,amount,.8f,2500,12000,0,.1f,
+            new Pattern(delay,9,10,11,12,3,gain,0,0,0,0,0));
+    }
+    @Test void shorterPagesKeepBothEarlyArrivalsUntilThePreviousFadeCompletes() {
+        for (int hz:new int[]{8000,44100,48000,192000}) {
+            var a=echo(.4f,.6f,2);
+            var b=echo(.4f,-.6f,9);
+            var same=echo(1,.24f,2);
+            for (int count:new int[]{hz/14,hz/60,hz/300}) {
+                for (var other:new Profile[]{b,same}) {
+                    var dsp=new RoomReverb(hz,a);
+                    var pcm=silence(count);
+                    int prev=0;
+                    int limit=2+(int)Math.ceil(4800.0/frames(hz,88));
+                    // Let a constant input settle, then alternate targets on
+                    // every page. Finally stop moving and retain the last one.
+                    for (int step=-hz/count-1;step<48+hz/3/count;step++) {
+                        Profile target=step<0 || step<48 && step%2!=0?a:other;
+                        for (int i=0;i<count;i++) pcm.putShort(i*2,(short)10000);
+                        dsp.process(pcm,target);
+                        if (step>=0) {
+                            assertTrue(Math.abs(pcm.getShort(0)-prev)<=limit,"Page boundary at "+hz+" Hz");
+                            if (other==same) for (int i=0;i<count;i++)
+                                assertEquals(12400,pcm.getShort(2*i),2,"No boost from rescaling send and taps");
+                        }
+                        prev=pcm.getShort(count*2-2);
+                    }
+                    assertEquals(other==same?12400:7600,prev,2);
+                }
+            }
+        }
+    }
+    @Test void aClosingWallDoesNotWaitForAPendingReflection() {
+        int hz=48000,frames=hz/60;
+        var a=echo(.4f,.6f,2);
+        var b=echo(.4f,-.6f,9);
+        var wall=AcousticPathsTest.partition(6,.65f).profile();
+        var dsp=new RoomReverb(hz,a);
+        var pcm=silence(frames);
+        for (int step=-40;step<=20;step++) {
+            for (int i=0;i<frames;i++) pcm.putShort(i*2,(short)10000);
+            dsp.process(pcm,step< -1?a:step== -1?b:wall);
+            int last=pcm.getShort(frames*2-2);
+            if (step==0) assertTrue(last<6500,"Wall gain should begin on first page");
+            if (step>=15) assertEquals(wall.directGain()*10000,last,2);
+        }
+    }
+
     @Test void disablingReleasesHistoryWithoutChangingTheSharedPageOrAnotherVoice() {
         int n=48000/4;
         var left=new RoomReverb(48000,LARGE);

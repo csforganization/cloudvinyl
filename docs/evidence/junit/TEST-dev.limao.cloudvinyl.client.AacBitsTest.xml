@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="dev.limao.cloudvinyl.client.AacBitsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:45:59.118Z" time="0.443">
+  <properties />
+  <testcase name="substreamsHaveAbsoluteOffsetsAndIndependentLimits()" classname="dev.limao.cloudvinyl.client.AacBitsTest" time="0.013" />
+  <testcase name="unknownTableLeavesTheCursorAtTheBeginning()" classname="dev.limao.cloudvinyl.client.AacBitsTest" time="0.0" />
+  <testcase name="anOldLongFrameCannotSupplyTheTailOfTheNextOne()" classname="dev.limao.cloudvinyl.client.AacBitsTest" time="0.002" />
+  <testcase name="everyJaadCodeAndEveryShorterPrefixAtAllBitAlignments()" classname="dev.limao.cloudvinyl.client.AacBitsTest" time="0.398" />
+  <testcase name="packedReadsMatchAnIndependentBitReaderEvenAtPacketEnd()" classname="dev.limao.cloudvinyl.client.AacBitsTest" time="0.012" />
+  <system-out />
+  <system-err />
+</testsuite>

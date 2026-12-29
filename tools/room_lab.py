@@ -1,5 +1,5 @@
 """Measure field tails and render identical, synthetic noise taps for the offline guide."""
-import argparse,json,math,os,subprocess,tempfile,wave
+import argparse,base64,hashlib,io,json,math,os,subprocess,tempfile,wave
 from pathlib import Path
 import numpy as np
 from qa import WORK,ROOT,JAR,SERVER_JAR,digest
@@ -7,6 +7,74 @@ from qa import WORK,ROOT,JAR,SERVER_JAR,digest
 RATE=48000
 NAMES=('personalOff','outside','forest','cliff','wool','wood','stone','hall','hallFull','hallOld','hallOldFull','cave','tunnel','dive',
        'outsideOld','forestOld','cliffOld','woolOld','woodOld','stoneOld','caveOld','tunnelOld','diveOld')
+
+# The 1.0.3 release reproduces all 11 pre-split WAV hashes. These are
+# measured first-return sample indices from its separate impulse runs.
+REFERENCE_CLIENT='50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa'
+DRY_PCM='00b76541130a596eb6943109e4aceb3828aa322b7f30cceefc32e3ecde9726ec'
+RETURNS={'outsideOld':58,'forestOld':58,'cliffOld':58,'woolOld':718,'woodOld':718,'stoneOld':718,
+         'hallOld':1344,'hallOldFull':1344,'caveOld':2304,'tunnelOld':335,'diveOld':40}
+
+def wav_bytes(tap):
+    assert len(tap)==2*RATE*3
+    out=io.BytesIO()
+    with wave.open(out,'wb') as audio:
+        audio.setparams((1,2,RATE,3*RATE,'NONE','not compressed'))
+        audio.writeframes(tap)
+    return out.getvalue()
+
+def first_return(impulse):
+    reflections=np.flatnonzero(abs(impulse[40:])>=3)+40
+    return int(reflections[0]) if len(reflections) else None
+
+def render(client,classpath,combined,folder):
+    cp=os.pathsep.join([str(client),*classpath])
+    subprocess.run(['java','-cp',cp,'dev.limao.cloudvinyl.client.RoomLab',str(combined),str(folder)],check=True)
+
+def history(profiles,reference_client,classpath,combined,folder):
+    assert set(profiles)==set(RETURNS)=={k for k in NAMES if 'Old' in k}
+    if reference_client:
+        if digest(reference_client)!=REFERENCE_CLIENT:
+            raise ValueError('Expected the 1.0.3 release client with SHA-256 '+REFERENCE_CLIENT)
+        folder.mkdir()
+        render(reference_client,classpath,combined,folder)
+        assert digest(folder/'personalOff.tap')==DRY_PCM,'Reference noise burst changed'
+        clips={k:wav_bytes((folder/(k+'.tap')).read_bytes()) for k in profiles}
+        for name,frame in RETURNS.items():
+            impulse=np.fromfile(folder/(name+'.ir'),dtype='<i2').astype(float)
+            assert len(impulse)==RATE*3 and first_return(impulse)==frame,name
+    else:
+        # room_demo.packed omits the trailing zero bits. Recover the exact
+        # archived WAV, including its header, without running page scripts.
+        archive=ROOT/'docs/环境试听.html'
+        if not archive.is_file():
+            raise FileNotFoundError('Restore docs/环境试听.html or supply --reference-client')
+        page=archive.read_text(encoding='utf8')
+        rows,_=json.JSONDecoder().raw_decode(page,page.index('const rows=')+len('const rows='))
+        clips={}
+        for row in rows:
+            k=row['key']
+            if k not in profiles:continue
+            assert k not in clips and 0<=row['silence']<=4*RATE*3,k
+            packed=row['wav']+'A'*row['silence']
+            clips[k]=base64.b64decode(packed+'='*(-len(packed)%4),validate=True)
+    for k,profile in profiles.items():
+        if k not in clips or hashlib.sha256(clips[k]).hexdigest()!=profile['wavSha256']:
+            raise ValueError('Missing or incorrect historical WAV: '+k)
+    return clips
+
+def replay(name,archived,current,first):
+    # Premultiplying wet into individual returns changes float rounding.
+    # Never substitute the current engine's samples for the historical WAV.
+    # Verify both pointwise error and total energy against the checked archive.
+    difference=current-archived
+    maximum=int(abs(difference).max())
+    energy=int(np.sum(archived**2))
+    delta=int(np.sum(current**2))-energy
+    assert first==RETURNS[name] and maximum<=1,(name,first,maximum)
+    assert abs(delta)*32768<=energy,(name,delta,energy)
+    return dict(changedSamples=int(np.count_nonzero(difference)),maxDeltaLsb=maximum,
+                energyDeltaPpm=round(delta*1e6/energy,6))
 
 def decay(data,low,high):
     # Smoothed rectangular passband. Keep guard samples at both ends and
@@ -38,25 +106,33 @@ def decay(data,low,high):
     slope=np.polyfit(take/RATE,db[take],1)[0]
     return round(-60/slope,3) if slope<0 else None
 
-def run(prefix):
-    src=WORK/(prefix+'quality.json')
+def run(prefix,reference_client=None,packaged=False):
+    if not __debug__:raise RuntimeError('Room checks require Python assertions')
+    src=ROOT/'docs/evidence/quality.json' if packaged else WORK/(prefix+'quality.json')
     quality=json.loads(src.read_text())
     assert quality['sha256']==digest(JAR) and quality['serverSha256']==digest(SERVER_JAR) and quality['result']=='pass'
-    previous=json.loads((ROOT/'tools/dsp/hall-reference.json').read_text())
+    reference=ROOT/'tools/dsp/hall-reference.json'
+    previous=json.loads(reference.read_text())
     for key,entry in previous['profiles'].items():
         quality['samples'][key]={'voices':{'0':{'room':dict(directGain=1,directHz=1650,**entry['room'])}}}
     target=WORK/(prefix+'taps')
-    target.mkdir(exist_ok=True)
-    cp=os.pathsep.join([str(JAR),str(JAR.with_name(JAR.stem+'-gametest.jar')),
-        (ROOT/'client/build/test-runtime.txt').read_text().strip()])
+    target.mkdir(parents=True,exist_ok=True)
+    classpath=[str(JAR.with_name(JAR.stem+'-gametest.jar')),(ROOT/'client/build/test-runtime.txt').read_text().strip()]
     result=dict(sha256=quality['sha256'],serverSha256=quality['serverSha256'],result='pass',sampleRate=RATE,source=src.name,
         description='3-second synthetic filtered noise burst, recorded room parameters, identical input, mono before spatialization',
         estimate='Reverse integrated energy 150-250 ms after onset, stopping above the 16-bit quantization floor. Extrapolated from -5 to -25 dB with at least 35 dB initial headroom. No external impulse responses.',
-        samples={})
+        inputSha256=digest(src),
+        history=dict(source='1.0.3 replay' if reference_client else 'archived WAVs in docs/环境试听.html',
+            referenceSha256=digest(reference),dryPcmSha256=DRY_PCM,
+            referenceClientSha256=REFERENCE_CLIENT if reference_client else None,
+            method='Historical WAVs verified against hall-reference.json. Current client also replays the same profiles. '
+                   'First return must match the historical impulse, sample error at most 1 LSB, relative energy error at most 1/32768.',
+            replay={}),samples={})
     with tempfile.TemporaryDirectory(dir=WORK) as tmp:
         combined=Path(tmp)/'rooms.json'
         combined.write_text(json.dumps(quality))
-        subprocess.run(['java','-cp',cp,'dev.limao.cloudvinyl.client.RoomLab',str(combined),tmp],check=True)
+        historical=history(previous['profiles'],reference_client,classpath,combined,Path(tmp)/'reference')
+        render(JAR,classpath,combined,tmp)
         for name in NAMES:
             tap=(Path(tmp)/(name+'.tap')).read_bytes()
             data=np.frombuffer(tap,dtype='<i2').astype(float)
@@ -65,15 +141,24 @@ def run(prefix):
             profile=quality['samples'][name]['voices']['0']['room']
             if name=='personalOff':
                 dry=data
+                assert hashlib.sha256(tap).hexdigest()==DRY_PCM,'Noise burst must match the historical input'
                 assert not np.count_nonzero(impulse[1:])
             elif not name.startswith('dive'):
                 assert impulse[0]==29000
             out=target/(name+'.wav')
-            with wave.open(str(out),'wb') as audio:
-                audio.setparams((1,2,RATE,len(data),'NONE','not compressed'))
-                audio.writeframes(tap)
-            reflections=np.flatnonzero(abs(impulse[40:])>=3)+40
-            first=round(float(reflections[0])/48,3) if len(reflections) else None
+            frame=first_return(impulse)
+            if name in historical:
+                clip=historical[name]
+                with wave.open(io.BytesIO(clip),'rb') as audio:
+                    assert (audio.getnchannels(),audio.getsampwidth(),audio.getframerate(),audio.getnframes())==(1,2,RATE,RATE*3)
+                    archived=np.frombuffer(audio.readframes(RATE*3),dtype='<i2').astype(float)
+                result['history']['replay'][name]=dict(pcmSha256=hashlib.sha256(tap).hexdigest(),
+                    **replay(name,archived,data,frame))
+                data=archived
+            else:
+                clip=wav_bytes(tap)
+            out.write_bytes(clip)
+            first=round(frame/48,3) if frame is not None else None
             direct=np.sum(dry**2)
             difference=np.sum((data-dry)**2)
             db=round(10*math.log10(difference/direct),3) if difference else None
@@ -106,4 +191,7 @@ def run(prefix):
 if __name__=='__main__':
     ap=argparse.ArgumentParser()
     ap.add_argument('--prefix',required=True)
-    run(ap.parse_args().prefix)
+    ap.add_argument('--reference-client',type=Path,help='recompute the archived references using the 1.0.3 release client')
+    ap.add_argument('--packaged',action='store_true',help='read measured profiles from the source package')
+    args=ap.parse_args()
+    run(args.prefix,args.reference_client,args.packaged)

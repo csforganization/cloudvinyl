@@ -33,11 +33,13 @@ def run(o):
             if 'DisconnectedScreen world=false' in c.read():
                 absent=sorted(re.findall(r'Registry entry \((cloudvinyl:\w+)\) is missing from local registry \((minecraft:\w+)\)',c.read()))
                 required=sorted([('cloudvinyl:'+block,'minecraft:'+registry)
-                    for block in ['binder','channel_station'] for registry in ['item','block']]+[('cloudvinyl:station','minecraft:block_entity_type')])
+                    for block in ['binder','channel_station','unsealer','spotlight'] for registry in ['item','block']]+[('cloudvinyl:station','minecraft:block_entity_type'),
+                    ('cloudvinyl:spotlight','minecraft:block_entity_type'),('cloudvinyl:spotlight_channel','minecraft:data_component_type'),
+                    ('cloudvinyl:receiver','minecraft:data_component_type')])
                 assert old=='client' and absent==required,(old,absent)
                 assert not http(c)
                 data['pairs'][old]=dict(instance=server,compatibility='rejected',missing=absent)
-                data['checks'].append('old client rejected before entering the world due to five new registry entries')
+                data['checks'].append('old client rejected before entering the world due to twelve new registry entries')
                 continue
             c.ready(True)
             c.do('focus','clear')

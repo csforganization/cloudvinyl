@@ -20,6 +20,10 @@ import java.util.regex.Pattern;
 public final class LoopbackAudio {
     private static final Pattern ID = Pattern.compile("9000[0-9]{2}");
     private static final Path SIGNAL = Path.of("signal.mp3");
+    // Per-client, one-shot faults. Only the test mod ever reads these markers.
+    private static boolean fault(long id,String mode) throws IOException {
+        return Files.deleteIfExists(Path.of("fault-"+id+"-"+mode));
+    }
 
     private LoopbackAudio() {}
 
@@ -126,7 +130,12 @@ public final class LoopbackAudio {
                 case 900020 -> 410;
                 default -> 200;
             } : 200;
-            CloudVinyl.LOG.info("CV_TEST HTTP {} {} id={}",path,status,id);
+            if ((path.startsWith("/signal/") && (fault(id,"media") ||
+                    path.endsWith("/high.mp3") && fault(id,"high"))) ||
+                    path.endsWith("/song/detail") && fault(id,"detail") ||
+                    path.endsWith("/player/url") && (fault(id,"grant") ||
+                        uri.getQuery().endsWith("br=320000") && fault(id,"highgrant"))) status=503;
+            CloudVinyl.LOG.info("CV_TEST HTTP {} {} id={} at={}",path,status,id,System.nanoTime()/1_000_000L);
             if (status!=200) { exchange.sendResponseHeaders(status,-1); return; }
             if (path.startsWith("/signal/"+id+"/") && id>=900026) {
                 String key=path.substring(path.lastIndexOf('/')+1);
@@ -153,6 +162,11 @@ public final class LoopbackAudio {
             }
             if (path.equals("/signal/"+id)) {
                 exchange.getResponseHeaders().set("Content-Type","audio/mpeg");
+                if (fault(id,"timeout")) {
+                    try {Thread.sleep(10_500);}
+                    catch (InterruptedException ex) {Thread.currentThread().interrupt();}
+                    return;
+                }
                 if (id==900016) {exchange.sendResponseHeaders(200,-1);return;}
                 if (id==900017) {
                     byte[] invalid="invalid MP3 data".getBytes(StandardCharsets.UTF_8);
@@ -164,10 +178,27 @@ public final class LoopbackAudio {
                     try {Thread.sleep(id==900021?11000:2100);}
                     catch (InterruptedException ex) {Thread.currentThread().interrupt();return;}
                 }
-                // Chunked transfer with a small delay; early disconnects are normal on pause/eject.
-                exchange.sendResponseHeaders(200,0);
+                var range=exchange.getRequestHeaders().getFirst("Range");
+                int start=range==null?0:Integer.parseInt(range.substring(6,range.length()-1));
+                boolean splice=fault(id,"splice");
+                if (splice) {
+                    exchange.getResponseHeaders().set("Connection","close");
+                    exchange.sendResponseHeaders(200,Files.size(SIGNAL));
+                } else if (start>0) {
+                    long size=Files.size(SIGNAL);
+                    CloudVinyl.LOG.info("CV_TEST resume id={} start={}",id,start);
+                    exchange.getResponseHeaders().set("Content-Range","bytes "+start+"-"+(size-1)+"/"+size);
+                    exchange.sendResponseHeaders(206,size-start);
+                } else exchange.sendResponseHeaders(200,0);
                 try (var in=Files.newInputStream(SIGNAL); var out=exchange.getResponseBody()) {
+                    in.skipNBytes(start);
                     byte[] buffer=new byte[8192];
+                    if (splice || fault(id,"truncate")) {
+                        out.write(in.readNBytes(114688));
+                        out.flush();
+                        CloudVinyl.LOG.info("CV_TEST cut id={} end=114688",id);
+                        return;
+                    }
                     if (id==900018) {out.write(in.readNBytes(32000));return;}
                     if (id==900023) {out.write(in.readNBytes(1024));out.flush();Thread.sleep(1900);}
                     if (id==900024) {out.write(in.readNBytes(48000));out.flush();Thread.sleep(5600);}
@@ -198,7 +229,7 @@ public final class LoopbackAudio {
                         id==900031||id==900033?999000:id>=900026?320000:64000,trial);
                 case "/api/song/enhance/player/url" -> id>=900026?
                     qualityGrant(id,Integer.parseInt(uri.getQuery().split("br=")[1])):"""
-                    {"code":200,"data":[{"id":%d,"code":200,"type":"mp3","url":"https://test.music.126.net/signal/%d","freeTrialInfo":%s}]}
+                    {"code":200,"data":[{"id":%d,"code":200,"type":"mp3","md5":"0123456789abcdef0123456789abcdef","url":"https://test.music.126.net/signal/%d","freeTrialInfo":%s}]}
                     """.formatted(id,id,trial?"{\"start\":15,\"end\":30}":"null");
                 default -> null;
             };

@@ -7,6 +7,47 @@ import java.util.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 class CatalogTest {
+    @Test void spotlightRangeDefaultsTo32AndKeepsExplicitServerSettings() {
+        assertEquals(32,new Catalog().spotlightRange);
+        assertEquals(32,Catalog.JSON.fromJson("{}",Catalog.class).publicView().spotlightRange);
+        var saved=Catalog.JSON.fromJson("{\"spotlightRange\":64}",Catalog.class);
+        assertEquals(64,saved.publicView().spotlightRange);
+        for (int range:List.of(1,32,80,128)) {
+            Workshop.update(saved,new Wire.Request("spotlightRange",0,0,Integer.toString(range)));
+            assertEquals(range,Catalog.JSON.fromJson(Catalog.JSON.toJson(saved),Catalog.class).publicView().spotlightRange);
+        }
+        for (int invalid:List.of(0,129)) {
+            var c=new Catalog();
+            c.spotlightRange=invalid;
+            assertThrows(IllegalArgumentException.class,c::validate);
+        }
+    }
+    @Test void oldAndNewStagesSwayWithPlayersAndBroadcastIndependentOperatorChanges() {
+        for (var c:List.of(new Catalog(),Catalog.JSON.fromJson("{\"dancing\":true}",Catalog.class))) {
+            assertTrue(c.dancing && c.playerMotion && c.publicView().playerMotion);
+            assertFalse(c.spinDancers || c.publicView().spinDancers);
+            Workshop.update(c,new Wire.Request("spinDancers",0,0,""));
+            assertTrue(c.publicView().spinDancers && c.publicView().playerMotion);
+            Workshop.update(c,new Wire.Request("playerMotion",0,0,""));
+            var guest=Catalog.JSON.fromJson(Catalog.JSON.toJson(c),Catalog.class).publicView();
+            assertTrue(guest.dancing && guest.spinDancers && guest.spotlights);
+            assertFalse(guest.playerMotion || guest.hasRecipes());
+        }
+    }
+    @Test void blankTuningIsOptOutWithSeparateStandardAndRecipeSwitches() {
+        var toggle=new Wire.Request("allowBlankTuner",0,0,"");
+        for (var c:List.of(new Catalog(),Catalog.JSON.fromJson("{\"allowStandardBinder\":true}",Catalog.class))) {
+            assertTrue(c.allowBlankTuner && c.publicView().allowBlankTuner);
+            var before=c.allowStandardBinder;
+            Workshop.update(c,toggle);
+            var loaded=Catalog.JSON.fromJson(Catalog.JSON.toJson(c),Catalog.class);
+            assertFalse(loaded.allowBlankTuner || loaded.publicView().allowBlankTuner);
+            assertEquals(before,loaded.allowStandardBinder);
+            assertFalse(loaded.allowStandardTuner || loaded.channelCrafting || loaded.crafting);
+            Workshop.update(loaded,toggle);
+            assertTrue(loaded.allowBlankTuner);
+        }
+    }
     @Test void oldAndNewServersRequireSeparateOptInsForStandardDiscs() {
         for (var c:List.of(new Catalog(),Catalog.JSON.fromJson(
                 "{\"crafting\":true,\"binderCrafting\":true,\"channelCrafting\":true}",Catalog.class))) {

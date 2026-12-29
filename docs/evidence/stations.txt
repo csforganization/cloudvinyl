@@ -1,299 +1,293 @@
-[cvsistations]
-[04:11:21] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
-[04:11:21] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
-[04:11:21] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
-[04:11:21] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
-[04:11:21] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
-[04:11:21] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
-[04:11:21] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
-[04:11:21] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
-[04:11:22] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=336 total=340 loop=true user=VinylTest code=
-[04:11:24] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=301 total=340 loop=true user=VinylTest code=
-[04:11:24] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
-[04:11:24] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
-[04:11:27] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=236 total=340 loop=true user=VinylTest code=
-[04:11:28] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=228 total=340 loop=true user=VinylTest code=
-[04:11:28] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=220 total=340 loop=true user=VinylTest code=
-[04:11:28] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=212 total=340 loop=true user=VinylTest code=
-[04:11:29] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=204 total=340 loop=true user=VinylTest code=
-[04:11:29] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=196 total=340 loop=true user=VinylTest code=
-[04:11:30] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=188 total=340 loop=true user=VinylTest code=
-[04:11:30] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=180 total=340 loop=true user=VinylTest code=
-[04:11:30] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=172 total=340 loop=true user=VinylTest code=
-[04:11:31] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=164 total=340 loop=true user=VinylTest code=
-[04:11:31] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=156 total=340 loop=true user=VinylTest code=
-[04:11:32] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=148 total=340 loop=true user=VinylTest code=
-[04:11:32] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=140 total=340 loop=true user=VinylTest code=
-[04:11:32] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=132 total=340 loop=true user=VinylTest code=
-[04:11:33] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=124 total=340 loop=true user=VinylTest code=
-[04:11:33] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=116 total=340 loop=true user=VinylTest code=
-[04:11:34] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=108 total=340 loop=true user=VinylTest code=
-[04:11:34] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=100 total=340 loop=true user=VinylTest code=
-[04:11:34] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=92 total=340 loop=true user=VinylTest code=
-[04:11:35] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=84 total=340 loop=true user=VinylTest code=
-[04:11:35] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=76 total=340 loop=true user=VinylTest code=
-[04:11:36] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=68 total=340 loop=true user=VinylTest code=
-[04:11:36] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=60 total=340 loop=true user=VinylTest code=
-[04:11:36] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=52 total=340 loop=true user=VinylTest code=
-[04:11:37] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=44 total=340 loop=true user=VinylTest code=
-[04:11:37] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=36 total=340 loop=true user=VinylTest code=
-[04:11:38] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=28 total=340 loop=true user=VinylTest code=
-[04:11:38] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=20 total=340 loop=true user=VinylTest code=
-[04:11:38] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=12 total=340 loop=true user=VinylTest code=
-[04:11:39] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=4 total=340 loop=true user=VinylTest code=
-[04:11:39] [Server thread/INFO]: CV_TEST tray 1 READY count=1 remaining=0 total=0 loop=true user=VinylTest code=
-[04:11:40] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner=VinylTest loop=true code=
-[04:11:40] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
-[04:11:40] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
-[04:11:42] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
-[04:11:42] [Server thread/INFO]: CV_TEST tray 1 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=
-[04:11:43] [Server thread/INFO]: CV_TEST tray 1 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=
-[04:11:43] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
-[04:11:43] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
-[04:11:44] [Server thread/INFO]: CV_TEST tray 1 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=
-[04:11:45] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
-[04:11:45] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner=VinylTest loop=true code=
-[04:11:45] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
-[04:11:45] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
-[04:11:47] [Server thread/INFO]: CV_TEST tray 1 LOADED count=2 remaining=0 total=0 loop=false user=VinylTest code=
-[04:11:49] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=477 total=480 loop=false user=VinylTest code=
-[04:11:51] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
-[04:11:51] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=432 total=480 loop=false user=VinylTest code=
-[04:11:51] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=424 total=480 loop=false user=VinylTest code=
-[04:11:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=415 total=480 loop=false user=VinylTest code=
-[04:11:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=407 total=480 loop=false user=VinylTest code=
-[04:11:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=399 total=480 loop=false user=VinylTest code=
-[04:11:53] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=391 total=480 loop=false user=VinylTest code=
-[04:11:53] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=383 total=480 loop=false user=VinylTest code=
-[04:11:54] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=375 total=480 loop=false user=VinylTest code=
-[04:11:54] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=367 total=480 loop=false user=VinylTest code=
-[04:11:54] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=359 total=480 loop=false user=VinylTest code=
-[04:11:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=351 total=480 loop=false user=VinylTest code=
-[04:11:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=343 total=480 loop=false user=VinylTest code=
-[04:11:56] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=335 total=480 loop=false user=VinylTest code=
-[04:11:56] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=327 total=480 loop=false user=VinylTest code=
-[04:11:56] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=319 total=480 loop=false user=VinylTest code=
-[04:11:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=311 total=480 loop=false user=VinylTest code=
-[04:11:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=303 total=480 loop=false user=VinylTest code=
-[04:11:58] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=295 total=480 loop=false user=VinylTest code=
-[04:11:58] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=287 total=480 loop=false user=VinylTest code=
-[04:11:58] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=279 total=480 loop=false user=VinylTest code=
-[04:11:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=271 total=480 loop=false user=VinylTest code=
-[04:11:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=263 total=480 loop=false user=VinylTest code=
-[04:12:00] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=255 total=480 loop=false user=VinylTest code=
-[04:12:00] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=247 total=480 loop=false user=VinylTest code=
-[04:12:00] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=239 total=480 loop=false user=VinylTest code=
-[04:12:01] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=231 total=480 loop=false user=VinylTest code=
-[04:12:01] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=223 total=480 loop=false user=VinylTest code=
-[04:12:02] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=215 total=480 loop=false user=VinylTest code=
-[04:12:02] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=206 total=480 loop=false user=VinylTest code=
-[04:12:03] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=198 total=480 loop=false user=VinylTest code=
-[04:12:03] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=189 total=480 loop=false user=VinylTest code=
-[04:12:03] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=182 total=480 loop=false user=VinylTest code=
-[04:12:04] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=173 total=480 loop=false user=VinylTest code=
-[04:12:04] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=165 total=480 loop=false user=VinylTest code=
-[04:12:05] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=157 total=480 loop=false user=VinylTest code=
-[04:12:05] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=149 total=480 loop=false user=VinylTest code=
-[04:12:05] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=141 total=480 loop=false user=VinylTest code=
-[04:12:06] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=133 total=480 loop=false user=VinylTest code=
-[04:12:06] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=124 total=480 loop=false user=VinylTest code=
-[04:12:07] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=116 total=480 loop=false user=VinylTest code=
-[04:12:07] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=108 total=480 loop=false user=VinylTest code=
-[04:12:07] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=100 total=480 loop=false user=VinylTest code=
-[04:12:08] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=93 total=480 loop=false user=VinylTest code=
-[04:12:08] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=84 total=480 loop=false user=VinylTest code=
-[04:12:09] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=76 total=480 loop=false user=VinylTest code=
-[04:12:09] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=68 total=480 loop=false user=VinylTest code=
-[04:12:09] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=60 total=480 loop=false user=VinylTest code=
-[04:12:10] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=52 total=480 loop=false user=VinylTest code=
-[04:12:10] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=44 total=480 loop=false user=VinylTest code=
-[04:12:11] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=36 total=480 loop=false user=VinylTest code=
-[04:12:11] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=28 total=480 loop=false user=VinylTest code=
-[04:12:11] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=20 total=480 loop=false user=VinylTest code=
-[04:12:12] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=12 total=480 loop=false user=VinylTest code=
-[04:12:12] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=4 total=480 loop=false user=VinylTest code=
-[04:12:13] [Server thread/INFO]: CV_TEST tray 1 READY count=2 remaining=0 total=0 loop=false user=VinylTest code=3EBABE2E
-[04:12:14] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner=VinylTest loop=true code=3EBABE2E role=MASTER
-[04:12:14] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=3EBABE2E role=FOLLOWER
-[04:12:14] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
-[04:12:19] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=4 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:21] [Server thread/INFO]: CV_TEST PASS bound box survives explosion without drops
-[04:12:21] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=58 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:22] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=71 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:22] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=71 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:24] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=119 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:24] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=119 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:25] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=131 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:25] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=131 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:26] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=144 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:26] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=144 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:26] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=157 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:26] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=157 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:27] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=169 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:27] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=169 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:27] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=182 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:27] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=182 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:28] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=195 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:28] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=195 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:29] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=208 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:29] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=208 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:29] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=1 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:29] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=1 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:30] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=13 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:30] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=13 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:31] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=26 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:31] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=26 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:31] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=39 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:31] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=39 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:32] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=51 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:32] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=51 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:33] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=64 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:33] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=64 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:33] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=76 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:33] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=76 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:34] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=89 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:34] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=89 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:34] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=102 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:34] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=102 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:35] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=115 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:35] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=115 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:36] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=127 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:36] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=127 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:36] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=140 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:36] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=140 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:37] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=152 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:37] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=152 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:38] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=165 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:38] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=165 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:38] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=178 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:38] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=178 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:39] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=190 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:39] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=190 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:39] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=203 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:39] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=203 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:40] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=215 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:40] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=215 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:41] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=8 loop=true owner=VinylTest code=3EBABE2E role=MASTER
-[04:12:41] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=8 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:42] [Server thread/INFO]: CV_TEST deck=0 disc=empty playing=false ticks=0
-[04:12:42] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:42] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner=VinylTest loop=true code=3EBABE2E role=MASTER
-[04:12:42] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=3EBABE2E role=FOLLOWER
-[04:12:44] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
-[04:12:46] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=356 total=360 loop=false user=VinylTest code=
-[04:12:46] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=342 total=360 loop=false user=VinylTest code=
-[04:12:47] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=334 total=360 loop=false user=VinylTest code=
-[04:12:47] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=326 total=360 loop=false user=VinylTest code=
-[04:12:47] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=318 total=360 loop=false user=VinylTest code=
-[04:12:48] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=310 total=360 loop=false user=VinylTest code=
-[04:12:48] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=302 total=360 loop=false user=VinylTest code=
-[04:12:49] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=294 total=360 loop=false user=VinylTest code=
-[04:12:49] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=286 total=360 loop=false user=VinylTest code=
-[04:12:49] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=278 total=360 loop=false user=VinylTest code=
-[04:12:50] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=270 total=360 loop=false user=VinylTest code=
-[04:12:50] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=262 total=360 loop=false user=VinylTest code=
-[04:12:51] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=254 total=360 loop=false user=VinylTest code=
-[04:12:51] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=246 total=360 loop=false user=VinylTest code=
-[04:12:51] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=238 total=360 loop=false user=VinylTest code=
-[04:12:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=230 total=360 loop=false user=VinylTest code=
-[04:12:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=222 total=360 loop=false user=VinylTest code=
-[04:12:53] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=214 total=360 loop=false user=VinylTest code=
-[04:12:53] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=206 total=360 loop=false user=VinylTest code=
-[04:12:53] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=198 total=360 loop=false user=VinylTest code=
-[04:12:54] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=190 total=360 loop=false user=VinylTest code=
-[04:12:54] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=182 total=360 loop=false user=VinylTest code=
-[04:12:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=174 total=360 loop=false user=VinylTest code=
-[04:12:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=166 total=360 loop=false user=VinylTest code=
-[04:12:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=157 total=360 loop=false user=VinylTest code=
-[04:12:56] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=149 total=360 loop=false user=VinylTest code=
-[04:12:56] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=141 total=360 loop=false user=VinylTest code=
-[04:12:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=133 total=360 loop=false user=VinylTest code=
-[04:12:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=125 total=360 loop=false user=VinylTest code=
-[04:12:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=117 total=360 loop=false user=VinylTest code=
-[04:12:58] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=109 total=360 loop=false user=VinylTest code=
-[04:12:58] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=101 total=360 loop=false user=VinylTest code=
-[04:12:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=93 total=360 loop=false user=VinylTest code=
-[04:12:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=85 total=360 loop=false user=VinylTest code=
-[04:12:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=77 total=360 loop=false user=VinylTest code=
-[04:13:00] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=69 total=360 loop=false user=VinylTest code=
-[04:13:00] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=61 total=360 loop=false user=VinylTest code=
-[04:13:01] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=53 total=360 loop=false user=VinylTest code=
-[04:13:01] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=45 total=360 loop=false user=VinylTest code=
-[04:13:01] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=37 total=360 loop=false user=VinylTest code=
-[04:13:02] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=29 total=360 loop=false user=VinylTest code=
-[04:13:02] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=21 total=360 loop=false user=VinylTest code=
-[04:13:03] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=13 total=360 loop=false user=VinylTest code=
-[04:13:03] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=5 total=360 loop=false user=VinylTest code=
-[04:13:03] [Server thread/INFO]: CV_TEST tray 1 READY count=1 remaining=0 total=0 loop=false user=VinylTest code=
-[04:13:04] [Server thread/INFO]: CV_TEST slot=0 id=900002 edition=false owner=VinylTest loop=false code=
-[04:13:05] [Server thread/INFO]: CV_TEST deck=0 disc=900002 playing=true ticks=4 loop=false owner=VinylTest code=
-[04:13:06] [Server thread/INFO]: CV_TEST deck=0 disc=empty playing=false ticks=0
-[04:13:06] [Server thread/INFO]: CV_TEST slot=0 id=900002 edition=false owner=VinylTest loop=false code=
-[04:13:06] [Server thread/INFO]: CV_TEST deck=0 missing
+[fcorestations]
+[00:09:37] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[00:09:37] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
+[00:09:37] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
+[00:09:37] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
+[00:09:38] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[00:09:38] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner= loop=false code=
+[00:09:38] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
+[00:09:38] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
+[00:09:39] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=497 total=500 loop=true user=VinylTest code=
+[00:09:41] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=451 total=500 loop=true user=VinylTest code=
+[00:09:41] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
+[00:09:41] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
+[00:09:46] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=358 total=500 loop=true user=VinylTest code=
+[00:09:46] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=350 total=500 loop=true user=VinylTest code=
+[00:09:47] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=342 total=500 loop=true user=VinylTest code=
+[00:09:47] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=333 total=500 loop=true user=VinylTest code=
+[00:09:47] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=324 total=500 loop=true user=VinylTest code=
+[00:09:48] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=316 total=500 loop=true user=VinylTest code=
+[00:09:48] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=308 total=500 loop=true user=VinylTest code=
+[00:09:48] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=300 total=500 loop=true user=VinylTest code=
+[00:09:49] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=292 total=500 loop=true user=VinylTest code=
+[00:09:49] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=284 total=500 loop=true user=VinylTest code=
+[00:09:50] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=276 total=500 loop=true user=VinylTest code=
+[00:09:50] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=268 total=500 loop=true user=VinylTest code=
+[00:09:50] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=260 total=500 loop=true user=VinylTest code=
+[00:09:51] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=252 total=500 loop=true user=VinylTest code=
+[00:09:51] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=244 total=500 loop=true user=VinylTest code=
+[00:09:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=235 total=500 loop=true user=VinylTest code=
+[00:09:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=228 total=500 loop=true user=VinylTest code=
+[00:09:52] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=220 total=500 loop=true user=VinylTest code=
+[00:09:53] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=211 total=500 loop=true user=VinylTest code=
+[00:09:53] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=203 total=500 loop=true user=VinylTest code=
+[00:09:54] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=195 total=500 loop=true user=VinylTest code=
+[00:09:54] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=187 total=500 loop=true user=VinylTest code=
+[00:09:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=179 total=500 loop=true user=VinylTest code=
+[00:09:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=171 total=500 loop=true user=VinylTest code=
+[00:09:55] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=163 total=500 loop=true user=VinylTest code=
+[00:09:56] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=155 total=500 loop=true user=VinylTest code=
+[00:09:56] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=147 total=500 loop=true user=VinylTest code=
+[00:09:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=139 total=500 loop=true user=VinylTest code=
+[00:09:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=131 total=500 loop=true user=VinylTest code=
+[00:09:57] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=123 total=500 loop=true user=VinylTest code=
+[00:09:58] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=115 total=500 loop=true user=VinylTest code=
+[00:09:58] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=107 total=500 loop=true user=VinylTest code=
+[00:09:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=99 total=500 loop=true user=VinylTest code=
+[00:09:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=91 total=500 loop=true user=VinylTest code=
+[00:09:59] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=83 total=500 loop=true user=VinylTest code=
+[00:10:00] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=75 total=500 loop=true user=VinylTest code=
+[00:10:00] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=67 total=500 loop=true user=VinylTest code=
+[00:10:01] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=59 total=500 loop=true user=VinylTest code=
+[00:10:01] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=51 total=500 loop=true user=VinylTest code=
+[00:10:01] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=43 total=500 loop=true user=VinylTest code=
+[00:10:02] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=35 total=500 loop=true user=VinylTest code=
+[00:10:02] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=27 total=500 loop=true user=VinylTest code=
+[00:10:03] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=19 total=500 loop=true user=VinylTest code=
+[00:10:03] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=11 total=500 loop=true user=VinylTest code=
+[00:10:03] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=2 total=500 loop=true user=VinylTest code=
+[00:10:04] [Server thread/INFO]: CV_TEST tray 1 READY count=1 remaining=0 total=0 loop=true user=VinylTest code=
+[00:10:05] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner=VinylTest loop=true code=
+[00:10:05] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
+[00:10:05] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
+[00:10:08] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[00:10:08] [Server thread/INFO]: CV_TEST tray 1 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=
+[00:10:09] [Server thread/INFO]: CV_TEST tray 1 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=
+[00:10:09] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
+[00:10:09] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
+[00:10:10] [Server thread/INFO]: CV_TEST tray 1 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=
+[00:10:11] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[00:10:12] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner=VinylTest loop=true code=
+[00:10:12] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=
+[00:10:12] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
+[00:10:14] [Server thread/INFO]: CV_TEST tray 1 LOADED count=2 remaining=0 total=0 loop=false user=VinylTest code=
+[00:10:15] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=376 total=380 loop=false user=VinylTest code=
+[00:10:17] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
+[00:10:18] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=329 total=380 loop=false user=VinylTest code=
+[00:10:18] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=321 total=380 loop=false user=VinylTest code=
+[00:10:18] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=313 total=380 loop=false user=VinylTest code=
+[00:10:19] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=305 total=380 loop=false user=VinylTest code=
+[00:10:19] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=297 total=380 loop=false user=VinylTest code=
+[00:10:20] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=289 total=380 loop=false user=VinylTest code=
+[00:10:20] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=280 total=380 loop=false user=VinylTest code=
+[00:10:20] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=272 total=380 loop=false user=VinylTest code=
+[00:10:21] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=263 total=380 loop=false user=VinylTest code=
+[00:10:21] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=254 total=380 loop=false user=VinylTest code=
+[00:10:22] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=246 total=380 loop=false user=VinylTest code=
+[00:10:22] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=238 total=380 loop=false user=VinylTest code=
+[00:10:23] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=230 total=380 loop=false user=VinylTest code=
+[00:10:23] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=223 total=380 loop=false user=VinylTest code=
+[00:10:23] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=215 total=380 loop=false user=VinylTest code=
+[00:10:24] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=206 total=380 loop=false user=VinylTest code=
+[00:10:24] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=198 total=380 loop=false user=VinylTest code=
+[00:10:25] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=190 total=380 loop=false user=VinylTest code=
+[00:10:25] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=182 total=380 loop=false user=VinylTest code=
+[00:10:25] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=174 total=380 loop=false user=VinylTest code=
+[00:10:26] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=166 total=380 loop=false user=VinylTest code=
+[00:10:26] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=158 total=380 loop=false user=VinylTest code=
+[00:10:27] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=150 total=380 loop=false user=VinylTest code=
+[00:10:27] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=142 total=380 loop=false user=VinylTest code=
+[00:10:27] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=134 total=380 loop=false user=VinylTest code=
+[00:10:28] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=126 total=380 loop=false user=VinylTest code=
+[00:10:28] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=118 total=380 loop=false user=VinylTest code=
+[00:10:29] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=110 total=380 loop=false user=VinylTest code=
+[00:10:29] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=102 total=380 loop=false user=VinylTest code=
+[00:10:29] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=94 total=380 loop=false user=VinylTest code=
+[00:10:30] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=86 total=380 loop=false user=VinylTest code=
+[00:10:30] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=78 total=380 loop=false user=VinylTest code=
+[00:10:31] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=70 total=380 loop=false user=VinylTest code=
+[00:10:31] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=61 total=380 loop=false user=VinylTest code=
+[00:10:31] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=52 total=380 loop=false user=VinylTest code=
+[00:10:32] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=44 total=380 loop=false user=VinylTest code=
+[00:10:32] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=36 total=380 loop=false user=VinylTest code=
+[00:10:33] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=27 total=380 loop=false user=VinylTest code=
+[00:10:33] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=19 total=380 loop=false user=VinylTest code=
+[00:10:33] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=11 total=380 loop=false user=VinylTest code=
+[00:10:34] [Server thread/INFO]: CV_TEST tray 1 WORKING count=2 remaining=3 total=380 loop=false user=VinylTest code=
+[00:10:34] [Server thread/INFO]: CV_TEST tray 1 READY count=2 remaining=0 total=0 loop=false user=VinylTest code=C13B65F6
+[00:10:36] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner=VinylTest loop=true code=C13B65F6 role=MASTER
+[00:10:36] [Server thread/INFO]: CV_TEST slot=1 id=900001 edition=true owner= loop=false code=C13B65F6 role=FOLLOWER
+[00:10:36] [Server thread/INFO]: CV_TEST slot=2 id=900002 edition=false owner= loop=false code=
+[00:10:40] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=4 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:43] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=51 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:44] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=67 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:44] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=67 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:46] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=115 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:46] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=115 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:47] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=128 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:47] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=128 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:47] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=141 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:47] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=141 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:48] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=153 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:48] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=153 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:48] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=166 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:48] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=166 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:49] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=179 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:49] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=179 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:50] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=191 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:50] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=191 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:50] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=204 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:50] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=204 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:51] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=216 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:51] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=216 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:52] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=9 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:52] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=9 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:52] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=22 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:52] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=22 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:53] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=34 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:53] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=34 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:54] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=47 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:54] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=47 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:54] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=59 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:54] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=59 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:55] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=72 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:55] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=72 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:55] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=85 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:55] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=85 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:56] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=98 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:56] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=98 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:57] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=111 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:57] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=111 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:57] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=124 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:57] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=124 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:58] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=136 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:58] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=136 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:59] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=149 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:59] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=149 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:10:59] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=162 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:10:59] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=162 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:11:00] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=174 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:11:00] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=174 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:11:01] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=187 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:11:01] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=187 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:11:01] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=200 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:11:01] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=200 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:11:02] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=212 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:11:02] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=212 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:11:02] [Server thread/INFO]: CV_TEST deck=0 disc=900001 playing=true ticks=5 loop=true owner=VinylTest code=C13B65F6 role=MASTER
+[00:11:02] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=true ticks=5 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:11:03] [Server thread/INFO]: CV_TEST deck=0 disc=empty playing=false ticks=0
+[00:11:03] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:11:04] [Server thread/INFO]: CV_TEST slot=0 id=900001 edition=true owner=VinylTest loop=true code=C13B65F6 role=MASTER
+[00:11:04] [Server thread/INFO]: CV_TEST deck=2 disc=900001 playing=false ticks=0 loop=false owner= code=C13B65F6 role=FOLLOWER
+[00:11:07] [Server thread/INFO]: CV_TEST tray 1 EMPTY count=0 remaining=0 total=0 loop=false user= code=
+[00:11:08] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=317 total=320 loop=false user=VinylTest code=
+[00:11:09] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=302 total=320 loop=false user=VinylTest code=
+[00:11:09] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=293 total=320 loop=false user=VinylTest code=
+[00:11:09] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=285 total=320 loop=false user=VinylTest code=
+[00:11:10] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=276 total=320 loop=false user=VinylTest code=
+[00:11:10] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=268 total=320 loop=false user=VinylTest code=
+[00:11:11] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=260 total=320 loop=false user=VinylTest code=
+[00:11:11] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=252 total=320 loop=false user=VinylTest code=
+[00:11:11] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=243 total=320 loop=false user=VinylTest code=
+[00:11:12] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=235 total=320 loop=false user=VinylTest code=
+[00:11:12] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=227 total=320 loop=false user=VinylTest code=
+[00:11:13] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=219 total=320 loop=false user=VinylTest code=
+[00:11:13] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=211 total=320 loop=false user=VinylTest code=
+[00:11:13] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=204 total=320 loop=false user=VinylTest code=
+[00:11:14] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=195 total=320 loop=false user=VinylTest code=
+[00:11:14] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=186 total=320 loop=false user=VinylTest code=
+[00:11:15] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=178 total=320 loop=false user=VinylTest code=
+[00:11:15] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=170 total=320 loop=false user=VinylTest code=
+[00:11:16] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=162 total=320 loop=false user=VinylTest code=
+[00:11:16] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=154 total=320 loop=false user=VinylTest code=
+[00:11:16] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=146 total=320 loop=false user=VinylTest code=
+[00:11:17] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=138 total=320 loop=false user=VinylTest code=
+[00:11:17] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=130 total=320 loop=false user=VinylTest code=
+[00:11:18] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=122 total=320 loop=false user=VinylTest code=
+[00:11:18] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=114 total=320 loop=false user=VinylTest code=
+[00:11:18] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=106 total=320 loop=false user=VinylTest code=
+[00:11:19] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=98 total=320 loop=false user=VinylTest code=
+[00:11:19] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=90 total=320 loop=false user=VinylTest code=
+[00:11:20] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=82 total=320 loop=false user=VinylTest code=
+[00:11:20] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=74 total=320 loop=false user=VinylTest code=
+[00:11:20] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=65 total=320 loop=false user=VinylTest code=
+[00:11:21] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=57 total=320 loop=false user=VinylTest code=
+[00:11:21] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=48 total=320 loop=false user=VinylTest code=
+[00:11:22] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=39 total=320 loop=false user=VinylTest code=
+[00:11:22] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=30 total=320 loop=false user=VinylTest code=
+[00:11:23] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=21 total=320 loop=false user=VinylTest code=
+[00:11:23] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=13 total=320 loop=false user=VinylTest code=
+[00:11:23] [Server thread/INFO]: CV_TEST tray 1 WORKING count=1 remaining=5 total=320 loop=false user=VinylTest code=
+[00:11:24] [Server thread/INFO]: CV_TEST tray 1 READY count=1 remaining=0 total=0 loop=false user=VinylTest code=
+[00:11:24] [Server thread/INFO]: CV_TEST slot=0 id=900002 edition=false owner=VinylTest loop=false code=
+[00:11:25] [Server thread/INFO]: CV_TEST deck=0 disc=900002 playing=true ticks=3 loop=false owner=VinylTest code=
+[00:11:26] [Server thread/INFO]: CV_TEST deck=0 disc=empty playing=false ticks=0
+[00:11:27] [Server thread/INFO]: CV_TEST slot=0 id=900002 edition=false owner=VinylTest loop=false code=
+[00:11:27] [Server thread/INFO]: CV_TEST deck=0 missing
 
-[cvsistationsa]
-[04:11:19] [Render thread/INFO]: CV_TEST jade station=1 count=0 length=0 name= loop=false text=铭刻台.  右键绑定 · 潜行右键同时开启循环.  仅限典藏版唱片.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@60f277d4
-[04:11:20] [Render thread/INFO]: CV_TEST DO use
-[04:11:21] [Render thread/INFO]: CV_TEST DO sneakuse
-[04:11:22] [Render thread/INFO]: CV_TEST DO sneakuse
-[04:11:22] [Render thread/INFO]: CV_TEST jade station=1 count=1 length=340 name=VinylTest loop=true text=铭刻台.  绑定并开启循环 · 还剩 17 秒.  松林夜航 · 青苔电台.  VinylTest · 1 张唱片.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@1467bc54
-[04:11:39] [Render thread/INFO]: CV_TEST jade station=1 count=1 length=0 name=VinylTest loop=true text=铭刻台.  已完成 · 右键取回 1 张.  松林夜航 · 青苔电台.  VinylTest · 1 张唱片.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@3995148f
-[04:11:40] [Render thread/INFO]: CV_TEST DO use
-[04:11:40] [Render thread/INFO]: CV_TEST DO use
-[04:11:41] [Render thread/INFO]: CV_TEST jade station=1 count=0 length=0 name= loop=false text=调谐台.  潜行右键逐张放入同曲唱片.  仅限典藏版唱片.  第一张为主控，控制全组播放和停止.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@d615fc2
-[04:11:42] [Render thread/INFO]: CV_TEST DO use
-[04:11:42] [Render thread/INFO]: CV_TEST DO sneakuse
-[04:11:43] [Render thread/INFO]: CV_TEST DO sneakuse
-[04:11:44] [Render thread/INFO]: CV_TEST jade station=1 count=1 length=0 name=VinylTest loop=false text=调谐台.  已装入 1 张 · 再放入一张同曲唱片.  支持标准版和典藏版唱片.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  VinylTest · 1 张唱片.  潜行空手右键取消并退回.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@74144147
-[04:11:44] [Render thread/INFO]: CV_TEST DO sneakuse
-[04:11:45] [Render thread/INFO]: CV_TEST DO use
-[04:11:45] [Render thread/INFO]: CV_TEST DO sneakuse
-[04:11:47] [Render thread/INFO]: CV_TEST DO sneakuse
-[04:11:47] [Render thread/INFO]: CV_TEST DO sneakuse
-[04:11:47] [Render thread/INFO]: CV_TEST jade station=1 count=2 length=0 name=VinylTest loop=false text=调谐台.  已装入 2 张 · 空手右键开始.  支持标准版和典藏版唱片.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  VinylTest · 2 张唱片.  潜行空手右键取消并退回.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@3b4ffb75
-[04:11:48] [Render thread/INFO]: CV_TEST DO use
-[04:11:49] [Render thread/INFO]: CV_TEST jade station=1 count=2 length=480 name=VinylTest loop=false text=调谐台.  编组中 · 还剩 24 秒.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  VinylTest · 2 张唱片.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@178c75df
-[04:12:13] [Render thread/INFO]: CV_TEST jade station=1 count=2 length=0 name=VinylTest loop=false text=调谐台.  已完成 · 右键取回 2 张.  第一张为主控，控制全组播放和停止.  松林夜航 · 青苔电台.  VinylTest · 2 张唱片.  同步频道 · 3EBABE2E.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@794bb6d5
-[04:12:14] [Render thread/INFO]: CV_TEST DO use
-[04:12:14] [Render thread/INFO]: CV_TEST DO use
-[04:12:18] [Render thread/INFO]: CV_TEST DO use 0
-[04:12:19] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:12:19] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:12:19] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:12:19] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[1]
-[04:12:19] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[1]
-[04:12:19] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  已绑定 · VinylTest.  循环播放.  同步频道 · 3EBABE2E · 主控.  典藏版   00:00 / 00:11.  松林夜航 · 青苔电台.  山壁混响 65% · AVX2 · 直达.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@373dff1f
-[04:12:20] [Render thread/INFO]: CV_TEST box x=0 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, cloudvinyl:block/mark_lock=4, cloudvinyl:block/mark_loop=4, cloudvinyl:block/mark_master=4, minecraft:block/jukebox_side=49, minecraft:block/jukebox_top=5}
-[04:12:22] [Render thread/INFO]: CV_TEST DO use 2
-[04:12:22] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
-[04:12:23] [Render thread/INFO]: CV_TEST jade box=2 text=唱片机.  同步频道 · 3EBABE2E · 跟随.  典藏版   00:04 / 00:11.  松林夜航 · 青苔电台.  山壁混响 65% · AVX2 · 直达.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@76769817
-[04:12:23] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, cloudvinyl:block/mark_link=4, minecraft:block/jukebox_side=49, minecraft:block/jukebox_top=5}
-[04:12:41] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
-[04:12:42] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[04:12:43] [Render thread/INFO]: CV_TEST jade box=2 text=唱片机.  同步频道 · 3EBABE2E · 跟随.  典藏版   00:11.  松林夜航 · 青苔电台.  等待主控播放.  Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@201a714e
-[04:12:44] [Render thread/INFO]: CV_TEST DO use
-[04:12:45] [Render thread/INFO]: CV_TEST jade station=1 count=0 length=0 name= loop=false text=铭刻台.  右键绑定 · 潜行右键同时开启循环.  支持标准版和典藏版唱片.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@291bcbcb
-[04:12:45] [Render thread/INFO]: CV_TEST DO use
-[04:13:04] [Render thread/INFO]: CV_TEST DO use
-[04:13:05] [Render thread/INFO]: CV_TEST DO use 0
-[04:13:05] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:13:05] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:13:05] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:13:05] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  已绑定 · VinylTest.  标准版   00:00 / 02:42.  琥珀色车站 · WINDMILL.  正在播放.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@5abbf367
-[04:13:06] [Render thread/INFO]: CV_TEST DO use 0
+[fcorestationsa]
+[00:09:36] [Render thread/INFO]: CV_TEST jade station=1 count=0 length=0 name= loop=false text=铭刻台.  右键绑定 · 潜行右键同时开启循环.  仅限典藏版唱片.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@51cc99c5
+[00:09:37] [Render thread/INFO]: CV_TEST DO use
+[00:09:37] [Render thread/INFO]: CV_TEST DO sneakuse
+[00:09:39] [Render thread/INFO]: CV_TEST DO sneakuse
+[00:09:39] [Render thread/INFO]: CV_TEST jade station=1 count=1 length=500 name=VinylTest loop=true text=铭刻台.  绑定并开启循环 · 还剩 25 秒.  松林夜航 · 青苔电台.  VinylTest · 1 张唱片.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@7e65418b
+[00:10:04] [Render thread/INFO]: CV_TEST jade station=1 count=1 length=0 name=VinylTest loop=true text=铭刻台.  已完成 · 右键取回 1 张.  松林夜航 · 青苔电台.  VinylTest · 1 张唱片.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@5049e698
+[00:10:05] [Render thread/INFO]: CV_TEST DO use
+[00:10:05] [Render thread/INFO]: CV_TEST DO use
+[00:10:06] [Render thread/INFO]: CV_TEST jade station=1 count=0 length=0 name= loop=false text=调谐台.  空手右键打开面板 · 潜行右键逐张放入.  仅限典藏版唱片.  新频道每首歌的第一张唱片为主控.  空白唱片右键批量放入调谐台.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@568f521b
+[00:10:06] [Render thread/INFO]: CV_TEST DO use
+[00:10:08] [Render thread/INFO]: CV_TEST DO sneakuse
+[00:10:09] [Render thread/INFO]: CV_TEST DO sneakuse
+[00:10:10] [Render thread/INFO]: CV_TEST jade station=1 count=1 length=0 name=VinylTest loop=false text=调谐台.  已装入 1 张 · 再放入一张同曲唱片或空白盘.  支持标准版和典藏版唱片.  新频道每首歌的第一张唱片为主控.  空白唱片右键批量放入调谐台.  松林夜航 · 青苔电台.  VinylTest · 1 张唱片.  潜行空手右键取消并退回.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@4170135e
+[00:10:10] [Render thread/INFO]: CV_TEST DO sneakuse
+[00:10:11] [Render thread/INFO]: CV_TEST DO use
+[00:10:11] [Render thread/INFO]: CV_TEST DO sneakuse
+[00:10:13] [Render thread/INFO]: CV_TEST DO sneakuse
+[00:10:13] [Render thread/INFO]: CV_TEST DO sneakuse
+[00:10:14] [Render thread/INFO]: CV_TEST jade station=1 count=2 length=0 name=VinylTest loop=false text=调谐台.  已装入 2 张 · 空手右键开始.  支持标准版和典藏版唱片.  新频道每首歌的第一张唱片为主控.  空白唱片右键批量放入调谐台.  松林夜航 · 青苔电台.  VinylTest · 2 张唱片.  潜行空手右键取消并退回.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@8c71d86
+[00:10:15] [Render thread/INFO]: CV_TEST DO use
+[00:10:15] [Render thread/INFO]: CV_TEST jade station=1 count=2 length=380 name=VinylTest loop=false text=调谐台.  编组中 · 还剩 19 秒.  松林夜航 · 青苔电台.  VinylTest · 2 张唱片.   云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@62311ee0
+[00:10:34] [Render thread/INFO]: CV_TEST jade station=1 count=2 length=0 name=VinylTest loop=false text=调谐台.  已完成 · 右键取回 2 张.  松林夜航 · 青苔电台.  VinylTest · 2 张唱片.  同步频道 · C13B65F6.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@3884f040
+[00:10:35] [Render thread/INFO]: CV_TEST DO use
+[00:10:36] [Render thread/INFO]: CV_TEST DO use
+[00:10:40] [Render thread/INFO]: CV_TEST DO use 0
+[00:10:40] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23315309
+[00:10:41] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23315370
+[00:10:41] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23315477
+[00:10:41] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[1]
+[00:10:41] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[1]
+[00:10:41] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  已绑定 · VinylTest.  循环播放.  同步频道 · C13B65F6 · 主控.  直接拆机将销毁绑定唱片.  典藏版   00:00 / 00:11.  松林夜航 · 青苔电台.  山壁混响 65% · AVX2 · 直达.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@6d206b1a
+[00:10:42] [Render thread/INFO]: CV_TEST box x=0 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, cloudvinyl:block/mark_lock=4, cloudvinyl:block/mark_loop=4, cloudvinyl:block/mark_master=4, minecraft:block/jukebox_side=49, minecraft:block/jukebox_top=5}
+[00:10:43] [Render thread/INFO]: CV_TEST DO use 2
+[00:10:44] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[00:10:44] [Render thread/INFO]: CV_TEST jade box=2 text=唱片机.  同步频道 · C13B65F6 · 跟随.  典藏版   00:03 / 00:11.  松林夜航 · 青苔电台.  山壁混响 65% · AVX2 · 直达.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@65c5e2c8
+[00:10:45] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, cloudvinyl:block/mark_link=4, minecraft:block/jukebox_side=49, minecraft:block/jukebox_top=5}
+[00:11:03] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[00:11:04] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[00:11:05] [Render thread/INFO]: CV_TEST jade box=2 text=唱片机.  同步频道 · C13B65F6 · 跟随.  典藏版   00:11.  松林夜航 · 青苔电台.  等待主控播放.  Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@75f0e8db
+[00:11:06] [Render thread/INFO]: CV_TEST DO use
+[00:11:07] [Render thread/INFO]: CV_TEST jade station=1 count=0 length=0 name= loop=false text=铭刻台.  右键绑定 · 潜行右键同时开启循环.  支持标准版和典藏版唱片.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@29131a0b
+[00:11:08] [Render thread/INFO]: CV_TEST DO use
+[00:11:24] [Render thread/INFO]: CV_TEST DO use
+[00:11:25] [Render thread/INFO]: CV_TEST DO use 0
+[00:11:25] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=23359946
+[00:11:25] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23359965
+[00:11:25] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23360063
+[00:11:25] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  已绑定 · VinylTest.  直接拆机将销毁绑定唱片.  标准版   00:00 / 02:42.  琥珀色车站 · WINDMILL.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@6b2550a6
+[00:11:26] [Render thread/INFO]: CV_TEST DO use 0
 
-[cvsistationsb]
-[04:11:24] [Render thread/INFO]: CV_TEST DO use
-[04:11:50] [Render thread/INFO]: CV_TEST DO use
-[04:12:19] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:12:19] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:12:19] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:12:20] [Render thread/INFO]: CV_TEST DO use 0
-[04:12:21] [Render thread/INFO]: CV_TEST DO attack 0
-[04:12:22] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
-[04:12:41] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
-[04:12:41] [Render thread/INFO]: CV_TEST DO use 0
-[04:12:42] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[04:13:05] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:13:05] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:13:05] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
+[fcorestationsb]
+[00:09:41] [Render thread/INFO]: CV_TEST DO use
+[00:10:17] [Render thread/INFO]: CV_TEST DO use
+[00:10:40] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23315282
+[00:10:41] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23315431
+[00:10:41] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23315637
+[00:10:42] [Render thread/INFO]: CV_TEST DO use 0
+[00:10:44] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[00:11:03] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]
+[00:11:03] [Render thread/INFO]: CV_TEST DO use 0
+[00:11:04] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[00:11:25] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=23359904
+[00:11:25] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23359917
+[00:11:25] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23360045

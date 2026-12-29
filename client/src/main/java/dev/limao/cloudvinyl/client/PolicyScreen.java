@@ -8,6 +8,7 @@ import java.util.stream.Collectors;
 import static org.lwjgl.glfw.GLFW.*;
 
 public final class PolicyScreen extends PixelScreen {
+    private static final int ID_DIGITS=Long.toString(Long.MAX_VALUE).length();
     private static final String[] LABELS={"遗迹宝箱","稀有宝箱","村庄宝箱","苦力怕","图书管理员","交易价格","补货限购"};
     private static final String[] HINTS={"地牢、废弃矿井、要塞与林地府邸","远古城市、堡垒遗迹与特殊试炼奖励","村庄中的战利品宝箱",
         "仅限骷髅击杀苦力怕","大师级图书管理员额外提供的交易","每张唱片需要的绿宝石数量","每次补货后可购买的唱片数量"};
@@ -38,7 +39,9 @@ public final class PolicyScreen extends PixelScreen {
             values[i]=field(sx,first+step*i+(step-Math.min(19,step-1))/2,fw,Math.min(19,step-1),LABELS[i],value,i<5?340:12);
         }
         if (original==null) {original=serialized();serverValues=onServer();}
-        song=field(right,by+(compact?13:19),col,compact?17:20,"歌曲 ID",song==null?(initial==0?"":""+initial):song.getValue(),18,true);
+        // Retain one overflow character so pasting a longer number cannot submit its valid prefix.
+        song=field(right,by+(compact?13:19),col,compact?17:20,"歌曲 ID",
+            song==null?(initial==0?"":""+initial):song.getValue(),ID_DIGITS+1,true);
         line=by+(compact?73:91);
         rows=Math.max(1,(bottom-5-line)/18);
     }
@@ -95,18 +98,35 @@ public final class PolicyScreen extends PixelScreen {
         return super.keyPressed(event);
     }
     private long entered() {
-        try {return Long.parseLong(song.getValue().strip());}
+        String input=song.getValue();
+        if (input.length()>ID_DIGITS) return -1;
+        try {return Long.parseLong(input.strip());}
         catch (NumberFormatException e) {return -1;}
     }
     private void toggleList(boolean allow) {
         long id=entered();
-        if (id<=0) {focus(song,true);notice("请输入有效歌曲 ID");return;}
+        if (id<=0) {focus(song,true);notice("请输入有效歌曲 ID，最多 19 位正整数");return;}
         white=allow;start=0;
         request(allow?"allow":"deny",id,"");
     }
     @Override public boolean mouseScrolled(double a,double b,double dx,double dy) {
         if (a>=right && a<right+col && b>=line && b<bottom) {start-=(int)Math.signum(dy)*2;return true;}
         return super.mouseScrolled(a,b,dx,dy);
+    }
+    private void stationSwitch(String key,int a,int b,int width,int height,String label,boolean enabled,String help) {
+        Runnable change=busy()?null:()->request(key,0,"");
+        if (width>=font.width(label)+28) {
+            toggleButton(key,a,b,width,height,label,enabled,help,change);
+            return;
+        }
+        button(key,a,b,width,height,null,label,enabled?LIME:SAND,
+            (enabled?"已开启 · ":"已关闭 · ")+help,change==null?null:()->{if (!doubleClick) change.run();});
+        box(a+2,b+height-3,width-4,2,enabled?TEAL:FAINT);
+    }
+    @Override protected int navigationWidth() {return 106;}
+    @Override protected void navigation() {
+        button("equipment",x+88,y+7,102,20,Icon.SETTINGS,"设备与音源",TEAL,
+            "射灯、解印台、直链与服务器音频",()->minecraft.gui.setScreen(new EquipmentScreen(this)));
     }
     @Override protected void draw() {
         var c=CloudClient.catalog;
@@ -115,13 +135,13 @@ public final class PolicyScreen extends PixelScreen {
         int third=(col-6)/3;
         boolean narrow=third<font.width("典藏混响")+28;
         toggleButton("crafting",left,top,third,th,narrow?"全开":"配方全开",BaseRecipe.ALL.stream().allMatch(b->b.enabled(c)),
-            "一键开关四项配方。下方点物品可单独设置",busy()?null:()->request("crafting",4,""));
+            "一键开关六项配方。射灯和解印台可在「设备与音源」中单独设置",busy()?null:()->request("crafting",BaseRecipe.ALL.size(),""));
         toggleButton("collectorJukebox",left+third+3,top,third,th,narrow?"材质":"典藏材质",c.collectorJukebox,
             "在格栅四角显示黄铜铆钉，为投碟槽加上细边，玩家可单独关闭",busy()?null:()->request("collectorJukebox",0,""));
         toggleButton("collectorReverb",left+(third+3)*2,top,col-(third+3)*2,th,narrow?"混响":"典藏混响",c.collectorReverb,
             "允许典藏唱片根据玩家与环境产生混响，玩家可在本机调节或关闭",busy()?null:()->request("collectorReverb",0,""));
         int recipeTop=top+th+(compact?3:5);
-        for (var base:BaseRecipe.ALL) {
+        for (var base:List.of(BaseRecipe.BLANK,BaseRecipe.ENGRAVER,BaseRecipe.BINDER,BaseRecipe.CHANNEL)) {
             int index=-base.id;
             int a=left+index*(col+3)/4,b=left+(index+1)*(col+3)/4-3;
             boolean enabled=base.enabled(c);
@@ -134,11 +154,12 @@ public final class PolicyScreen extends PixelScreen {
         toggleButton("engraving",right,top,half,th,"玩家刻录",c.engraving,"允许玩家使用刻录机",busy()?null:()->request("engraving",0,""));
         toggleButton("allowOnly",right+half+3,top,half,th,"仅白名单",c.allowListOnly,
             "黑名单始终优先，关闭时允许其余歌曲",busy()?null:()->request("allowOnly",0,""));
-        boolean shortLabel=half<font.width("标准版 · 铭刻台")+28;
-        toggleButton("allowStandardBinder",right,recipeTop,half,th,shortLabel?"标准铭刻":"标准版 · 铭刻台",c.allowStandardBinder,
-            "允许标准版唱片使用铭刻台绑定玩家或开启循环。典藏版不受影响",busy()?null:()->request("allowStandardBinder",0,""));
-        toggleButton("allowStandardTuner",right+half+3,recipeTop,half,th,shortLabel?"标准调谐":"标准版 · 调谐台",c.allowStandardTuner,
-            "允许标准版唱片使用调谐台，可与同曲典藏版混合编组",busy()?null:()->request("allowStandardTuner",0,""));
+        stationSwitch("allowStandardBinder",right,recipeTop,third,th,"标准铭刻",c.allowStandardBinder,
+            "允许标准版唱片使用铭刻台绑定玩家或开启循环。典藏版不受影响");
+        stationSwitch("allowStandardTuner",right+third+3,recipeTop,third,th,"标准调谐",c.allowStandardTuner,
+            "允许标准版唱片与典藏版或已开放的空白盘一同编组");
+        stationSwitch("allowBlankTuner",right+(third+3)*2,recipeTop,col-(third+3)*2,th,"空白调谐",c.allowBlankTuner,
+            "允许制作接收盘和扩充多曲频道。关闭后只能调谐同曲唱片，现有频道和已开工的任务不受影响");
         int invalid=-1;
         for (int i=0;i<7;i++) {
             boolean ok=valid(i);
@@ -182,8 +203,9 @@ public final class PolicyScreen extends PixelScreen {
             if (skipped++<start) continue;
             if (i>=rows) break;
             int yy=line+i++*18;
-            var songData=c.collection.getOrDefault(id,c.natural.get(id));
-            String name="#"+id+(songData==null?"":"  "+songData.title());
+            var songData=c.custom.getOrDefault(id,c.collection.getOrDefault(id,c.natural.get(id)));
+            String name=songData!=null && songData.custom()?songData.title()+"  #"+id:
+                "#"+id+(songData==null?"":"  "+songData.title());
             box(right,yy,col,17,over(right,yy,col,17)?LIME:PAPER);
             fitted(name,right+4,yy+5,col-23,TEXT);
             zone("id."+id,right,yy,col-19,17,()->song.setValue(""+id));

@@ -1,7 +1,7 @@
 {
-  "instance": "cvsijobrestore",
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "fcorejobrestore",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
   "checks": [
     "Real restart preserves both a running engraving and an unfinished one-disc group",
     "A real chunk unload and return keep both editions, owner and exactly one shared code",
@@ -9,21 +9,21 @@
     "Follower loop cannot extend the master. Its owner retrieves the original bound disc with loop intact"
   ],
   "trays": {
-    "before": "tray 0 WORKING count=1 remaining=306 total=320 loop=true user=VinylTest code=",
+    "before": "tray 0 WORKING count=1 remaining=506 total=520 loop=true user=VinylTest code=",
     "loaded": "tray 1 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=",
     "restored": "tray 1 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=",
     "finished": "tray 0 READY count=1 remaining=0 total=0 loop=true user=VinylTest code=",
-    "mixed": "tray 1 WORKING count=2 remaining=416 total=420 loop=false user=VinylTest code=",
-    "returned": "tray 1 READY count=2 remaining=0 total=0 loop=false user=VinylTest code=9497E402"
+    "mixed": "tray 1 WORKING count=2 remaining=537 total=540 loop=false user=VinylTest code=",
+    "returned": "tray 1 READY count=2 remaining=0 total=0 loop=false user=VinylTest code=42A59530"
   },
   "decks": {
-    "waiting": "deck=0 disc=900001 playing=false ticks=0 loop=true owner=VinylTest code=9497E402 role=FOLLOWER",
-    "initial": "deck=0 disc=900001 playing=true ticks=7 loop=true owner=VinylTest code=9497E402 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=7 loop=false owner= code=9497E402 role=MASTER",
-    "expired": "deck=0 disc=900001 playing=false ticks=0 loop=true owner=VinylTest code=9497E402 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=9497E402 role=MASTER",
-    "afterRestart": "deck=0 disc=900001 playing=true ticks=3 loop=true owner=VinylTest code=9497E402 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=3 loop=false owner= code=9497E402 role=MASTER",
-    "active": "deck=0 disc=900001 playing=true ticks=33 loop=true owner=VinylTest code=9497E402 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=33 loop=false owner= code=9497E402 role=MASTER",
-    "finished": "deck=0 disc=900001 playing=false ticks=0 loop=true owner=VinylTest code=9497E402 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=9497E402 role=MASTER"
+    "waiting": "deck=0 disc=900001 playing=false ticks=0 loop=true owner=VinylTest code=42A59530 role=FOLLOWER",
+    "initial": "deck=0 disc=900001 playing=true ticks=6 loop=true owner=VinylTest code=42A59530 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=6 loop=false owner= code=42A59530 role=MASTER",
+    "expired": "deck=0 disc=900001 playing=false ticks=0 loop=true owner=VinylTest code=42A59530 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=42A59530 role=MASTER",
+    "afterRestart": "deck=0 disc=900001 playing=true ticks=3 loop=true owner=VinylTest code=42A59530 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=3 loop=false owner= code=42A59530 role=MASTER",
+    "active": "deck=0 disc=900001 playing=true ticks=22 loop=true owner=VinylTest code=42A59530 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=22 loop=false owner= code=42A59530 role=MASTER",
+    "finished": "deck=0 disc=900001 playing=false ticks=0 loop=true owner=VinylTest code=42A59530 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=42A59530 role=MASTER"
   },
-  "mixedInventory": "slot=0 id=900001 edition=false owner= loop=false code=9497E402 role=MASTER\nslot=1 id=900001 edition=true owner=VinylTest loop=true code=9497E402 role=FOLLOWER\nslot=2 id=900001 edition=true owner= loop=false code=\ndiscs=3 hand=6",
+  "mixedInventory": "slot=0 id=900001 edition=false owner= loop=false code=42A59530 role=MASTER\nslot=1 id=900001 edition=true owner=VinylTest loop=true code=42A59530 role=FOLLOWER\nslot=2 id=900001 edition=true owner= loop=false code=\ndiscs=3 hand=6",
   "result": "pass"
 }

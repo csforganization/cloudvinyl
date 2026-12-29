@@ -12,7 +12,18 @@ public final class Preferences {
     public boolean listen = true, covers = true, recordHistory = true, collectorJukebox = true;
     public boolean collectorReverb = true, nativeAcceleration = true;
     public boolean bassCompensation=true;
-    public boolean pathTracing = ClientPlatform.TRACE;
+    public boolean directPlayback=true;
+    public boolean beamShader=!ClientPlatform.ANDROID;
+    public boolean stageLights=true, danceModels=true, danceCamera=true, calmLights=false;
+    public boolean playerMotion=true;
+    public enum Motion {
+        FOLLOW, SWAY, SPIN;
+        public boolean spins(boolean serverSpin) {return this==SPIN || this==FOLLOW && serverSpin;}
+        Motion next() {return switch (this) {case FOLLOW->SWAY;case SWAY->SPIN;case SPIN->FOLLOW;};}
+    }
+    public Motion danceMotion=Motion.FOLLOW;
+    public int stageOffsetMs;
+    public boolean pathTracing = true;
     public float reverbStrength = 0.65f;
     SongFilter songFilter = SongFilter.OFF;
     boolean keepUnknown = true;
@@ -26,6 +37,8 @@ public final class Preferences {
             parsed.previewVolume = Math.clamp(parsed.previewVolume, 0f, 1f);
             parsed.reverbStrength = Float.isFinite(parsed.reverbStrength)
                 ? Math.clamp(parsed.reverbStrength,0f,1f) : 0.65f;
+            parsed.stageOffsetMs=Math.clamp(parsed.stageOffsetMs,-250,250);
+            if (parsed.danceMotion==null) parsed.danceMotion=Motion.FOLLOW;
             if (parsed.songFilter==null) parsed.songFilter=SongFilter.OFF;
             data = parsed;
         } catch (Exception ex) { CloudVinyl.LOG.warn("个人设置读取失败，采用默认设置"); }

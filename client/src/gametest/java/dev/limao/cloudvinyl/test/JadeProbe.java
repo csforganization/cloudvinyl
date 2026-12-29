@@ -32,6 +32,8 @@ public final class JadeProbe implements IWailaPlugin {
                     var v=e.view();
                     last="jade station="+a.getPosition().getX()+" count="+v.count()+" length="+v.total()+" name="+v.operator()+
                         " loop="+v.loop()+" text="+box.getTooltip().getNarration().replace('\n',' ');
+                } else if (accessor instanceof BlockAccessor a && a.getBlockEntity() instanceof dev.limao.cloudvinyl.SpotlightEntity lamp) {
+                    last="jade lamp="+a.getPosition().getX()+" run="+lamp.run()+" text="+box.getTooltip().getNarration().replace('\n',' ');
                 } else if (accessor instanceof BlockAccessor a && a.getBlockEntity() instanceof JukeboxBlockEntity) {
                     last="jade box="+a.getPosition().getX()+" text="+box.getTooltip().getNarration().replace('\n',' ');
                 }

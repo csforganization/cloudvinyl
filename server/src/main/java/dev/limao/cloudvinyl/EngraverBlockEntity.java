@@ -49,8 +49,8 @@ public final class EngraverBlockEntity extends BlockEntity {
     }
     public boolean start(ItemStack held) {
         if (!(level instanceof ServerLevel server) || isRemoved() || !canChange() || bound==null ||
-                !Catalog.current().accepts(bound.id()) || server.getGameTime()<nextInsert ||
-                held.isEmpty() || held.getItem()!=CloudVinyl.BLANK) return false;
+                !Catalog.current().accepts(bound) || server.getGameTime()<nextInsert ||
+                held.isEmpty() || held.getItem()!=CloudVinyl.BLANK || Receiver.channel(held)!=null) return false;
         slot=held.split(1);
         jobTicks=(5+server.getRandom().nextInt(11))*20;
         finishTick=server.getGameTime()+jobTicks;
@@ -67,7 +67,7 @@ public final class EngraverBlockEntity extends BlockEntity {
                 jobTicks=0;
                 // A world edit, invalid binding or an administrator changing
                 // the rules mid-job must return the input instead of losing it.
-                if (bound==null || !Catalog.current().accepts(bound.id())) {
+                if (bound==null || Receiver.channel(slot)!=null || !Catalog.current().accepts(bound)) {
                     if (!drop(server)) {
                         finishTick=server.getGameTime()+20;
                         changed(server);

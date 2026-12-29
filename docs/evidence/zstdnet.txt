@@ -1,147 +1,135 @@
-[cvsizstdabsent]
-[04:35:05] [Server thread/INFO]: 云胶同步 · 0 台唱片机 · 0 名范围内玩家 · 音频由客户端直连
+[fcorezstdabsent]
+[00:11:35] [Server thread/INFO]: 云胶同步 · 0 台唱片机 · 0 名范围内玩家
+网易云与直链由客户端访问，上传文件经游戏连接读取
 ZstdNet · 服务端未安装
 
-[cvsizstdabsenta]
-[04:35:07] [Render thread/INFO]: CV_TEST network route=VANILLA packets=0 events=0
-[04:35:09] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:35:09] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:35:09] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:35:09] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2]
-[04:35:10] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 1/247 + 2/8 other=[] serials=[1, 2]
+[fcorezstdabsenta]
+[00:11:37] [Render thread/INFO]: CV_TEST network route=VANILLA packets=0 events=0
+[00:11:40] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2]
+[00:11:40] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23374871
+[00:11:40] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23374929
+[00:11:40] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23375005
+[00:11:41] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[1, 2]
 
-[cvsizstdoff]
+[fcorezstdoff]
 	- zstdnet 1.4.2-m2.6
-[04:35:41] [Server thread/INFO]: 云胶同步 · 0 台唱片机 · 0 名范围内玩家 · 音频由客户端直连
+[00:12:40] [Server thread/INFO]: 云胶同步 · 0 台唱片机 · 0 名范围内玩家
+网易云与直链由客户端访问，上传文件经游戏连接读取
 ZstdNet · 服务端代理未运行
 
-[cvsizstdoffa]
+[fcorezstdoffa]
 	- zstdnet 1.4.2-m2.6
-[04:35:42] [Render thread/INFO]: CV_TEST network route=DIRECT packets=0 events=0
-[04:35:44] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:35:44] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:35:44] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:35:44] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2]
-[04:35:45] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[1, 2]
+[00:12:41] [Render thread/INFO]: CV_TEST network route=DIRECT packets=0 events=0
+[00:12:44] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2]
+[00:12:44] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23438875
+[00:12:44] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23438916
+[00:12:44] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23439021
+[00:12:44] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[1, 2]
 
-[cvsizstd]
+[fcorezstd]
 	- zstdnet 1.4.2-m2.6
-[04:35:54] [Server thread/INFO]: [zstdnet-server] raw vanilla login passthrough: disabled
-[04:36:20] [Server thread/INFO]: 云胶同步 · 0 台唱片机 · 0 名范围内玩家 · 音频由客户端直连
-ZstdNet · 全服代理 1 个连接 · 原始 1.28 MiB · 传输 61.16 KiB
-[04:36:25] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=256 phaseState=WORKING
-[04:36:25] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:25] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=253 phaseState=WORKING
-[04:36:25] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:26] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=245 phaseState=WORKING
-[04:36:26] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:26] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=237 phaseState=WORKING
-[04:36:26] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:27] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=229 phaseState=WORKING
-[04:36:27] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:27] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=221 phaseState=WORKING
-[04:36:27] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:27] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=213 phaseState=WORKING
-[04:36:27] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:28] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=205 phaseState=WORKING
-[04:36:28] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:28] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=197 phaseState=WORKING
-[04:36:28] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:29] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=189 phaseState=WORKING
-[04:36:29] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:29] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=181 phaseState=WORKING
-[04:36:29] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:29] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=173 phaseState=WORKING
-[04:36:29] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:30] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=165 phaseState=WORKING
-[04:36:30] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:30] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=157 phaseState=WORKING
-[04:36:30] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:31] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=149 phaseState=WORKING
-[04:36:31] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:31] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=141 phaseState=WORKING
-[04:36:31] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:31] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=133 phaseState=WORKING
-[04:36:31] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:32] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=125 phaseState=WORKING
-[04:36:32] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:32] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=117 phaseState=WORKING
-[04:36:32] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:33] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=109 phaseState=WORKING
-[04:36:33] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:33] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=101 phaseState=WORKING
-[04:36:33] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:33] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=93 phaseState=WORKING
-[04:36:33] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:34] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=85 phaseState=WORKING
-[04:36:34] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:34] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=77 phaseState=WORKING
-[04:36:34] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:35] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=69 phaseState=WORKING
-[04:36:35] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:35] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=61 phaseState=WORKING
-[04:36:35] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:35] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=53 phaseState=WORKING
-[04:36:35] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:36] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=45 phaseState=WORKING
-[04:36:36] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:36] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=37 phaseState=WORKING
-[04:36:36] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:37] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=29 phaseState=WORKING
-[04:36:37] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:37] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=21 phaseState=WORKING
-[04:36:37] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:37] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=13 phaseState=WORKING
-[04:36:37] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:38] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=5 phaseState=WORKING
-[04:36:38] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:38] [Server thread/INFO]: CV_TEST machine phase=READY bound=900001 remaining=0 phaseState=READY
-[04:36:38] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
-[04:36:38] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
-[04:36:38] [Server thread/INFO]: CV_TEST drops blank=0 standard=1 collector=0 song=900001
-[04:36:47] [Server thread/INFO]: 云胶同步 · 7 台唱片机 · 2 名范围内玩家 · 音频由客户端直连
-ZstdNet · 全服代理 1 个连接 · 原始 1.29 MiB · 传输 69.99 KiB
+[00:13:06] [Server thread/INFO]: [zstdnet-server] raw vanilla login passthrough: disabled
+[00:14:05] [Server thread/INFO]: 云胶同步 · 0 台唱片机 · 0 名范围内玩家
+网易云与直链由客户端访问，上传文件经游戏连接读取
+ZstdNet · 全服代理 1 个连接 · 原始 1.28 MiB · 传输 66.14 KiB
+[00:14:11] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=197 phaseState=WORKING
+[00:14:11] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:11] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=193 phaseState=WORKING
+[00:14:11] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:12] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=185 phaseState=WORKING
+[00:14:12] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:12] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=177 phaseState=WORKING
+[00:14:12] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:13] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=169 phaseState=WORKING
+[00:14:13] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:13] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=161 phaseState=WORKING
+[00:14:13] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:13] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=153 phaseState=WORKING
+[00:14:13] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:14] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=145 phaseState=WORKING
+[00:14:14] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:14] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=137 phaseState=WORKING
+[00:14:14] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:15] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=129 phaseState=WORKING
+[00:14:15] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:15] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=120 phaseState=WORKING
+[00:14:15] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:15] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=111 phaseState=WORKING
+[00:14:15] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:16] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=102 phaseState=WORKING
+[00:14:16] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:16] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=94 phaseState=WORKING
+[00:14:16] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:17] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=86 phaseState=WORKING
+[00:14:17] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:17] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=78 phaseState=WORKING
+[00:14:17] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:17] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=70 phaseState=WORKING
+[00:14:17] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:18] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=62 phaseState=WORKING
+[00:14:18] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:18] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=54 phaseState=WORKING
+[00:14:18] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:19] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=46 phaseState=WORKING
+[00:14:19] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:19] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=38 phaseState=WORKING
+[00:14:19] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:20] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=30 phaseState=WORKING
+[00:14:20] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:20] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=22 phaseState=WORKING
+[00:14:20] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:20] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=14 phaseState=WORKING
+[00:14:20] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:21] [Server thread/INFO]: CV_TEST machine phase=WORKING bound=900001 remaining=6 phaseState=WORKING
+[00:14:21] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:21] [Server thread/INFO]: CV_TEST machine phase=READY bound=900001 remaining=0 phaseState=READY
+[00:14:21] [Server thread/INFO]: CV_TEST drops blank=0 standard=0 collector=0 song=0
+[00:14:21] [Server thread/INFO]: CV_TEST machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND
+[00:14:21] [Server thread/INFO]: CV_TEST drops blank=0 standard=1 collector=0 song=900001
+[00:14:32] [Server thread/INFO]: 云胶同步 · 7 台唱片机 · 2 名范围内玩家
+网易云与直链由客户端访问，上传文件经游戏连接读取
+ZstdNet · 全服代理 1 个连接 · 原始 1.45 MiB · 传输 75.54 KiB
 
-[cvsizstda]
+[fcorezstda]
 	- zstdnet 1.4.2-m2.6
-[04:36:18] [Render thread/INFO]: CV_TEST network route=PROXY packets=0 events=0 mode=ZSTD rawUpBytes=2090 rawDownBytes=1336322 wireUpBytes=1968 wireDownBytes=59881
-[04:36:39] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003
-[04:36:39] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:36:39] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:36:39] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
-[04:36:39] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:36:39] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:36:39] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:36:39] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:36:39] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
-[04:36:39] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 1/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:36:39] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:36:46] [Render thread/INFO]: CV_TEST network route=PROXY packets=3 events=21 mode=ZSTD rawUpBytes=4843 rawDownBytes=1350915 wireUpBytes=5856 wireDownBytes=65332
-[04:36:48] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:36:50] [Render thread/INFO]: CV_TEST network route=OFFLINE packets=0 events=0 mode=ZSTD rawUpBytes=5071 rawDownBytes=1352068 wireUpBytes=6177 wireDownBytes=65621
-[04:36:51] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
-[04:36:51] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:36:51] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:36:51] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:36:51] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
-[04:36:51] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:36:53] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:36:54] [Render thread/INFO]: CV_TEST network route=PROXY packets=1 events=7 mode=ZSTD rawUpBytes=1662 rawDownBytes=1345138 wireUpBytes=1332 wireDownBytes=59895
-[04:36:55] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[00:14:01] [Render thread/INFO]: CV_TEST network route=PROXY packets=0 events=0 mode=ZSTD rawUpBytes=2892 rawDownBytes=1342108 wireUpBytes=3065 wireDownBytes=63759
+[00:14:22] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=23536554
+[00:14:22] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23536554
+[00:14:22] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=23536554
+[00:14:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=23536610
+[00:14:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23536611
+[00:14:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23536612
+[00:14:22] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23536645
+[00:14:22] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23536662
+[00:14:22] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=23536663
+[00:14:22] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=3 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:14:22] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:14:29] [Render thread/INFO]: CV_TEST network route=PROXY packets=2 events=14 mode=ZSTD rawUpBytes=5704 rawDownBytes=1510563 wireUpBytes=7010 wireDownBytes=69454
+[00:14:32] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:14:35] [Render thread/INFO]: CV_TEST network route=OFFLINE packets=0 events=0 mode=ZSTD rawUpBytes=6041 rawDownBytes=1513011 wireUpBytes=7501 wireDownBytes=70153
+[00:14:38] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=23553251
+[00:14:38] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23553251
+[00:14:38] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23553250
+[00:14:39] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23553667
+[00:14:39] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=23553668
+[00:14:39] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23553669
+[00:14:41] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:14:42] [Render thread/INFO]: CV_TEST network route=PROXY packets=2 events=14 mode=ZSTD rawUpBytes=1792 rawDownBytes=1347333 wireUpBytes=1463 wireDownBytes=60948
+[00:14:43] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
 
-[cvsizstdb]
-[04:36:20] [Render thread/INFO]: CV_TEST network route=VANILLA packets=0 events=0
-[04:36:39] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003
-[04:36:39] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:36:39] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:36:39] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
-[04:36:39] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:36:39] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:36:39] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:36:39] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:36:39] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
-[04:36:39] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:36:47] [Render thread/INFO]: CV_TEST network route=VANILLA packets=3 events=21
-[04:36:48] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:36:54] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
-[04:36:56] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[fcorezstdb]
+[00:14:04] [Render thread/INFO]: CV_TEST network route=VANILLA packets=0 events=0
+[00:14:22] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=23536618
+[00:14:22] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23536620
+[00:14:22] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=23536622
+[00:14:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=23536667
+[00:14:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23536668
+[00:14:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23536669
+[00:14:22] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23536733
+[00:14:22] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=23536750
+[00:14:22] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23536749
+[00:14:23] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:14:31] [Render thread/INFO]: CV_TEST network route=VANILLA packets=3 events=21
+[00:14:32] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:14:43] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]
+[00:14:45] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]

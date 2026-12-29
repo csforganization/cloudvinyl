@@ -1,5 +1,5 @@
 {
-  "instance": "cvsisubs",
+  "instance": "fcoresubs",
   "checks": [
     "the actual vanilla option enables subtitles mid-track; one native caption row, two source positions",
     "short notification lifetime, rotation and closest position update; removing a nearer copy transfers the arrow",
@@ -12,19 +12,19 @@
     "leaving 64 blocks, dimension transfer and disconnect all retire the correct native rows"
   ],
   "samples": {
-    "sameSong": "caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=> width=136 age=197\ncaptions enabled=true listening=true rows=1 visible=1 other=0 lifetime=1.0",
-    "rotated": "caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=< width=136 age=388\ncaptions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5",
-    "switched": "caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=3.5 arrow=< width=136 age=519\ncaptions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5",
-    "partialEject": "caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=-2.5 arrow=> width=136 age=181\ncaptions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5",
-    "differentSongs": "vanilla=物品：被拾起\ncaption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=347\ncaption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=-2.5 arrow=> width=136 age=347\ncaptions enabled=true listening=true rows=2 visible=2 other=1 lifetime=10.0",
-    "otherSounds": "vanilla=物品：被拾起\nvanilla=铁砧：着陆\ncaption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=206\ncaptions enabled=true listening=true rows=1 visible=1 other=2 lifetime=10.0",
-    "preview": "vanilla=物品：被拾起\nvanilla=铁砧：着陆\ncaption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=268\ncaption=正在试听：松林夜航 · 青苔电台 instances=1 range=Infinity closest=1.5 arrow=- width=127 age=268\ncaptions enabled=true listening=true rows=2 visible=2 other=2 lifetime=10.0",
-    "muted": "vanilla=物品：被拾起\nvanilla=铁砧：着陆\ncaption=唱片机播放：雾岛来信雾… · 松鼠邮… instances=1 range=64.0 closest=0.5 arrow=- width=152 age=403\ncaptions enabled=true listening=true rows=1 visible=1 other=2 lifetime=10.0",
+    "sameSong": "caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=> width=136 age=1183\ncaptions enabled=true listening=true rows=1 visible=1 other=0 lifetime=1.0",
+    "rotated": "caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=< width=136 age=592\ncaptions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5",
+    "switched": "caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=3.5 arrow=< width=136 age=1\ncaptions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5",
+    "partialEject": "caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=-2.5 arrow=> width=136 age=277\ncaptions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5",
+    "differentSongs": "caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=515\ncaption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=-2.5 arrow=> width=136 age=516\ncaptions enabled=true listening=true rows=2 visible=2 other=0 lifetime=10.0",
+    "otherSounds": "vanilla=铁砧：着陆\ncaption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=190\ncaptions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0",
+    "preview": "vanilla=铁砧：着陆\ncaption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=502\ncaption=正在试听：松林夜航 · 青苔电台 instances=1 range=Infinity closest=1.5 arrow=- width=127 age=502\ncaptions enabled=true listening=true rows=2 visible=2 other=1 lifetime=10.0",
+    "muted": "vanilla=铁砧：着陆\ncaption=唱片机播放：雾岛来信雾… · 松鼠邮… instances=1 range=64.0 closest=0.5 arrow=- width=152 age=106\ncaptions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0",
     "hotbar": "selected=雾岛来信雾岛来信雾岛来信雾岛来信雾岛来信雾岛来信雾岛来信雾… width=269 raw=1440 limit=276",
-    "fastReturn": "caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=0\ncaption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=0\ncaptions enabled=true listening=true rows=2 visible=2 other=0 lifetime=1.0"
+    "fastReturn": "caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=1\ncaption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=1\ncaptions enabled=true listening=true rows=2 visible=2 other=0 lifetime=1.0"
   },
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
   "requests": {
     "900001": 3,
     "900002": 2

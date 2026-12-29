@@ -2,6 +2,8 @@ package dev.limao.cloudvinyl.test;
 
 import com.mojang.serialization.JsonOps;
 import dev.limao.cloudvinyl.*;
+import dev.limao.cloudvinyl.music.AudioRef;
+import dev.limao.cloudvinyl.music.PlaybackPlan;
 import dev.limao.cloudvinyl.music.Track;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
 import net.fabricmc.fabric.api.attachment.v1.AttachmentTarget;
@@ -451,8 +453,6 @@ public final class VinylGameTests {
         a.popOutTheItem();
         a.setTheItem(ItemStack.EMPTY);
         h.assertTrue(a.splitTheItem(1).isEmpty() && a.getComparatorOutput()==12,"automation cannot eject");
-        h.assertFalse(level.destroyBlock(at,true),"no break loot");
-        h.assertFalse(level.setBlockAndUpdate(at,Blocks.AIR.defaultBlockState()),"no replacement");
         h.assertFalse(net.minecraft.world.level.block.piston.PistonBaseBlock.isPushable(a.getBlockState(),level,at,Direction.EAST,true,Direction.EAST),"no piston");
         h.runAtTickTime(11,()->b.setTheItem(new Disc(TRACK,true,Stamp.NONE.tune(stamp.channel().get())).stack()));
         h.runAtTickTime(70,()->{
@@ -509,6 +509,49 @@ public final class VinylGameTests {
             h.assertTrue(Disc.read(((DiscProtection.Withdrawal)b).cloudvinyl$withdraw(owner)).stamp().equals(follower),
                 "personal loop and binding still intact");
             ((DiscProtection.Withdrawal)c).cloudvinyl$withdraw(owner);
+            h.succeed();
+        });
+    }
+    @GameTest(maxTicks=60) public void fileFollowerKeepsAudioRef(GameTestHelper h) {
+        customFollower(h,AudioRef.Origin.FILE,5200);
+    }
+    @GameTest(maxTicks=60) public void directFollowerKeepsAudioRef(GameTestHelper h) {
+        customFollower(h,AudioRef.Origin.DIRECT,500);
+    }
+    private static void customFollower(GameTestHelper h,AudioRef.Origin origin,int oldDuration) {
+        var ref=new AudioRef(origin,"ab".repeat(32),PlaybackPlan.Codec.FLAC,65536,48000,2);
+        var group=UUID.randomUUID();
+        var track=ref.track("Master","Test",1500);
+        var old=new Disc(ref.track("Old pressing","Original",oldDuration),false,
+            Stamp.NONE.tune(group,Stamp.Role.FOLLOWER));
+        for (var pos:List.of(POS,POS.east())) h.setBlock(pos,Blocks.JUKEBOX);
+        var master=h.getBlockEntity(POS,JukeboxBlockEntity.class);
+        var follower=h.getBlockEntity(POS.east(),JukeboxBlockEntity.class);
+        master.setTheItem(new Disc(track,true,Stamp.NONE.tune(group,Stamp.Role.MASTER)).stack());
+        h.runAtTickTime(5,()->follower.setTheItem(old.stack()));
+        h.runAtTickTime(18,()->{
+            var player=follower.getSongPlayer();
+            h.assertTrue(master.getSongPlayer().isPlaying() && player.isPlaying()
+                && player.getTicksSinceSongStarted()==master.getSongPlayer().getTicksSinceSongStarted(),
+                origin+" follows the master beyond the shorter pressing");
+            // The stored item deliberately keeps its old duration. Check the
+            // active playback descriptor used to start a nearby listener.
+            try {
+                var active=Jukeboxes.class.getDeclaredField("ACTIVE");
+                active.setAccessible(true);
+                var session=((Map<?,?>)active.get(null)).get(follower);
+                h.assertTrue(session!=null,origin+" follower has an active playback session");
+                var event=session.getClass().getDeclaredMethod("event",long.class,boolean.class);
+                event.setAccessible(true);
+                var start=(Wire.Playback)event.invoke(session,player.getTicksSinceSongStarted(),true);
+                h.assertTrue(ref.track("Old pressing","Original",track.durationMs()).equals(start.track())
+                    && !start.collector(),origin+" keeps audio identity and edition while adopting the master duration");
+            } catch (ReflectiveOperationException e) {throw new AssertionError(e);}
+        });
+        h.runAtTickTime(35,()->{
+            h.assertFalse(master.getSongPlayer().isPlaying() || follower.getSongPlayer().isPlaying(),
+                origin+" stops on the master clock");
+            h.assertTrue(old.equals(Disc.read(follower.getTheItem())),origin+" keeps the original pressing");
             h.succeed();
         });
     }

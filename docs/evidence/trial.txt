@@ -1,44 +1,51 @@
-[cvsitrialclient]
-[04:24:10] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
-	- cloudvinyl 1.0.3+mc26.2
+[fcoretrialclient]
+[00:01:57] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- cloudvinyl 1.0.4+mc26.2
 	- cloudvinyl_test 1.0.2
 	- fabric-api 0.161.2+26.2
 
-[cvsitrialclientear]
-[04:24:24] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+[fcoretrialclientear]
+[00:02:09] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
 	- cloudvinyl 1.0.1+mc26.2
 	- cloudvinyl_test 1.0.2
 	- fabric-api 0.161.2+26.2
-[04:24:45] [Render thread/ERROR]: Registry entry (cloudvinyl:binder) is missing from local registry (minecraft:item)
-[04:24:45] [Render thread/ERROR]: Registry entry (cloudvinyl:channel_station) is missing from local registry (minecraft:item)
-[04:24:45] [Render thread/ERROR]: Registry entry (cloudvinyl:station) is missing from local registry (minecraft:block_entity_type)
-[04:24:45] [Render thread/ERROR]: Registry entry (cloudvinyl:binder) is missing from local registry (minecraft:block)
-[04:24:45] [Render thread/ERROR]: Registry entry (cloudvinyl:channel_station) is missing from local registry (minecraft:block)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:binder) is missing from local registry (minecraft:item)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:channel_station) is missing from local registry (minecraft:item)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:unsealer) is missing from local registry (minecraft:item)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:spotlight) is missing from local registry (minecraft:item)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:station) is missing from local registry (minecraft:block_entity_type)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:spotlight) is missing from local registry (minecraft:block_entity_type)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:binder) is missing from local registry (minecraft:block)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:channel_station) is missing from local registry (minecraft:block)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:unsealer) is missing from local registry (minecraft:block)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:spotlight) is missing from local registry (minecraft:block)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:receiver) is missing from local registry (minecraft:data_component_type)
+[00:02:24] [Render thread/ERROR]: Registry entry (cloudvinyl:spotlight_channel) is missing from local registry (minecraft:data_component_type)
 
-[cvsitrialserver]
-[04:24:48] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+[fcoretrialserver]
+[00:02:27] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
 	- cloudvinyl 1.0.1+mc26.2
 	- cloudvinyl_test 1.0.2
 	- fabric-api 0.161.2+26.2
 
-[cvsitrialserverear]
-[04:25:06] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
-	- cloudvinyl 1.0.3+mc26.2
+[fcoretrialserverear]
+[00:02:36] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- cloudvinyl 1.0.4+mc26.2
 	- cloudvinyl_test 1.0.2
 	- fabric-api 0.161.2+26.2
-[04:25:29] [Render thread/INFO]: CV_TEST state=null op=true tracks=0 active=0 mixed=0 elapsed=0 playing=false buffer=false size=-
-[04:25:30] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=2 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2]
-[04:25:30] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:25:30] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:25:30] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:25:30] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:25:30] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:25:30] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:25:30] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 2/8 other=[] serials=[1, 2]
-[04:25:30] [Render thread/INFO]: CV_TEST pulse={"time":144297693,"voices":{"-1":{"sync":144297024,"cursor":466099409,"bytes":44100,"offset":0,"pos":644},"0":{"sync":144297024,"cursor":934803124,"bytes":44100,"offset":0,"pos":652}}}
-[04:25:36] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 1/247 + 2/8 other=[] serials=[1, 2]
-[04:25:37] [Render thread/INFO]: CV_TEST pulse={"time":144303864,"voices":{"-1":{"sync":144301723,"cursor":466099409,"bytes":592200,"offset":4750,"pos":6815},"0":{"sync":144301723,"cursor":934803124,"bytes":592200,"offset":4750,"pos":6823}}}
-[04:25:37] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:37] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:38] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900002=1} device=Sounds: 1/247 + 1/8 other=[] serials=[2]
-[04:25:38] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 1/247 + 0/8 other=[] serials=[]
+[00:02:55] [Render thread/INFO]: CV_TEST state=null op=true tracks=0 active=0 mixed=0 elapsed=0 playing=false buffer=false size=-
+[00:02:56] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=22850369
+[00:02:56] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=22850370
+[00:02:56] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=22850402
+[00:02:56] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=22850402
+[00:02:56] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=22850493
+[00:02:56] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=22850499
+[00:02:56] [Render thread/INFO]: CV_TEST mix tracked=2 ready=0 channels=0 feeds=0 windows=0 pool=2 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2]
+[00:02:56] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 2/8 other=[] serials=[1, 2]
+[00:02:56] [Render thread/INFO]: CV_TEST pulse={"voices":{"-1":{"pos":762,"sync":22850538,"cursor":2119778401,"bytes":63000,"offset":200},"0":{"pos":766,"sync":22850538,"cursor":670163037,"bytes":63000,"offset":200}},"time":22851098}
+[00:03:02] [Render thread/INFO]: CV_TEST mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 1/247 + 2/8 other=[] serials=[1, 2]
+[00:03:02] [Render thread/INFO]: CV_TEST pulse={"voices":{"-1":{"pos":6893,"sync":22855486,"cursor":2119778401,"bytes":604800,"offset":5200},"0":{"pos":6897,"sync":22855486,"cursor":670163037,"bytes":604800,"offset":5200}},"time":22857229}
+[00:03:02] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:03:03] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[-0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:03:03] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900002=1} device=Sounds: 1/247 + 1/8 other=[] serials=[2]
+[00:03:04] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 1/247 + 0/8 other=[] serials=[]

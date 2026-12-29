@@ -6,23 +6,23 @@
 <text x="25" y="62" font-size="15" fill="#6b5544">按游戏定向音频开关分组，数值为移动玩家与 4 格处固定玩家的双声道平均 RMS 之比。</text>
 <text x="68" y="108" text-anchor="end" font-weight="bold">4 格</text><text x="130" y="99" font-size="14" fill="#92602d" text-anchor="end">关闭</text>
 <rect x="145" y="86" width="475" height="14" fill="#e7dcc5"/>
-<rect x="145" y="86" width="473.39" height="14" fill="#92602d"/>
-<text x="704" y="99" text-anchor="end" fill="#92602d" font-weight="bold">99.7%</text><text x="130" y="119" font-size="14" fill="#1a7064" text-anchor="end">开启</text>
+<rect x="145" y="86" width="474.31" height="14" fill="#92602d"/>
+<text x="704" y="99" text-anchor="end" fill="#92602d" font-weight="bold">99.9%</text><text x="130" y="119" font-size="14" fill="#1a7064" text-anchor="end">开启</text>
 <rect x="145" y="106" width="475" height="14" fill="#e7dcc5"/>
-<rect x="145" y="106" width="477.17" height="14" fill="#1a7064"/>
-<text x="704" y="119" text-anchor="end" fill="#1a7064" font-weight="bold">100.5%</text><text x="68" y="163" text-anchor="end" font-weight="bold">32 格</text><text x="130" y="154" font-size="14" fill="#92602d" text-anchor="end">关闭</text>
+<rect x="145" y="106" width="474.84" height="14" fill="#1a7064"/>
+<text x="704" y="119" text-anchor="end" fill="#1a7064" font-weight="bold">100.0%</text><text x="68" y="163" text-anchor="end" font-weight="bold">32 格</text><text x="130" y="154" font-size="14" fill="#92602d" text-anchor="end">关闭</text>
 <rect x="145" y="141" width="475" height="14" fill="#e7dcc5"/>
-<rect x="145" y="141" width="255.62" height="14" fill="#92602d"/>
-<text x="704" y="154" text-anchor="end" fill="#92602d" font-weight="bold">53.8%</text><text x="130" y="174" font-size="14" fill="#1a7064" text-anchor="end">开启</text>
+<rect x="145" y="141" width="256.54" height="14" fill="#92602d"/>
+<text x="704" y="154" text-anchor="end" fill="#92602d" font-weight="bold">54.0%</text><text x="130" y="174" font-size="14" fill="#1a7064" text-anchor="end">开启</text>
 <rect x="145" y="161" width="475" height="14" fill="#e7dcc5"/>
-<rect x="145" y="161" width="281.76" height="14" fill="#1a7064"/>
-<text x="704" y="174" text-anchor="end" fill="#1a7064" font-weight="bold">59.3%</text><text x="68" y="218" text-anchor="end" font-weight="bold">56 格</text><text x="130" y="209" font-size="14" fill="#92602d" text-anchor="end">关闭</text>
+<rect x="145" y="161" width="286.19" height="14" fill="#1a7064"/>
+<text x="704" y="174" text-anchor="end" fill="#1a7064" font-weight="bold">60.3%</text><text x="68" y="218" text-anchor="end" font-weight="bold">56 格</text><text x="130" y="209" font-size="14" fill="#92602d" text-anchor="end">关闭</text>
 <rect x="145" y="196" width="475" height="14" fill="#e7dcc5"/>
-<rect x="145" y="196" width="63.76" height="14" fill="#92602d"/>
-<text x="704" y="209" text-anchor="end" fill="#92602d" font-weight="bold">13.4%</text><text x="130" y="229" font-size="14" fill="#1a7064" text-anchor="end">开启</text>
+<rect x="145" y="196" width="63.93" height="14" fill="#92602d"/>
+<text x="704" y="209" text-anchor="end" fill="#92602d" font-weight="bold">13.5%</text><text x="130" y="229" font-size="14" fill="#1a7064" text-anchor="end">开启</text>
 <rect x="145" y="216" width="475" height="14" fill="#e7dcc5"/>
-<rect x="145" y="216" width="70.43" height="14" fill="#1a7064"/>
-<text x="704" y="229" text-anchor="end" fill="#1a7064" font-weight="bold">14.8%</text><text x="68" y="273" text-anchor="end" font-weight="bold">110 格</text><text x="130" y="264" font-size="14" fill="#92602d" text-anchor="end">关闭</text>
+<rect x="145" y="216" width="72.03" height="14" fill="#1a7064"/>
+<text x="704" y="229" text-anchor="end" fill="#1a7064" font-weight="bold">15.2%</text><text x="68" y="273" text-anchor="end" font-weight="bold">110 格</text><text x="130" y="264" font-size="14" fill="#92602d" text-anchor="end">关闭</text>
 <rect x="145" y="251" width="475" height="14" fill="#e7dcc5"/>
 <rect x="145" y="251" width="0.00" height="14" fill="#92602d"/>
 <text x="704" y="264" text-anchor="end" fill="#92602d" font-weight="bold">0%</text><text x="130" y="284" font-size="14" fill="#1a7064" text-anchor="end">开启</text>

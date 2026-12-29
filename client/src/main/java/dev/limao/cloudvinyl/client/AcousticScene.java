@@ -74,6 +74,9 @@ final class AcousticScene {
     }
     private int count,earX,earY,earZ;
     private long roomId,fieldId,revision,earRevision=-1,fieldRevision=-1,lastEar,lastField,publishedRevision=-1;
+    private Room survey=Room.OPEN;
+    private Space workingSpace,fieldSpace;
+    private long confirmAt;
     private boolean active,building,enabled;
     long nextEar,lastNanos,exhaustions,scans,rays,completed;
     int reads;
@@ -87,7 +90,7 @@ final class AcousticScene {
     void clear() {
         active=building=enabled=false;
         reads=0;lastNanos=0;
-        ear=Room.OPEN;nextEar=0;earRevision=fieldRevision=-1;
+        ear=survey=Room.OPEN;nextEar=0;earRevision=fieldRevision=-1;
         field=working=null;submerged=false;
         discard();
     }
@@ -110,6 +113,7 @@ final class AcousticScene {
         submerged=underwater;
         int ax=(int)Math.floor(x),ay=(int)Math.floor(y),az=(int)Math.floor(z);
         boolean moved=ax!=earX || ay!=earY || az!=earZ;
+        boolean jumped=Math.abs(ax-earX)>=3 || Math.abs(ay-earY)>=3 || Math.abs(az-earZ)>=3;
         long start=System.nanoTime();
         budget.watch(now);
         budget.deadline=slice>0?start+slice:0;
@@ -127,25 +131,36 @@ final class AcousticScene {
                 s.result=initial;s.profile=initial.profile();s.tracing=true;
                 s.strength=strength;s.water=underwater;s.roomId=-1;
             }
-            if (first || now>=nextEar || now-lastEar>=150 && (moved || earRevision!=revision)) {
-                ear=RoomSampler.measure(budget,ax,ay,az,true);
+            if (first || jumped || now>=nextEar || now-lastEar>=150 && (moved || earRevision!=revision)) {
+                Room measured=RoomSampler.measure(budget,ax,ay,az,true);
+                // A single cell under an eave or at a doorway can change the
+                // room class. Confirm it for four ticks, using the new geometry
+                // immediately for mirror tests. Never hold up a teleport.
+                if (first || jumped || measured.space()==ear.space()) ear=measured;
+                else if (survey==ear) confirmAt=now+200;
+                survey=measured;
                 earX=ax;earY=ay;earZ=az;
                 lastEar=now;nextEar=now+1250;earRevision=revision;roomId++;scans++;
             }
-            if (switched) {
+            // Commit once even if the listener stops just beyond the doorway.
+            // No extra world scan or timer is needed while standing still.
+            if (survey!=ear && now>=confirmAt && earRevision==revision && ax==earX && ay==earY && az==earZ) {
+                ear=survey;roomId++;
+            }
+            if (switched || jumped) {
                 building=false;field=null;fieldRevision=-1;fieldId++;
             }
             // Oldest first, independent of the map's iteration order.
-            Source survey=null;
+            Source emitter=null;
             for (int i=0;i<count;i++) {
                 var s=sources[i];
                 if ((now>=s.nextSource || s.sourceRevision!=revision && now-s.lastSurvey>=450)
-                    && (survey==null || s.lastSurvey<survey.lastSurvey)) survey=s;
+                    && (emitter==null || s.lastSurvey<emitter.lastSurvey)) emitter=s;
             }
-            if (survey!=null) {
-                survey.room=RoomSampler.emitter(budget,survey.x,survey.y,survey.z,y,ear.space());
-                survey.lastSurvey=now;survey.nextSource=now+2300;
-                survey.sourceRevision=revision;survey.roomId=-1;
+            if (emitter!=null) {
+                emitter.room=RoomSampler.emitter(budget,emitter.x,emitter.y,emitter.z,y,ear.space());
+                emitter.lastSurvey=now;emitter.nextSource=now+2300;
+                emitter.sourceRevision=revision;emitter.roomId=-1;
             }
             for (int i=0;i<count;i++) {
                 var s=sources[i];
@@ -158,11 +173,14 @@ final class AcousticScene {
             if (!tracing) return;
             if (working==null) working=new AcousticField();
             if (!building && (field==null || now-lastField>=2200 ||
-                now-lastField>=300 && (fieldRevision!=revision || field.moved(x,y,z)))) {
-                working.start(x,y,z);building=true;fieldRevision=revision;
+                now-lastField>=300 && (fieldRevision!=revision || fieldSpace!=ear.space() || field.moved(x,y,z)))) {
+                working.start(x,y,z);building=true;fieldRevision=revision;workingSpace=ear.space();
             }
-            // Never use a stale bounce point as a path through a shut door.
-            AcousticField usable=field!=null && !field.moved(x,y,z) && publishedRevision==revision?field:null;
+            // Up to 16 ticks between the last origin and consumption of the
+            // next sweep (two six-tick scans with a cooldown). Allow 7 m for
+            // sprint jumps. Actual bounce connections still expire at 1.5 m.
+            AcousticField usable=field!=null && publishedRevision==revision && fieldSpace==ear.space()
+                && field.within(x,y,z,7)?field:null;
             for (int n=0;n<Math.min(2,count);n++) {
                 Source choice=null;
                 for (int i=0;i<count;i++) {
@@ -177,7 +195,8 @@ final class AcousticScene {
                 var s=choice;
                 var base=Profile.between(ear,s.room,s.distance,underwater,strength);
                 if (debug && drawing==null) drawing=new AcousticSketch();
-                var path=tracer.trace(budget,usable,ear,base,strength,x,y,z,s.x,s.y,s.z,debug?drawing:null);
+                var path=tracer.trace(budget,usable,survey,base,strength,x,y,z,s.x,s.y,s.z,
+                    debug?drawing:null,earX,earY,earZ);
                 var swap=s.sketch;s.sketch=debug?drawing:null;
                 if (debug) drawing=swap;
                 s.lastTrace=now;s.ox=x;s.oy=y;s.oz=z;
@@ -189,7 +208,8 @@ final class AcousticScene {
                 working.advance(budget,4);
                 if (working.done()) {
                     var swap=field;field=working;working=swap;
-                    building=false;lastField=now;publishedRevision=fieldRevision;fieldId++;completed++;
+                    building=false;lastField=now;publishedRevision=fieldRevision;fieldSpace=workingSpace;
+                    fieldId++;completed++;
                 }
             }
         } catch (Exhausted stop) {

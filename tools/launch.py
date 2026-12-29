@@ -20,8 +20,9 @@ args.add_argument('--browser',action='store_true',help='JEI + ModernFix from the
 args.add_argument('--jei-version',choices=['30.35.0.223'],help='exercise the older optional JEI API from the Gradle cache')
 args.add_argument('--pack',action='store_true')
 args.add_argument('--fixture',action='store_true')
-args.add_argument('--trial-jar',type=Path,help='optional previous universal build, only for the isolated interoperability test')
+args.add_argument('--trial-jar',type=Path,help='archived build for isolated interoperability and save upgrade tests')
 args.add_argument('--capture-noise',action='store_true',help='record the isolated synthetic fixture through the OpenAL Soft Wave writer')
+args.add_argument('--kick',action='store_true',help='original synthetic 2 Hz bass transients for stage checks')
 args.add_argument('--directional',action='store_true')
 args.add_argument('--minimal-particles',action='store_true',help='exclude notes from block texture comparison shots')
 args.add_argument('--user',default='VinylTest')
@@ -52,7 +53,11 @@ if o.kind=='client' and o.fixture and o.stage not in ('','metadata'):
             temp.replace(signal)
         finally:
             temp.unlink(missing_ok=True)
-    isolated_copy(signal,d/'signal.mp3')
+    if o.kick:
+        # Non-musical, periodic decaying test pulses; no external media.
+        wave='aevalsrc=0.63*sin(2*PI*65*t)*exp(-25*mod(t\\,0.5))+0.018*sin(2*PI*3100*t)*exp(-60*mod(t\\,0.25)):d=165:s=44100'
+        subprocess.run(['ffmpeg','-loglevel','error','-f','lavfi','-i',wave,'-ac','2','-codec:a','libmp3lame','-b:a','96k',str(d/'signal.mp3')],check=True)
+    else: isolated_copy(signal,d/'signal.mp3')
 def first(paths):
     return next(iter(paths))
 def cp(p):
@@ -66,7 +71,10 @@ if o.trial_jar:
     if o.kind not in ('client','server') or o.stage!='duo' or not o.fixture or o.pack:
         args.error('Trial comparison requires an isolated two-sided fixture')
     expected=json.loads((ROOT/'tools/dsp/hall-reference.json').read_text())['jarSha256']
-    if hashlib.sha256(o.trial_jar.read_bytes()).hexdigest()!=expected:args.error('Trial build mismatch')
+    last_split={'client':'50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa',
+                'server':'f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44'}
+    if hashlib.sha256(o.trial_jar.read_bytes()).hexdigest() not in (expected,last_split[side]):
+        args.error('Trial build mismatch')
     cp(o.trial_jar)
 else:
     cp(JAR if side=='client' else SERVER_JAR)
@@ -137,8 +145,18 @@ else:
     if o.pack:
         j+=['-Dsun.net.client.defaultConnectTimeout=5000','-Dsun.net.client.defaultReadTimeout=10000']
     (d/'options.txt').write_text('lang:zh_cn\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:5\nsimulationDistance:5\nguiScale:2\nmaxFps:30\nenableVsync:false\nonboardAccessibility:false\nskipMultiplayerWarning:true\nsoundCategory_music:0.0\n')
+    if os.getenv("CV_MAX_FPS") and o.fixture:
+        target=int(os.environ["CV_MAX_FPS"])
+        settings=d/'options.txt'
+        settings.write_text(settings.read_text().replace("maxFps:30","maxFps:"+str(target)))
     j+=['net.fabricmc.loader.impl.launch.knot.KnotClient','--version','26.2','--gameDir',str(d),'--assetsDir',str(LOOM/'assets'),
        '--assetIndex','26.2-32','--accessToken','0','--username',o.user,'--width','1280','--height',str(o.height)]
+    if os.getenv("CV_GRAPHICS_API") and o.fixture:
+        backend=os.environ["CV_GRAPHICS_API"].upper()
+        if backend not in ("VULKAN","OPENGL"): raise ValueError("Unknown graphics API")
+        j+=['--graphicsBackend',backend]
+        if backend=='VULKAN' and os.getenv('CV_VK_VALIDATION')=='1':
+            j+=['--vulkanValidation']
     if o.connect: j+=['--quickPlayMultiplayer',f'127.0.0.1:{o.port}']
     if o.singleplayer: j+=['--quickPlaySingleplayer','pause']
     if o.minimal_particles:

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.limao.cloudvinyl.test.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["SyntheticDirect", "StageClock"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -5,12 +5,10 @@
   "mixins": [
     "JukeboxMixin",
     "VillagerMixin",
-    "JukeboxUseMixin",
-    "LockedExplosionMixin",
-    "LockedChunkMixin",
-    "LockedDestroyMixin"
+    "JukeboxUseMixin"
   ],
   "client": [
+    "AacLookupMixin",
     "LevelEventMixin",
     "CreativeTabsAccessor",
     "ContainerAccessor",
@@ -26,7 +24,13 @@
     "StaticSoundMixin",
     "LibraryMixin",
     "RecordTitleMixin",
-    "AcousticKeysMixin"
+    "AcousticKeysMixin",
+    "DanceCameraMixin",
+    "DanceModelMixin",
+    "DanceHudMixin",
+    "StagePipelineMixin",
+    "StageDepthMixin",
+    "StageRenderMixin"
   ],
   "injectors": {
     "defaultRequire": 1

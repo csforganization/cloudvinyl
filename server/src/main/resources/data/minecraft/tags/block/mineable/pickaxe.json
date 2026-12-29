@@ -3,6 +3,8 @@
   "values": [
     "cloudvinyl:engraver",
     "cloudvinyl:binder",
-    "cloudvinyl:channel_station"
+    "cloudvinyl:channel_station",
+    "cloudvinyl:spotlight",
+    "cloudvinyl:unsealer"
   ]
 }

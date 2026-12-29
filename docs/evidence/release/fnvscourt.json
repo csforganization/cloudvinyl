@@ -1,0 +1,406 @@
+{
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "frames": {
+    "court-range-top-flat-off": {
+      "sha256": "6396baaadc82679b7d094c372b564b48abdfe4f3e8725780700b423961c7f6ac",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=24 frameNs=4162547 position=(-17.04, -49.0, 13.33) Vulkan · 体积散射"
+    },
+    "court-range-top-flat-analytic": {
+      "sha256": "11b338861ae17c6e73a9cd4ddc2886012a8a19bc0a478f2339bb120ed6796db5",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=30 frameNs=4049675 position=(-17.04, -49.0, 13.33) Vulkan · 体积散射"
+    },
+    "court-range-top-flat-layered": {
+      "sha256": "099604740b093c89e421146c82f026101aeaa33c815bb4866527083c14171abc",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=38 frameNs=3174319 position=(-17.04, -49.0, 13.33) Vulkan · 分层雾光"
+    },
+    "court-range-top-pit-off": {
+      "sha256": "9fddcb981dfe63c0e3058def6227aef537c07670905c809990975592cfaa17a4",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=42 frameNs=3056601 position=(-17.04, -49.0, 13.33) Vulkan · 体积散射"
+    },
+    "court-range-top-pit-analytic": {
+      "sha256": "ea99c1865d38eda8565e5333fbc808f7bfe4f5329eeb4c3559ab2810453400b1",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=40 frameNs=4117024 position=(-17.04, -49.0, 13.33) Vulkan · 体积散射"
+    },
+    "court-range-top-pit-layered": {
+      "sha256": "833ea5f924440a6f1fb64c0ac492dab94ee24f5f3a3b11162df85ea1ccba6bf9",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=40 frameNs=2819237 position=(-17.04, -49.0, 13.33) Vulkan · 分层雾光"
+    },
+    "court-range-side-flat-off": {
+      "sha256": "2099090c01cd3a2a48c56fada50de5580e2eb18cb978a830dc0ce52c78cd4190",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=45 frameNs=2187759 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 体积散射"
+    },
+    "court-range-side-flat-analytic": {
+      "sha256": "c1aea06e9ba012a0377854d60d1726c19de4ca6b376cac6a2dc0467583a595de",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=45 frameNs=2044501 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 体积散射"
+    },
+    "court-range-side-flat-layered": {
+      "sha256": "7c8fb439734c8196ab14307dc5df459e1dce3d04e45a4f2c3f4a569bf65210ef",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=45 frameNs=2381149 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 分层雾光"
+    },
+    "court-range-side-pit-off": {
+      "sha256": "4192baf63bae764106def2e2ecf7bbbf6c13c87179f19dd31d233be1892be968",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=45 frameNs=2112527 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 体积散射"
+    },
+    "court-range-side-pit-analytic": {
+      "sha256": "fd11e5cd03b1b716b22e38140bd990f563c16bf7c3825ddf0181c9db12015ed9",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=47 frameNs=2083430 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 体积散射"
+    },
+    "court-range-side-pit-layered": {
+      "sha256": "6e200594b954909979600c8af959b992c388bfccf0fd20b6e35b124003fbcb3b",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=45 frameNs=2182867 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 分层雾光"
+    },
+    "court-near-top-flat-off": {
+      "sha256": "7364ff6fd7f8a79d4af3efac11c4e5baf1545cab5b87af0ddb6f7740579d7bb5",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=36 frameNs=2459530 position=(17.98, -49.0, 5.72) Vulkan · 体积散射"
+    },
+    "court-near-top-flat-analytic": {
+      "sha256": "a34a4ec4e37f03b1cbfdf4b01d18323dd1d57d10851ecca64f95d8c3dca1d5a8",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=39 frameNs=2548050 position=(17.98, -49.0, 5.72) Vulkan · 体积散射"
+    },
+    "court-near-top-flat-layered": {
+      "sha256": "74eb9977cce82a6c55c0f5da3ddb1441cbc15dfc6caf8f3d7e2ee7100cfe5f2d",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=40 frameNs=2290712 position=(17.98, -49.0, 5.72) Vulkan · 分层雾光"
+    },
+    "court-near-top-pit-off": {
+      "sha256": "08d3a4e6f1788d063b0a99634898316f69e92d222753b21d9d4ad35cae3a94e3",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=35 frameNs=3058733 position=(17.98, -49.0, 5.72) Vulkan · 体积散射"
+    },
+    "court-near-top-pit-analytic": {
+      "sha256": "0edf7ca4c080a0c766d2b4cb3cd975f8c1b72fe698c9a9c8ac4c67ccb6f519e4",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=24 frameNs=4570317 position=(17.98, -49.0, 5.72) Vulkan · 体积散射"
+    },
+    "court-near-top-pit-layered": {
+      "sha256": "2084b5be4a5ac0bd93b22e3cecf2f4c8b327875a753ce533b69b18f4af521302",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=22 frameNs=4237374 position=(17.98, -49.0, 5.72) Vulkan · 分层雾光"
+    },
+    "court-near-side-flat-off": {
+      "sha256": "e598efd6c40de7de67232fb12b908af55cd12dbf7cebbe8c973563a1b000a84e",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=22 frameNs=2979837 position=(17.98, -55.0, -8.280000000000001) Vulkan · 体积散射"
+    },
+    "court-near-side-flat-analytic": {
+      "sha256": "a833588e77400c6b6d04d6b77a682897343a8ff34ac60f8fba386d34a7f78502",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=31 frameNs=3736665 position=(17.98, -55.0, -8.280000000000001) Vulkan · 体积散射"
+    },
+    "court-near-side-flat-layered": {
+      "sha256": "66033550b5cbf8c6793a7c383c82be2e7fc1462847cb62af64c618a80460d92f",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=24 frameNs=2647263 position=(17.98, -55.0, -8.280000000000001) Vulkan · 分层雾光"
+    },
+    "court-near-side-pit-off": {
+      "sha256": "9a0de0bd3fe43bae33273728d7d899ee32a499f5d5d36138ae4bc5279d0d3c7d",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=26 frameNs=2070005 position=(17.98, -55.0, -8.280000000000001) Vulkan · 体积散射"
+    },
+    "court-near-side-pit-analytic": {
+      "sha256": "76057770b3db891887126486d818f2cc8b77e591ec221a2a86830a6ac3fa2704",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=30 frameNs=3170016 position=(17.98, -55.0, -8.280000000000001) Vulkan · 体积散射"
+    },
+    "court-near-side-pit-layered": {
+      "sha256": "0fd6816ef18946c091e23294c4ec4e01c226dae8b76d2280e56f7ce3698fff24",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=28 frameNs=3218425 position=(17.98, -55.0, -8.280000000000001) Vulkan · 分层雾光"
+    },
+    "bricks-range-top-flat-off": {
+      "sha256": "34af7826474406a4d83ef481482e87cedc0ca2a8ffcbb141a6bc3e2b357cd370",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=25 frameNs=3460123 position=(-17.04, -49.0, 13.33) Vulkan · 体积散射"
+    },
+    "bricks-range-top-flat-analytic": {
+      "sha256": "b7c28b68b0a734377ad3b0a6cd3dce7e3e463592ab91902b1c5bb719bd377333",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=27 frameNs=3130040 position=(-17.04, -49.0, 13.33) Vulkan · 体积散射"
+    },
+    "bricks-range-top-flat-layered": {
+      "sha256": "1bb0eef06db5eeffea25c5e4bb5ced63da32f9bb84823dd654c4a4a1630cd13e",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=28 frameNs=2745371 position=(-17.04, -49.0, 13.33) Vulkan · 分层雾光"
+    },
+    "bricks-range-top-pit-off": {
+      "sha256": "9e5a1453f0b85add432442104d16a9acb013eba26b0cbf677ad179bc3254d69a",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=35 frameNs=3419638 position=(-17.04, -49.0, 13.33) Vulkan · 体积散射"
+    },
+    "bricks-range-top-pit-analytic": {
+      "sha256": "f5ce5a65d06e87fb68dfa706d363e132b1c8d138f8cdd0483060b1034d8bf3dc",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=35 frameNs=1912969 position=(-17.04, -49.0, 13.33) Vulkan · 体积散射"
+    },
+    "bricks-range-top-pit-layered": {
+      "sha256": "b842c58645b697fd98c008a21d0d61a2e61d46d477387c2b50d43435877e5577",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=30 frameNs=1816198 position=(-17.04, -49.0, 13.33) Vulkan · 分层雾光"
+    },
+    "bricks-range-side-flat-off": {
+      "sha256": "668347e3475e0cf1b2a457e0842003103241e824b1b2a1cbafb3da2a75b4f0d3",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=29 frameNs=2194669 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 体积散射"
+    },
+    "bricks-range-side-flat-analytic": {
+      "sha256": "9a000ff2feaa9dcac07269e44cd0a99ff486da65223ada131f6bcf936b476583",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=29 frameNs=1658919 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 体积散射"
+    },
+    "bricks-range-side-flat-layered": {
+      "sha256": "50c2f45feff95001cc2df0a739e2419c9d541ae544d19d64eda1d098cbf3c061",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=30 frameNs=1792966 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 分层雾光"
+    },
+    "bricks-range-side-pit-off": {
+      "sha256": "43c305b2da3fd4c6c1e5d0abc58520197d38d5528db075bef5957751ebebdce4",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=29 frameNs=1764209 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 体积散射"
+    },
+    "bricks-range-side-pit-analytic": {
+      "sha256": "af8a6a58f9b1fd52b10b2a6c83af60791c00ebca377c4cbb2c0c5232a9f20826",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=27 frameNs=3711978 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 体积散射"
+    },
+    "bricks-range-side-pit-layered": {
+      "sha256": "a8dfaa1a81a40272c8b1e8f8dc997953dbe28b95110e8770c4801cc82fff41d5",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=28 frameNs=2879379 position=(-17.04, -55.0, -0.6699999999999999) Vulkan · 分层雾光"
+    },
+    "bricks-near-top-flat-off": {
+      "sha256": "bb789ac7a6d7308e06687081ab923d38ba50431702ac88e989e36ca986132a60",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=28 frameNs=1920502 position=(17.98, -49.0, 5.72) Vulkan · 体积散射"
+    },
+    "bricks-near-top-flat-analytic": {
+      "sha256": "802345df9428a2e3f6f7b9973fe2d1a82d01707c9a42e0519eae583572400cda",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=30 frameNs=2925630 position=(17.98, -49.0, 5.72) Vulkan · 体积散射"
+    },
+    "bricks-near-top-flat-layered": {
+      "sha256": "7509be9abbf68698081818e0a952d360e1ac09e86ec7f10a3b163a8af82a3cef",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=29 frameNs=3780249 position=(17.98, -49.0, 5.72) Vulkan · 分层雾光"
+    },
+    "bricks-near-top-pit-off": {
+      "sha256": "7d460747c67941c3e8d4b0062b0857de2121dfd4089d080feddeebf4337641e6",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=27 frameNs=2067760 position=(17.98, -49.0, 5.72) Vulkan · 体积散射"
+    },
+    "bricks-near-top-pit-analytic": {
+      "sha256": "6636e970cdb6c9ff264ad92199214c6cb43883f8e23838ff44ab6c421987d3ce",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=27 frameNs=3567099 position=(17.98, -49.0, 5.72) Vulkan · 体积散射"
+    },
+    "bricks-near-top-pit-layered": {
+      "sha256": "2809f0eefe0c4300c2468af9f78da367e9ce5810b2c4ed2b0ea55c7a9647c2d4",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=29 frameNs=3367906 position=(17.98, -49.0, 5.72) Vulkan · 分层雾光"
+    },
+    "bricks-near-side-flat-off": {
+      "sha256": "09b9ad9530db67de1440b76713214a44b8d9c7b4097d6e692f038bb65a2dd106",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=26 frameNs=2822546 position=(17.98, -55.0, -8.280000000000001) Vulkan · 体积散射"
+    },
+    "bricks-near-side-flat-analytic": {
+      "sha256": "e967b6e32accdae479ad24eb47a724c91dc824d3b312a9c8f88b5b111e535199",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=26 frameNs=2614617 position=(17.98, -55.0, -8.280000000000001) Vulkan · 体积散射"
+    },
+    "bricks-near-side-flat-layered": {
+      "sha256": "ca61ddf6a147ff74ea1ece11afb35fd7b41e57873ceb226de84006315dee5921",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=29 frameNs=2239875 position=(17.98, -55.0, -8.280000000000001) Vulkan · 分层雾光"
+    },
+    "bricks-near-side-pit-off": {
+      "sha256": "c65863a334729de4f6b0bc34c243f8b8e0c2ebd683ffd0e13a6d6001c6fb2bde",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=30 frameNs=2345390 position=(17.98, -55.0, -8.280000000000001) Vulkan · 体积散射"
+    },
+    "bricks-near-side-pit-analytic": {
+      "sha256": "7e936faead6ecb4535e224482b2c8f07a521108b60eb24735e2b2cded57f6564",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=28 frameNs=2788103 position=(17.98, -55.0, -8.280000000000001) Vulkan · 体积散射"
+    },
+    "bricks-near-side-pit-layered": {
+      "sha256": "42a21679bf8f2e516b461fc65114a95fed88650acc7c75e738e33d9161651ad9",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=28 frameNs=1757412 position=(17.98, -55.0, -8.280000000000001) Vulkan · 分层雾光"
+    },
+    "bricks-gap-top-flat-off": {
+      "sha256": "699d5c3fd5740ef34a25aa469638b195fc828ef7e79542ac888964fd3952aec6",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=28 frameNs=1977255 position=(1.5, -49.0, 1.5) Vulkan · 体积散射"
+    },
+    "bricks-gap-top-flat-analytic": {
+      "sha256": "7bb5d4ece287c0d0f5d29332c4afd9e177c5fcd2cb5dfa4f1174fec28fa89a6b",
+      "diagnostic": "lights=1 visible=1 age=133 faces=25 depth=22.128437042236328 tiles=0 fps=30 frameNs=2138050 position=(1.5, -49.0, 1.5) Vulkan · 体积散射"
+    },
+    "bricks-gap-top-flat-layered": {
+      "sha256": "246333fa0c7669354e8ff46e143aeb2713bbb65be1dbfd6e4e177378d0f759a6",
+      "diagnostic": "lights=1 visible=1 age=366 faces=25 depth=22.128437042236328 tiles=0 fps=30 frameNs=2166040 position=(1.5, -49.0, 1.5) Vulkan · 分层雾光"
+    },
+    "bricks-gap-top-pit-off": {
+      "sha256": "9371366b2366924778fc0a50f892c780d943b4cd0e1862c8c0bd98a6fdf1ddff",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=30 frameNs=2036786 position=(1.5, -49.0, 1.5) Vulkan · 体积散射"
+    },
+    "bricks-gap-top-pit-analytic": {
+      "sha256": "c67d6f7be6e81ded332f8c788181cb0a4b7569f8268b21137d245aa4b5d57705",
+      "diagnostic": "lights=1 visible=1 age=137 faces=25 depth=22.128437042236328 tiles=0 fps=30 frameNs=3345458 position=(1.5, -49.0, 1.5) Vulkan · 体积散射"
+    },
+    "bricks-gap-top-pit-layered": {
+      "sha256": "2377ccf1f228060e27f37872e8b3aaeb569009ff79028abeb46ba8f736b13ae8",
+      "diagnostic": "lights=1 visible=1 age=404 faces=25 depth=22.128437042236328 tiles=0 fps=30 frameNs=1481919 position=(1.5, -49.0, 1.5) Vulkan · 分层雾光"
+    }
+  },
+  "measurements": {
+    "court-range-top-analytic": {
+      "flatP90": 56.0,
+      "maxEdge": 5,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.408,
+      "centreFlat": 56.88,
+      "centrePit": 8.82
+    },
+    "court-range-top-layered": {
+      "flatP90": 47.0,
+      "maxEdge": 5,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.784,
+      "centreFlat": 50.37,
+      "centrePit": 7.64
+    },
+    "court-range-side-analytic": {
+      "flatP90": 45.0,
+      "maxEdge": 6,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.659,
+      "centreFlat": 56.83,
+      "centrePit": 9.93
+    },
+    "court-range-side-layered": {
+      "flatP90": 38.0,
+      "maxEdge": 6,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.729,
+      "centreFlat": 49.19,
+      "centrePit": 2.55
+    },
+    "court-near-top-analytic": {
+      "flatP90": 67.0,
+      "maxEdge": 8,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.556,
+      "centreFlat": 73.55,
+      "centrePit": 15.66
+    },
+    "court-near-top-layered": {
+      "flatP90": 65.0,
+      "maxEdge": 9,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 1.034,
+      "centreFlat": 70.87,
+      "centrePit": 8.93
+    },
+    "court-near-side-analytic": {
+      "flatP90": 49.0,
+      "maxEdge": 9,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.982,
+      "centreFlat": 68.06,
+      "centrePit": 10.08
+    },
+    "court-near-side-layered": {
+      "flatP90": 47.0,
+      "maxEdge": 10,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.885,
+      "centreFlat": 61.24,
+      "centrePit": 4.31
+    },
+    "bricks-range-top-analytic": {
+      "flatP90": 56.0,
+      "maxEdge": 4,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.386,
+      "centreFlat": 56.8,
+      "centrePit": 9.37
+    },
+    "bricks-range-top-layered": {
+      "flatP90": 58.0,
+      "maxEdge": 6,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.785,
+      "centreFlat": 55.5,
+      "centrePit": 10.21
+    },
+    "bricks-range-side-analytic": {
+      "flatP90": 45.0,
+      "maxEdge": 10,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.733,
+      "centreFlat": 56.9,
+      "centrePit": 9.77
+    },
+    "bricks-range-side-layered": {
+      "flatP90": 41.0,
+      "maxEdge": 14,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.796,
+      "centreFlat": 51.47,
+      "centrePit": 5.66
+    },
+    "bricks-near-top-analytic": {
+      "flatP90": 66.0,
+      "maxEdge": 6,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.453,
+      "centreFlat": 73.76,
+      "centrePit": 15.84
+    },
+    "bricks-near-top-layered": {
+      "flatP90": 66.0,
+      "maxEdge": 5,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.968,
+      "centreFlat": 72.34,
+      "centrePit": 15.71
+    },
+    "bricks-near-side-analytic": {
+      "flatP90": 49.0,
+      "maxEdge": 8,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.536,
+      "centreFlat": 67.17,
+      "centrePit": 10.58
+    },
+    "bricks-near-side-layered": {
+      "flatP90": 47.0,
+      "maxEdge": 8,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.597,
+      "centreFlat": 62.19,
+      "centrePit": 5.14
+    },
+    "bricks-gap-top-analytic": {
+      "flatP90": 152.0,
+      "maxEdge": 6,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 2.211,
+      "centreFlat": 125.91,
+      "centrePit": 70.11
+    },
+    "bricks-gap-top-layered": {
+      "flatP90": 76.0,
+      "maxEdge": 6,
+      "edgesOver9": 0,
+      "outsideLossOver9": 0,
+      "outsideMeanChange": 0.041,
+      "centreFlat": 67.97,
+      "centrePit": 17.16
+    }
+  },
+  "backend": {
+    "api": "Vulkan",
+    "driver": "1.4.357 NVIDIA 620.73.04"
+  },
+  "pack": {
+    "name": "ComplementaryReimagined_r5.10.1.zip",
+    "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928"
+  },
+  "mods": {
+    "ballsports-liequan": "1.0.7-beta.1",
+    "sodium": "0.9.2+mc26.2",
+    "vitrail": "0.13.0-beta"
+  },
+  "improvedTransparency": false,
+  "requests": {
+    "/api/v3/song/detail": 1,
+    "/api/song/enhance/player/url": 1,
+    "/signal/900001": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "instance": "load8handoff",
+  "sha256": "b78c9d0c5cbd25d81e4156aad2318fa77d1fdb41feaacc61894f24b14f94874d",
+  "serverSha256": "2c3fbb6d135d9237b27a1a1c58a797b1436398c9c7988242eb7e0116145220ab",
+  "testSha256": "64f5a6858a39ab99da0ffca53e4dedbb4dc7a7758f2eff33418ba4f7d07e1aa4",
+  "checks": [
+    "Two loaded receivers stop while the two original looping Nether masters are unloaded",
+    "New masters took over both channels. Only one replacement is still playing at save time",
+    "Both stale masters stay inserted and silent after loading, with and without a live replacement",
+    "Ejecting the last replacement and reloading the originals never resurrects an earlier song"
+  ],
+  "observations": {
+    "waiting": "deck=0 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=1 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=2 disc=empty playing=false ticks=0\ndeck=3 disc=empty playing=false ticks=0",
+    "waitingMix": "mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+    "remote": "deck=0 disc=blank playing=true ticks=12 code=00000000 role=RECEIVER locked=true owner=VinylTest\ndeck=1 disc=blank playing=true ticks=4 code=00000000 role=RECEIVER locked=true owner=VinylTest\ndeck=2 disc=empty playing=false ticks=0\ndeck=3 disc=empty playing=false ticks=0",
+    "remoteMix": "mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[2, 4]",
+    "unloaded": "deck=0 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=1 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=2 disc=empty playing=false ticks=0\ndeck=3 disc=empty playing=false ticks=0",
+    "unloadedMix": "mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+    "oneStopped": "deck=0 disc=blank playing=true ticks=14 code=00000000 role=RECEIVER locked=true owner=VinylTest\ndeck=1 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=2 disc=900002 playing=true ticks=14 loop=true owner=VinylTest code=00000000 role=MASTER\ndeck=3 disc=empty playing=false ticks=0",
+    "oneStoppedMix": "mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900002=2} device=Sounds: 0/247 + 2/8 other=[] serials=[5, 6]",
+    "restart": "deck=0 disc=blank playing=true ticks=342 code=00000000 role=RECEIVER locked=true owner=VinylTest\ndeck=1 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=2 disc=900002 playing=true ticks=342 loop=true owner=VinylTest code=00000000 role=MASTER\ndeck=3 disc=empty playing=false ticks=0",
+    "restartMix": "mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900002=2} device=Sounds: 1/247 + 2/8 other=[] serials=[1, 2]",
+    "stale": "deck=0 disc=blank playing=true ticks=364 code=00000000 role=RECEIVER locked=true owner=VinylTest\ndeck=1 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=2 disc=900002 playing=true ticks=364 loop=true owner=VinylTest code=00000000 role=MASTER\ndeck=3 disc=empty playing=false ticks=0",
+    "staleMix": "mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900002=2} device=Sounds: 0/247 + 2/8 other=[] serials=[1, 2]",
+    "end": "deck=0 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=1 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=2 disc=empty playing=false ticks=0\ndeck=3 disc=empty playing=false ticks=0",
+    "endMix": "mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+    "rechecked": "deck=0 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=1 disc=blank playing=false ticks=0 code=00000000 role=RECEIVER locked=false owner=\ndeck=2 disc=empty playing=false ticks=0\ndeck=3 disc=empty playing=false ticks=0",
+    "recheckedMix": "mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]"
+  },
+  "requests": {
+    "/api/v3/song/detail": 1,
+    "/api/song/enhance/player/url": 1,
+    "/signal/900002": 1
+  },
+  "result": "pass"
+}

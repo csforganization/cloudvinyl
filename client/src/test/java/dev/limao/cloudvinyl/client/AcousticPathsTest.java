@@ -21,15 +21,16 @@ class AcousticPathsTest {
         return new AcousticPaths().trace(map,field,room,Profile.between(room,source,8,water,1),1,.5,1.62,-3.5,bx,0,4);
     }
     static AcousticPaths.Result sample(Surface map) {return sample(map,0,false);}
-    @Test void defaultsFollowOperatingEnvironmentAndNotArmArchitecture() {
-        assertTrue(ClientPlatform.traceByDefault("Windows 11","OpenJDK",false));
-        assertTrue(ClientPlatform.traceByDefault("Mac OS X","Apple Silicon",false));
-        assertTrue(ClientPlatform.traceByDefault("Linux","aarch64 OpenJDK",false));
-        assertFalse(ClientPlatform.traceByDefault("Linux","OpenJDK",true));
-        assertFalse(ClientPlatform.traceByDefault("Linux","Dalvik",false));
-        assertFalse(ClientPlatform.traceByDefault("Android","OpenJDK",false));
-        assertFalse(ClientPlatform.traceByDefault("Linux","PojavLauncher",false));
-        assertFalse(ClientPlatform.traceByDefault("iOS","Java",false));
+    @Test void androidDetectionForGraphicsAndNativeLibrariesIsIndependentOfCpuArchitecture() {
+        assertFalse(ClientPlatform.android("Windows 11","OpenJDK",false));
+        assertFalse(ClientPlatform.android("Mac OS X","Apple Silicon",false));
+        assertFalse(ClientPlatform.android("Linux","aarch64 OpenJDK",false));
+        assertTrue(ClientPlatform.android("Linux","OpenJDK",true));
+        assertTrue(ClientPlatform.android("Linux","Dalvik",false));
+        assertTrue(ClientPlatform.android("Android","OpenJDK",false));
+        assertTrue(ClientPlatform.android("Linux","PojavLauncher",false));
+        assertTrue(ClientPlatform.android("Linux","Zalith Launcher",false));
+        assertFalse(ClientPlatform.android("iOS","Java",false));
     }
     @Test void negativeCoordinatesAndCornerTiesNeverHitAnAdjacentVoxel() {
         var ray=new VoxelRay();ray.diffuse();
@@ -99,6 +100,97 @@ class AcousticPathsTest {
         double dx=8,dy=1.12;
         double ms=(Math.sqrt(dx*dx+dy*dy+49)-Math.sqrt(dx*dx+dy*dy))*1000/343;
         assertEquals(ms,wall.profile().pattern().b(),.01);
+    }
+    @Test void crossingACellBeforeTheNextSurveyDoesNotMoveTheWallOrFloor() {
+        for (int axis=0;axis<3;axis++) {
+            Surface map=switch (axis) {
+                case 0 -> (x,y,z)->x==5?94:0;
+                case 1 -> (x,y,z)->y<0?94:0;
+                default -> (x,y,z)->z==-9?94:0;
+            };
+            var scene=new AcousticScene(1);
+            scene.debug=true;
+            var source=new AcousticScene.Source(0,0,4);
+            for (int step=0;step<2;step++) {
+                double move=.30*step;
+                scene.add(source,8);
+                scene.update(map,.88+move,1.88+move,-3.88-move,100L*step,false,.65f,true,0);
+                assertEquals(1,scene.scans);
+                assertEquals(step+1,scene.rays);
+                assertEquals(1,source.sketch.count);
+                assertEquals(axis==0?5:axis==1?0:-8,source.sketch.echoes[axis],1e-6);
+            }
+        }
+    }
+    @Test void smallMovementsAlongAnEaveDoNotToggleTheRoomAndStoppingCommitsTheNewSpace() {
+        Surface eave=(x,y,z)->y<0 || y>=9 && x>=0 || Math.abs(z)>12 || Math.abs(x)>12?72:0;
+        assertEquals(Space.HALL,measure(eave,0,1,-4,true).space());
+        assertEquals(Space.CLIFF,measure(eave,-1,1,-4,true).space());
+        for (boolean traced:new boolean[]{false,true}) {
+            var scene=new AcousticScene(1);
+            var source=new AcousticScene.Source(0,0,4);
+            for (int tick=0;tick<68;tick++) {
+                double x=tick<60 && tick/3%2==0?.10:-.10;
+                scene.add(source,8);
+                scene.update(eave,x,1.62,-3.5,50L*tick,false,.65f,traced,0);
+                // Last move out is tick 57. No new scan is needed after stopping.
+                assertEquals(tick<61?Space.HALL:Space.CLIFF,source.profile.space());
+                if (traced) assertEquals(DIRECT,source.result.route());
+            }
+            assertEquals(20,scene.scans);
+            scene.add(source,8);
+            scene.update(eave,5,1.62,-3.5,3500,false,.65f,traced,0);
+            assertEquals(Space.HALL,source.profile.space());
+        }
+    }
+    @Test void aWalkThroughTheSameHallRetainsItsMaterialResponseDuringDiffuseSweeps() {
+        Surface hall=(x,y,z)->y<0 || y>=11 || Math.abs(z)>16 || Math.abs(x)>18?AcousticMaterial.TIMBER.code:0;
+        var scene=new AcousticScene(1);
+        var source=new AcousticScene.Source(4,1,10);
+        int samples=0;
+        float last=0;
+        for (int tick=0;tick<260;tick++) {
+            double x=-12+.216*Math.abs(tick%224-112);
+            scene.add(source,Math.hypot(4.5-x,10));
+            scene.update(hall,x,1.62,.5,50L*tick,false,.65f,true,0);
+            assertTrue(scene.reads<=AcousticScene.MAX_READS);
+            if (tick<8 || source.lastTrace!=50L*tick) continue;
+            assertEquals(Space.HALL,source.profile.space());
+            assertEquals(DIRECT,source.result.route());
+            assertTrue(source.result.returnHF()<.95f,"Lost field on tick "+tick);
+            float tone=source.profile.toneHz();
+            if (samples++>0) assertEquals(last,tone,100,"Spectral jump on tick "+tick);
+            last=tone;
+        }
+        assertTrue(samples>100 && scene.completed>12);
+        // A watched wall invalidates the old field even if its room class
+        // and material are unchanged and a sweep is already in flight.
+        Surface closed=(x,y,z)->z==5?AcousticMaterial.TIMBER.code:hall.at(x,y,z);
+        scene.changed(4,1,5);
+        scene.add(source,10);
+        scene.update(closed,5.5,1.62,.5,13100,false,.65f,true,0);
+        assertEquals(TRANSMITTED,source.result.route());
+        assertEquals(1,source.result.returnHF());
+        assertEquals(0,source.profile.wet());
+    }
+    @Test void sprintingPastSevenEmittersKeepsTheRoomButTeleportingDropsTheOldSweep() {
+        Surface hall=(x,y,z)->y<0 || y>=12 || Math.abs(z)>16 || Math.abs(x)>18?AcousticMaterial.TIMBER.code:0;
+        var scene=new AcousticScene(7);
+        var sources=new AcousticScene.Source[7];
+        for (int i=0;i<sources.length;i++) sources[i]=new AcousticScene.Source(4+i,1,10-i);
+        for (int tick=0;tick<240;tick++) {
+            double x=-12+.36*Math.abs(tick%160-80);
+            for (var s:sources) scene.add(s,Math.hypot(s.x+.5-x,s.z));
+            scene.update(hall,x,1.62,.5,50L*tick,false,.65f,true,0);
+            if (tick>=12) for (var s:sources) {
+                assertTrue(50L*tick-s.lastTrace<=200);
+                assertTrue(s.result.returnHF()<.95f);
+            }
+        }
+        assertEquals(0,scene.exhaustions);
+        scene.add(sources[0],11);
+        scene.update(hall,-7.5,1.62,.5,12000,false,.65f,true,0);
+        assertEquals(1,sources[0].result.returnHF());
     }
     @Test void unknownCellsDoNotMakeAReflectingOrMufflingWall() {
         var unseen=sample(wall(-1,0));

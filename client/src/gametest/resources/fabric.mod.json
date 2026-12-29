@@ -5,7 +5,8 @@
     "client": ["dev.limao.cloudvinyl.test.Probe"],
     "jei_mod_plugin": ["dev.limao.cloudvinyl.test.JeiProbe"],
     "jade": ["dev.limao.cloudvinyl.test.JadeProbe"],
-    "fabric-gametest": ["dev.limao.cloudvinyl.test.VinylGameTests"]
+    "fabric-gametest": ["dev.limao.cloudvinyl.test.VinylGameTests","dev.limao.cloudvinyl.TuningTests"]
   },
+  "mixins": ["cloudvinyl-test.mixins.json"],
   "depends": { "cloudvinyl": "*" }
 }

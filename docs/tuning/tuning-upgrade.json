@@ -1,0 +1,37 @@
+{
+  "instance": "upgrade8migration",
+  "sha256": "b78c9d0c5cbd25d81e4156aad2318fa77d1fdb41feaacc61894f24b14f94874d",
+  "serverSha256": "2c3fbb6d135d9237b27a1a1c58a797b1436398c9c7988242eb7e0116145220ab",
+  "testSha256": "64f5a6858a39ab99da0ffca53e4dedbb4dc7a7758f2eff33418ba4f7d07e1aa4",
+  "previous": {
+    "Client": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+    "Server": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44"
+  },
+  "checks": [
+    "Saved 1.0.3 with one unfinished tray, one bound looping master and an active follower",
+    "Fabric refuses the old client at registry sync because it lacks the receiver component",
+    "Both roles, the channel, owner, active loop, input and default policy survived the upgrade",
+    "New receiver joins the migrated master in phase with its lock and no second media request",
+    "A second restart preserved the live token. Owner ejection stopped the original follower and released the receiver"
+  ],
+  "observations": {
+    "oldTray": "tray 1 LOADED count=1 remaining=0 total=0 loop=false user=VinylTest code=",
+    "oldMix": "mix tracked=2 ready=2 channels=2 feeds=1 windows=1 pool=1 failed=0 counts={900001=2} device=Sounds: 0/247 + 2/8 other=[] serials=[1, 2]",
+    "missing": [
+      [
+        "cloudvinyl:receiver",
+        "minecraft:data_component_type"
+      ]
+    ],
+    "upgraded": "deck=0 disc=900001 playing=true ticks=685 loop=true owner=VinylTest code=1F04AC1D role=MASTER\ndeck=2 disc=900001 playing=true ticks=685 loop=false owner= code=1F04AC1D role=FOLLOWER\ndeck=3 disc=empty playing=false ticks=0",
+    "expanded": "deck=0 disc=900001 playing=true ticks=705 loop=true owner=VinylTest code=1F04AC1D role=MASTER\ndeck=2 disc=900001 playing=true ticks=705 loop=false owner= code=1F04AC1D role=FOLLOWER\ndeck=3 disc=blank playing=true ticks=705 code=1F04AC1D role=RECEIVER locked=true owner=VinylTest",
+    "restarted": "deck=0 disc=900001 playing=true ticks=1113 loop=true owner=VinylTest code=1F04AC1D role=MASTER\ndeck=2 disc=900001 playing=true ticks=1113 loop=false owner= code=1F04AC1D role=FOLLOWER\ndeck=3 disc=blank playing=true ticks=1113 code=1F04AC1D role=RECEIVER locked=true owner=VinylTest",
+    "stopped": "deck=0 disc=empty playing=false ticks=0\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=1F04AC1D role=FOLLOWER\ndeck=3 disc=blank playing=false ticks=0 code=1F04AC1D role=RECEIVER locked=false owner="
+  },
+  "requests": {
+    "/api/v3/song/detail": 1,
+    "/api/song/enhance/player/url": 1,
+    "/signal/900001": 1
+  },
+  "result": "pass"
+}

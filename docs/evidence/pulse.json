@@ -1,7 +1,7 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "instance": "cvsipulse",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "instance": "fcorepulse",
   "description": "Seven collector voices, three pink-noise requests, vanilla HRTF. A 2600 ms render stall spans a real server pulse.",
   "checks": [
     "seven positioned HRTF voices, three signals",
@@ -10,9 +10,9 @@
   ],
   "runs": [
     {
-      "stallMs": 2600,
-      "receiptAfterStartMs": 426,
-      "queuedMs": 2174,
+      "stallMs": 2601,
+      "receiptAfterStartMs": 447,
+      "queuedMs": 2154,
       "positionErrorsMs": {
         "-3": 0,
         "-2": 0,
@@ -22,51 +22,24 @@
         "2": 0,
         "3": 0
       },
-      "intervalMs": 4275,
+      "intervalMs": 4276,
       "windows": 200,
       "replaced": 0,
       "silentWindows": 0,
-      "minRms": 42.09,
+      "minRms": 51.105,
       "progress": true,
       "requests": {
         "/api/v3/song/detail": 3,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900002": 1,
-        "/signal/900003": 1
-      }
-    },
-    {
-      "stallMs": 2600,
-      "receiptAfterStartMs": 545,
-      "queuedMs": 2055,
-      "positionErrorsMs": {
-        "-3": 0,
-        "-2": 0,
-        "-1": 0,
-        "0": 0,
-        "1": 0,
-        "2": 0,
-        "3": 0
-      },
-      "intervalMs": 4234,
-      "windows": 200,
-      "replaced": 0,
-      "silentWindows": 0,
-      "minRms": 40.481,
-      "progress": true,
-      "requests": {
-        "/api/v3/song/detail": 3,
-        "/api/song/enhance/player/url": 3,
-        "/signal/900001": 1,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     {
       "stallMs": 2601,
-      "receiptAfterStartMs": 514,
-      "queuedMs": 2087,
+      "receiptAfterStartMs": 454,
+      "queuedMs": 2147,
       "positionErrorsMs": {
         "-3": 0,
         "-2": 0,
@@ -76,18 +49,45 @@
         "2": 0,
         "3": 0
       },
-      "intervalMs": 4233,
-      "windows": 200,
+      "intervalMs": 4351,
+      "windows": 206,
       "replaced": 0,
       "silentWindows": 0,
-      "minRms": 53.33,
+      "minRms": 48.379,
       "progress": true,
       "requests": {
         "/api/v3/song/detail": 3,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
+      }
+    },
+    {
+      "stallMs": 2600,
+      "receiptAfterStartMs": 484,
+      "queuedMs": 2116,
+      "positionErrorsMs": {
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "intervalMs": 4363,
+      "windows": 206,
+      "replaced": 0,
+      "silentWindows": 0,
+      "minRms": 54.494,
+      "progress": true,
+      "requests": {
+        "/api/v3/song/detail": 3,
+        "/api/song/enhance/player/url": 3,
+        "/signal/900001": 1,
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     }
   ],
@@ -97,8 +97,8 @@
     "/api/v3/song/detail": 3,
     "/api/song/enhance/player/url": 3,
     "/signal/900001": 1,
-    "/signal/900002": 1,
-    "/signal/900003": 1
+    "/signal/900003": 1,
+    "/signal/900002": 1
   },
   "result": "pass"
 }

@@ -48,8 +48,10 @@ def run(args):
             live=json.loads(lead.do('config').split('config=',1)[1].splitlines()[0])
             if args.upgrade_from_100:
                 defaults=json.loads((WORK.parent/'docs/examples/server.defaults.json').read_text())
-                for field in ('blankRecipe','engraverRecipe','collectorJukebox','collectorReverb','binderRecipe','channelRecipe',
-                              'binderCrafting','channelCrafting','allowStandardBinder','allowStandardTuner'):
+                # Include defaults added by every version since the original world was saved.
+                assert {'blankRecipe', 'engraverRecipe', 'binderRecipe', 'channelRecipe', 'allowBlankTuner',
+                        'spotlightRecipe', 'unsealerRecipe', 'custom'} <= defaults.keys() - catalog.keys()
+                for field in sorted(defaults.keys() - catalog.keys() - {'blankCrafting','engraverCrafting'}):
                     assert field not in catalog and live[field]==defaults[field]
                     catalog[field]=defaults[field]
                 for field in ('blankCrafting','engraverCrafting'):

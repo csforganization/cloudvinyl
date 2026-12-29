@@ -1,148 +1,159 @@
-[cvsicabinetop]
-[04:39:13] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:39:13] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:39:13] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:39:13] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:39:13] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:39:13] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:39:14] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
-[04:39:14] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:14] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:14] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:14] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:14] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:18] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,252
-[04:39:18] [Render thread/INFO]: CV_TEST cabinet server=true personal=false tracked=1 originLoaded=true
-[04:39:18] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:18] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:21] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,252
-[04:39:23] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:23] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:23] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:43] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:43] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:43] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:45] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 201,91
-[04:39:45] [Render thread/INFO]: CV_TEST cabinet server=false personal=true tracked=1 originLoaded=true
-[04:39:45] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:45] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:54] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 201,91
-[04:39:54] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:54] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:54] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:55] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:55] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:55] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:55] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
-[04:39:55] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:55] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:56] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=2 originLoaded=true
-[04:39:56] [Render thread/INFO]: CV_TEST box x=0 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:56] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:56] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:56] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:56] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:58] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
-[04:39:58] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:58] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:58] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:58] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
-[04:39:59] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
-[04:39:59] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:59] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:59] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:59] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:59] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:40:00] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
+[fcorecabinetop]
+[00:20:06] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23880952
+[00:20:06] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23881016
+[00:20:06] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23881059
+[00:20:07] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:20:07] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:20:07] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:20:07] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:20:07] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:20:07] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:20:11] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,235
+[00:20:12] [Render thread/INFO]: CV_TEST cabinet server=true personal=false tracked=1 originLoaded=true
+[00:20:12] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:20:12] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:20:15] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,235
+[00:20:18] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:20:18] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:20:18] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:17] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:17] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:17] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:20] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 201,91
+[00:21:21] [Render thread/INFO]: CV_TEST cabinet server=false personal=true tracked=1 originLoaded=true
+[00:21:21] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:21] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:32] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 201,91
+[00:21:32] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:32] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:32] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:33] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:33] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:33] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:33] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:21:33] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:33] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:34] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=2 originLoaded=true
+[00:21:34] [Render thread/INFO]: CV_TEST box x=0 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:34] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:34] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:34] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:34] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:36] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:36] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
+[00:21:37] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:21:37] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:37] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:37] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:21:37] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:37] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:37] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23972183
+[00:21:37] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23972196
+[00:21:37] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:37] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:37] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:37] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23972259
+[00:21:38] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:21:38] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:21:38] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:38] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:39] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:39] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:39] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:40] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
 
-[cvsicabinetguest]
-[04:39:39] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:39:39] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:39:39] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:39:41] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:41] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:41] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:41] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
-[04:39:42] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:42] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:42] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:42] [Render thread/INFO]: CV_TEST records=0.0
-[04:39:43] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,252
-[04:39:43] [Render thread/INFO]: CV_TEST cabinet server=true personal=false tracked=1 originLoaded=true
-[04:39:43] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:43] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:45] [Render thread/INFO]: CV_TEST cabinet server=false personal=false tracked=1 originLoaded=true
-[04:39:45] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:45] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:46] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,252
-[04:39:54] [Render thread/INFO]: CV_TEST cabinet server=false personal=true tracked=1 originLoaded=true
-[04:39:54] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:54] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:55] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:39:55] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:39:55] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:39:57] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
+[fcorecabinetguest]
+[00:21:10] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23944846
+[00:21:10] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23944906
+[00:21:11] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23945559
+[00:21:15] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:15] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:15] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:15] [Render thread/INFO]: CV_TEST panel= hud=云胶唱片 · 需要 OP 等级 2 failed=false duration=0
+[00:21:15] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:15] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:15] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:15] [Render thread/INFO]: CV_TEST records=0.0
+[00:21:16] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,235
+[00:21:17] [Render thread/INFO]: CV_TEST cabinet server=true personal=false tracked=1 originLoaded=true
+[00:21:17] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:17] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:21] [Render thread/INFO]: CV_TEST cabinet server=false personal=false tracked=1 originLoaded=true
+[00:21:21] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:21] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:22] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,235
+[00:21:31] [Render thread/INFO]: CV_TEST cabinet server=false personal=true tracked=1 originLoaded=true
+[00:21:31] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:31] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:32] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:21:32] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:21:32] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:21:35] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
 
-[cvsicabinetrestart]
-[04:40:24] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:40:24] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:40:24] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:40:26] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:40:26] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:40:26] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:40:27] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
+[fcorecabinetrestart]
+[00:23:01] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=24055474
+[00:23:01] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=24055540
+[00:23:01] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=24056347
+[00:23:04] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:23:04] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:23:04] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:23:06] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
 
-[cvsipackcabinetop]
+[fcorepackcabinetop]
 	- sodium 0.9.2+mc26.2
-[04:44:32] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:44:32] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:44:32] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:44:33] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
-[04:44:33] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:33] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:33] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:44:33] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:33] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:44:36] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,252
-[04:44:37] [Render thread/INFO]: CV_TEST cabinet server=true personal=false tracked=1 originLoaded=true
-[04:44:37] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:37] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:40] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,252
-[04:44:42] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:44:42] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:42] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:44:44] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 201,91
-[04:44:44] [Render thread/INFO]: CV_TEST cabinet server=false personal=true tracked=1 originLoaded=true
-[04:44:44] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:44] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:44] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 201,91
-[04:44:44] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:44:44] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:44] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:44:45] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:44:45] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:45] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:44:45] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
-[04:44:45] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:45] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:46] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=2 originLoaded=true
-[04:44:46] [Render thread/INFO]: CV_TEST box x=0 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:44:46] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:44:46] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:44:46] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:46] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:44:47] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
-[04:44:47] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
-[04:44:47] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:47] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:47] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:44:47] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:47] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:44:48] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
-[04:44:48] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
-[04:44:48] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:48] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:49] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
-[04:44:49] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
-[04:44:49] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
-[04:44:52] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
+[00:30:04] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=24478909
+[00:30:04] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=24478909
+[00:30:04] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=24478940
+[00:30:04] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=24478944
+[00:30:04] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=24479077
+[00:30:05] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:30:05] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:05] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:05] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:30:05] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:05] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:30:09] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,235
+[00:30:09] [Render thread/INFO]: CV_TEST cabinet server=true personal=false tracked=1 originLoaded=true
+[00:30:09] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:09] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:13] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 225,235
+[00:30:15] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:30:15] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:15] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:30:17] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 201,91
+[00:30:17] [Render thread/INFO]: CV_TEST cabinet server=false personal=true tracked=1 originLoaded=true
+[00:30:17] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:17] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:17] [Render thread/INFO]: CV_TEST PASS pointer collectorJukebox at 201,91
+[00:30:17] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:30:17] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:17] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:30:18] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:30:18] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:18] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:30:18] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:30:18] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:18] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:19] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=2 originLoaded=true
+[00:30:19] [Render thread/INFO]: CV_TEST box x=0 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:30:19] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:30:19] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:30:19] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:19] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:30:19] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false
+[00:30:20] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:30:20] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:20] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:20] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=24494919
+[00:30:20] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=24494967
+[00:30:20] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:30:20] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:20] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:30:21] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:30:21] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=true
+[00:30:21] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:21] [Render thread/INFO]: CV_TEST box x=2 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:21] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=1 originLoaded=true
+[00:30:21] [Render thread/INFO]: CV_TEST box x=0 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={minecraft:block/jukebox_side=5, minecraft:block/jukebox_top=1}
+[00:30:21] [Render thread/INFO]: CV_TEST box x=2 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, minecraft:block/jukebox_side=37, minecraft:block/jukebox_top=5}
+[00:30:24] [Render thread/INFO]: CV_TEST cabinet server=true personal=true tracked=0 originLoaded=false

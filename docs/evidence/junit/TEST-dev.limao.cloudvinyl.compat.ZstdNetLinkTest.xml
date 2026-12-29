@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.compat.ZstdNetLinkTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:49.044Z" time="0.009">
+<testsuite name="dev.limao.cloudvinyl.compat.ZstdNetLinkTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:46:10.377Z" time="0.004">
   <properties />
-  <testcase name="distinguishesLocalProxyFromDirectGameSocket()" classname="dev.limao.cloudvinyl.compat.ZstdNetLinkTest" time="0.002" />
-  <testcase name="unavailableOrChangedAddonIsNotAFalsePositive()" classname="dev.limao.cloudvinyl.compat.ZstdNetLinkTest" time="0.002" />
-  <testcase name="reportsOnlyAggregateGameTrafficWithoutAddresses()" classname="dev.limao.cloudvinyl.compat.ZstdNetLinkTest" time="0.003" />
+  <testcase name="distinguishesLocalProxyFromDirectGameSocket()" classname="dev.limao.cloudvinyl.compat.ZstdNetLinkTest" time="0.001" />
+  <testcase name="unavailableOrChangedAddonIsNotAFalsePositive()" classname="dev.limao.cloudvinyl.compat.ZstdNetLinkTest" time="0.001" />
+  <testcase name="reportsOnlyAggregateGameTrafficWithoutAddresses()" classname="dev.limao.cloudvinyl.compat.ZstdNetLinkTest" time="0.002" />
   <system-out />
   <system-err />
 </testsuite>

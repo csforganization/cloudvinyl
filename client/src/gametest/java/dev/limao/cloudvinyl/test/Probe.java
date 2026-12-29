@@ -165,6 +165,16 @@ public final class Probe implements ClientModInitializer {
         var args=line.split(" ");
         switch(args[0]) {
             case "tap","twice","buttons","scrub","righttap" -> target(screen,args);
+            case "settingsBounds" -> {
+                var bounds=new LinkedHashMap<String,int[]>();
+                for (Object hit:(List<?>)read(screen,"hits")) {
+                    String key=(String)read(hit,"key");
+                    if (key.isEmpty()) continue;
+                    if (bounds.put(key,new int[]{(int)read(hit,"x"),(int)read(hit,"y"),
+                        (int)read(hit,"w"),(int)read(hit,"h")})!=null) throw new AssertionError(key);
+                }
+                log("bounds="+new com.google.gson.Gson().toJson(bounds));
+            }
             case "local" -> {
                 var field=CloudClient.class.getDeclaredField("library");
                 field.setAccessible(true);
@@ -235,6 +245,107 @@ public final class Probe implements ClientModInitializer {
                     " labels="+gizmos.stream().filter(g->g.gizmo() instanceof net.minecraft.gizmos.TextGizmo).count()+
                     " overlay="+mc.getDebugOverlay().showDebugScreen());
             }
+            case "irisToggle" -> {
+                var iris=Class.forName("net.irisshaders.iris.api.v0.IrisApi");
+                var api=iris.getMethod("getInstance").invoke(null);
+                var config=iris.getMethod("getConfig").invoke(api);
+                var configApi=Class.forName("net.irisshaders.iris.api.v0.IrisApiConfig");
+                configApi.getMethod("setShadersEnabledAndApply",boolean.class).invoke(config,Boolean.parseBoolean(args[1]));
+            }
+            case "stagePack" -> {
+                var packs=mc.getResourcePackRepository();
+                packs.reload();
+                String id="file/StageError";
+                boolean enable=args[1].equals("bad");
+                if (enable) packs.addPack(id);else packs.removePack(id);
+                check(packs.getSelectedIds().contains(id)==enable,"isolated shader test pack "+enable);
+                mc.reloadResourcePacks().whenComplete((v,error)->log("stageReload="+enable+" ok="+(error==null)));
+            }
+            case "stageModel" -> {
+                var cap=Class.forName("org.openysm.showcase.capability.PlayerCapability");
+                var type=Class.forName("org.openysm.showcase.client.ClientModelManager");
+                var player=(Optional<?>)cap.getMethod("get",net.minecraft.world.entity.player.Player.class).invoke(null,mc.player);
+                String id=player.isEmpty()?"none":(String)cap.getMethod("getModelId").invoke(player.get());
+                var ready=id!=null && type.getMethod("peekLoadedModel",String.class).invoke(null,id)!=null;
+                log("avatar="+String.valueOf(id).replace((char)0,'@')+" ready="+ready);
+            }
+            case "stageTransparency" -> {
+                if (args.length>1) mc.options.improvedTransparency().set(Boolean.parseBoolean(args[1]));
+                log("improved="+mc.options.improvedTransparency().get()+" active="+mc.gameRenderer.gameRenderState().useShaderTransparency());
+            }
+            case "anchorWalk" -> {
+                if (args.length>1) {
+                    String move=args[1];
+                    mc.options.keyLeft.setDown(move.equals("left"));
+                    mc.options.keyRight.setDown(move.equals("right"));
+                    mc.options.keyUp.setDown(move.equals("forward") || move.equals("sprint"));
+                    mc.options.keySprint.setDown(move.equals("sprint"));
+                    mc.options.keyDown.setDown(move.equals("back"));
+                }
+                if (args.length>2) mc.options.bobView().set(Boolean.parseBoolean(args[2]));
+                if (args.length>3) Preferences.data.danceCamera=Boolean.parseBoolean(args[3]);
+                log("bob="+mc.options.bobView().get()+" camera="+Preferences.data.danceCamera+
+                    " x="+mc.player.getX()+" y="+mc.player.getY()+" z="+mc.player.getZ()+
+                    " sprint="+mc.player.isSprinting());
+            }
+            case "freezeLights" -> StageBenchmark.clock(mc,Double.parseDouble(args[1]));
+            case "measureLights" -> log("stageCPU "+StageBenchmark.run(mc,args[1]));
+            case "lightsView" -> {
+                if (args.length>1) {
+                    Preferences.data.stageLights=Boolean.parseBoolean(args[1]);
+                    Preferences.data.calmLights=Boolean.parseBoolean(args[2]);
+                    Preferences.data.danceCamera=false;
+                    if (args.length>3) Preferences.data.beamShader=Boolean.parseBoolean(args[3]);
+                }
+                var renderer=Class.forName("dev.limao.cloudvinyl.client.SpotlightRenderer");
+                var field=renderer.getDeclaredField("cache");field.setAccessible(true);
+                var cache=(java.util.Map<?,?>)field.get(null);
+                var time=renderer.getDeclaredField("now");time.setAccessible(true);
+                long now=time.getLong(null),age=0;
+                double depth=0;
+                int visible=0,faces=0,patches=0;
+                for (var value:cache.values()) {
+                    var cone=read(value,"cone");
+                    if (cone==null) continue;
+                    visible++;
+                    var mesh=read(cone,"footprint");
+                    if (mesh!=null) patches+=(int)read(mesh,"size")/24;
+                    age=Math.max(age,now-(long)read(value,"at"));
+                    depth=((float[])read(cone,"depth"))[0];
+                    for(int hit:(int[])read(cone,"faces")) if (hit!=0) faces++;
+                }
+                var shader=Class.forName("dev.limao.cloudvinyl.client.BeamShader");
+                var status=shader.getDeclaredMethod("status");status.setAccessible(true);
+                log("lights="+cache.size()+" visible="+visible+" age="+age+" faces="+faces+" depth="+depth+
+                    " tiles="+patches+" fps="+mc.getFps()+" frameNs="+mc.getFrameTimeNs()+" position="+mc.player.position()+" "+status.invoke(null));
+            }
+            case "dance" -> {
+                var type=DanceStage.class;
+                var shows=type.getDeclaredField("active");shows.setAccessible(true);
+                var groups=(List<?>)shows.get(null);
+                int lamps=0,driven=0;
+                for (var show:groups) {
+                    lamps+=((List<?>)read(show,"lamps")).size();
+                    if (Boolean.TRUE.equals(read(show,"analyzed"))) driven++;
+                }
+                var dy=type.getDeclaredField("cameraOffset");dy.setAccessible(true);
+                var pose=DanceStage.pose(mc.player);
+                int actors=0;
+                DanceStage.Move mob=null;
+                for (var e:mc.level.entitiesForRendering()) {
+                    var move=DanceStage.pose(e);
+                    if (move!=null) actors++;
+                    if (e instanceof net.minecraft.world.entity.animal.sheep.Sheep) mob=move;
+                }
+                log("groups="+groups.size()+" lamps="+lamps+" audio="+driven+" actors="+actors+" camera="+dy.get(null)+" pose="+pose+
+                    " ground="+mc.player.onGround()+" pulse="+(groups.isEmpty()?"none":read(groups.getFirst(),"pulse"))+
+                    " position="+(groups.isEmpty()?-1:read(groups.getFirst(),"position"))+
+                    " mobYaw="+(mob==null?0:mob.yaw())+" playerYaw="+(pose==null?0:pose.yaw())+
+                    " mobHeight="+(mob==null?1:mob.height())+" stageMotion="+Preferences.data.danceMotion+
+                    " spin="+Preferences.data.danceMotion.spins(CloudClient.catalog.spinDancers)+
+                    " playerMotion="+(CloudClient.catalog.playerMotion && Preferences.data.playerMotion)+
+                    " offset="+Preferences.data.stageOffsetMs+" viewYaw="+mc.player.getYRot());
+            }
             case "third" -> mc.options.setCameraType(args[1].equals("true")?CameraType.THIRD_PERSON_BACK:CameraType.FIRST_PERSON);
             case "traceBegin" -> AudioProbe.traceTicks(true);
             case "traceEnd" -> AudioProbe.traceTicks(false);
@@ -250,7 +361,7 @@ public final class Probe implements ClientModInitializer {
                 for (int cp:line.substring(5).codePoints().toArray()) screen.charTyped(new CharacterEvent(cp));
             }
             case "stopaudio" -> mc.getSoundManager().stop();
-            case "losevoice" -> AudioProbe.drop(mc,Long.parseLong(args[1]));
+            case "losevoice" -> AudioProbe.drop(mc,Long.parseLong(args[1]),args.length>2 && args[2].equals("empty"));
             case "single" -> {
                 var integrated=mc.getSingleplayerServer();
                 check(integrated!=null && !integrated.isPublished() && !mc.isPaused(),"local singleplayer");
@@ -422,6 +533,7 @@ public final class Probe implements ClientModInitializer {
                 top.setAccessible(true);
                 var slot=view.getMenu().slots.stream().filter(s -> {
                     var disc=Disc.read(s.getItem());
+                    if (args[1].equals("receiver")) return Receiver.channel(s.getItem())!=null;
                     return disc!=null && disc.collector()==Boolean.parseBoolean(args[1]) &&
                         (args.length<3 || disc.stamp().role().name().equals(args[2]));
                 }).findFirst().orElseThrow();
@@ -526,6 +638,9 @@ public final class Probe implements ClientModInitializer {
                 check(screen.mouseClicked(event,false),"click at "+args[1]+","+args[2]);
                 screen.mouseReleased(event);
             }
+            case "customState" -> log("custom ready="+(read(screen,"audio")!=null)+" busy="+(read(screen,"worker")!=null)+
+                " uploading="+(read(screen,"sender")!=null)+" error="+read(screen,"error")+" progress="+read(screen,"progress"));
+            case "dropSignal" -> screen.onFilesDrop(List.of(java.nio.file.Path.of("signal.mp3").toAbsolutePath()));
             case "field" -> {
                 var box=screen.children().stream().filter(w->w instanceof EditBox).map(w->(EditBox)w).toList().get(Integer.parseInt(args[1]));
                 box.setValue(line.split(" ",3)[2]);
@@ -574,6 +689,12 @@ public final class Probe implements ClientModInitializer {
                     }
                 }
             }
+            case "tuner" -> {
+                if (screen!=null && screen.getClass().getSimpleName().equals("TunerScreen"))
+                    log("tuner="+Catalog.JSON.toJson(read(screen,"state")));
+                else log("tuner=closed");
+            }
+            case "tuneRequest" -> CloudClient.send(new Wire.Request("tune",Long.parseLong(args[2]),Long.parseLong(args[1]),args[3]));
             case "request" -> CloudClient.request(args[1],Long.parseLong(args[2]),args.length>3?args[3]:"");
             case "bind" -> {
                 var f=ShopScreen.class.getDeclaredField("token"); f.setAccessible(true);

@@ -1,46 +1,46 @@
-[cvsids-save]
-[04:25:53] [Server thread/INFO]: CV_TEST PASS FTB saved
+[fcoreds-save]
+[00:02:49] [Server thread/INFO]: CV_TEST PASS FTB saved
 
-[cvsids]
-[04:26:38] [Server thread/INFO]: CV_TEST PASS FTB restored collector=false
-[04:26:38] [Server thread/INFO]: CV_TEST PASS FTB eligibility collector=false
-[04:26:38] [Server thread/INFO]: CV_TEST PASS FTB grant collector=false
-[04:26:38] [Server thread/INFO]: CV_TEST PASS FTB restored collector=true
-[04:26:38] [Server thread/INFO]: CV_TEST PASS FTB eligibility collector=true
-[04:26:38] [Server thread/INFO]: CV_TEST PASS FTB grant collector=true
+[fcoreds]
+[00:03:29] [Server thread/INFO]: CV_TEST PASS FTB restored collector=false
+[00:03:29] [Server thread/INFO]: CV_TEST PASS FTB eligibility collector=false
+[00:03:29] [Server thread/INFO]: CV_TEST PASS FTB grant collector=false
+[00:03:29] [Server thread/INFO]: CV_TEST PASS FTB restored collector=true
+[00:03:29] [Server thread/INFO]: CV_TEST PASS FTB eligibility collector=true
+[00:03:29] [Server thread/INFO]: CV_TEST PASS FTB grant collector=true
 
-[cvsilead]
-[04:27:28] [Render thread/INFO]: CV_TEST PASS creative collector count=3
-[04:27:28] [Render thread/INFO]: CV_TEST PASS FTB selector size=3
-[04:27:28] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900001, title=松林夜航, artist=青苔电台, durationMs=165000], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
-[04:27:28] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900002, title=琥珀色车站, artist=WINDMILL, durationMs=162000], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
-[04:27:28] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900003, title=雾岛来信, artist=松鼠邮局, durationMs=159000], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
-[04:27:33] [Render thread/INFO]: CV_TEST PASS cloudvinyl creative tab selected
-[04:29:22] [Render thread/INFO]: CV_TEST PASS creative collector count=2
+[fcorelead]
+[00:04:27] [Render thread/INFO]: CV_TEST PASS creative collector count=3
+[00:04:27] [Render thread/INFO]: CV_TEST PASS FTB selector size=3
+[00:04:27] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900001, title=松林夜航, artist=青苔电台, durationMs=165000, audio=null], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
+[00:04:27] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900002, title=琥珀色车站, artist=WINDMILL, durationMs=162000, audio=null], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
+[00:04:27] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900003, title=雾岛来信, artist=松鼠邮局, durationMs=159000, audio=null], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
+[00:04:31] [Render thread/INFO]: CV_TEST PASS cloudvinyl creative tab selected
+[00:06:28] [Render thread/INFO]: CV_TEST PASS creative collector count=2
 
-[cvsirestore]
-[04:30:01] [Server thread/INFO]: CV_TEST PASS restored stack and all components VinylTest count=2
-[04:30:16] [Server thread/INFO]: CV_TEST PASS saved FTB stack and all components
-[04:30:16] [Server thread/INFO]: CV_TEST PASS saved FTB stack and all components
-[04:30:16] [Server thread/INFO]: CV_TEST PASS previous collector remains claimed
-[04:30:16] [Server thread/INFO]: CV_TEST PASS corrected reward still available
-[04:30:16] [Server thread/INFO]: CV_TEST PASS corrected reward claimed
-[04:30:16] [Server thread/INFO]: CV_TEST PASS restored stack and all components VinylTest count=3
-[04:30:52] [Server thread/INFO]: CV_TEST PASS restored stack and all components GuestTest count=1
+[fcorerestore]
+[00:07:21] [Server thread/INFO]: CV_TEST PASS restored stack and all components VinylTest count=2
+[00:07:36] [Server thread/INFO]: CV_TEST PASS saved FTB stack and all components
+[00:07:36] [Server thread/INFO]: CV_TEST PASS saved FTB stack and all components
+[00:07:36] [Server thread/INFO]: CV_TEST PASS previous collector remains claimed
+[00:07:36] [Server thread/INFO]: CV_TEST PASS corrected reward still available
+[00:07:36] [Server thread/INFO]: CV_TEST PASS corrected reward claimed
+[00:07:36] [Server thread/INFO]: CV_TEST PASS restored stack and all components VinylTest count=3
+[00:08:17] [Server thread/INFO]: CV_TEST PASS restored stack and all components GuestTest count=1
 
-[cvsiVinylTest]
-[04:30:16] [Render thread/INFO]: CV_TEST PASS creative collector count=2
-[04:30:16] [Render thread/INFO]: CV_TEST PASS FTB selector size=2
-[04:30:16] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900002, title=琥珀色车站, artist=WINDMILL, durationMs=162000], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
-[04:30:16] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900003, title=雾岛来信, artist=松鼠邮局, durationMs=159000], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
-[04:30:31] [Render thread/INFO]: CV_TEST PASS cloudvinyl creative tab selected
+[fcoreVinylTest]
+[00:07:36] [Render thread/INFO]: CV_TEST PASS creative collector count=2
+[00:07:37] [Render thread/INFO]: CV_TEST PASS FTB selector size=2
+[00:07:37] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900002, title=琥珀色车站, artist=WINDMILL, durationMs=162000, audio=null], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
+[00:07:37] [Render thread/INFO]: CV_TEST PASS FTB select Disc[track=Track[id=900003, title=雾岛来信, artist=松鼠邮局, durationMs=159000, audio=null], collector=true, stamp=Stamp[owner=Optional.empty, name=, loop=false, channel=Optional.empty, role=NONE]]
+[00:07:52] [Render thread/INFO]: CV_TEST PASS cloudvinyl creative tab selected
 
-[cvsilegacyrestore]
-[04:40:52] [Server thread/INFO]: CV_TEST PASS restored stack and all components VinylTest count=2
-[04:41:07] [Server thread/INFO]: CV_TEST PASS saved FTB stack and all components
-[04:41:07] [Server thread/INFO]: CV_TEST PASS saved FTB stack and all components
-[04:41:07] [Server thread/INFO]: CV_TEST PASS previous collector remains claimed
-[04:41:07] [Server thread/INFO]: CV_TEST PASS corrected reward still available
-[04:41:07] [Server thread/INFO]: CV_TEST PASS corrected reward claimed
-[04:41:07] [Server thread/INFO]: CV_TEST PASS restored stack and all components VinylTest count=3
-[04:41:39] [Server thread/INFO]: CV_TEST PASS restored stack and all components GuestTest count=1
+[fcorelegacyrestore]
+[00:00:36] [Server thread/INFO]: CV_TEST PASS restored stack and all components VinylTest count=2
+[00:00:52] [Server thread/INFO]: CV_TEST PASS saved FTB stack and all components
+[00:00:52] [Server thread/INFO]: CV_TEST PASS saved FTB stack and all components
+[00:00:52] [Server thread/INFO]: CV_TEST PASS previous collector remains claimed
+[00:00:52] [Server thread/INFO]: CV_TEST PASS corrected reward still available
+[00:00:52] [Server thread/INFO]: CV_TEST PASS corrected reward claimed
+[00:00:52] [Server thread/INFO]: CV_TEST PASS restored stack and all components VinylTest count=3
+[00:01:38] [Server thread/INFO]: CV_TEST PASS restored stack and all components GuestTest count=1

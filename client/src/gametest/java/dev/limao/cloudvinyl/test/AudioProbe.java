@@ -272,13 +272,25 @@ final class AudioProbe {
             return (Long)method.invoke(play);
         } catch(ReflectiveOperationException e) {throw new IllegalStateException(e);}
     }
-    static void drop(Minecraft mc,long song) {
+    static void drop(Minecraft mc,long song,boolean empty) {
         var channels=(Map<?,?>)read(read(mc.getSoundManager(),"soundEngine"),"instanceToChannel");
         var world=(Map<?,?>)read(Listening.class,"world");
         for (Object play:world.values()) {
             if (((dev.limao.cloudvinyl.music.Track)read(play,"track")).id()!=song) continue;
             if (channels.get(read(play,"sound")) instanceof ChannelAccess.ChannelHandle handle && !handle.isStopped()) {
-                handle.execute(Channel::stop);
+                handle.execute(channel->{
+                    channel.stop();
+                    if (!empty) return;
+                    var pipe=(AudioPipe)read(channel,"stream");
+                    pipe.close();
+                    try {
+                        // Emulate a native stream that died before uploading its first PCM page.
+                        var field=AudioPipe.class.getDeclaredField("bytesRead");
+                        field.setAccessible(true);
+                        field.setLong(pipe,0);
+                    } catch (ReflectiveOperationException error) {throw new AssertionError(error);}
+                    Fixture.log("empty native voice "+System.identityHashCode(pipe));
+                });
                 Fixture.log("stopped native voice "+song);
                 return;
             }

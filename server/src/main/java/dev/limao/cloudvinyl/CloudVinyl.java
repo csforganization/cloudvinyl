@@ -30,10 +30,14 @@ public final class CloudVinyl implements ModInitializer {
     public static Identifier id(String path) { return Identifier.fromNamespaceAndPath(MOD, path); }
     public static final ResourceKey<JukeboxSong> STREAM = ResourceKey.create(Registries.JUKEBOX_SONG, id("stream"));
     public static DataComponentType<Disc> DISC;
+    public static DataComponentType<java.util.UUID> RECEIVER;
     public static Item RECORD, BLANK, PRESS_ITEM;
     public static EngraverBlock PRESS;
-    public static StationBlock BINDER, CHANNEL;
-    public static Item BINDER_ITEM, CHANNEL_ITEM;
+    public static StationBlock BINDER, CHANNEL, UNSEALER;
+    public static Item BINDER_ITEM, CHANNEL_ITEM, UNSEALER_ITEM, SPOTLIGHT_ITEM;
+    public static SpotlightBlock SPOTLIGHT;
+    public static net.minecraft.world.level.block.entity.BlockEntityType<SpotlightEntity> SPOTLIGHT_ENTITY;
+    public static DataComponentType<java.util.UUID> SPOTLIGHT_CHANNEL;
     public static net.minecraft.world.level.block.entity.BlockEntityType<StationEntity> STATION_ENTITY;
     public static net.minecraft.world.level.block.entity.BlockEntityType<EngraverBlockEntity> PRESS_ENTITY;
     public static SoundEvent AUDIO;
@@ -43,13 +47,13 @@ public final class CloudVinyl implements ModInitializer {
     private static Item.Properties item(String path) {
         return new Item.Properties().setId(ResourceKey.create(Registries.ITEM, id(path)));
     }
-    private static StationBlock station(String name,boolean channel) {
+    private static StationBlock station(String name,StationBlock.Kind kind) {
         return Registry.register(BuiltInRegistries.BLOCK,id(name),new StationBlock(BlockBehaviour.Properties.of()
             .setId(ResourceKey.create(Registries.BLOCK,id(name))).strength(3.5f,6).sound(SoundType.COPPER)
             .pushReaction(net.minecraft.world.level.material.PushReaction.BLOCK).requiresCorrectToolForDrops()
             .lightLevel(s->switch(s.getValue(StationBlock.PHASE)) {
                 case WORKING -> 7; case READY -> 4; default -> 0;
-            }),channel));
+            }),kind));
     }
     private static Item stationItem(String name,StationBlock block) {
         return Registry.register(BuiltInRegistries.ITEM,id(name),new BlockItem(block,item(name).useBlockDescriptionPrefix()));
@@ -57,6 +61,9 @@ public final class CloudVinyl implements ModInitializer {
     @Override public void onInitialize() {
         DISC = Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE, id("disc"),
             DataComponentType.<Disc>builder().persistent(Disc.CODEC).build());
+        RECEIVER = Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE, id("receiver"),
+            DataComponentType.<java.util.UUID>builder().persistent(net.minecraft.core.UUIDUtil.STRING_CODEC)
+                .networkSynchronized(net.minecraft.core.UUIDUtil.STREAM_CODEC).build());
         AUDIO = Registry.register(BuiltInRegistries.SOUND_EVENT, id("stream"), SoundEvent.createVariableRangeEvent(id("stream")));
         BLANK = Registry.register(BuiltInRegistries.ITEM, id("blank_record"), new Item(item("blank_record").stacksTo(16)));
         RECORD = Registry.register(BuiltInRegistries.ITEM, id("record"),
@@ -73,13 +80,28 @@ public final class CloudVinyl implements ModInitializer {
         EngraverBlock.register();
         PRESS_ITEM = Registry.register(BuiltInRegistries.ITEM, id("engraver"),
             new BlockItem(PRESS, item("engraver").useBlockDescriptionPrefix()));
-        BINDER=station("binder",false);
-        CHANNEL=station("channel_station",true);
+        BINDER=station("binder",StationBlock.Kind.BINDER);
+        CHANNEL=station("channel_station",StationBlock.Kind.CHANNEL);
+        UNSEALER=station("unsealer",StationBlock.Kind.UNSEALER);
         STATION_ENTITY=Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,id("station"),
             net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder
-                .create(StationEntity::new,BINDER,CHANNEL).build());
+                .create(StationEntity::new,BINDER,CHANNEL,UNSEALER).build());
         BINDER_ITEM=stationItem("binder",BINDER);
         CHANNEL_ITEM=stationItem("channel_station",CHANNEL);
+        UNSEALER_ITEM=stationItem("unsealer",UNSEALER);
+        SPOTLIGHT_CHANNEL=Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE,id("spotlight_channel"),
+            DataComponentType.<java.util.UUID>builder().persistent(net.minecraft.core.UUIDUtil.STRING_CODEC)
+                .networkSynchronized(net.minecraft.core.UUIDUtil.STREAM_CODEC).build());
+        SPOTLIGHT=Registry.register(BuiltInRegistries.BLOCK,id("spotlight"),new SpotlightBlock(BlockBehaviour.Properties.of()
+            .setId(ResourceKey.create(Registries.BLOCK,id("spotlight"))).strength(3f,6).sound(SoundType.COPPER)
+            .requiresCorrectToolForDrops().noOcclusion().pushReaction(net.minecraft.world.level.material.PushReaction.BLOCK)
+            .lightLevel(s->s.getValue(SpotlightBlock.LIT)?s.getValue(SpotlightBlock.BRIGHTNESS):0)));
+        SPOTLIGHT_ENTITY=Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE,id("spotlight"),
+            net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder
+                .create(SpotlightEntity::new,SPOTLIGHT).build());
+        SPOTLIGHT_ITEM=Registry.register(BuiltInRegistries.ITEM,id("spotlight"),
+            new BlockItem(SPOTLIGHT,item("spotlight").stacksTo(16).useBlockDescriptionPrefix()));
+        SpotlightEntity.register();
         StationBlock.register();
         DiscProtection.register();
         ChannelClocks.register();
@@ -90,6 +112,8 @@ public final class CloudVinyl implements ModInitializer {
                 out.accept(BLANK);
                 out.accept(BINDER_ITEM);
                 out.accept(CHANNEL_ITEM);
+                out.accept(UNSEALER_ITEM);
+                out.accept(SPOTLIGHT_ITEM);
                 for (Track track : creative) out.accept(new Disc(track, true).stack());
             }).build());
         Registry.register(BuiltInRegistries.RECIPE_SERIALIZER, id("pressing"), VinylRecipe.SERIALIZER);

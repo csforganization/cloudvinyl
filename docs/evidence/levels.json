@@ -1,7 +1,7 @@
 {
-  "instance": "cvsiplainlevels",
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "instance": "fcoreplainlevels",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
   "result": "pass",
   "directionalAudio": false,
   "fixture": "loopback synthetic pink noise, 3-second windows, staggered starts for distinct IDs",
@@ -9,13 +9,13 @@
   "units": "stereo PCM 16-bit, combined channel RMS",
   "samples": {
     "single": {
-      "frames": 145408,
-      "rms": 23.2435,
+      "frames": 143360,
+      "rms": 23.2673,
       "stereo": [
-        23.2435,
-        23.2435
+        23.2673,
+        23.2673
       ],
-      "minSectionRms": 20.9122,
+      "minSectionRms": 20.253,
       "peak": 101,
       "channels": 1,
       "feeds": 1,
@@ -32,14 +32,14 @@
       "changeDb": 0.0
     },
     "four": {
-      "frames": 143360,
-      "rms": 91.8304,
+      "frames": 145408,
+      "rms": 77.0195,
       "stereo": [
-        79.026,
-        103.056
+        64.6438,
+        87.6653
       ],
-      "minSectionRms": 85.6192,
-      "peak": 447,
+      "minSectionRms": 66.6488,
+      "peak": 388,
       "channels": 4,
       "feeds": 1,
       "openALGain": [
@@ -54,18 +54,18 @@
       "requests": {
         "900001": 2
       },
-      "relativeRms": 3.9508,
-      "changeDb": 11.93
+      "relativeRms": 3.3102,
+      "changeDb": 10.4
     },
     "seven": {
       "frames": 143360,
-      "rms": 155.0965,
+      "rms": 128.7737,
       "stereo": [
-        155.0939,
-        155.099
+        128.7737,
+        128.7737
       ],
-      "minSectionRms": 135.8768,
-      "peak": 684,
+      "minSectionRms": 108.0578,
+      "peak": 519,
       "channels": 7,
       "feeds": 1,
       "openALGain": [
@@ -83,18 +83,18 @@
       "requests": {
         "900001": 3
       },
-      "relativeRms": 6.6727,
-      "changeDb": 16.49
+      "relativeRms": 5.5345,
+      "changeDb": 14.86
     },
     "mixed": {
       "frames": 143360,
-      "rms": 124.7458,
+      "rms": 124.7498,
       "stereo": [
-        124.2779,
-        125.212
+        123.5724,
+        125.9162
       ],
-      "minSectionRms": 107.6125,
-      "peak": 515,
+      "minSectionRms": 105.9342,
+      "peak": 585,
       "channels": 7,
       "feeds": 3,
       "openALGain": [
@@ -116,7 +116,7 @@
         "900002": 1,
         "900003": 1
       },
-      "relativeRms": 5.3669,
+      "relativeRms": 5.3616,
       "changeDb": 14.59
     },
     "ejected": {

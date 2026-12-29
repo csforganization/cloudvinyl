@@ -71,6 +71,8 @@ abstract class PixelScreen extends Screen {
     }
     @Override public boolean isPauseScreen() { return false; }
     protected abstract void draw();
+    protected int navigationWidth() {return 0;}
+    protected void navigation() {if (w>=350) text("CLOUDVINYL",x+85,y+13,MINT);}
     protected void overlay() {}
     protected void modal(Runnable dismiss) {
         hits.clear();
@@ -93,9 +95,11 @@ abstract class PixelScreen extends Screen {
             String message=busy()?"正在等待服务器…":status;
             int col=busy()?MINT:message.startsWith("已") || message.contains("成功")?MINT:GOLD;
             box(x+81,y+9,1,16,0xff3b6560);
-            fitted(message,x+90,y+13,end-x-92,col);
+            int fixed=navigationWidth();
+            if (fixed>0) navigation();
+            fitted(message,x+90+fixed,y+13,end-x-92-fixed,col);
         } else {
-            if (w>=350) text("CLOUDVINYL",x+85,y+13,MINT);
+            navigation();
             right(title.getString(),end,y+13,GOLD);
         }
         plain("close",x+w-29,y+7,20,20,Icon.CLEAR,WHITE,"关闭  Esc",this::onClose);

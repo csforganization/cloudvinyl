@@ -1,9 +1,15 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
   "host": "Linux x86_64",
   "method": "Actual desktop clients. Android launcher marker simulated through POJAV_NATIVEDIR.",
   "runs": {
     "desktop": {
+      "fresh": {
+        "pathTracing": true,
+        "nativeAcceleration": true,
+        "enabled": true,
+        "strength": 0.65
+      },
       "migrate": {
         "pathTracing": true,
         "nativeAcceleration": false,
@@ -19,6 +25,15 @@
         "collectorReverb": true,
         "nativeAcceleration": false,
         "bassCompensation": true,
+        "directPlayback": true,
+        "beamShader": true,
+        "stageLights": true,
+        "danceModels": true,
+        "danceCamera": true,
+        "calmLights": false,
+        "playerMotion": true,
+        "danceMotion": "FOLLOW",
+        "stageOffsetMs": 0,
         "pathTracing": false,
         "reverbStrength": 0.49,
         "songFilter": "OFF",
@@ -39,6 +54,15 @@
         "collectorReverb": true,
         "nativeAcceleration": true,
         "bassCompensation": true,
+        "directPlayback": true,
+        "beamShader": true,
+        "stageLights": true,
+        "danceModels": true,
+        "danceCamera": true,
+        "calmLights": false,
+        "playerMotion": true,
+        "danceMotion": "FOLLOW",
+        "stageOffsetMs": 0,
         "pathTracing": true,
         "reverbStrength": 0.65,
         "songFilter": "OFF",
@@ -46,8 +70,14 @@
       }
     },
     "pojav": {
+      "fresh": {
+        "pathTracing": true,
+        "nativeAcceleration": true,
+        "enabled": true,
+        "strength": 0.65
+      },
       "migrate": {
-        "pathTracing": false,
+        "pathTracing": true,
         "nativeAcceleration": false,
         "enabled": true,
         "strength": 0.49
@@ -61,13 +91,22 @@
         "collectorReverb": true,
         "nativeAcceleration": false,
         "bassCompensation": true,
-        "pathTracing": true,
+        "directPlayback": true,
+        "beamShader": false,
+        "stageLights": true,
+        "danceModels": true,
+        "danceCamera": true,
+        "calmLights": false,
+        "playerMotion": true,
+        "danceMotion": "FOLLOW",
+        "stageOffsetMs": 0,
+        "pathTracing": false,
         "reverbStrength": 0.49,
         "songFilter": "OFF",
         "keepUnknown": true
       },
       "reopen": {
-        "pathTracing": true,
+        "pathTracing": false,
         "nativeAcceleration": false,
         "enabled": true,
         "strength": 0.49
@@ -81,7 +120,16 @@
         "collectorReverb": true,
         "nativeAcceleration": true,
         "bassCompensation": true,
-        "pathTracing": false,
+        "directPlayback": true,
+        "beamShader": false,
+        "stageLights": true,
+        "danceModels": true,
+        "danceCamera": true,
+        "calmLights": false,
+        "playerMotion": true,
+        "danceMotion": "FOLLOW",
+        "stageOffsetMs": 0,
+        "pathTracing": true,
         "reverbStrength": 0.65,
         "songFilter": "OFF",
         "keepUnknown": true

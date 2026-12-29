@@ -16,6 +16,8 @@ def fresh(prefix):
 class Instance:
     def __init__(self,name,kind,*args,port=None):
         self.name=name
+        # Large packs may still be stitching resource atlases after three minutes on software GL.
+        self.startup_timeout = 420 if '--pack' in args else 180
         self.kind=kind
         self.trial=Path(args[args.index('--trial-jar')+1]) if '--trial-jar' in args else None
         self.d=WORK/name
@@ -35,9 +37,9 @@ class Instance:
         raise RuntimeError(self.name+' waiting for '+pattern+'\n'+self.read()[-1400:])
     def ready(self,world=False):
         if self.kind=='server':
-            self.wait(r'Done \(')
+            self.wait(r'Done \(', timeout=self.startup_timeout)
         else:
-            self.wait(r'CV_TEST screen none world=true loaded=true' if world else r'CV_TEST screen \S+ world=false loaded=true')
+            self.wait(r'CV_TEST screen none world=true loaded=true' if world else r'CV_TEST screen \S+ world=false loaded=true', timeout=self.startup_timeout)
             self.check('overlay','overlay=null',timeout=45)
         active,other=(SERVER_JAR,JAR) if self.kind=='server' else (JAR,SERVER_JAR)
         if self.trial is not None:

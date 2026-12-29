@@ -10,6 +10,9 @@ import net.minecraft.world.level.block.JukeboxBlock;
 import net.minecraft.world.level.block.entity.JukeboxBlockEntity;
 import dev.limao.cloudvinyl.EngraverBlock;
 import dev.limao.cloudvinyl.StationEntity;
+import dev.limao.cloudvinyl.SpotlightBlock;
+import dev.limao.cloudvinyl.SpotlightEntity;
+import dev.limao.cloudvinyl.client.DanceStage;
 import dev.limao.cloudvinyl.StationBlock;
 import dev.limao.cloudvinyl.EngraverBlockEntity;
 import dev.limao.cloudvinyl.EngraverReadout;
@@ -29,9 +32,10 @@ public final class JadeLink implements IWailaPlugin {
     @Override public void registerClient(IWailaClientRegistration registration) {
         registration.registerBlockComponent(Engraver.INSTANCE,EngraverBlock.class);
         registration.registerBlockComponent(Jukebox.INSTANCE,JukeboxBlock.class);
+        registration.registerBlockComponent(Lamp.INSTANCE,SpotlightBlock.class);
         for (var station:Station.values()) registration.registerBlockComponent(station,StationBlock.class);
         var category=Component.translatable("itemGroup.cloudvinyl");
-        for (var id:new Identifier[]{Engraver.ID,Jukebox.ID,Station.BINDER.id,Station.CHANNEL.id}) {
+        for (var id:new Identifier[]{Engraver.ID,Jukebox.ID,Station.BINDER.id,Station.CHANNEL.id,Station.UNSEALER.id,Lamp.ID}) {
             registration.markAsClientFeature(id);
             registration.setConfigCategoryOverride(id,category);
         }
@@ -106,25 +110,60 @@ public final class JadeLink implements IWailaPlugin {
         }
     }
 
+    private enum Lamp implements IBlockComponentProvider {
+        INSTANCE;
+        private static final Identifier ID=CloudVinyl.id("spotlight");
+        @Override public Identifier getUid() {return ID;}
+        @Override public void appendTooltip(ITooltip tip,BlockAccessor target,IPluginConfig config) {
+            if (!(target.getBlockEntity() instanceof SpotlightEntity lamp)) return;
+            String state=!CloudClient.catalog.spotlights?"off":lamp.code().isEmpty()?"tune":
+                !lamp.active()?"wait":DanceStage.audioDriven(lamp.run())?"active":"clock";
+            tip.add(Component.translatable("cloudvinyl.lamp."+state).withStyle(lamp.active()?ChatFormatting.AQUA:ChatFormatting.GRAY));
+            if (!lamp.code().isEmpty()) tip.add(Component.translatable("cloudvinyl.channel",lamp.code()).withStyle(ChatFormatting.LIGHT_PURPLE));
+            var mode=Component.translatable("cloudvinyl.lamp."+lamp.mode().name().toLowerCase(java.util.Locale.ROOT));
+            tip.add(Component.translatable("cloudvinyl.lamp.mode",mode,CloudClient.catalog.spotlightRange).withStyle(ChatFormatting.GOLD));
+            tip.add(Component.translatable("cloudvinyl.lamp.use").withStyle(ChatFormatting.GRAY));
+        }
+    }
+
     private enum Station implements IBlockComponentProvider {
-        BINDER("binder"),CHANNEL("channel_station");
+        BINDER("binder"),CHANNEL("channel_station"),UNSEALER("unsealer");
         private final Identifier id;
         Station(String path) {id=CloudVinyl.id(path);}
         @Override public Identifier getUid() {return id;}
         @Override public void appendTooltip(ITooltip tip,BlockAccessor target,IPluginConfig config) {
-            if (!(target.getBlockState().getBlock() instanceof StationBlock block) || block.channel()!=(this==CHANNEL)
+            if (!(target.getBlockState().getBlock() instanceof StationBlock block) || block.channel()!=(this==CHANNEL) || block.unsealer()!=(this==UNSEALER)
                     || !(target.getBlockEntity() instanceof StationEntity machine)) return;
             var phase=target.getBlockState().getValue(StationBlock.PHASE);
             var view=machine.view();
             var now=target.getLevel().getGameTime();
-            boolean blocked=view.hasStandard() && !CloudClient.catalog.allowsStandard(block.channel());
+            if (block.unsealer()) {
+                String key=switch (phase) {case WORKING->"progress";case READY->"ready";default->"info";};
+                tip.add(Component.translatable("cloudvinyl.unseal."+key,(view.remaining(now)+19)/20)
+                    .withStyle(phase==StationBlock.Phase.READY?ChatFormatting.GREEN:ChatFormatting.GOLD));
+                if (phase==StationBlock.Phase.EMPTY) {tip.add(CloudClient.unsealerEditions());return;}
+                if (view.blanks()>0) tip.add(Component.translatable(phase==StationBlock.Phase.READY?"item.cloudvinyl.blank_record":"item.cloudvinyl.receiver"));
+                else if (!view.title().isEmpty()) song(tip,view.title(),view.artist());
+                if (!view.code().isEmpty()) tip.add(Component.translatable("cloudvinyl.channel",view.code()).withStyle(ChatFormatting.LIGHT_PURPLE));
+                if (!view.operator().isEmpty()) tip.add(Component.translatable("cloudvinyl.jade.operator",view.operator(),view.count()).withStyle(ChatFormatting.GRAY));
+                if (phase==StationBlock.Phase.WORKING && view.total()>0) progress(tip,view.progress(now));
+                return;
+            }
+            boolean blanksDisabled=(view.blanks()>0 || view.differentSongs()) && !CloudClient.catalog.allowBlankTuner;
+            boolean blocked=view.hasStandard() && !CloudClient.catalog.allowsStandard(block.channel()) || blanksDisabled;
+            boolean lamps=view.lights()>0;
+            blocked|=lamps && !CloudClient.catalog.spotlights;
             var status=switch (phase) {
                 case EMPTY -> Component.translatable(block.channel()?"cloudvinyl.jade.channel_empty":"cloudvinyl.jade.binder_empty");
-                case LOADED -> Component.translatable(blocked?"cloudvinyl.jade.disabled_batch":
-                    view.count()<2?"cloudvinyl.jade.need_more":"cloudvinyl.jade.loaded",view.count());
-                case WORKING -> Component.translatable(block.channel()?"cloudvinyl.jade.grouping":
+                case LOADED -> Component.translatable(lamps && !CloudClient.catalog.spotlights?"cloudvinyl.lamp.off":
+                    lamps && !blocked && !view.unchanged()?(view.title().isEmpty() && view.code().isEmpty()?"cloudvinyl.jade.need_music":"cloudvinyl.lamp.loaded"):blanksDisabled?"cloudvinyl.jade.disabled_blank":
+                    blocked?"cloudvinyl.jade.disabled_batch":view.unchanged()?"cloudvinyl.jade.unchanged":
+                    view.blanks()==view.count()?"cloudvinyl.jade.need_music":
+                    view.count()>=2?"cloudvinyl.jade.loaded":!view.code().isEmpty()?"cloudvinyl.jade.add_record":
+                    CloudClient.catalog.allowBlankTuner?"cloudvinyl.jade.need_pair":"cloudvinyl.jade.need_more",view.count());
+                case WORKING -> Component.translatable(view.detach()?"cloudvinyl.jade.detaching":block.channel()?"cloudvinyl.jade.grouping":
                     view.loop()?"cloudvinyl.jade.binding_loop":"cloudvinyl.jade.binding",(view.remaining(now)+19)/20);
-                case READY -> Component.translatable("cloudvinyl.jade.done",view.count());
+                case READY -> Component.translatable(lamps?"cloudvinyl.lamp.done":view.detach()?"cloudvinyl.jade.detached":"cloudvinyl.jade.done",view.count());
             };
             tip.add(status.withStyle(switch (phase) {
                 case EMPTY -> ChatFormatting.GRAY;
@@ -134,9 +173,16 @@ public final class JadeLink implements IWailaPlugin {
             }));
             if (phase==StationBlock.Phase.EMPTY || phase==StationBlock.Phase.LOADED)
                 tip.add(CloudClient.stationEditions(block.channel()));
-            if (block.channel()) tip.add(Component.translatable("cloudvinyl.tune_master").withStyle(ChatFormatting.GOLD));
+            if (block.channel() && !blocked && (phase==StationBlock.Phase.EMPTY || phase==StationBlock.Phase.LOADED)) {
+                tip.add(Component.translatable(view.code().isEmpty()?"cloudvinyl.tune_master":CloudClient.catalog.allowBlankTuner?"cloudvinyl.tune_extend":"cloudvinyl.tune_fixed")
+                    .withStyle(ChatFormatting.GOLD));
+                if (CloudClient.catalog.allowBlankTuner && view.count()<StationEntity.CAPACITY) tip.add(CloudClient.blankHint());
+            }
             if (phase==StationBlock.Phase.EMPTY) return;
-            if (!view.title().isEmpty()) song(tip,view.title(),view.artist());
+            if (view.differentSongs()) tip.add(Component.translatable(view.detach() || blocked?"cloudvinyl.jade.several":"cloudvinyl.jade.multiple").withStyle(ChatFormatting.GOLD));
+            else if (!view.title().isEmpty()) song(tip,view.title(),view.artist());
+            if (lamps) tip.add(Component.translatable("cloudvinyl.lamp.count",view.lights()).withStyle(ChatFormatting.AQUA));
+            if (view.blanks()>0) tip.add(Component.translatable(view.detach()?"cloudvinyl.jade.blanks_plain":"cloudvinyl.jade.blanks",view.blanks()).withStyle(ChatFormatting.LIGHT_PURPLE));
             if (!view.operator().isEmpty()) tip.add(Component.translatable("cloudvinyl.jade.operator",view.operator(),view.count()).withStyle(ChatFormatting.GRAY));
             if (phase==StationBlock.Phase.LOADED) tip.add(Component.translatable("cloudvinyl.jade.return").withStyle(ChatFormatting.GRAY));
             if (!view.code().isEmpty()) tip.add(Component.translatable("cloudvinyl.channel",view.code()).withStyle(ChatFormatting.LIGHT_PURPLE));
@@ -158,7 +204,15 @@ public final class JadeLink implements IWailaPlugin {
             var play=stopped==null?Listening.inspect(box.getBlockPos()):null;
             var stamp=((AttachmentTarget)box).getAttached(CollectorJukebox.STAMP);
             if (stamp!=null) CloudClient.marks(stamp,tip::add);
-            if (stopped==null && play==null) return;
+            if (stamp!=null && stamp.bound())
+                tip.add(Component.translatable("cloudvinyl.break_warning").withStyle(ChatFormatting.RED));
+            if (stopped==null && play==null) {
+                if (stamp!=null && stamp.receiver()) {
+                    tip.remove(JadeIds.MC_JUKEBOX);
+                    tip.add(Component.translatable("cloudvinyl.jade.wait_master").withStyle(ChatFormatting.GRAY));
+                }
+                return;
+            }
             Track track=play!=null?play.track():stopped.track();
             boolean gold=play!=null?play.collector():stopped.collector();
             tip.remove(JadeIds.MC_JUKEBOX);
@@ -169,7 +223,7 @@ public final class JadeLink implements IWailaPlugin {
             song(tip,track.title(),track.artist());
             var state=play!=null?play.state():Component.translatable(stamp!=null && stamp.follows()?
                 "cloudvinyl.jade.wait_master":stamp!=null && stamp.bound()?"cloudvinyl.jade.locked_end":"cloudvinyl.jade.stopped");
-            tip.add(state.copy().withStyle(play==null?ChatFormatting.GRAY:ChatFormatting.GREEN));
+            tip.add(state.getStyle().getColor()!=null?state:state.copy().withStyle(play==null?ChatFormatting.GRAY:ChatFormatting.GREEN));
             if (play!=null) progress(tip,play.elapsed()/(float)track.durationMs());
         }
     }

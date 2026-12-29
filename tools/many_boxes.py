@@ -198,9 +198,13 @@ def run(opt):
         bank({**{i:11 for i in range(20)},20:2})
         error=snapshot('failedGroup',21,1,1,1,20)
         assert signals(error)['900011']==1
-        time.sleep(5.5)
-        assert snapshot('failedAfterHeartbeat',21,1,1,1,20)==error
-        passed('20 simultaneous failures share one 503; clock packets cause no retries and the unrelated song continues')
+        time.sleep(5.45)
+        retry=snapshot('failedAfterHeartbeat',21,1,1,1,20)
+        attempts=list(map(int,re.findall(r'CV_TEST HTTP /signal/900011 503 id=900011 at=(\d+)',c.read())))
+        assert len(attempts)==3 and attempts[1]-attempts[0]>=1000 and attempts[2]-attempts[1]>=2000,attempts
+        assert retry-error==Counter({'/signal/900011':2,'/api/song/enhance/player/url':2}),retry-error
+        samples['failedAfterHeartbeat']['attemptsMs']=attempts
+        passed('20 copies share one 503 per attempt, back off across a heartbeat and leave the unrelated song playing')
         bank({i:0 for i in range(21)})
         last=snapshot('stopped',0,0,0,0)
         assert 'pool=0 ' in samples['stopped']['state']

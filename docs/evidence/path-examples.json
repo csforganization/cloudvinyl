@@ -1,16 +1,16 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "instance": "cvsiexamples",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "instance": "fcoreexamples",
   "sourceSha256": "d875d727dd08e3df9d96b1a310e9edb919bd90e8f740b8c5d8df0dd07b8245f2",
   "strength": 0.65,
   "sampleRate": 48000,
   "clips": {
     "open": {
-      "sha256": "13f83e4bf0121d847f060de0c11688c8f0387b72a2305f3b7214d2fadec96283",
+      "sha256": "6424024a97eae987ca96d2be3f290f31eff50158048d6528c2a073ea8b84910e",
       "stereo": [
-        179.7733,
-        179.7733
+        179.7734,
+        179.7734
       ],
       "peak": 7655,
       "panDb": 0.0,
@@ -29,14 +29,14 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": 0.0,
       "backend": "AVX2"
     },
     "openHrtf": {
-      "sha256": "263103450e7cb5d2229a89d53c0bb9be6eca6c105594427cb6df7d7caebdcb0b",
+      "sha256": "eb47c7e84c9b880369271b6f234ab068457d2308ffd61225085c7cf1280b7434",
       "stereo": [
         174.3565,
         174.3565
@@ -58,7 +58,7 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": 0.0,
@@ -87,7 +87,7 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": 0.0,
@@ -116,7 +116,7 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": 0.0,
@@ -145,7 +145,7 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": 0.0,
@@ -174,7 +174,7 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": 0.0,
@@ -205,11 +205,11 @@
       "located": [
         0.5,
         -58.413491190779624,
-        2.58895465435194
+        2.588954654351938
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
-      "radius": 7.0890337665758345,
+      "radius": 7.089033766575833,
       "extraMs": 24.653654,
       "backend": "AVX2"
     },
@@ -240,7 +240,7 @@
         -58.413491190779624,
         2.58895465435194
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.0890337665758345,
       "extraMs": 24.653654,
@@ -270,12 +270,12 @@
       ],
       "located": [
         3.5371678417273063,
-        -59.45355119901942,
+        -59.453551199019415,
         1.8148633646049834
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
-      "radius": 7.0890337665758345,
+      "radius": 7.089033766575833,
       "extraMs": 8.039496,
       "backend": "AVX2"
     },
@@ -306,7 +306,7 @@
         -59.45355119901942,
         1.8148633646049834
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.0890337665758345,
       "extraMs": 8.039496,
@@ -339,7 +339,7 @@
         -59.45355119901942,
         1.8148633646049834
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.0890337665758345,
       "extraMs": 8.039496,
@@ -372,7 +372,7 @@
         -59.45355119901942,
         1.8148633646049834
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.0890337665758345,
       "extraMs": 8.039496,
@@ -405,17 +405,17 @@
         -58.85099111477888,
         3.908294678753185
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 8.674929379750152,
       "radius": 8.674929379750154,
       "extraMs": 3.89583,
       "backend": "AVX2"
     },
     "cornerHrtf": {
-      "sha256": "ed89c07eb5c4245820995c3e51bf1fb45a10311a1e853a7ba87c16b0ea30a1ec",
+      "sha256": "bd238f0a942ef9e61e59e0b40b944bfc94e0391f0cc363050ddf22788722a59d",
       "stereo": [
-        118.2137,
-        80.2851
+        118.2147,
+        80.2852
       ],
       "peak": 5997,
       "panDb": -3.361,
@@ -438,7 +438,7 @@
         -58.85099111477888,
         3.908294678753185
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 8.674929379750152,
       "radius": 8.674929379750154,
       "extraMs": 3.89583,
@@ -467,20 +467,20 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 8.674929379750152,
       "radius": 8.674929379750152,
       "extraMs": 0.0,
       "backend": "AVX2"
     },
     "blockedCornerHrtf": {
-      "sha256": "e7fd82fb715dbd89ed046316c21e0a552445282a13cdc7a1adbb3a4d055b9dbb",
+      "sha256": "e7d0059ff26789c4af880a05abcfeac71055078a577f39f413a2ee63e70fe000",
       "stereo": [
-        2.4614,
-        1.7749
+        2.4607,
+        1.7748
       ],
-      "peak": 78,
-      "panDb": -2.84,
+      "peak": 77,
+      "panDb": -2.838,
       "scene": "blockedCorner",
       "route": "TRANSMITTED",
       "tracing": true,
@@ -496,17 +496,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 8.674929379750152,
       "radius": 8.674929379750152,
       "extraMs": 0.0,
       "backend": "AVX2"
     },
     "openLight": {
-      "sha256": "775397795bd8d9446b68b485f358ec306a16918056e735cadbbf04495f74f739",
+      "sha256": "5dc1d356c31578433e44b9f9fb88e946c6f60e9168cb590ddfadb740b7842ec7",
       "stereo": [
-        180.6534,
-        180.6534
+        180.653,
+        180.653
       ],
       "peak": 7655,
       "panDb": 0.0,
@@ -525,17 +525,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "openLightHrtf": {
-      "sha256": "2e50f27e38150bdd216654dd2082931821a2569167e0d862539ebd84d809f733",
+      "sha256": "a532f0a6cb7ebfddfb33bbc0527579a39cdbeab4bdba54d812e7e5d2d4e01204",
       "stereo": [
-        175.1969,
-        175.1969
+        175.1977,
+        175.1977
       ],
       "peak": 8504,
       "panDb": 0.0,
@@ -554,17 +554,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "closedLight": {
-      "sha256": "775397795bd8d9446b68b485f358ec306a16918056e735cadbbf04495f74f739",
+      "sha256": "5dc1d356c31578433e44b9f9fb88e946c6f60e9168cb590ddfadb740b7842ec7",
       "stereo": [
-        180.6534,
-        180.6534
+        180.653,
+        180.653
       ],
       "peak": 7655,
       "panDb": 0.0,
@@ -583,17 +583,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "closedLightHrtf": {
-      "sha256": "2e50f27e38150bdd216654dd2082931821a2569167e0d862539ebd84d809f733",
+      "sha256": "a532f0a6cb7ebfddfb33bbc0527579a39cdbeab4bdba54d812e7e5d2d4e01204",
       "stereo": [
-        175.1969,
-        175.1969
+        175.1977,
+        175.1977
       ],
       "peak": 8504,
       "panDb": 0.0,
@@ -612,17 +612,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "solidLight": {
-      "sha256": "c916e3de84d85a987b35acdaa12b6bd7b96bb8bee6d1a590a867ec9a321c7aa9",
+      "sha256": "255d569e3b60daf4bf0d92c4e68fe4dfe30b57ccfd9cee7fde83f690a2af8d0e",
       "stereo": [
-        180.7321,
-        180.7321
+        180.7323,
+        180.7323
       ],
       "peak": 7655,
       "panDb": 0.0,
@@ -641,17 +641,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "solidLightHrtf": {
-      "sha256": "7bb86ae7ded7bb54f40065400e1b0e40cb3a14ff07d64b4467c5bd7c78859bdf",
+      "sha256": "56cbe96f54ea18191a1f8dc4447a7c1f5412ea0e1a341ab081082ed771cdc734",
       "stereo": [
-        175.2853,
-        175.2853
+        175.285,
+        175.285
       ],
       "peak": 8504,
       "panDb": 0.0,
@@ -670,17 +670,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "overLight": {
-      "sha256": "34843550c1cc30aad1799d6dae5c573ad3fb3bb493e4040b8206e24a099bab6c",
+      "sha256": "8e687b4b762860b71e8b10b873ff08848039e17a764299acfcfabf865a53ea62",
       "stereo": [
-        180.6841,
-        180.6841
+        180.6838,
+        180.6838
       ],
       "peak": 7655,
       "panDb": 0.0,
@@ -699,17 +699,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "overLightHrtf": {
-      "sha256": "965e0744458962a73fccbc5d977523dc76549bd374f5bca039377d6a74bd7481",
+      "sha256": "dcf8a1518acba86be6a2e81975b39408cbf83e27d57622f666bcc935c67c3e31",
       "stereo": [
-        175.2337,
-        175.2337
+        175.2333,
+        175.2333
       ],
       "peak": 8504,
       "panDb": 0.0,
@@ -728,17 +728,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "eastLight": {
-      "sha256": "c916e3de84d85a987b35acdaa12b6bd7b96bb8bee6d1a590a867ec9a321c7aa9",
+      "sha256": "255d569e3b60daf4bf0d92c4e68fe4dfe30b57ccfd9cee7fde83f690a2af8d0e",
       "stereo": [
-        180.7321,
-        180.7321
+        180.7323,
+        180.7323
       ],
       "peak": 7655,
       "panDb": 0.0,
@@ -757,17 +757,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "eastLightHrtf": {
-      "sha256": "7bb86ae7ded7bb54f40065400e1b0e40cb3a14ff07d64b4467c5bd7c78859bdf",
+      "sha256": "56cbe96f54ea18191a1f8dc4447a7c1f5412ea0e1a341ab081082ed771cdc734",
       "stereo": [
-        175.2853,
-        175.2853
+        175.285,
+        175.285
       ],
       "peak": 8504,
       "panDb": 0.0,
@@ -786,17 +786,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "westLight": {
-      "sha256": "c916e3de84d85a987b35acdaa12b6bd7b96bb8bee6d1a590a867ec9a321c7aa9",
+      "sha256": "255d569e3b60daf4bf0d92c4e68fe4dfe30b57ccfd9cee7fde83f690a2af8d0e",
       "stereo": [
-        180.7321,
-        180.7321
+        180.7323,
+        180.7323
       ],
       "peak": 7655,
       "panDb": 0.0,
@@ -815,17 +815,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "westLightHrtf": {
-      "sha256": "7bb86ae7ded7bb54f40065400e1b0e40cb3a14ff07d64b4467c5bd7c78859bdf",
+      "sha256": "56cbe96f54ea18191a1f8dc4447a7c1f5412ea0e1a341ab081082ed771cdc734",
       "stereo": [
-        175.2853,
-        175.2853
+        175.285,
+        175.285
       ],
       "peak": 8504,
       "panDb": 0.0,
@@ -844,17 +844,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 7.089033766575834,
       "radius": 7.089033766575834,
       "extraMs": null,
       "backend": "AVX2"
     },
     "cornerLight": {
-      "sha256": "c21c906ff0820bf139b8539444bf6561dfd75500af2c88efac929bd949bc7925",
+      "sha256": "f2e5463d3ad7bf60a5cf56943383b099ca0f5dc6abae2d1d21acfa0190e2eed0",
       "stereo": [
-        282.6652,
-        47.1335
+        282.6643,
+        47.1333
       ],
       "peak": 11946,
       "panDb": -15.559,
@@ -873,16 +873,16 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 8.674929379750152,
       "radius": 8.674929379750152,
       "extraMs": null,
       "backend": "AVX2"
     },
     "cornerLightHrtf": {
-      "sha256": "6ecf6004f94835b8fca625a81a58c2acec088040d30256e37935af71d3c7b946",
+      "sha256": "74a38b079dc37023952efcf6818b506f7735414ae4f82b284912489c5a5ad4c1",
       "stereo": [
-        220.9604,
+        220.9602,
         94.4386
       ],
       "peak": 11582,
@@ -902,17 +902,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 8.674929379750152,
       "radius": 8.674929379750152,
       "extraMs": null,
       "backend": "AVX2"
     },
     "blockedCornerLight": {
-      "sha256": "28e376a9d52f5870ad7db9dd2cbe0cd456163a9b42e91ca3b6911d048ee640cd",
+      "sha256": "a7425bcee32b83e0cd825b110c56a8e7bc07939d251afe32526e61b47ff99d68",
       "stereo": [
-        281.2026,
-        46.8891
+        281.2024,
+        46.889
       ],
       "peak": 11946,
       "panDb": -15.559,
@@ -931,17 +931,17 @@
         -59.5,
         2.5
       ],
-      "cursor": 370413240,
+      "cursor": 1315868208,
       "physical": 8.674929379750152,
       "radius": 8.674929379750152,
       "extraMs": null,
       "backend": "AVX2"
     },
     "blockedCornerLightHrtf": {
-      "sha256": "f70685b35a07a2f3caf5b812f03aa15351ebba154cf6f14d402795ad0152933c",
+      "sha256": "54853917b915d33af32d5a62853437e19d8eac9fd84c131b0c1723d3c6f3e0f4",
       "stereo": [
-        219.6083,
-        93.5693
+        219.6079,
+        93.5691
       ],
       "peak": 11582,
       "panDb": -7.41,
@@ -960,7 +960,7 @@
         -59.5,
         2.5
       ],
-      "cursor": 66730915,
+      "cursor": 122127863,
       "physical": 8.674929379750152,
       "radius": 8.674929379750152,
       "extraMs": null,

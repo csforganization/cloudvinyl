@@ -41,7 +41,19 @@ public final class Jukeboxes {
         Session(Disc disc, ServerLevel level, BlockPos pos,int period) {
             original=disc;
             var t=disc.track();
-            this.track=period==t.ticks()?t:new Track(t.id(),t.title(),t.artist(),period*50); collector=disc.collector(); this.level=level; this.pos=pos; center=Vec3.atCenterOf(pos);
+            // Older pressings can have a different duration. Only the clock
+            // comes from the master. A custom disc still needs its AudioRef.
+            this.track=period==t.ticks()?t:new Track(t.id(),t.title(),t.artist(),period*50,t.audio());
+            collector=disc.collector();
+            this.level=level;
+            this.pos=pos;
+            center=Vec3.atCenterOf(pos);
+        }
+        boolean stillInserted(JukeboxBlockEntity box) {
+            var stack=box.getTheItem();
+            return original.stamp().receiver()
+                ?original.stamp().channel().orElseThrow().equals(Receiver.channel(stack))
+                :Disc.read(stack)==original;
         }
         Wire.Playback event(long elapsed, boolean initial) {
             return new Wire.Playback(initial ? level.dimension().identifier().toString() : "",
@@ -68,7 +80,7 @@ public final class Jukeboxes {
     static void discardChangedControl(JukeboxBlockEntity box) {
         var old=ACTIVE.get(box);
         if (old!=null && old.original.stamp().role()!=Stamp.Role.NONE &&
-                (!box.getSongPlayer().isPlaying() || Disc.read(box.getTheItem())!=old.original)) {
+                (!box.getSongPlayer().isPlaying() || !old.stillInserted(box))) {
             ACTIVE.remove(box);
             old.ended=changed=true;
         }
@@ -153,6 +165,14 @@ public final class Jukeboxes {
             if (start || pulse) events.add(s.event(s.ticks,start || !compact));
         }
         if (events.isEmpty()) return;
+        if (events.stream().anyMatch(e->e.track()!=null && e.track().custom())) {
+            if (ServerPlayNetworking.canSend(player,Wire.CustomMix.TYPE)) {
+                ServerPlayNetworking.send(player,new Wire.CustomMix(new Wire.Mix(List.copyOf(events))));
+                return;
+            }
+            events.removeIf(e->e.track()!=null && e.track().custom());
+            if (events.isEmpty()) return;
+        }
         if (tuned && ServerPlayNetworking.canSend(player,Wire.TunedMix.TYPE))
             ServerPlayNetworking.send(player,new Wire.TunedMix(new Wire.Mix(List.copyOf(events))));
         else if (editions) ServerPlayNetworking.send(player,new Wire.Mix(List.copyOf(events)));
@@ -162,12 +182,13 @@ public final class Jukeboxes {
     public static void tick(MinecraftServer server) {
         int tick=server.getTickCount();
         ChannelClocks.finishTick(tick);
+        SpotlightEntity.tick(tick);
         if (!DORMANT.isEmpty() && tick%20==0) DORMANT.values().removeIf(s -> tick-s.lastTick>160);
-        if (ACTIVE.isEmpty() && HEARD.isEmpty()) return;
+        if (ACTIVE.isEmpty() && HEARD.isEmpty()) {CollectorJukebox.flush();return;}
         ACTIVE.entrySet().removeIf(pair -> {
             var box=pair.getKey();
             var s=pair.getValue();
-            boolean playing=box.getSongPlayer().isPlaying() && Disc.read(box.getTheItem())!=null;
+            boolean playing=box.getSongPlayer().isPlaying() && s.stillInserted(box);
             int grace=s.original.stamp().role()==Stamp.Role.NONE?2:0;
             if (!box.isRemoved() && playing && tick-s.lastTick<=grace) return false;
             ChannelClocks.leave(box);
@@ -180,6 +201,7 @@ public final class Jukeboxes {
             changed=true;
             return true;
         });
+        CollectorJukebox.flush();
         if (!changed && tick%5!=0) return;
         boolean refresh=changed;
         changed=false;
@@ -193,7 +215,7 @@ public final class Jukeboxes {
     }
     static String networkStatus() {
         long listeners=HEARD.values().stream().filter(a -> !a.nearby().isEmpty()).count();
-        return "云胶同步 · "+ACTIVE.size()+" 台唱片机 · "+listeners+" 名范围内玩家 · 音频由客户端直连";
+        return "云胶同步 · "+ACTIVE.size()+" 台唱片机 · "+listeners+" 名范围内玩家\n网易云与直链由客户端访问，上传文件经游戏连接读取";
     }
-    public static void clear() { ACTIVE.clear(); HEARD.clear(); DORMANT.clear(); ChannelClocks.clear(); changed=rewound=false; }
+    public static void clear() { ACTIVE.clear(); HEARD.clear(); DORMANT.clear(); ChannelClocks.clear(); SpotlightEntity.clear(); changed=rewound=false; }
 }

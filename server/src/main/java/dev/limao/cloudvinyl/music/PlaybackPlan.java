@@ -10,7 +10,7 @@ import java.util.function.IntFunction;
  * rate for an incompatible format. A denied grant never authorizes a retry.
  */
 public final class PlaybackPlan {
-    public enum Codec { MP3, M4A, FLAC }
+    public enum Codec { MP3, M4A, FLAC, WAV, OGG }
     /** What the provider actually returned. No URL, account or request token. */
     public record Encoding(Codec codec, int bitrate, long size, String fileId) {
         public String label() {

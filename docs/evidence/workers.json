@@ -1,13 +1,13 @@
 {
-  "instance": "cvsiworkers",
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "testSha256": "437fe1fa0628a14adb567384509c665cb1a76490cf8cca81c38886a75931badc",
+  "instance": "fcoreworkers",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
   "method": "Two parked common workers and sleeping render thread. Source state read on Sound engine before the next render tick. 20 ms non-overlapping stereo windows from the vanilla HRTF mixer.",
   "runs": [
     {
       "targetMs": 540,
-      "heldMs": 540,
+      "heldMs": 541,
       "workers": 2,
       "waiting": 1,
       "delayed": 1,
@@ -31,13 +31,13 @@
         "/signal/900002": 1
       },
       "bytesAdded": {
-        "0": 44100,
+        "0": 66150,
         "3": 61420
       },
       "replaced": 0,
-      "windows": 110,
+      "windows": 113,
       "silentWindows": 0,
-      "minRms": 23.381
+      "minRms": 25.252
     },
     {
       "targetMs": 1750,
@@ -54,10 +54,6 @@
           "playing"
         ],
         [
-          "900001",
-          "playing"
-        ],
-        [
           "900002",
           "playing"
         ],
@@ -70,11 +66,15 @@
           "playing"
         ],
         [
-          "900003",
+          "900002",
           "playing"
         ],
         [
-          "900002",
+          "900001",
+          "playing"
+        ],
+        [
+          "900003",
           "playing"
         ]
       ],
@@ -86,18 +86,18 @@
         "/signal/900003": 1
       },
       "bytesAdded": {
-        "-3": 160636,
-        "-2": 160636,
-        "-1": 160636,
-        "0": 160636,
-        "1": 160636,
-        "2": 171660,
-        "3": 160636
+        "-3": 166936,
+        "-2": 171660,
+        "-1": 166936,
+        "0": 166936,
+        "1": 171660,
+        "2": 166936,
+        "3": 166936
       },
       "replaced": 0,
-      "windows": 168,
+      "windows": 177,
       "silentWindows": 0,
-      "minRms": 57.332
+      "minRms": 50.454
     },
     {
       "targetMs": 2600,
@@ -114,10 +114,6 @@
           "playing"
         ],
         [
-          "900001",
-          "playing"
-        ],
-        [
           "900002",
           "playing"
         ],
@@ -130,11 +126,15 @@
           "playing"
         ],
         [
-          "900003",
+          "900002",
           "playing"
         ],
         [
-          "900002",
+          "900001",
+          "playing"
+        ],
+        [
+          "900003",
           "playing"
         ]
       ],
@@ -147,17 +147,17 @@
       },
       "bytesAdded": {
         "-3": 237804,
-        "-2": 237804,
+        "-2": 248828,
         "-1": 237804,
         "0": 237804,
-        "1": 237804,
+        "1": 248828,
         "2": 237804,
-        "3": 237804
+        "3": 248828
       },
       "replaced": 0,
       "windows": 215,
       "silentWindows": 0,
-      "minRms": 54.098
+      "minRms": 51.921
     }
   ],
   "checks": [

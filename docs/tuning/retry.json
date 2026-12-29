@@ -1,0 +1,2672 @@
+{
+  "instance": "yy8retry",
+  "sha256": "b78c9d0c5cbd25d81e4156aad2318fa77d1fdb41feaacc61894f24b14f94874d",
+  "serverSha256": "2c3fbb6d135d9237b27a1a1c58a797b1436398c9c7988242eb7e0116145220ab",
+  "testSha256": "64f5a6858a39ab99da0ffca53e4dedbb4dc7a7758f2eff33418ba4f7d07e1aa4",
+  "checks": [
+    "31 speakers plus a late 32nd, one 503, one retry, seven aligned audible voices at the live offset",
+    "Zero-byte channel loss replaces just that voice without any network request",
+    "Transient grant and metadata failures can both recover, with only one media transfer each",
+    "An interrupted response resumes using one verified range request and rejoins the live master",
+    "A known-length transfer resumes on the exact missing byte with no new voice or underrun",
+    "Failed collector grant is evicted while four standard AAC speakers play continuously",
+    "Two editions resolved to one file share a single retry and decoder",
+    "Jade shows the error and countdown, ejecting only the master cancels all further retries",
+    "A master loop during backoff does not trigger an early request or block the next attempt",
+    "An actual HTTP read timeout recovers the whole group on its current timeline",
+    "New insertion gets a fresh play, muting holds pending recovery and unmuting resumes at the current time",
+    "Leaving the radius stops scheduled work, re-entering joins at the current time",
+    "No media GET or repeated requests for a preview-only grant or exhausted incompatible profiles",
+    "Explicit vanilla stop prevents a scheduled retry from reviving the group",
+    "Disconnect cancels pending work and dedicated server never opens audio"
+  ],
+  "snapshots": {
+    "full": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 107045,
+            "silence": 0,
+            "cursor": 633671211,
+            "queued": 12600,
+            "offset": 958
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 107044,
+            "silence": 0,
+            "cursor": 1934560198,
+            "queued": 12600,
+            "offset": 1427
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 107044,
+            "silence": 0,
+            "cursor": 1644438989,
+            "queued": 12600,
+            "offset": 1897
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 107045,
+            "silence": 0,
+            "cursor": 980794385,
+            "queued": 12600,
+            "offset": 1898
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 107044,
+            "silence": 0,
+            "cursor": 936139042,
+            "queued": 12600,
+            "offset": 1427
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 107044,
+            "silence": 0,
+            "cursor": 1020687654,
+            "queued": 22048,
+            "offset": 3321
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 107045,
+            "silence": 0,
+            "cursor": 2143229244,
+            "queued": 12600,
+            "offset": 487
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114571,
+            "silence": 0,
+            "cursor": 633671211,
+            "queued": 14962,
+            "offset": 2184
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114570,
+            "silence": 0,
+            "cursor": 1934560198,
+            "queued": 12600,
+            "offset": 2653
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114571,
+            "silence": 0,
+            "cursor": 1644438989,
+            "queued": 12600,
+            "offset": 3124
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114571,
+            "silence": 0,
+            "cursor": 980794385,
+            "queued": 12600,
+            "offset": 3124
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114571,
+            "silence": 0,
+            "cursor": 936139042,
+            "queued": 12600,
+            "offset": 2654
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114570,
+            "silence": 0,
+            "cursor": 1020687654,
+            "queued": 22048,
+            "offset": 5335
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114571,
+            "silence": 0,
+            "cursor": 2143229244,
+            "queued": 14962,
+            "offset": 1713
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122097,
+            "silence": 0,
+            "cursor": 633671211,
+            "queued": 22048,
+            "offset": 260
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122097,
+            "silence": 0,
+            "cursor": 1934560198,
+            "queued": 19686,
+            "offset": 730
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122097,
+            "silence": 0,
+            "cursor": 1644438989,
+            "queued": 19686,
+            "offset": 1200
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122098,
+            "silence": 0,
+            "cursor": 980794385,
+            "queued": 19686,
+            "offset": 1201
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122097,
+            "silence": 0,
+            "cursor": 936139042,
+            "queued": 19686,
+            "offset": 730
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122097,
+            "silence": 0,
+            "cursor": 1020687654,
+            "queued": 22048,
+            "offset": 1838
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122097,
+            "silence": 0,
+            "cursor": 2143229244,
+            "queued": 19686,
+            "offset": 2939
+          }
+        }
+      ],
+      "maxSpreadMs": 0.02268,
+      "mix": "mix tracked=32 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]",
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 2,
+        "/signal/900001": 2
+      }
+    },
+    "zero": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 312138,
+            "silence": 0,
+            "cursor": 633671211,
+            "queued": 22048,
+            "offset": 2893
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 312138,
+            "silence": 0,
+            "cursor": 1934560198,
+            "queued": 22048,
+            "offset": 5725
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 312138,
+            "silence": 0,
+            "cursor": 1644438989,
+            "queued": 22048,
+            "offset": 683
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 312138,
+            "silence": 0,
+            "cursor": 1652574375,
+            "queued": 22048,
+            "offset": 3280
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 312138,
+            "silence": 0,
+            "cursor": 936139042,
+            "queued": 22048,
+            "offset": 5725
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 312138,
+            "silence": 0,
+            "cursor": 1020687654,
+            "queued": 22048,
+            "offset": 4471
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 312138,
+            "silence": 0,
+            "cursor": 2143229244,
+            "queued": 22048,
+            "offset": 2422
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 321546,
+            "silence": 0,
+            "cursor": 633671211,
+            "queued": 22048,
+            "offset": 1277
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 321546,
+            "silence": 0,
+            "cursor": 1934560198,
+            "queued": 22048,
+            "offset": 4109
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 321546,
+            "silence": 0,
+            "cursor": 1644438989,
+            "queued": 22048,
+            "offset": 4579
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 321546,
+            "silence": 0,
+            "cursor": 1652574375,
+            "queued": 22048,
+            "offset": 1664
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 321546,
+            "silence": 0,
+            "cursor": 936139042,
+            "queued": 22048,
+            "offset": 4109
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 321546,
+            "silence": 0,
+            "cursor": 1020687654,
+            "queued": 22048,
+            "offset": 2855
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 321546,
+            "silence": 0,
+            "cursor": 2143229244,
+            "queued": 22048,
+            "offset": 806
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 330954,
+            "silence": 0,
+            "cursor": 633671211,
+            "queued": 22048,
+            "offset": 5173
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 330954,
+            "silence": 0,
+            "cursor": 1934560198,
+            "queued": 22048,
+            "offset": 2493
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 330954,
+            "silence": 0,
+            "cursor": 1644438989,
+            "queued": 22048,
+            "offset": 2963
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 330954,
+            "silence": 0,
+            "cursor": 1652574375,
+            "queued": 22048,
+            "offset": 48
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 330954,
+            "silence": 0,
+            "cursor": 936139042,
+            "queued": 22048,
+            "offset": 2493
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 330954,
+            "silence": 0,
+            "cursor": 1020687654,
+            "queued": 22048,
+            "offset": 1239
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 330954,
+            "silence": 0,
+            "cursor": 2143229244,
+            "queued": 22048,
+            "offset": 4702
+          }
+        }
+      ],
+      "maxSpreadMs": 0.0,
+      "mix": "mix tracked=32 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]",
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 2,
+        "/signal/900001": 2
+      }
+    },
+    "grant": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 115555,
+            "silence": 0,
+            "cursor": 1197827060,
+            "queued": 14962,
+            "offset": 2326
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 115555,
+            "silence": 0,
+            "cursor": 1794347571,
+            "queued": 14962,
+            "offset": 2326
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 115555,
+            "silence": 0,
+            "cursor": 764193702,
+            "queued": 14962,
+            "offset": 2326
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 115555,
+            "silence": 0,
+            "cursor": 691828191,
+            "queued": 14962,
+            "offset": 2326
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 115555,
+            "silence": 0,
+            "cursor": 1160432079,
+            "queued": 14962,
+            "offset": 2326
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 115555,
+            "silence": 0,
+            "cursor": 859744595,
+            "queued": 14962,
+            "offset": 2326
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 115555,
+            "silence": 0,
+            "cursor": 2066212105,
+            "queued": 14962,
+            "offset": 1856
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122611,
+            "silence": 0,
+            "cursor": 1197827060,
+            "queued": 19686,
+            "offset": 3082
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122611,
+            "silence": 0,
+            "cursor": 1794347571,
+            "queued": 19686,
+            "offset": 3082
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122611,
+            "silence": 0,
+            "cursor": 764193702,
+            "queued": 19686,
+            "offset": 3082
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122611,
+            "silence": 0,
+            "cursor": 691828191,
+            "queued": 19686,
+            "offset": 3082
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122611,
+            "silence": 0,
+            "cursor": 1160432079,
+            "queued": 19686,
+            "offset": 3082
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122611,
+            "silence": 0,
+            "cursor": 859744595,
+            "queued": 19686,
+            "offset": 3082
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 122611,
+            "silence": 0,
+            "cursor": 2066212105,
+            "queued": 19686,
+            "offset": 2612
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 129196,
+            "silence": 0,
+            "cursor": 1197827060,
+            "queued": 22048,
+            "offset": 1005
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 129197,
+            "silence": 0,
+            "cursor": 1794347571,
+            "queued": 22048,
+            "offset": 1006
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 129197,
+            "silence": 0,
+            "cursor": 764193702,
+            "queued": 22048,
+            "offset": 1006
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 129197,
+            "silence": 0,
+            "cursor": 691828191,
+            "queued": 22048,
+            "offset": 1006
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 129197,
+            "silence": 0,
+            "cursor": 1160432079,
+            "queued": 22048,
+            "offset": 1006
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 129197,
+            "silence": 0,
+            "cursor": 859744595,
+            "queued": 22048,
+            "offset": 1006
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 129196,
+            "silence": 0,
+            "cursor": 2066212105,
+            "queued": 22048,
+            "offset": 535
+          }
+        }
+      ],
+      "maxSpreadMs": 0.02268,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900002=7} device=Sounds: 0/247 + 7/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]",
+      "requests": {
+        "/api/v3/song/detail": 2,
+        "/api/song/enhance/player/url": 4,
+        "/signal/900001": 2,
+        "/signal/900002": 1
+      }
+    },
+    "detail": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 111483,
+            "silence": 0,
+            "cursor": 829661278,
+            "queued": 22048,
+            "offset": 752
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 111483,
+            "silence": 0,
+            "cursor": 271877778,
+            "queued": 22048,
+            "offset": 3902
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 111484,
+            "silence": 0,
+            "cursor": 1023229078,
+            "queued": 22048,
+            "offset": 1223
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 111484,
+            "silence": 0,
+            "cursor": 837826330,
+            "queued": 22048,
+            "offset": 1223
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 111483,
+            "silence": 0,
+            "cursor": 497881130,
+            "queued": 22048,
+            "offset": 3902
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 111483,
+            "silence": 0,
+            "cursor": 697894171,
+            "queued": 22048,
+            "offset": 3902
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 111483,
+            "silence": 0,
+            "cursor": 2094372146,
+            "queued": 22048,
+            "offset": 752
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 120421,
+            "silence": 0,
+            "cursor": 829661278,
+            "queued": 22048,
+            "offset": 4178
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 120421,
+            "silence": 0,
+            "cursor": 271877778,
+            "queued": 22048,
+            "offset": 1816
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 120421,
+            "silence": 0,
+            "cursor": 1023229078,
+            "queued": 22048,
+            "offset": 4648
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 120421,
+            "silence": 0,
+            "cursor": 837826330,
+            "queued": 22048,
+            "offset": 4648
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 120421,
+            "silence": 0,
+            "cursor": 497881130,
+            "queued": 22048,
+            "offset": 1816
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 120421,
+            "silence": 0,
+            "cursor": 697894171,
+            "queued": 22048,
+            "offset": 1816
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 120421,
+            "silence": 0,
+            "cursor": 2094372146,
+            "queued": 22048,
+            "offset": 4178
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 128888,
+            "silence": 0,
+            "cursor": 829661278,
+            "queued": 22048,
+            "offset": 1621
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 128888,
+            "silence": 0,
+            "cursor": 271877778,
+            "queued": 22048,
+            "offset": 4771
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 128888,
+            "silence": 0,
+            "cursor": 1023229078,
+            "queued": 22048,
+            "offset": 2091
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 128888,
+            "silence": 0,
+            "cursor": 837826330,
+            "queued": 22048,
+            "offset": 2091
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 128888,
+            "silence": 0,
+            "cursor": 497881130,
+            "queued": 22048,
+            "offset": 4771
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 128888,
+            "silence": 0,
+            "cursor": 697894171,
+            "queued": 22048,
+            "offset": 4771
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 128888,
+            "silence": 0,
+            "cursor": 2094372146,
+            "queued": 22048,
+            "offset": 1621
+          }
+        }
+      ],
+      "maxSpreadMs": 0.02268,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900003=7} device=Sounds: 0/247 + 7/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]",
+      "requests": {
+        "/api/v3/song/detail": 4,
+        "/api/song/enhance/player/url": 5,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1
+      }
+    },
+    "beforeCut": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 51037,
+            "silence": 0,
+            "cursor": 1317560614,
+            "queued": 22048,
+            "offset": 3309
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 51037,
+            "silence": 0,
+            "cursor": 1815798219,
+            "queued": 22048,
+            "offset": 3309
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 51037,
+            "silence": 0,
+            "cursor": 592041835,
+            "queued": 22048,
+            "offset": 3309
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 51037,
+            "silence": 0,
+            "cursor": 179512777,
+            "queued": 22048,
+            "offset": 3309
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 51037,
+            "silence": 0,
+            "cursor": 121627880,
+            "queued": 22048,
+            "offset": 3309
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 51037,
+            "silence": 0,
+            "cursor": 1009809789,
+            "queued": 22048,
+            "offset": 3309
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 51037,
+            "silence": 0,
+            "cursor": 1370428191,
+            "queued": 22048,
+            "offset": 477
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 58093,
+            "silence": 0,
+            "cursor": 1317560614,
+            "queued": 22048,
+            "offset": 4853
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 58093,
+            "silence": 0,
+            "cursor": 1815798219,
+            "queued": 22048,
+            "offset": 4853
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 58093,
+            "silence": 0,
+            "cursor": 592041835,
+            "queued": 22048,
+            "offset": 4853
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 58093,
+            "silence": 0,
+            "cursor": 179512777,
+            "queued": 22048,
+            "offset": 4853
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 58093,
+            "silence": 0,
+            "cursor": 121627880,
+            "queued": 22048,
+            "offset": 4853
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 58093,
+            "silence": 0,
+            "cursor": 1009809789,
+            "queued": 22048,
+            "offset": 4853
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 58093,
+            "silence": 0,
+            "cursor": 1370428191,
+            "queued": 22048,
+            "offset": 2021
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 68912,
+            "silence": 0,
+            "cursor": 1317560614,
+            "queued": 22048,
+            "offset": 4648
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 68912,
+            "silence": 0,
+            "cursor": 1815798219,
+            "queued": 22048,
+            "offset": 4648
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 68912,
+            "silence": 0,
+            "cursor": 592041835,
+            "queued": 22048,
+            "offset": 4648
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 68912,
+            "silence": 0,
+            "cursor": 179512777,
+            "queued": 22048,
+            "offset": 4648
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 68912,
+            "silence": 0,
+            "cursor": 121627880,
+            "queued": 22048,
+            "offset": 4648
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 68912,
+            "silence": 0,
+            "cursor": 1009809789,
+            "queued": 22048,
+            "offset": 4648
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 68912,
+            "silence": 0,
+            "cursor": 1370428191,
+            "queued": 22048,
+            "offset": 1816
+          }
+        }
+      ],
+      "maxSpreadMs": 0.0,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900004=7} device=Sounds: 0/247 + 7/8 other=[] serials=[47, 48, 49, 50, 51, 52, 53]",
+      "requests": {
+        "/api/v3/song/detail": 5,
+        "/api/song/enhance/player/url": 6,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1,
+        "/signal/900004": 1
+      }
+    },
+    "afterCut": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 266392,
+            "silence": 0,
+            "cursor": 1099856784,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 266392,
+            "silence": 0,
+            "cursor": 1458302117,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 266392,
+            "silence": 0,
+            "cursor": 1629798725,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 266392,
+            "silence": 0,
+            "cursor": 895923057,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 266392,
+            "silence": 0,
+            "cursor": 126229686,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 266392,
+            "silence": 0,
+            "cursor": 243353127,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 266392,
+            "silence": 0,
+            "cursor": 1239973979,
+            "queued": 12600,
+            "offset": 2511
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 276741,
+            "silence": 0,
+            "cursor": 1099856784,
+            "queued": 17324,
+            "offset": 260
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 276741,
+            "silence": 0,
+            "cursor": 1458302117,
+            "queued": 17324,
+            "offset": 260
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 276741,
+            "silence": 0,
+            "cursor": 1629798725,
+            "queued": 17324,
+            "offset": 260
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 276741,
+            "silence": 0,
+            "cursor": 895923057,
+            "queued": 17324,
+            "offset": 260
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 276741,
+            "silence": 0,
+            "cursor": 126229686,
+            "queued": 17324,
+            "offset": 260
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 276741,
+            "silence": 0,
+            "cursor": 243353127,
+            "queued": 17324,
+            "offset": 260
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 276741,
+            "silence": 0,
+            "cursor": 1239973979,
+            "queued": 17324,
+            "offset": 260
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 283326,
+            "silence": 0,
+            "cursor": 1099856784,
+            "queued": 22048,
+            "offset": 545
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 283326,
+            "silence": 0,
+            "cursor": 1458302117,
+            "queued": 22048,
+            "offset": 545
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 283326,
+            "silence": 0,
+            "cursor": 1629798725,
+            "queued": 22048,
+            "offset": 545
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 283326,
+            "silence": 0,
+            "cursor": 895923057,
+            "queued": 22048,
+            "offset": 545
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 283326,
+            "silence": 0,
+            "cursor": 126229686,
+            "queued": 22048,
+            "offset": 545
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 283326,
+            "silence": 0,
+            "cursor": 243353127,
+            "queued": 22048,
+            "offset": 545
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 283326,
+            "silence": 0,
+            "cursor": 1239973979,
+            "queued": 22048,
+            "offset": 545
+          }
+        }
+      ],
+      "maxSpreadMs": 0.0,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900004=7} device=Sounds: 0/247 + 7/8 other=[] serials=[47, 48, 49, 50, 51, 52, 53]",
+      "requests": {
+        "/api/v3/song/detail": 5,
+        "/api/song/enhance/player/url": 7,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1,
+        "/signal/900004": 2
+      }
+    },
+    "seamlessStart": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 48362,
+            "silence": 0,
+            "cursor": 965601103,
+            "queued": 22048,
+            "offset": 1888
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 48362,
+            "silence": 0,
+            "cursor": 1071738375,
+            "queued": 22048,
+            "offset": 1888
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 48362,
+            "silence": 0,
+            "cursor": 1640558277,
+            "queued": 22048,
+            "offset": 1888
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 48362,
+            "silence": 0,
+            "cursor": 61038199,
+            "queued": 22048,
+            "offset": 1888
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 48362,
+            "silence": 0,
+            "cursor": 1754788359,
+            "queued": 22048,
+            "offset": 1888
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 48362,
+            "silence": 0,
+            "cursor": 1546795076,
+            "queued": 22048,
+            "offset": 1888
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 48362,
+            "silence": 0,
+            "cursor": 2057980865,
+            "queued": 22048,
+            "offset": 1888
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 54947,
+            "silence": 0,
+            "cursor": 965601103,
+            "queued": 22048,
+            "offset": 2961
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 54947,
+            "silence": 0,
+            "cursor": 1071738375,
+            "queued": 22048,
+            "offset": 2961
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 54947,
+            "silence": 0,
+            "cursor": 1640558277,
+            "queued": 22048,
+            "offset": 2961
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 54947,
+            "silence": 0,
+            "cursor": 61038199,
+            "queued": 22048,
+            "offset": 2961
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 54947,
+            "silence": 0,
+            "cursor": 1754788359,
+            "queued": 22048,
+            "offset": 2961
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 54947,
+            "silence": 0,
+            "cursor": 1546795076,
+            "queued": 22048,
+            "offset": 2961
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 54947,
+            "silence": 0,
+            "cursor": 2057980865,
+            "queued": 22048,
+            "offset": 2961
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 62003,
+            "silence": 0,
+            "cursor": 965601103,
+            "queued": 22048,
+            "offset": 4505
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 62003,
+            "silence": 0,
+            "cursor": 1071738375,
+            "queued": 22048,
+            "offset": 4505
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 62003,
+            "silence": 0,
+            "cursor": 1640558277,
+            "queued": 22048,
+            "offset": 4505
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 62003,
+            "silence": 0,
+            "cursor": 61038199,
+            "queued": 22048,
+            "offset": 4505
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 62003,
+            "silence": 0,
+            "cursor": 1754788359,
+            "queued": 22048,
+            "offset": 4505
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 62003,
+            "silence": 0,
+            "cursor": 1546795076,
+            "queued": 22048,
+            "offset": 4505
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 62003,
+            "silence": 0,
+            "cursor": 2057980865,
+            "queued": 22048,
+            "offset": 4505
+          }
+        }
+      ],
+      "maxSpreadMs": 0.0,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900008=7} device=Sounds: 0/247 + 7/8 other=[] serials=[54, 55, 56, 57, 58, 59, 60]",
+      "requests": {
+        "/api/v3/song/detail": 6,
+        "/api/song/enhance/player/url": 8,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1,
+        "/signal/900004": 2,
+        "/signal/900008": 1
+      }
+    },
+    "seamlessEnd": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 624600,
+            "silence": 0,
+            "cursor": 965601103,
+            "queued": 12600,
+            "offset": 3278
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 624600,
+            "silence": 0,
+            "cursor": 1071738375,
+            "queued": 12600,
+            "offset": 3278
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 624600,
+            "silence": 0,
+            "cursor": 1640558277,
+            "queued": 12600,
+            "offset": 3278
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 624600,
+            "silence": 0,
+            "cursor": 61038199,
+            "queued": 12600,
+            "offset": 3278
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 624600,
+            "silence": 0,
+            "cursor": 1754788359,
+            "queued": 12600,
+            "offset": 3278
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 624600,
+            "silence": 0,
+            "cursor": 1546795076,
+            "queued": 12600,
+            "offset": 3278
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 624600,
+            "silence": 0,
+            "cursor": 2057980865,
+            "queued": 12600,
+            "offset": 3278
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 633537,
+            "silence": 0,
+            "cursor": 965601103,
+            "queued": 12600,
+            "offset": 2765
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 633537,
+            "silence": 0,
+            "cursor": 1071738375,
+            "queued": 12600,
+            "offset": 2765
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 633537,
+            "silence": 0,
+            "cursor": 1640558277,
+            "queued": 12600,
+            "offset": 2765
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 633537,
+            "silence": 0,
+            "cursor": 61038199,
+            "queued": 12600,
+            "offset": 2765
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 633537,
+            "silence": 0,
+            "cursor": 1754788359,
+            "queued": 12600,
+            "offset": 2765
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 633537,
+            "silence": 0,
+            "cursor": 1546795076,
+            "queued": 12600,
+            "offset": 2765
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 633537,
+            "silence": 0,
+            "cursor": 2057980865,
+            "queued": 12600,
+            "offset": 2765
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 642475,
+            "silence": 0,
+            "cursor": 965601103,
+            "queued": 12600,
+            "offset": 2253
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 642475,
+            "silence": 0,
+            "cursor": 1071738375,
+            "queued": 12600,
+            "offset": 2253
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 642475,
+            "silence": 0,
+            "cursor": 1640558277,
+            "queued": 12600,
+            "offset": 2253
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 642475,
+            "silence": 0,
+            "cursor": 61038199,
+            "queued": 12600,
+            "offset": 2253
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 642475,
+            "silence": 0,
+            "cursor": 1754788359,
+            "queued": 12600,
+            "offset": 2253
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 642475,
+            "silence": 0,
+            "cursor": 1546795076,
+            "queued": 12600,
+            "offset": 2253
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 642475,
+            "silence": 0,
+            "cursor": 2057980865,
+            "queued": 12600,
+            "offset": 2253
+          }
+        }
+      ],
+      "maxSpreadMs": 0.0,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900008=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[54, 55, 56, 57, 58, 59, 60]",
+      "requests": {
+        "/api/v3/song/detail": 6,
+        "/api/song/enhance/player/url": 9,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1,
+        "/signal/900004": 2,
+        "/signal/900008": 2
+      }
+    },
+    "highgrant": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114203,
+            "silence": 0,
+            "cursor": 1473257326,
+            "queued": 44100,
+            "offset": 2851
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114202,
+            "silence": 0,
+            "cursor": 1567515951,
+            "queued": 12600,
+            "offset": 1755
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114203,
+            "silence": 0,
+            "cursor": 1215802184,
+            "queued": 44100,
+            "offset": 2851
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114202,
+            "silence": 0,
+            "cursor": 695089322,
+            "queued": 12600,
+            "offset": 1755
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114203,
+            "silence": 0,
+            "cursor": 1809522702,
+            "queued": 44100,
+            "offset": 2851
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114203,
+            "silence": 0,
+            "cursor": 15978499,
+            "queued": 12600,
+            "offset": 1756
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 114203,
+            "silence": 0,
+            "cursor": 1553909399,
+            "queued": 44100,
+            "offset": 2851
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 121729,
+            "silence": 0,
+            "cursor": 1473257326,
+            "queued": 44100,
+            "offset": 10377
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 121728,
+            "silence": 0,
+            "cursor": 1567515951,
+            "queued": 12600,
+            "offset": 2981
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 121729,
+            "silence": 0,
+            "cursor": 1215802184,
+            "queued": 44100,
+            "offset": 10377
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 121728,
+            "silence": 0,
+            "cursor": 695089322,
+            "queued": 12600,
+            "offset": 2981
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 121729,
+            "silence": 0,
+            "cursor": 1809522702,
+            "queued": 44100,
+            "offset": 10377
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 121729,
+            "silence": 0,
+            "cursor": 15978499,
+            "queued": 12600,
+            "offset": 2982
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 121729,
+            "silence": 0,
+            "cursor": 1553909399,
+            "queued": 44100,
+            "offset": 10377
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 130197,
+            "silence": 0,
+            "cursor": 1473257326,
+            "queued": 44100,
+            "offset": 7820
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 130196,
+            "silence": 0,
+            "cursor": 1567515951,
+            "queued": 12600,
+            "offset": 1999
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 130197,
+            "silence": 0,
+            "cursor": 1215802184,
+            "queued": 44100,
+            "offset": 7820
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 130196,
+            "silence": 0,
+            "cursor": 695089322,
+            "queued": 12600,
+            "offset": 1999
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 130197,
+            "silence": 0,
+            "cursor": 1809522702,
+            "queued": 44100,
+            "offset": 7820
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 130196,
+            "silence": 0,
+            "cursor": 15978499,
+            "queued": 12600,
+            "offset": 1999
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 130197,
+            "silence": 0,
+            "cursor": 1553909399,
+            "queued": 44100,
+            "offset": 7820
+          }
+        }
+      ],
+      "maxSpreadMs": 0.02268,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=2 windows=2 pool=1 failed=0 counts={900026=7} device=Sounds: 0/247 + 7/8 other=[minecraft:music.game] serials=[61, 62, 63, 64, 65, 66, 67]",
+      "requests": {
+        "/api/v3/song/detail": 7,
+        "/api/song/enhance/player/url": 12,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1,
+        "/signal/900004": 2,
+        "/signal/900008": 2,
+        "/signal/900026/low.m4a": 1,
+        "/signal/900026/high.mp3": 1
+      }
+    },
+    "sameFile": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 109059,
+            "silence": 0,
+            "cursor": 1547381004,
+            "queued": 44100,
+            "offset": 10672
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 109059,
+            "silence": 0,
+            "cursor": 1754324812,
+            "queued": 12600,
+            "offset": 2797
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 109059,
+            "silence": 0,
+            "cursor": 1507321573,
+            "queued": 44100,
+            "offset": 10672
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 109059,
+            "silence": 0,
+            "cursor": 1710669657,
+            "queued": 12600,
+            "offset": 2797
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 109059,
+            "silence": 0,
+            "cursor": 1619036578,
+            "queued": 44100,
+            "offset": 10672
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 109059,
+            "silence": 0,
+            "cursor": 235163713,
+            "queued": 12600,
+            "offset": 2797
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 109059,
+            "silence": 0,
+            "cursor": 1744990122,
+            "queued": 44100,
+            "offset": 10672
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 116585,
+            "silence": 0,
+            "cursor": 1547381004,
+            "queued": 44100,
+            "offset": 7173
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 116585,
+            "silence": 0,
+            "cursor": 1754324812,
+            "queued": 12600,
+            "offset": 873
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 116585,
+            "silence": 0,
+            "cursor": 1507321573,
+            "queued": 44100,
+            "offset": 7173
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 116585,
+            "silence": 0,
+            "cursor": 1710669657,
+            "queued": 12600,
+            "offset": 873
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 116585,
+            "silence": 0,
+            "cursor": 1619036578,
+            "queued": 44100,
+            "offset": 7173
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 116585,
+            "silence": 0,
+            "cursor": 235163713,
+            "queued": 12600,
+            "offset": 873
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 116585,
+            "silence": 0,
+            "cursor": 1744990122,
+            "queued": 44100,
+            "offset": 7173
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 125993,
+            "silence": 0,
+            "cursor": 1547381004,
+            "queued": 44100,
+            "offset": 5556
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 125993,
+            "silence": 0,
+            "cursor": 1754324812,
+            "queued": 12600,
+            "offset": 831
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 125993,
+            "silence": 0,
+            "cursor": 1507321573,
+            "queued": 44100,
+            "offset": 5556
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 125993,
+            "silence": 0,
+            "cursor": 1710669657,
+            "queued": 12600,
+            "offset": 831
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 125993,
+            "silence": 0,
+            "cursor": 1619036578,
+            "queued": 44100,
+            "offset": 5556
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 125993,
+            "silence": 0,
+            "cursor": 235163713,
+            "queued": 12600,
+            "offset": 831
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 125993,
+            "silence": 0,
+            "cursor": 1744990122,
+            "queued": 44100,
+            "offset": 5556
+          }
+        }
+      ],
+      "maxSpreadMs": 0.0,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900027=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]",
+      "requests": {
+        "/api/v3/song/detail": 8,
+        "/api/song/enhance/player/url": 16,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1,
+        "/signal/900004": 2,
+        "/signal/900008": 2,
+        "/signal/900026/low.m4a": 1,
+        "/signal/900026/high.mp3": 1,
+        "/signal/900027/middle.mp3": 2
+      }
+    },
+    "headerTimeout": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 587528,
+            "silence": 0,
+            "cursor": 386391560,
+            "queued": 12600,
+            "offset": 1385
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 587528,
+            "silence": 0,
+            "cursor": 974819244,
+            "queued": 12600,
+            "offset": 1385
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 587528,
+            "silence": 0,
+            "cursor": 84817295,
+            "queued": 12600,
+            "offset": 1385
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 587529,
+            "silence": 0,
+            "cursor": 967060735,
+            "queued": 12600,
+            "offset": 1856
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 587528,
+            "silence": 0,
+            "cursor": 284840541,
+            "queued": 12600,
+            "offset": 1385
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 587528,
+            "silence": 0,
+            "cursor": 2121521153,
+            "queued": 12600,
+            "offset": 1385
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 587528,
+            "silence": 0,
+            "cursor": 178595853,
+            "queued": 12600,
+            "offset": 1385
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 595996,
+            "silence": 0,
+            "cursor": 386391560,
+            "queued": 12600,
+            "offset": 403
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 595996,
+            "silence": 0,
+            "cursor": 974819244,
+            "queued": 12600,
+            "offset": 403
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 595996,
+            "silence": 0,
+            "cursor": 84817295,
+            "queued": 12600,
+            "offset": 403
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 595996,
+            "silence": 0,
+            "cursor": 967060735,
+            "queued": 12600,
+            "offset": 873
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 595996,
+            "silence": 0,
+            "cursor": 284840541,
+            "queued": 12600,
+            "offset": 403
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 595996,
+            "silence": 0,
+            "cursor": 2121521153,
+            "queued": 12600,
+            "offset": 403
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 595996,
+            "silence": 0,
+            "cursor": 178595853,
+            "queued": 12600,
+            "offset": 403
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 605874,
+            "silence": 0,
+            "cursor": 386391560,
+            "queued": 12600,
+            "offset": 831
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 605874,
+            "silence": 0,
+            "cursor": 974819244,
+            "queued": 12600,
+            "offset": 831
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 605874,
+            "silence": 0,
+            "cursor": 84817295,
+            "queued": 12600,
+            "offset": 831
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 605874,
+            "silence": 0,
+            "cursor": 967060735,
+            "queued": 12600,
+            "offset": 1301
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 605874,
+            "silence": 0,
+            "cursor": 284840541,
+            "queued": 12600,
+            "offset": 831
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 605874,
+            "silence": 0,
+            "cursor": 2121521153,
+            "queued": 12600,
+            "offset": 831
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 605874,
+            "silence": 0,
+            "cursor": 178595853,
+            "queued": 12600,
+            "offset": 831
+          }
+        }
+      ],
+      "maxSpreadMs": 0.02268,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900023=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]",
+      "requests": {
+        "/api/v3/song/detail": 11,
+        "/api/song/enhance/player/url": 23,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1,
+        "/signal/900004": 2,
+        "/signal/900008": 2,
+        "/signal/900026/low.m4a": 1,
+        "/signal/900026/high.mp3": 1,
+        "/signal/900027/middle.mp3": 2,
+        "/signal/900011": 2,
+        "/signal/900012": 3,
+        "/signal/900023": 2
+      }
+    },
+    "unmuted": {
+      "heads": [
+        {
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 136959,
+            "silence": 0,
+            "cursor": 1890518520,
+            "queued": 12600,
+            "offset": 344
+          }
+        },
+        {
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 146367,
+            "silence": 0,
+            "cursor": 1890518520,
+            "queued": 12600,
+            "offset": 3452
+          }
+        },
+        {
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 156716,
+            "silence": 0,
+            "cursor": 1890518520,
+            "queued": 12600,
+            "offset": 1201
+          }
+        }
+      ],
+      "maxSpreadMs": 0.0,
+      "mix": "mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900005=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[97]",
+      "requests": {
+        "/api/v3/song/detail": 12,
+        "/api/song/enhance/player/url": 26,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1,
+        "/signal/900004": 2,
+        "/signal/900008": 2,
+        "/signal/900026/low.m4a": 1,
+        "/signal/900026/high.mp3": 1,
+        "/signal/900027/middle.mp3": 2,
+        "/signal/900011": 2,
+        "/signal/900012": 3,
+        "/signal/900023": 2,
+        "/signal/900005": 3
+      }
+    },
+    "returnToRange": {
+      "heads": [
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 149086,
+            "silence": 0,
+            "cursor": 780159777,
+            "queued": 12600,
+            "offset": 1755
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 149086,
+            "silence": 0,
+            "cursor": 1001555105,
+            "queued": 12600,
+            "offset": 1755
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 149086,
+            "silence": 0,
+            "cursor": 1524812471,
+            "queued": 12600,
+            "offset": 1755
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 149086,
+            "silence": 0,
+            "cursor": 68390848,
+            "queued": 12600,
+            "offset": 1755
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 149086,
+            "silence": 0,
+            "cursor": 686163232,
+            "queued": 12600,
+            "offset": 1755
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 149086,
+            "silence": 0,
+            "cursor": 131992337,
+            "queued": 12600,
+            "offset": 1755
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 149086,
+            "silence": 0,
+            "cursor": 1260768815,
+            "queued": 12600,
+            "offset": 1755
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 156142,
+            "silence": 0,
+            "cursor": 780159777,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 156142,
+            "silence": 0,
+            "cursor": 1001555105,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 156142,
+            "silence": 0,
+            "cursor": 1524812471,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 156142,
+            "silence": 0,
+            "cursor": 68390848,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 156142,
+            "silence": 0,
+            "cursor": 686163232,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 156142,
+            "silence": 0,
+            "cursor": 131992337,
+            "queued": 12600,
+            "offset": 2511
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 156142,
+            "silence": 0,
+            "cursor": 1260768815,
+            "queued": 12600,
+            "offset": 2511
+          }
+        },
+        {
+          "-3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 164609,
+            "silence": 0,
+            "cursor": 780159777,
+            "queued": 12600,
+            "offset": 1528
+          },
+          "-2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 164609,
+            "silence": 0,
+            "cursor": 1001555105,
+            "queued": 12600,
+            "offset": 1528
+          },
+          "-1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 164609,
+            "silence": 0,
+            "cursor": 1524812471,
+            "queued": 12600,
+            "offset": 1528
+          },
+          "0": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 164609,
+            "silence": 0,
+            "cursor": 68390848,
+            "queued": 12600,
+            "offset": 1528
+          },
+          "1": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 164609,
+            "silence": 0,
+            "cursor": 686163232,
+            "queued": 12600,
+            "offset": 1528
+          },
+          "2": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 164609,
+            "silence": 0,
+            "cursor": 131992337,
+            "queued": 12600,
+            "offset": 1528
+          },
+          "3": {
+            "rate": 44100,
+            "state": 4114,
+            "sample": 164609,
+            "silence": 0,
+            "cursor": 1260768815,
+            "queued": 12600,
+            "offset": 1528
+          }
+        }
+      ],
+      "maxSpreadMs": 0.0,
+      "mix": "mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900005=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[98, 102, 103, 104, 105, 106, 107]",
+      "requests": {
+        "/api/v3/song/detail": 12,
+        "/api/song/enhance/player/url": 28,
+        "/signal/900001": 2,
+        "/signal/900002": 1,
+        "/signal/900003": 1,
+        "/signal/900004": 2,
+        "/signal/900008": 2,
+        "/signal/900026/low.m4a": 1,
+        "/signal/900026/high.mp3": 1,
+        "/signal/900027/middle.mp3": 2,
+        "/signal/900011": 2,
+        "/signal/900012": 3,
+        "/signal/900023": 2,
+        "/signal/900005": 5
+      }
+    }
+  },
+  "fixture": "loopback HTTP, synthetic noise, OpenAL Soft Wave output",
+  "initialDelayMs": 1195,
+  "output": {
+    "frames": 110592,
+    "rms": 140.1459,
+    "stereo": [
+      140.1458,
+      140.146
+    ],
+    "minSectionRms": 104.561,
+    "peak": 579
+  },
+  "grantDelayMs": 1273,
+  "detailDelayMs": 1237,
+  "rangeStart": 32768,
+  "continuousOutput": {
+    "frames": 630784,
+    "rms": 138.7482,
+    "stereo": [
+      138.7481,
+      138.7483
+    ],
+    "minSectionRms": 125.4165,
+    "peak": 603
+  },
+  "jade": "jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 11 · 云胶唱片.  音源暂不可用 (503) · 1 秒后自动重试.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@3bd6225d",
+  "acrossLoop": [
+    [
+      503,
+      180109523
+    ],
+    [
+      503,
+      180110838
+    ],
+    [
+      200,
+      180113097
+    ]
+  ],
+  "timeoutAttempts": [
+    [
+      200,
+      180117701
+    ],
+    [
+      200,
+      180127920
+    ]
+  ],
+  "requests": {
+    "/api/v3/song/detail": 16,
+    "/api/song/enhance/player/url": 33,
+    "/signal/900001": 2,
+    "/signal/900002": 1,
+    "/signal/900003": 1,
+    "/signal/900004": 2,
+    "/signal/900008": 2,
+    "/signal/900026/low.m4a": 1,
+    "/signal/900026/high.mp3": 1,
+    "/signal/900027/middle.mp3": 2,
+    "/signal/900011": 2,
+    "/signal/900012": 3,
+    "/signal/900023": 2,
+    "/signal/900005": 5,
+    "/signal/900006": 1,
+    "/signal/900007": 1
+  },
+  "result": "pass"
+}

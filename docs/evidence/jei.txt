@@ -1,206 +1,320 @@
-[cvsijeiclient]
-[04:36:13] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
-[04:36:13] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=4 slots=[] displayed=4
-[04:36:14] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
-[04:36:17] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=5 slots=[c900001] displayed=5
-[04:36:17] [Render thread/INFO]: CV_TEST JEI all=[c900001] filtered=[c900001] visible=[c900001] displayed=true
-[04:36:20] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:36:20] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:36:21] [Render thread/INFO]: CV_TEST vanilla search=松林夜航
-[04:36:21] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
-[04:36:22] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1936 slots=[c900001] displayed=1
-[04:36:24] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
-[04:36:25] [Render thread/INFO]: CV_TEST vanilla search=典藏版
-[04:36:25] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:36:25] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1936 slots=[c900001, c900002, c900003] displayed=5
-[04:36:26] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1935 slots=[c900001, c900003] displayed=4
-[04:36:27] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900003] displayed=6
-[04:36:27] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
-[04:36:28] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:36:28] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:36:29] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900002] displayed=6
-[04:36:29] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
-[04:36:30] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:36:30] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:36:31] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900002] displayed=6
-[04:36:31] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
-[04:36:32] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:36:32] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:36:34] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900002] displayed=6
-[04:36:34] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
-[04:36:35] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:36:35] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:36:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:36] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/0] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:ender_pearl, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:gold_ingot, minecraft:diamond, minecraft:gold_ingot]
-[04:36:38] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/1] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_pearl]
-[04:36:39] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:39] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:40] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:40] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:40] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:41] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/2] count=1 shape=3x3 grid=[minecraft:copper_block, minecraft:amethyst_shard, minecraft:copper_block, minecraft:comparator, minecraft:jukebox, minecraft:comparator, minecraft:iron_block, minecraft:ender_eye, minecraft:iron_block]
-[04:36:43] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/3] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_eye]
-[04:36:44] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:44] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:44] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:45] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:46] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/4] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
-[04:36:47] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/5] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
-[04:36:48] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/6] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
-[04:36:50] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/7] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
-[04:36:52] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:52] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:53] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/6] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
-[04:36:54] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/7] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
-[04:36:56] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/4] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
-[04:36:56] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/5] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
-[04:36:57] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:36:58] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/8] count=1 shape=3x3 grid=[minecraft:diamond_block, -, minecraft:diamond_block, -, cloudvinyl:blank_record, -, minecraft:diamond_block, -, minecraft:diamond_block]
-[04:36:59] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:37:00] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/9] count=1 shape=1x1 grid=[minecraft:amethyst_shard]
-[04:37:01] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:37:02] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:37:02] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:37:05] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900003] displayed=6
-[04:37:05] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
+[fcorejeiclient]
+[00:10:48] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
+[00:10:49] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[] displayed=6
+[00:10:49] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
+[00:10:54] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001] displayed=7
+[00:10:54] [Render thread/INFO]: CV_TEST JEI all=[c900001] filtered=[c900001] visible=[c900001] displayed=true
+[00:10:57] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:10:57] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:10:58] [Render thread/INFO]: CV_TEST vanilla search=松林夜航
+[00:10:58] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
+[00:10:59] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1938 slots=[c900001] displayed=1
+[00:11:01] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
+[00:11:02] [Render thread/INFO]: CV_TEST vanilla search=典藏版
+[00:11:02] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:11:02] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1938 slots=[c900001, c900002, c900003] displayed=6
+[00:11:03] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1937 slots=[c900001, c900003] displayed=5
+[00:11:04] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900003] displayed=8
+[00:11:05] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
+[00:11:06] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:11:06] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:11:07] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900002] displayed=8
+[00:11:08] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
+[00:11:09] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:11:09] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:11:10] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900002] displayed=8
+[00:11:10] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
+[00:11:11] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:11:11] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:11:12] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900002] displayed=8
+[00:11:12] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
+[00:11:13] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:11:14] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:11:14] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:14] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
+[00:11:15] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/0] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:ender_pearl, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:gold_ingot, minecraft:diamond, minecraft:gold_ingot]
+[00:11:17] [Render thread/INFO]: CV_TEST DO request binderRecipe -2 ,,,diamond_block,,ender_pearl,,,
+[00:11:17] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/1] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_pearl]
+[00:11:18] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
+[00:11:19] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:19] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:19] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:19] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:19] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:20] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:20] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:20] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
+[00:11:21] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/2] count=1 shape=3x3 grid=[minecraft:copper_block, minecraft:amethyst_shard, minecraft:copper_block, minecraft:comparator, minecraft:jukebox, minecraft:comparator, minecraft:iron_block, minecraft:ender_eye, minecraft:iron_block]
+[00:11:23] [Render thread/INFO]: CV_TEST DO request channelRecipe -3 ,,,diamond_block,,ender_eye,,,
+[00:11:24] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/3] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_eye]
+[00:11:24] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
+[00:11:25] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:25] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:26] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:26] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:26] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:26] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:26] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:27] [Render thread/INFO]: CV_TEST DO request toggleRecipe -4
+[00:11:27] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-4/4] count=1 shape=3x3 grid=[minecraft:copper_block, minecraft:spyglass, minecraft:copper_block, minecraft:iron_block, minecraft:sea_lantern, minecraft:iron_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
+[00:11:29] [Render thread/INFO]: CV_TEST DO request spotlightRecipe -4 ,,,diamond_block,,spyglass,,,
+[00:11:30] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-4/5] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:spyglass]
+[00:11:31] [Render thread/INFO]: CV_TEST DO request toggleRecipe -4
+[00:11:32] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:32] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:32] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:32] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:32] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:33] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:33] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:33] [Render thread/INFO]: CV_TEST DO request toggleRecipe -5
+[00:11:34] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-5/6] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:echo_shard, minecraft:iron_block, minecraft:copper_block, minecraft:grindstone, minecraft:copper_block, minecraft:redstone, minecraft:diamond, minecraft:redstone]
+[00:11:36] [Render thread/INFO]: CV_TEST DO request unsealerRecipe -5 ,,,diamond_block,,echo_shard,,,
+[00:11:36] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-5/7] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:echo_shard]
+[00:11:37] [Render thread/INFO]: CV_TEST DO request toggleRecipe -5
+[00:11:37] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:38] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:38] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:38] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:38] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:38] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:40] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/8] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
+[00:11:41] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/9] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
+[00:11:42] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,amethyst_block,,,
+[00:11:43] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/10] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
+[00:11:44] [Render thread/INFO]: CV_TEST DO request engraverRecipe 0 ,,,jukebox,emerald,,,redstone,
+[00:11:45] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/11] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
+[00:11:48] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:48] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:49] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/10] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
+[00:11:50] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/11] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
+[00:11:51] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 resin_clump,obsidian,resin_clump,obsidian,amethyst_shard,obsidian,resin_clump,obsidian,resin_clump
+[00:11:52] [Render thread/INFO]: CV_TEST DO request engraverRecipe 0 iron_block,diamond,iron_block,copper_block,jukebox,copper_block,redstone,comparator,redstone
+[00:11:52] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/8] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
+[00:11:53] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/9] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
+[00:11:53] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:55] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/12] count=1 shape=3x3 grid=[minecraft:diamond_block, -, minecraft:diamond_block, -, cloudvinyl:blank_record, -, minecraft:diamond_block, -, minecraft:diamond_block]
+[00:11:56] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:11:57] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/13] count=1 shape=1x1 grid=[minecraft:amethyst_shard]
+[00:11:59] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:12:00] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:12:00] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:12:03] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900003] displayed=8
+[00:12:03] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
 
-[cvsipackjeiclient]
-[04:37:10] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
-[04:37:48] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=4 slots=[] displayed=4
-[04:37:48] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
-[04:37:52] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=5 slots=[c900001] displayed=5
-[04:37:53] [Render thread/INFO]: CV_TEST JEI all=[c900001] filtered=[c900001] visible=[c900001] displayed=true
-[04:37:56] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:37:56] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:37:57] [Render thread/INFO]: CV_TEST vanilla search=松林夜航
-[04:37:57] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
-[04:37:58] [Render thread/INFO]: CV_TEST tab=搜索物品 size=4480 slots=[c900001] displayed=1
-[04:38:00] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
-[04:38:01] [Render thread/INFO]: CV_TEST vanilla search=典藏版
-[04:38:01] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:01] [Render thread/INFO]: CV_TEST tab=搜索物品 size=4480 slots=[c900001, c900002, c900003] displayed=5
-[04:38:03] [Render thread/INFO]: CV_TEST tab=搜索物品 size=4479 slots=[c900001, c900003] displayed=4
-[04:38:03] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900003] displayed=6
-[04:38:04] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
-[04:38:05] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:38:05] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:06] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900002] displayed=6
-[04:38:06] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
-[04:38:07] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:38:07] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:08] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900002] displayed=6
-[04:38:08] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
-[04:38:09] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:38:09] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:10] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900002] displayed=6
-[04:38:10] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
-[04:38:11] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:38:12] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:12] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:13] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/0] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:ender_pearl, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:gold_ingot, minecraft:diamond, minecraft:gold_ingot]
-[04:38:15] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/1] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_pearl]
-[04:38:16] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:16] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:16] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:17] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:17] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:18] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/2] count=1 shape=3x3 grid=[minecraft:copper_block, minecraft:amethyst_shard, minecraft:copper_block, minecraft:comparator, minecraft:jukebox, minecraft:comparator, minecraft:iron_block, minecraft:ender_eye, minecraft:iron_block]
-[04:38:20] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/3] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_eye]
-[04:38:21] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:21] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:21] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:22] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:23] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/4] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
-[04:38:24] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/5] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
-[04:38:25] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/6] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
-[04:38:27] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/7] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
-[04:38:29] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:29] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:30] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/6] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
-[04:38:31] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/7] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
-[04:38:33] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/4] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
-[04:38:33] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/5] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
-[04:38:34] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:35] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/8] count=1 shape=3x3 grid=[minecraft:diamond_block, -, minecraft:diamond_block, -, cloudvinyl:blank_record, -, minecraft:diamond_block, -, minecraft:diamond_block]
-[04:38:36] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:37] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/9] count=1 shape=1x1 grid=[minecraft:amethyst_shard]
-[04:38:39] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:40] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:40] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:42] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900003] displayed=6
-[04:38:42] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
-[04:38:46] [Render thread/INFO]: CV_TEST PASS pack cache workers stopped
+[fcorepackjeiclient]
+[00:28:24] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
+[00:29:03] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[] displayed=6
+[00:29:03] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
+[00:29:06] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001] displayed=7
+[00:29:07] [Render thread/INFO]: CV_TEST JEI all=[c900001] filtered=[c900001] visible=[c900001] displayed=true
+[00:29:09] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:29:10] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:29:10] [Render thread/INFO]: CV_TEST vanilla search=松林夜航
+[00:29:11] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
+[00:29:11] [Render thread/INFO]: CV_TEST tab=搜索物品 size=4482 slots=[c900001] displayed=1
+[00:29:13] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
+[00:29:15] [Render thread/INFO]: CV_TEST vanilla search=典藏版
+[00:29:15] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:29:15] [Render thread/INFO]: CV_TEST tab=搜索物品 size=4482 slots=[c900001, c900002, c900003] displayed=6
+[00:29:16] [Render thread/INFO]: CV_TEST tab=搜索物品 size=4481 slots=[c900001, c900003] displayed=5
+[00:29:17] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900003] displayed=8
+[00:29:17] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
+[00:29:18] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:29:18] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:29:19] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900002] displayed=8
+[00:29:19] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
+[00:29:20] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:29:21] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:29:21] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900002] displayed=8
+[00:29:22] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
+[00:29:23] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:29:23] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:29:24] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900002] displayed=8
+[00:29:24] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
+[00:29:25] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:29:25] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:29:25] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:25] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
+[00:29:26] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/0] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:ender_pearl, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:gold_ingot, minecraft:diamond, minecraft:gold_ingot]
+[00:29:28] [Render thread/INFO]: CV_TEST DO request binderRecipe -2 ,,,diamond_block,,ender_pearl,,,
+[00:29:29] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/1] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_pearl]
+[00:29:29] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
+[00:29:30] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:30] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:30] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:30] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:31] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:31] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:31] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:31] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
+[00:29:32] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/2] count=1 shape=3x3 grid=[minecraft:copper_block, minecraft:amethyst_shard, minecraft:copper_block, minecraft:comparator, minecraft:jukebox, minecraft:comparator, minecraft:iron_block, minecraft:ender_eye, minecraft:iron_block]
+[00:29:33] [Render thread/INFO]: CV_TEST DO request channelRecipe -3 ,,,diamond_block,,ender_eye,,,
+[00:29:34] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/3] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_eye]
+[00:29:35] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
+[00:29:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:36] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:36] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:36] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:36] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:36] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:37] [Render thread/INFO]: CV_TEST DO request toggleRecipe -4
+[00:29:37] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-4/4] count=1 shape=3x3 grid=[minecraft:copper_block, minecraft:spyglass, minecraft:copper_block, minecraft:iron_block, minecraft:sea_lantern, minecraft:iron_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
+[00:29:39] [Render thread/INFO]: CV_TEST DO request spotlightRecipe -4 ,,,diamond_block,,spyglass,,,
+[00:29:40] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-4/5] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:spyglass]
+[00:29:40] [Render thread/INFO]: CV_TEST DO request toggleRecipe -4
+[00:29:41] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:41] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:41] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:41] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:42] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:42] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:42] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:42] [Render thread/INFO]: CV_TEST DO request toggleRecipe -5
+[00:29:43] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-5/6] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:echo_shard, minecraft:iron_block, minecraft:copper_block, minecraft:grindstone, minecraft:copper_block, minecraft:redstone, minecraft:diamond, minecraft:redstone]
+[00:29:44] [Render thread/INFO]: CV_TEST DO request unsealerRecipe -5 ,,,diamond_block,,echo_shard,,,
+[00:29:45] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-5/7] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:echo_shard]
+[00:29:46] [Render thread/INFO]: CV_TEST DO request toggleRecipe -5
+[00:29:46] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:46] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:47] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:47] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:47] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:47] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:48] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/8] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
+[00:29:49] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/9] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
+[00:29:50] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,amethyst_block,,,
+[00:29:51] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/10] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
+[00:29:52] [Render thread/INFO]: CV_TEST DO request engraverRecipe 0 ,,,jukebox,emerald,,,redstone,
+[00:29:53] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/11] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
+[00:29:55] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:55] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:29:56] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/10] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
+[00:29:57] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/11] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
+[00:29:57] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 resin_clump,obsidian,resin_clump,obsidian,amethyst_shard,obsidian,resin_clump,obsidian,resin_clump
+[00:29:58] [Render thread/INFO]: CV_TEST DO request engraverRecipe 0 iron_block,diamond,iron_block,copper_block,jukebox,copper_block,redstone,comparator,redstone
+[00:29:59] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/8] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
+[00:29:59] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/9] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
+[00:30:00] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:30:01] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/12] count=1 shape=3x3 grid=[minecraft:diamond_block, -, minecraft:diamond_block, -, cloudvinyl:blank_record, -, minecraft:diamond_block, -, minecraft:diamond_block]
+[00:30:02] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:30:03] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/13] count=1 shape=1x1 grid=[minecraft:amethyst_shard]
+[00:30:04] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:30:05] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:30:06] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:30:08] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900003] displayed=8
+[00:30:08] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
+[00:30:12] [Render thread/INFO]: CV_TEST PASS pack cache workers stopped
 
-[cvsipackjeirejoin]
-[04:40:20] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
-[04:40:21] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900003] displayed=6
-[04:40:21] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
-[04:40:23] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=4 slots=[] displayed=4
-[04:40:23] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
-[04:40:25] [Render thread/INFO]: CV_TEST PASS pack cache workers stopped
+[fcorepackjeirejoin]
+[00:31:49] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
+[00:31:50] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900003] displayed=8
+[00:31:50] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
+[00:31:52] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[] displayed=6
+[00:31:53] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
+[00:31:55] [Render thread/INFO]: CV_TEST PASS pack cache workers stopped
 
-[cvsiolderclient]
-[04:38:03] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
-[04:38:04] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=4 slots=[] displayed=4
-[04:38:04] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
-[04:38:08] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=5 slots=[c900001] displayed=5
-[04:38:08] [Render thread/INFO]: CV_TEST JEI all=[c900001] filtered=[c900001] visible=[c900001] displayed=true
-[04:38:11] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:38:11] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:12] [Render thread/INFO]: CV_TEST vanilla search=松林夜航
-[04:38:12] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
-[04:38:12] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1936 slots=[c900001] displayed=1
-[04:38:14] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
-[04:38:15] [Render thread/INFO]: CV_TEST vanilla search=典藏版
-[04:38:15] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:16] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1936 slots=[c900001, c900002, c900003] displayed=5
-[04:38:17] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1935 slots=[c900001, c900003] displayed=4
-[04:38:17] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900003] displayed=6
-[04:38:17] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
-[04:38:19] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:38:19] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:20] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900002] displayed=6
-[04:38:20] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
-[04:38:21] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:38:21] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:22] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900002] displayed=6
-[04:38:22] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
-[04:38:23] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:38:23] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:24] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900002] displayed=6
-[04:38:25] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
-[04:38:26] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001, c900002, c900003] displayed=7
-[04:38:26] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
-[04:38:26] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:27] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/0] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:ender_pearl, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:gold_ingot, minecraft:diamond, minecraft:gold_ingot]
-[04:38:29] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/1] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_pearl]
-[04:38:30] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:30] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:31] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:31] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:31] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:32] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/2] count=1 shape=3x3 grid=[minecraft:copper_block, minecraft:amethyst_shard, minecraft:copper_block, minecraft:comparator, minecraft:jukebox, minecraft:comparator, minecraft:iron_block, minecraft:ender_eye, minecraft:iron_block]
-[04:38:34] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/3] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_eye]
-[04:38:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:36] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:36] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:37] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/4] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
-[04:38:38] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/5] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
-[04:38:39] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/6] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
-[04:38:41] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/7] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
-[04:38:44] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:44] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:45] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/6] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
-[04:38:45] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/7] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
-[04:38:47] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/4] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
-[04:38:48] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/5] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
-[04:38:48] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:49] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/8] count=1 shape=3x3 grid=[minecraft:diamond_block, -, minecraft:diamond_block, -, cloudvinyl:blank_record, -, minecraft:diamond_block, -, minecraft:diamond_block]
-[04:38:50] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:51] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/9] count=1 shape=1x1 grid=[minecraft:amethyst_shard]
-[04:38:53] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:54] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:54] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
-[04:38:56] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[c900001, c900003] displayed=6
-[04:38:56] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
+[fcoreolderclient]
+[00:13:49] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
+[00:13:49] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=6 slots=[] displayed=6
+[00:13:49] [Render thread/INFO]: CV_TEST JEI all=[] filtered=[] visible=[] displayed=true
+[00:13:54] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=7 slots=[c900001] displayed=7
+[00:13:55] [Render thread/INFO]: CV_TEST JEI all=[c900001] filtered=[c900001] visible=[c900001] displayed=true
+[00:13:58] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:13:58] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:13:59] [Render thread/INFO]: CV_TEST vanilla search=松林夜航
+[00:13:59] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
+[00:14:00] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1938 slots=[c900001] displayed=1
+[00:14:02] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001] visible=[c900001] displayed=true
+[00:14:03] [Render thread/INFO]: CV_TEST vanilla search=典藏版
+[00:14:03] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:14:04] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1938 slots=[c900001, c900002, c900003] displayed=6
+[00:14:05] [Render thread/INFO]: CV_TEST tab=搜索物品 size=1937 slots=[c900001, c900003] displayed=5
+[00:14:06] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900003] displayed=8
+[00:14:06] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true
+[00:14:07] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:14:07] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:14:09] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900002] displayed=8
+[00:14:09] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
+[00:14:10] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:14:11] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:14:12] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900002] displayed=8
+[00:14:12] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
+[00:14:13] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:14:13] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:14:15] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900002] displayed=8
+[00:14:15] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002] filtered=[c900001, c900002] visible=[c900001, c900002] displayed=true
+[00:14:16] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=9 slots=[c900001, c900002, c900003] displayed=9
+[00:14:16] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900002, c900003] filtered=[c900001, c900002, c900003] visible=[c900001, c900002, c900003] displayed=true
+[00:14:16] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:17] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
+[00:14:18] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/0] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:ender_pearl, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:gold_ingot, minecraft:diamond, minecraft:gold_ingot]
+[00:14:19] [Render thread/INFO]: CV_TEST DO request binderRecipe -2 ,,,diamond_block,,ender_pearl,,,
+[00:14:20] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-2/1] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_pearl]
+[00:14:21] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
+[00:14:22] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:22] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:22] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:22] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:22] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:23] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:23] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:23] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
+[00:14:24] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/2] count=1 shape=3x3 grid=[minecraft:copper_block, minecraft:amethyst_shard, minecraft:copper_block, minecraft:comparator, minecraft:jukebox, minecraft:comparator, minecraft:iron_block, minecraft:ender_eye, minecraft:iron_block]
+[00:14:26] [Render thread/INFO]: CV_TEST DO request channelRecipe -3 ,,,diamond_block,,ender_eye,,,
+[00:14:26] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-3/3] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:ender_eye]
+[00:14:27] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
+[00:14:28] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:28] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:28] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:28] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:29] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:29] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:29] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:29] [Render thread/INFO]: CV_TEST DO request toggleRecipe -4
+[00:14:30] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-4/4] count=1 shape=3x3 grid=[minecraft:copper_block, minecraft:spyglass, minecraft:copper_block, minecraft:iron_block, minecraft:sea_lantern, minecraft:iron_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
+[00:14:32] [Render thread/INFO]: CV_TEST DO request spotlightRecipe -4 ,,,diamond_block,,spyglass,,,
+[00:14:33] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-4/5] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:spyglass]
+[00:14:34] [Render thread/INFO]: CV_TEST DO request toggleRecipe -4
+[00:14:34] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:35] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:36] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:36] [Render thread/INFO]: CV_TEST DO request toggleRecipe -5
+[00:14:37] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-5/6] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:echo_shard, minecraft:iron_block, minecraft:copper_block, minecraft:grindstone, minecraft:copper_block, minecraft:redstone, minecraft:diamond, minecraft:redstone]
+[00:14:39] [Render thread/INFO]: CV_TEST DO request unsealerRecipe -5 ,,,diamond_block,,echo_shard,,,
+[00:14:40] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-5/7] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:echo_shard]
+[00:14:41] [Render thread/INFO]: CV_TEST DO request toggleRecipe -5
+[00:14:41] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:42] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:42] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:42] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:42] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:42] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:44] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/8] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
+[00:14:45] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/9] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
+[00:14:46] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,amethyst_block,,,
+[00:14:47] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/10] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
+[00:14:49] [Render thread/INFO]: CV_TEST DO request engraverRecipe 0 ,,,jukebox,emerald,,,redstone,
+[00:14:49] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/11] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
+[00:14:52] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:52] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:54] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/10] count=1 shape=3x1 grid=[minecraft:diamond_block, -, minecraft:amethyst_block]
+[00:14:54] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/11] count=1 shape=2x2 grid=[minecraft:jukebox, minecraft:emerald, -, minecraft:redstone]
+[00:14:55] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 resin_clump,obsidian,resin_clump,obsidian,amethyst_shard,obsidian,resin_clump,obsidian,resin_clump
+[00:14:56] [Render thread/INFO]: CV_TEST DO request engraverRecipe 0 iron_block,diamond,iron_block,copper_block,jukebox,copper_block,redstone,comparator,redstone
+[00:14:57] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/0/8] count=1 shape=3x3 grid=[minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:amethyst_shard, minecraft:obsidian, minecraft:resin_clump, minecraft:obsidian, minecraft:resin_clump]
+[00:14:57] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/-1/9] count=1 shape=3x3 grid=[minecraft:iron_block, minecraft:diamond, minecraft:iron_block, minecraft:copper_block, minecraft:jukebox, minecraft:copper_block, minecraft:redstone, minecraft:comparator, minecraft:redstone]
+[00:14:58] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:14:59] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/12] count=1 shape=3x3 grid=[minecraft:diamond_block, -, minecraft:diamond_block, -, cloudvinyl:blank_record, -, minecraft:diamond_block, -, minecraft:diamond_block]
+[00:15:00] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:15:01] [Render thread/INFO]: CV_TEST JEI recipes=[cloudvinyl:view/900001/13] count=1 shape=1x1 grid=[minecraft:amethyst_shard]
+[00:15:03] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:15:04] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:15:04] [Render thread/INFO]: CV_TEST JEI recipes=[] count=0
+[00:15:06] [Render thread/INFO]: CV_TEST tab=云胶唱片 size=8 slots=[c900001, c900003] displayed=8
+[00:15:06] [Render thread/INFO]: CV_TEST JEI all=[c900001, c900003] filtered=[c900001, c900003] visible=[c900001, c900003] displayed=true

@@ -1,113 +1,113 @@
-[cvsilibraryop-before]
-[04:27:17] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:17] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:17] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
-[04:27:25] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:25] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:25] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
-[04:27:26] [Render thread/INFO]: CV_TEST PASS recipe book via button
-[04:27:27] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:27] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:27] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=466 y=226 left=309 top=157 carried=false
-[04:27:28] [Render thread/INFO]: CV_TEST PASS recipe book via button
-[04:27:28] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:28] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:28] [Render thread/INFO]: CV_TEST launcher visible=false active=false x=389 y=226 left=232 top=157 carried=true
-[04:27:29] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:29] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:29] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
-[04:27:29] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:29] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:29] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
-[04:27:29] [Render thread/INFO]: CV_TEST PASS inventory launch via real press
-[04:27:31] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:31] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:31] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
-[04:27:32] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:32] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:32] [Render thread/INFO]: CV_TEST launcher visible=false active=false x=389 y=226 left=232 top=157 carried=false
-[04:27:33] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:33] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:33] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
-[04:27:36] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:36] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:36] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=209 y=186 left=222 top=172 carried=false
-[04:27:36] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:36] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:36] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=209 y=186 left=222 top=172 carried=false
-[04:27:38] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:38] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:38] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=49 y=66 left=62 top=52 carried=false
-[04:27:38] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:38] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:38] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=49 y=66 left=62 top=52 carried=false
-[04:27:38] [Render thread/INFO]: CV_TEST PASS inventory launch via real press
-[04:27:40] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:40] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:40] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=209 y=186 left=222 top=172 carried=false
-[04:27:40] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:40] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:40] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=209 y=186 left=222 top=172 carried=false
-[04:27:40] [Render thread/INFO]: CV_TEST PASS inventory launch via real press
-[04:27:41] [Render thread/INFO]: CV_TEST PASS pointer favorite at 555,265
-[04:27:41] [Render thread/INFO]: CV_TEST PASS pointer like.1 at 409,188
-[04:27:43] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,226
-[04:27:47] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,250
-[04:27:48] [Render thread/INFO]: CV_TEST PASS pointer tab.HOT at 71,123
-[04:27:49] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:27:49] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:27:49] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:27:50] [Render thread/INFO]: CV_TEST PASS pointer tab.NEW at 71,147
-[04:27:51] [Render thread/INFO]: CV_TEST PASS pointer tab.PLAYLISTS at 71,195
-[04:27:56] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,226
-[04:28:03] [Render thread/INFO]: CV_TEST PASS pointer tab.HOT at 71,123
-[04:28:04] [Render thread/INFO]: CV_TEST PASS pointer enqueue at 600,265
-[04:28:04] [Render thread/INFO]: CV_TEST PASS pointer tab.NEW at 71,147
-[04:28:05] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900005
-[04:28:05] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005
-[04:28:05] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005
-[04:28:08] [Render thread/INFO]: CV_TEST PASS pointer queue at 507,397
-[04:28:11] [Render thread/INFO]: CV_TEST PASS pointer menu.remove at 342,313
-[04:28:12] [Render thread/INFO]: CV_TEST PASS pointer clearList at 378,127
-[04:28:13] [Render thread/INFO]: CV_TEST PASS pointer clearList at 378,127
-[04:28:14] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,250
-[04:28:16] [Render thread/INFO]: CV_TEST PASS pointer more.1 at 431,188
-[04:28:18] [Render thread/INFO]: CV_TEST PASS pointer history at 225,265
-[04:28:19] [Render thread/INFO]: CV_TEST PASS pointer tab.HOT at 71,123
-[04:28:20] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900004
-[04:28:20] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900004
-[04:28:20] [/INFO]: CV_TEST HTTP /signal/900004 200 id=900004
-[04:28:21] [Render thread/INFO]: CV_TEST PASS pointer history at 225,265
-[04:28:22] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,250
-[04:28:23] [Render thread/INFO]: CV_TEST PASS pointer clearList at 416,127
-[04:28:25] [Render thread/INFO]: CV_TEST PASS pointer clearList at 416,127
-[04:28:32] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,231
-[04:28:49] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003
-[04:28:49] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
-[04:28:50] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
+[fcorelibraryop-before]
+[00:27:02] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:02] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:02] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
+[00:27:10] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:10] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:10] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
+[00:27:11] [Render thread/INFO]: CV_TEST PASS recipe book via button
+[00:27:12] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:12] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:12] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=466 y=226 left=309 top=157 carried=false
+[00:27:13] [Render thread/INFO]: CV_TEST PASS recipe book via button
+[00:27:13] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:13] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:13] [Render thread/INFO]: CV_TEST launcher visible=false active=false x=389 y=226 left=232 top=157 carried=true
+[00:27:13] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:13] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:13] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
+[00:27:13] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:13] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:13] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
+[00:27:13] [Render thread/INFO]: CV_TEST PASS inventory launch via real press
+[00:27:16] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:16] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:16] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
+[00:27:17] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:17] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:17] [Render thread/INFO]: CV_TEST launcher visible=false active=false x=389 y=226 left=232 top=157 carried=false
+[00:27:18] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:18] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:18] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=389 y=226 left=232 top=157 carried=false
+[00:27:21] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:21] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:21] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=209 y=186 left=222 top=172 carried=false
+[00:27:21] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:21] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:21] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=209 y=186 left=222 top=172 carried=false
+[00:27:23] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:23] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:23] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=49 y=66 left=62 top=52 carried=false
+[00:27:23] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:23] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:23] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=49 y=66 left=62 top=52 carried=false
+[00:27:23] [Render thread/INFO]: CV_TEST PASS inventory launch via real press
+[00:27:24] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:24] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:24] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=209 y=186 left=222 top=172 carried=false
+[00:27:24] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:24] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:24] [Render thread/INFO]: CV_TEST launcher visible=true active=true x=209 y=186 left=222 top=172 carried=false
+[00:27:24] [Render thread/INFO]: CV_TEST PASS inventory launch via real press
+[00:27:25] [Render thread/INFO]: CV_TEST PASS pointer favorite at 555,265
+[00:27:25] [Render thread/INFO]: CV_TEST PASS pointer like.1 at 409,188
+[00:27:27] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,234
+[00:27:31] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,255
+[00:27:31] [Render thread/INFO]: CV_TEST PASS pointer tab.HOT at 71,122
+[00:27:32] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=24326762
+[00:27:32] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=24326791
+[00:27:32] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=24326796
+[00:27:34] [Render thread/INFO]: CV_TEST PASS pointer tab.NEW at 71,143
+[00:27:34] [Render thread/INFO]: CV_TEST PASS pointer tab.PLAYLISTS at 71,185
+[00:27:38] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,234
+[00:27:43] [Render thread/INFO]: CV_TEST PASS pointer tab.HOT at 71,122
+[00:27:44] [Render thread/INFO]: CV_TEST PASS pointer enqueue at 600,265
+[00:27:44] [Render thread/INFO]: CV_TEST PASS pointer tab.NEW at 71,143
+[00:27:44] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900005 at=24339294
+[00:27:44] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=24339298
+[00:27:44] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005 at=24339304
+[00:27:48] [Render thread/INFO]: CV_TEST PASS pointer queue at 507,397
+[00:27:52] [Render thread/INFO]: CV_TEST PASS pointer menu.remove at 342,313
+[00:27:52] [Render thread/INFO]: CV_TEST PASS pointer clearList at 378,127
+[00:27:53] [Render thread/INFO]: CV_TEST PASS pointer clearList at 378,127
+[00:27:53] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,255
+[00:27:55] [Render thread/INFO]: CV_TEST PASS pointer more.1 at 431,188
+[00:27:56] [Render thread/INFO]: CV_TEST PASS pointer history at 225,250
+[00:27:57] [Render thread/INFO]: CV_TEST PASS pointer tab.HOT at 71,122
+[00:27:57] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900004 at=24352299
+[00:27:57] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900004 at=24352304
+[00:27:57] [/INFO]: CV_TEST HTTP /signal/900004 200 id=900004 at=24352308
+[00:27:59] [Render thread/INFO]: CV_TEST PASS pointer history at 225,250
+[00:28:00] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,255
+[00:28:00] [Render thread/INFO]: CV_TEST PASS pointer clearList at 416,127
+[00:28:02] [Render thread/INFO]: CV_TEST PASS pointer clearList at 416,127
+[00:28:08] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,256
+[00:28:27] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=24382162
+[00:28:27] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=24382164
+[00:28:27] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=24382217
 
-[cvsilibraryguest]
-[04:27:17] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:17] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:17] [Render thread/INFO]: CV_TEST launcher visible=false active=false x=389 y=226 left=232 top=157 carried=false
-[04:27:36] [Render thread/INFO]: CV_TEST PASS one inventory launcher
-[04:27:36] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
-[04:27:36] [Render thread/INFO]: CV_TEST launcher visible=false active=false x=209 y=186 left=222 top=172 carried=false
-[04:28:33] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,231
-[04:28:34] [Render thread/INFO]: CV_TEST PASS pointer tab.HOT at 71,124
-[04:28:34] [Render thread/INFO]: CV_TEST PASS pointer like.4 at 409,284
-[04:28:35] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002
-[04:28:35] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002
-[04:28:35] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002
-[04:28:36] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,256
-[04:28:38] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,231
-[04:28:49] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003
-[04:28:49] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003
-[04:28:50] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003
+[fcorelibraryguest]
+[00:27:02] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:02] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:02] [Render thread/INFO]: CV_TEST launcher visible=false active=false x=389 y=226 left=232 top=157 carried=false
+[00:27:21] [Render thread/INFO]: CV_TEST PASS one inventory launcher
+[00:27:21] [Render thread/INFO]: CV_TEST PASS launcher clear of active slots
+[00:27:21] [Render thread/INFO]: CV_TEST launcher visible=false active=false x=209 y=186 left=222 top=172 carried=false
+[00:28:10] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,256
+[00:28:10] [Render thread/INFO]: CV_TEST PASS pointer tab.HOT at 71,124
+[00:28:11] [Render thread/INFO]: CV_TEST PASS pointer like.4 at 409,284
+[00:28:11] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=24366021
+[00:28:11] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=24366063
+[00:28:11] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=24366068
+[00:28:13] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,281
+[00:28:15] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,256
+[00:28:27] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=24382167
+[00:28:27] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=24382170
+[00:28:27] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=24382229
 
-[cvsilibraryop]
-[04:29:24] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,250
-[04:29:24] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,226
-[04:29:37] [Render thread/INFO]: CV_TEST PASS pointer menu.like at 193,137
-[04:29:38] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 35,126
-[04:29:38] [Render thread/INFO]: CV_TEST PASS pointer more.0 at 190,94
+[fcorelibraryop]
+[00:28:50] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 71,255
+[00:28:51] [Render thread/INFO]: CV_TEST PASS pointer tab.FAVORITES at 71,234
+[00:29:03] [Render thread/INFO]: CV_TEST PASS pointer menu.like at 193,137
+[00:29:04] [Render thread/INFO]: CV_TEST PASS pointer tab.RECENT at 35,129
+[00:29:04] [Render thread/INFO]: CV_TEST PASS pointer more.0 at 190,94

@@ -16,6 +16,7 @@ final class VoxelRay {
     private int boxX,boxY,boxZ;
     int x,y,z,face,material,layers;
     double hitX,hitY,hitZ,thickness,liquidMetres;
+    double knownFraction;
     float foliage,absorption,depth,colour,amount;
     private int previousType;
     AcousticMaterial first;
@@ -74,6 +75,7 @@ final class VoxelRay {
     /** -1 missing, 0 no solid hit, otherwise first reflector. Transmission
      * integrates all crossed media up to the source. */
     int cast(Surface world,double ax,double ay,double az,double bx,double by,double bz,boolean transmission) {
+        knownFraction=0;
         double dx=bx-ax,dy=by-ay,dz=bz-az;
         int ix=(int)Math.floor(ax),iy=(int)Math.floor(ay),iz=(int)Math.floor(az);
         int sx=dx<0?-1:1,sy=dy<0?-1:1,sz=dz<0?-1:1;
@@ -88,11 +90,11 @@ final class VoxelRay {
         material=layers=0;previousType=-1;
         thickness=liquidMetres=solidEnd=fluidEnd=foliage=depth=absorption=amount=colour=0;
         first=fluid=UNTAGGED;
-        for (int step=0;step<144;step++) {
+        for (int step=0;step<232;step++) {
             double stop=Math.min(1,Math.min(tx,Math.min(ty,tz)));
             if (stop-start>EPS && (ix!=boxX || iy!=boxY || iz!=boxZ)) {
                 int surface=world.at(ix,iy,iz);
-                if (surface<0) return -1;
+                if (surface<0) {knownFraction=start; return -1;}
                 if (surface>0) {
                     if (length==0) length=Math.sqrt(dx*dx+dy*dy+dz*dz);
                     AcousticMaterial value=AcousticMaterial.of(surface);

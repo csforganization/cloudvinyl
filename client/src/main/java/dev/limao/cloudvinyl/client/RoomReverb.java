@@ -130,16 +130,50 @@ final class RoomReverb {
         }
     }
 
-    // Delay taps are never swept (which would pitch-shift the music).
-    // Crossfade two sets of fixed offsets in the same private history buffer.
-    private record Taps(int a,int b,int c,int d,int e,int pre,Pattern p) {
-        Taps(int hz,Pattern p) {
-            this(frames(hz,p.a),frames(hz,p.b),frames(hz,p.c),frames(hz,p.d),
-                frames(hz,p.e),frames(hz,p.pre),p);
+    // Shared by the Java and SIMD processors. An arrival through an opening
+    // carries its own gain with wet=1, while a direct arrival uses the room
+    // send. Fade the actual gains, never two separately varying factors.
+    static final class Returns {
+        private final int fade;
+        private int left;
+        private Profile selected;
+        private boolean deferred;
+        float wet,tail;
+        Returns(int hz) {fade=frames(hz,88);}
+        boolean due() {return deferred && left==0;}
+        boolean configure(Profile p) {
+            wet=p.wet>0?1:0;
+            tail=p.pattern.tail*p.wet;
+            // A short OpenAL page may finish partway through the 88 ms
+            // fade. Keep both fixed tap banks until the last audible sample
+            // of the older bank. The newest target wins at the next boundary.
+            deferred=p.wet>0 && selected!=null && (selected.wet!=p.wet || !selected.pattern.equals(p.pattern));
+            if (selected!=null && (!deferred || left>0)) return false;
+            selected=p;
+            deferred=false;
+            return true;
+        }
+        void advance(int count,boolean started) {
+            if (started) left=fade;
+            left=Math.max(0,left-count);
+        }
+    }
+
+    // Keep two fixed delay banks for the life of a cursor. Sliding a delay
+    // would pitch-shift music, allocating a bank per retarget causes churn.
+    private static final class Taps {
+        int a,b,c,d,e,pre;
+        float g1,g2,g3,g4,g5;
+        void set(int hz,Profile target) {
+            var p=target.pattern;
+            a=frames(hz,p.a);b=frames(hz,p.b);c=frames(hz,p.c);
+            d=frames(hz,p.d);e=frames(hz,p.e);pre=frames(hz,p.pre);
+            g1=p.g1*target.wet;g2=p.g2*target.wet;g3=p.g3*target.wet;
+            g4=p.g4*target.wet;g5=p.g5*target.wet;
         }
         float reflection(float[] ring,int i,int mask) {
-            return ring[(i-a)&mask]*p.g1+ring[(i-b)&mask]*p.g2+ring[(i-c)&mask]*p.g3+
-                ring[(i-d)&mask]*p.g4+ring[(i-e)&mask]*p.g5;
+            return ring[(i-a)&mask]*g1+ring[(i-b)&mask]*g2+ring[(i-c)&mask]*g3+
+                ring[(i-d)&mask]*g4+ring[(i-e)&mask]*g5;
         }
     }
 
@@ -160,7 +194,8 @@ final class RoomReverb {
     private final float step;
     private float directGain,directPass;
     private float wet,water,low1,low2,tone,pass,tail,blend=1;
-    private Taps current,previous;
+    private final Returns returns;
+    private Taps current=new Taps(),previous=new Taps();
     private Profile active;
     private Field field;
 
@@ -174,8 +209,10 @@ final class RoomReverb {
         if (directGain<1) water=target.immersion;
         step=1f/frames(hz,88);
         pass=alpha(hz,target.toneHz);
-        tail=target.pattern.tail;
-        current=new Taps(hz,target.pattern);
+        returns=new Returns(hz);
+        returns.configure(target);
+        tail=returns.tail;
+        current.set(hz,target);
         active=target;
         if (tail>0) field=new Field(hz,target);
     }
@@ -183,13 +220,15 @@ final class RoomReverb {
     /** Process just the written prefix. Release an inaudible filter after fading to bypass. */
     boolean process(ByteBuffer pcm,Profile target) {
         if (!target.active() && wet==0 && water==0 && directGain==1) return false;
-        if (!active.equals(target)) {
-            if (target.wet>0 && !current.p.equals(target.pattern)) {
-                previous=current;
-                current=new Taps(hz,target.pattern);
+        boolean changed=false;
+        if (!active.equals(target) || returns.due()) {
+            changed=returns.configure(target);
+            if (changed) {
+                var swap=previous;previous=current;current=swap;
+                current.set(hz,target);
                 blend=0;
             }
-            if (field==null && target.pattern.tail>0) field=new Field(hz,target);
+            if (field==null && returns.tail>0) field=new Field(hz,target);
             if (field!=null && target.wet>0) field.configure(target);
             active=target;
         }
@@ -197,7 +236,9 @@ final class RoomReverb {
         final float aimPass=alpha(hz,target.toneHz);
         final float aimDirect=alpha(hz,target.directHz);
         final float slew=step*4;
+        final float aimWet=returns.wet,aimTail=returns.tail;
         final boolean sealed=wet==0 && target.wet==0;
+        returns.advance(pcm.position()/2,changed);
         for (int i=0,end=pcm.position()-1;i<end;i+=2) {
             water+=(target.immersion-water)*slew;
             directGain+=(target.directGain-directGain)*slew;
@@ -217,9 +258,9 @@ final class RoomReverb {
                 pcm.putShort(i,(short)Math.clamp(Math.round(direct),Short.MIN_VALUE,Short.MAX_VALUE));
                 continue;
             }
-            wet+=(target.wet-wet)*slew;
+            wet+=(aimWet-wet)*slew;
             pass+=(aimPass-pass)*slew;
-            tail+=(target.pattern.tail-tail)*slew;
+            tail+=(aimTail-tail)*slew;
             tone+=(input-tone)*pass+1e-18f;
             cursor=(cursor+1)&mask;
             ring[cursor]=tone;
@@ -237,7 +278,7 @@ final class RoomReverb {
             pcm.putShort(i,(short)Math.clamp(mixed,Short.MIN_VALUE,Short.MAX_VALUE));
         }
         if (target.immersion==0 && water<.0001f) water=low1=low2=0;
-        if (target.pattern.tail==0 && tail<.0001f) { field=null;tail=0; }
+        if (aimTail==0 && tail<.0001f) { field=null;tail=0; }
         if (target.directGain==1 && directGain>.9998f) directGain=1;
         if (target.wet==0 && wet<.0001f) {wet=tone=tail=0;field=null;}
         return target.active() || wet!=0 || water!=0 || directGain!=1;

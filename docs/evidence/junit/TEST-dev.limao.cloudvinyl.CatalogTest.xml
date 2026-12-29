@@ -1,17 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.CatalogTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:48.248Z" time="0.675">
+<testsuite name="dev.limao.cloudvinyl.CatalogTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:46:10.313Z" time="0.048">
   <properties />
-  <testcase name="defaultsAndAllowDeny()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.05" />
-  <testcase name="inactiveChangesStayPrivateUntilEnabledAndTriggerLiveUpdatesAfterwards()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.027" />
-  <testcase name="standardStationChangesPersistAndReachGuestsWithoutChangingRecipes()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.527" />
-  <testcase name="sizeDoesNotMultiplyDropRate()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.036" />
-  <testcase name="invalidConfigurationIsRejected()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.005" />
-  <testcase name="missingRecipeKeysInOlderFilesPreserveTheOriginalMaterials()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
-  <testcase name="oldAndNewServersRequireSeparateOptInsForStandardDiscs()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
-  <testcase name="reverbDefaultsOnAndServerPolicyIsIndependentOfTheCollectorTexture()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.002" />
+  <testcase name="blankTuningIsOptOutWithSeparateStandardAndRecipeSwitches()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.009" />
+  <testcase name="defaultsAndAllowDeny()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
+  <testcase name="inactiveChangesStayPrivateUntilEnabledAndTriggerLiveUpdatesAfterwards()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
+  <testcase name="spotlightRangeDefaultsTo32AndKeepsExplicitServerSettings()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.003" />
+  <testcase name="standardStationChangesPersistAndReachGuestsWithoutChangingRecipes()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.003" />
+  <testcase name="sizeDoesNotMultiplyDropRate()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.022" />
+  <testcase name="invalidConfigurationIsRejected()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.002" />
+  <testcase name="missingRecipeKeysInOlderFilesPreserveTheOriginalMaterials()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.0" />
+  <testcase name="oldAndNewServersRequireSeparateOptInsForStandardDiscs()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.0" />
+  <testcase name="reverbDefaultsOnAndServerPolicyIsIndependentOfTheCollectorTexture()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
   <testcase name="recipeActionsPreserveEmptyCellsAndDoNotEnableTheGlobalSwitch()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
   <testcase name="oldRecipeSwitchIsOnlyAFallbackAndEveryTableIsIndependent()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
-  <testcase name="collectorLookIsPublicAndIndependentOfCraftingAndEngraving()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
+  <testcase name="oldAndNewStagesSwayWithPlayersAndBroadcastIndependentOperatorChanges()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
+  <testcase name="collectorLookIsPublicAndIndependentOfCraftingAndEngraving()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.0" />
   <testcase name="categoriesExcludeUnrelatedSources()" classname="dev.limao.cloudvinyl.CatalogTest" time="0.001" />
   <system-out />
   <system-err />

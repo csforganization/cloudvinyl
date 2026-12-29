@@ -1,0 +1,149 @@
+{
+  "result": "pass",
+  "version": "1.0.4+mc26.2",
+  "artifact": "CloudVinyl-Client-1.0.4+mc26.2.jar",
+  "jarSha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "method": "Each native library was cross-compiled from client/src/main/native/reverb.c with tools/build_native.py. Rebuilt bytes were compared against source-tree resources and final client JAR entries. The real JAR libraries were statically inspected. The generated Java registry and the hashes in the packaged NativeBinaries class were checked.",
+  "toolchain": {
+    "clang": "clang version 23.1.5",
+    "lld": "LLD 23.1.5 (compatible with GNU linkers)",
+    "javac": "javac 25.0.5.1.6"
+  },
+  "inputsSha256": {
+    "client/src/main/native/reverb.c": "3b87c5dd1f0a074bd03881d0e2a315494c892ada3163f29290a4ccede59b4436",
+    "tools/build_native.py": "596c5d2c094296095653ed92648c99abd55dd387111eb48929fe9f86371be40d",
+    "client/src/main/java/dev/limao/cloudvinyl/client/NativeBinaries.java": "0536a86fe0d315016ef5f00f8ba87846515381fae6982bb977e3b690e23179fb"
+  },
+  "limits": "Rebuild and binary checks cover eight libraries. Runtime coverage is reported separately. macOS dylibs were checked statically only. Loading on macOS, OS policy and code signing acceptance are untested.",
+  "checks": {
+    "linux-x86_64": {
+      "file": "linux-x86_64.so",
+      "target": "x86_64-linux-gnu",
+      "jarEntrySha256": "7f581fbd0d004a906d27e7d7668e473e181d774e1e6057a2045cd35dd744dc60",
+      "rebuiltSha256": "7f581fbd0d004a906d27e7d7668e473e181d774e1e6057a2045cd35dd744dc60",
+      "resourceSha256": "7f581fbd0d004a906d27e7d7668e473e181d774e1e6057a2045cd35dd744dc60",
+      "bytesIdentical": true,
+      "registryHashPresent": true,
+      "size": 14304,
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2",
+      "execution": "see native-cross.json"
+    },
+    "linux-x86": {
+      "file": "linux-x86.so",
+      "target": "i686-linux-gnu",
+      "jarEntrySha256": "a35a253024e7a754bb79101e387eb38b09c2bba4622e6926fd50570635e88733",
+      "rebuiltSha256": "a35a253024e7a754bb79101e387eb38b09c2bba4622e6926fd50570635e88733",
+      "resourceSha256": "a35a253024e7a754bb79101e387eb38b09c2bba4622e6926fd50570635e88733",
+      "bytesIdentical": true,
+      "registryHashPresent": true,
+      "size": 14496,
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2",
+      "execution": "see native-cross.json"
+    },
+    "linux-arm64": {
+      "file": "linux-arm64.so",
+      "target": "aarch64-linux-gnu",
+      "jarEntrySha256": "67f45eac49812149417fc75047e8a913a30c831a74686b5cba814c22a5b7d808",
+      "rebuiltSha256": "67f45eac49812149417fc75047e8a913a30c831a74686b5cba814c22a5b7d808",
+      "resourceSha256": "67f45eac49812149417fc75047e8a913a30c831a74686b5cba814c22a5b7d808",
+      "bytesIdentical": true,
+      "registryHashPresent": true,
+      "size": 7624,
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "NEON",
+      "execution": "see native-cross.json"
+    },
+    "android-arm64": {
+      "file": "android-arm64.so",
+      "target": "aarch64-linux-android24",
+      "jarEntrySha256": "2ba7ade1ad89a5b6d8bcf2f3a589760b89de9cef0909f19f31423c374e1090f3",
+      "rebuiltSha256": "2ba7ade1ad89a5b6d8bcf2f3a589760b89de9cef0909f19f31423c374e1090f3",
+      "resourceSha256": "2ba7ade1ad89a5b6d8bcf2f3a589760b89de9cef0909f19f31423c374e1090f3",
+      "bytesIdentical": true,
+      "registryHashPresent": true,
+      "size": 7624,
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "NEON",
+      "execution": "see native-cross.json"
+    },
+    "windows-x86_64": {
+      "file": "windows-x86_64.dll",
+      "target": "x86_64-pc-windows-msvc",
+      "jarEntrySha256": "c1adb9731cf1eef7c3964c56dbf077a2bf19d7b612bf8cb6f65357d22c15b725",
+      "rebuiltSha256": "c1adb9731cf1eef7c3964c56dbf077a2bf19d7b612bf8cb6f65357d22c15b725",
+      "resourceSha256": "c1adb9731cf1eef7c3964c56dbf077a2bf19d7b612bf8cb6f65357d22c15b725",
+      "bytesIdentical": true,
+      "registryHashPresent": true,
+      "size": 14336,
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2",
+      "execution": "see native-cross.json"
+    },
+    "windows-x86": {
+      "file": "windows-x86.dll",
+      "target": "i686-pc-windows-msvc",
+      "jarEntrySha256": "99270cee55c56ec7f459a200e8b3d03d7ba485e54b141e21b24355b8abb1b0fd",
+      "rebuiltSha256": "99270cee55c56ec7f459a200e8b3d03d7ba485e54b141e21b24355b8abb1b0fd",
+      "resourceSha256": "99270cee55c56ec7f459a200e8b3d03d7ba485e54b141e21b24355b8abb1b0fd",
+      "bytesIdentical": true,
+      "registryHashPresent": true,
+      "size": 14336,
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2",
+      "execution": "see native-cross.json"
+    },
+    "macos-x86_64": {
+      "file": "macos-x86_64.dylib",
+      "target": "x86_64-apple-macos10.15",
+      "jarEntrySha256": "d54981a6548ad1a7e9be88220f945dfbcedb6d738fc69806eb78d69b30cf7e5f",
+      "rebuiltSha256": "d54981a6548ad1a7e9be88220f945dfbcedb6d738fc69806eb78d69b30cf7e5f",
+      "resourceSha256": "d54981a6548ad1a7e9be88220f945dfbcedb6d738fc69806eb78d69b30cf7e5f",
+      "bytesIdentical": true,
+      "registryHashPresent": true,
+      "size": 17040,
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "SSE2 + AVX2",
+      "execution": "static only"
+    },
+    "macos-arm64": {
+      "file": "macos-arm64.dylib",
+      "target": "arm64-apple-macos11",
+      "jarEntrySha256": "d7e33c7dea56371c8081f453ddeceb325f4c8f0d4cb0d69461345e4eec217699",
+      "rebuiltSha256": "d7e33c7dea56371c8081f453ddeceb325f4c8f0d4cb0d69461345e4eec217699",
+      "resourceSha256": "d7e33c7dea56371c8081f453ddeceb325f4c8f0d4cb0d69461345e4eec217699",
+      "bytesIdentical": true,
+      "registryHashPresent": true,
+      "size": 17008,
+      "exports": [
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_probe",
+        "Java_dev_limao_cloudvinyl_client_NativeReverb_render"
+      ],
+      "isa": "NEON",
+      "execution": "static only"
+    }
+  },
+  "identicalLibraries": 8
+}

@@ -5,10 +5,7 @@
   "mixins": [
     "JukeboxMixin",
     "VillagerMixin",
-    "JukeboxUseMixin",
-    "LockedExplosionMixin",
-    "LockedChunkMixin",
-    "LockedDestroyMixin"
+    "JukeboxUseMixin"
   ],
   "injectors": {
     "defaultRequire": 1

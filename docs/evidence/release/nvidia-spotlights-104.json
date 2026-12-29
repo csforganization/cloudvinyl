@@ -1,0 +1,490 @@
+{
+  "version": "1.0.4+mc26.2",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "environment": "Linux x86_64, Minecraft 26.2, Fabric Loader 0.20.1, Fabric API 0.161.2+26.2, 1280 × 800, isolated Xvfb and dedicated loopback server, synthetic test audio",
+  "notes": [
+    "显卡信息从每轮客户端渲染设备日志读取，独立核对测试输入、已加载 JAR 及有 SHA 记录的全部截图。",
+    "四元统计值依次为最小值、中位数、P95、最大值。截图摘要为截图名升序，逐行拼接无扩展名、空格、SHA-256 与换行，再取 SHA-256。",
+    "灯头间隙仅表示头罩外至第一处强光的距离下界，超过 20 像素计为脱离。模型中心用墙面或地面的两块海晶灯定位。",
+    "独立光轴估算仅使用灯心离画面中轴至少 135 像素的非冲刺帧。在距灯心 68 至 134 像素的 12 条竖剖面，拟合亮度上半区的加权中心，外推回灯口，统计与海晶灯定位的垂直像素差。该数值包含定位与透视估算误差。",
+    "投影常规检测覆盖中心 280×165 像素。间隙洞另计，仅测试石砖俯视。背景透明度数据取关灯作对照后的红通道增量相对于干燥场景的比例。",
+    "64 灯基准为真实客户端内 CPU 几何重放，每模式预热后四次各 240 帧，汇总取四次统计值的中位数。数据不代表完整 GPU 帧耗时。",
+    "整合包场景使用隔离模组快照与原创 OpenYSM 测试模型，加载 Vitrail 但未启用外部光影。光影场景单独使用 Vitrail、Sodium 与 ComplementaryReimagined_r5.10.1，地面测试另加发光运动地胶。",
+    "光斑补充检查使用 580×430 俯视及 580×328 侧视区域，侧视去除材质交界，排除实际洞口与近邻，3×3 中值后同时评估亮度升高和降低。",
+    "实景 64 灯配 64 只羊，每种状态取 14 个观察值，FPS 和 frameNs 为客户端探针采样，受显示、游戏帧率限制及系统负载影响。"
+  ],
+  "totalScreenshots": 528,
+  "runs": {
+    "fnvaanchor.json": {
+      "jsonSha256": "e7a770a5f082e978ecfa59b089aeb00f44341ccfcd5dc781882e64932fab66cb",
+      "screenshots": 172,
+      "screenshotSetSha256": "a957a6f4c246a9ec9621cdb5b30a15b81c87d40d58bec9a3c7d342be2b914b1f",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "axisFit": {
+        "samples": 55,
+        "absoluteVerticalPx": [
+          0.042,
+          0.345,
+          1.1808,
+          1.426
+        ]
+      },
+      "alignment": {
+        "cases": [
+          "both",
+          "bobOnly",
+          "danceOnly",
+          "sprint",
+          "sprintControl"
+        ],
+        "detached": 0,
+        "gapPx": [
+          0.0,
+          0.01,
+          0.03,
+          0.06
+        ],
+        "nearRatio": [
+          0.99,
+          1.01,
+          1.03,
+          1.03
+        ]
+      }
+    },
+    "fnvbstagebench.json": {
+      "jsonSha256": "9db6d4acebf043e4cab3a7904e5ad4d3d40c5904512957f8ea4cb123dda09c2c",
+      "screenshots": 0,
+      "screenshotSetSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "replayCPU": {
+        "off": {
+          "medianUs": 135.564,
+          "p95Us": 158.31,
+          "meanBytes": 10240.6
+        },
+        "analytic": {
+          "medianUs": 441.5845,
+          "p95Us": 588.7645,
+          "meanBytes": 61408.1
+        },
+        "layered": {
+          "medianUs": 639.9190000000001,
+          "p95Us": 894.8444999999999,
+          "meanBytes": 58487.2
+        },
+        "floor": {
+          "medianUs": 303.485,
+          "p95Us": 484.31100000000004,
+          "meanBytes": 63456.1
+        },
+        "fixed": {
+          "medianUs": 235.22050000000002,
+          "p95Us": 293.3805,
+          "meanBytes": 31178.0
+        },
+        "fixed-calm": {
+          "medianUs": 159.678,
+          "p95Us": 234.5795,
+          "meanBytes": 18271.9
+        }
+      }
+    },
+    "fnvccourt.json": {
+      "jsonSha256": "594cc7b6a58c408cc86ccfa9353a2c13b822b2f28392e14e330b1861e106db59",
+      "screenshots": 54,
+      "screenshotSetSha256": "f8a155a7d7e173bf64c7ed52f85550f8b8c43ed61ace63ae89e88175f01b82dc",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "mods": {
+        "ballsports-liequan": "1.0.7-beta.1",
+        "sodium": "0.9.2+mc26.2",
+        "vitrail": "0.13.0-beta"
+      },
+      "improvedTransparency": false,
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "surface": {
+        "cases": 18,
+        "flatMaxEdge": 7,
+        "flatEdgesOver9": 0,
+        "outsideLossOver9": 0,
+        "outsideMeanChangeMax": 0.956,
+        "minPitDrop": 44.25,
+        "gapDrop": {
+          "bricks-gap-top-analytic": 49.41,
+          "bricks-gap-top-layered": 51.1
+        }
+      },
+      "extendedArea": {
+        "cases": 18,
+        "flatMedianEdgesOver9": 0,
+        "pitMedianEdgesOver9": 0,
+        "outsideAbsDeltaOver9": 0,
+        "maxOutsideAbsDelta": 8
+      }
+    },
+    "fnvfstage.json": {
+      "jsonSha256": "6ad4d620be734e9acd77dc56f391a59112d033d21440f0ffd9707958fac23e8d",
+      "screenshots": 40,
+      "screenshotSetSha256": "fc2129ddd6e3661a6f4038a030db525d915280be26900cd8746be48c059af562",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "mods": {
+        "dynamic_fps": "3.11.11",
+        "fabric-api": "0.161.2+26.2",
+        "ftbquests": "26.2.0.10",
+        "jade": "26.2.11+fabric",
+        "jei": "30.48.0.244",
+        "meshelium": "1.6.2+mc26.2",
+        "modmenu": "20.0.5",
+        "openysm_showcase_client": "1.2.6+mc26.2",
+        "openysm_showcase_core": "1.0.0-dev.30",
+        "sodium": "0.9.2+mc26.2",
+        "sounds": "2.7.1",
+        "vitrail": "0.13.0-beta",
+        "zstdnet": "1.4.2-m2.6"
+      },
+      "requests": {
+        "/api/v3/song/detail": 2,
+        "/api/song/enhance/player/url": 2,
+        "/signal/900001": 1,
+        "/signal/900002": 1
+      },
+      "checks": [
+        "OpenYSM HUD mannequin visibly sways, compresses and rebounds with stable feet",
+        "Default sway goes both ways and stays in phase for the player and sheep without rotating the view",
+        "One decoder drives eight lamps, actors compress and rebound, first-person camera moves",
+        "One complete forward rotation crosses 360 degrees without reversing or turning the first-person view",
+        "Local mode, player participation and ±10 ms calibration persist and restore independently",
+        "OpenYSM loaded the local test avatar during third-person playback",
+        "Six-way fixture cycles modes and a solid ceiling intercepts the fixed light",
+        "Live OP defaults and player permission are applied, saved and restored during playback",
+        "Lamp body light adjustable 5 to 4 to 5 to 0 without stopping the moving beam",
+        "Jade displays 32 blocks by default. Live radius changes to 3 and back to 32, dancing and lights switch independently",
+        "Replacement master changes the music and removal clears the stage"
+      ],
+      "hudHeight": [
+        51.0,
+        103.0,
+        118.6,
+        120.0
+      ],
+      "hudFoot": [
+        170.0,
+        170.0,
+        170.65,
+        171.0
+      ],
+      "fabricLoadedModules": 275
+    },
+    "fnvhpool.json": {
+      "jsonSha256": "cc2139414afaa33e830d8045c9c31314405f7c0d86111e85e03453e11c1fa877",
+      "screenshots": 30,
+      "screenshotSetSha256": "2d46224f1af1539d2c39f5c29779a2ab17809258885a4283d4148f7f90b51dd0",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "mods": {
+        "sodium": "0.9.2+mc26.2",
+        "vitrail": "0.13.0-beta"
+      },
+      "pack": {
+        "name": "ComplementaryReimagined_r5.10.1.zip",
+        "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928"
+      },
+      "improvedTransparency": false,
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "redTransmissionRatio": {
+        "analytic": {
+          "dry": 1.0,
+          "pond": 1.0004,
+          "window": 1.0007,
+          "stained": 1.0015,
+          "front": 0.5629,
+          "both": 0.563,
+          "edge": 0.8854,
+          "waterfront": 0.5646,
+          "wall": 0.0,
+          "restored": 1.0005
+        },
+        "layered": {
+          "dry": 1.0,
+          "pond": 1.0233,
+          "window": 1.0,
+          "stained": 1.0135,
+          "front": 0.5927,
+          "both": 0.6028,
+          "edge": 0.9104,
+          "waterfront": 0.6169,
+          "wall": 0.0,
+          "restored": 0.9992
+        }
+      }
+    },
+    "fnvlclouds.json": {
+      "jsonSha256": "f275f61feba0aa5611936559cbcb1d4eb25637b9fc15c556a3663ef1cd571ab5",
+      "screenshots": 9,
+      "screenshotSetSha256": "8ddab901b2b962f14c767d1a774170afd3c1dfdc23cc434b0b066e0e31fb9cff",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "cloudRatio": {
+        "analytic": {
+          "body": 1.0034,
+          "clearSide": 1.0075,
+          "cloudSide": 1.0069
+        },
+        "layered": {
+          "body": 0.9712,
+          "clearSide": 1.0,
+          "cloudSide": 0.9713
+        }
+      }
+    },
+    "fnvmmounts.json": {
+      "jsonSha256": "96f666f9b49d32f56b05c52e87bf33cb70d2ee83a7eed996cf42396fe7e8f2fe",
+      "screenshots": 120,
+      "screenshotSetSha256": "b38c602f295f6e4f50c8f7330117fc958599d312471a5f1316a6dc835c8af2fa",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "analytic": true,
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "axisFit": {
+        "samples": 64,
+        "absoluteVerticalPx": [
+          0.015,
+          0.5945,
+          1.8945,
+          3.15
+        ]
+      },
+      "alignment": {
+        "cases": [
+          "south",
+          "west",
+          "down",
+          "up"
+        ],
+        "detached": 0,
+        "gapPx": [
+          0.0,
+          0.01,
+          0.0405,
+          0.06
+        ],
+        "nearRatio": [
+          0.99,
+          1.01,
+          1.03,
+          1.03
+        ]
+      }
+    },
+    "fnvooptics.json": {
+      "jsonSha256": "3d0308b76704c74038ebaff02d2ecfdca8c9c8aef47867b735405417677043e9",
+      "screenshots": 19,
+      "screenshotSetSha256": "cffd15f7a1bfcece14c85592b2526348fe2ce6269e189dab87807a14f186ee3e",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "checks": [
+        "The volume and ground projection shaders are both active on Vulkan",
+        "Layered compatibility mode remains visible on Vulkan",
+        "A real light hits the floor through glass, stops at stone and recovers after removal",
+        "Projected light fades towards the rim, including under an external beacon override",
+        "Screenshot pixels show volume through glass, no shaft behind a foreground wall",
+        "64 lamps and 64 grounded entities use one feed, all lamps receive updates under a shared budget"
+      ],
+      "colors": {
+        "front": 52.2,
+        "glass": 13.8,
+        "opaque": 0.2,
+        "occluded": 0.0,
+        "visible": 53.2
+      },
+      "falloff": [
+        77.0,
+        43.5,
+        8.1,
+        1.0
+      ],
+      "render": {
+        "off": {
+          "fpsMedian": 24.0,
+          "sampleMeanMs": 5.194766928571428,
+          "sampleMedianMs": 4.7294405,
+          "oldestMs": 0
+        },
+        "compatible": {
+          "fpsMedian": 25.0,
+          "sampleMeanMs": 4.905755857142857,
+          "sampleMedianMs": 4.605027,
+          "oldestMs": 138
+        },
+        "analytic": {
+          "fpsMedian": 28.0,
+          "sampleMeanMs": 4.542169642857143,
+          "sampleMedianMs": 4.4666295,
+          "oldestMs": 132
+        },
+        "analytic-repeat": {
+          "fpsMedian": 28.0,
+          "sampleMeanMs": 3.5038986428571426,
+          "sampleMedianMs": 3.542236,
+          "oldestMs": 114
+        },
+        "compatible-repeat": {
+          "fpsMedian": 28.0,
+          "sampleMeanMs": 3.896026357142857,
+          "sampleMedianMs": 3.747132,
+          "oldestMs": 125
+        }
+      }
+    },
+    "fnvscourt.json": {
+      "jsonSha256": "25ccf9da379e653118e39afeb4eaf886d31b6ccd0b8407617615ab602b8c9106",
+      "screenshots": 54,
+      "screenshotSetSha256": "a715b059aa98e91d95f38069ec35504f22ce8675645b115816cb5e99a6e8320e",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "mods": {
+        "ballsports-liequan": "1.0.7-beta.1",
+        "sodium": "0.9.2+mc26.2",
+        "vitrail": "0.13.0-beta"
+      },
+      "pack": {
+        "name": "ComplementaryReimagined_r5.10.1.zip",
+        "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928"
+      },
+      "improvedTransparency": false,
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "surface": {
+        "cases": 18,
+        "flatMaxEdge": 14,
+        "flatEdgesOver9": 0,
+        "outsideLossOver9": 0,
+        "outsideMeanChangeMax": 1.034,
+        "minPitDrop": 42.73,
+        "gapDrop": {
+          "bricks-gap-top-analytic": 55.8,
+          "bricks-gap-top-layered": 50.81
+        }
+      },
+      "extendedArea": {
+        "cases": 18,
+        "flatMedianEdgesOver9": 0,
+        "pitMedianEdgesOver9": 0,
+        "outsideAbsDeltaOver9": 0,
+        "maxOutsideAbsDelta": 9
+      }
+    },
+    "fnvtpool.json": {
+      "jsonSha256": "d6b65f3c408025b0729a5a34facab32c66d41ecc683fd13f5bd8c9a1f9781bba",
+      "screenshots": 30,
+      "screenshotSetSha256": "8d3a8940a8ee60030fc397408054a693a854f789eed5a13e450fbc925f988cb6",
+      "graphicsDevice": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (NVIDIA)",
+      "backend": {
+        "api": "Vulkan",
+        "driver": "1.4.357 NVIDIA 620.73.04"
+      },
+      "mods": {},
+      "improvedTransparency": true,
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "redTransmissionRatio": {
+        "analytic": {
+          "dry": 1.0,
+          "pond": 0.9988,
+          "window": 0.9973,
+          "stained": 0.9975,
+          "front": 0.5614,
+          "both": 0.563,
+          "edge": 0.8802,
+          "waterfront": 0.5611,
+          "wall": 0.0,
+          "restored": 1.0
+        },
+        "layered": {
+          "dry": 1.0,
+          "pond": 1.0344,
+          "window": 1.0009,
+          "stained": 1.014,
+          "front": 0.5918,
+          "both": 0.6096,
+          "edge": 0.9206,
+          "waterfront": 0.6156,
+          "wall": 0.0,
+          "restored": 1.0
+        }
+      }
+    }
+  },
+  "result": "pass"
+}

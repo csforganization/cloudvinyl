@@ -3,6 +3,8 @@ package dev.limao.cloudvinyl.client;
 import dev.limao.cloudvinyl.music.Music;
 import dev.limao.cloudvinyl.music.PlaybackPlan;
 import javazoom.jl.decoder.*;
+import net.sourceforge.jaad.aac.syntax.SyntacticElements;
+import net.sourceforge.jaad.aac.transport.ADIFHeader;
 import javax.sound.sampled.AudioFormat;
 import java.io.*;
 import java.nio.ByteBuffer;
@@ -63,22 +65,23 @@ final class AudioSession implements AutoCloseable {
             // Choose the closest retained checkpoint, including a still audible older
             // timeline if another copy previously sought outside the rolling buffer.
             var selected = media;
-            var mark = media == null ? null : media.before(begin);
+            var mark = media == null || media.retired ? null : media.before(begin);
             for (var w:windows) {
-                if (w.feed==selected) continue;
+                if (w.feed==selected || w.feed.retired) continue;
                 var candidate=w.feed.before(begin);
                 if (candidate!=null && (mark==null || candidate.sample()>mark.sample())) {
                     mark=candidate;selected=w.feed;
                 }
             }
             if (mark == null) {
-                // Only reachable on first play or seeking behind an evicted long-track window.
+                // First play, a backwards seek, or a retry after a broken response.
                 var old = media;
                 if (old==null) {
                     media=new EncodedAudio(source,id,preview,plan,variant);
                     mark=media.before(0);
                 } else {
-                    mark=old.historical(begin);
+                    mark=old.retired?old.before(begin):null;
+                    if (mark==null) mark=old.historical(begin);
                     media=old.resume(source,id,preview,mark.offset());
                 }
                 selected=media;
@@ -93,6 +96,14 @@ final class AudioSession implements AutoCloseable {
         found.update(pipe,System.nanoTime());
         if (found.worker.getState()==Thread.State.NEW) found.worker.start();
         notifyAll();
+    }
+    /** Preserve seek checkpoints on a recoverable interrupted stream.
+     * Another independent playhead may still be consuming earlier pages. */
+    synchronized boolean retire(Window window) {
+        if (window==null || closed) return false;
+        var feed=window.feed;
+        feed.retired=true;
+        return feed.lengthMs()>0 && feed.retained()>0 && (window.written>window.first || feed.hasCheckpoints());
     }
     private void discard(Window w) {
         windows.remove(w);
@@ -118,12 +129,31 @@ final class AudioSession implements AutoCloseable {
         notifyAll();
     }
 
+    record Inspection(int durationMs,int rate,int channels,AudioIndex checked) {}
+    /** Verify with the real player decoders. Count decoded frames without retaining PCM or opening an OpenAL source. */
+    static Inspection inspect(PlaybackPlan.Variant variant,EncodedAudio.Snapshot snapshot) throws Exception {
+        try (var session=new AudioSession(1,true)) {
+            session.media=new EncodedAudio(variant,snapshot);
+            var w=session.new Window(session.media,new EncodedAudio.Mark(0,0,0),0);
+            w.inspecting=true;
+            session.windows.add(w);
+            w.run();
+            if (w.failure instanceof Exception e) throw e;
+            if (w.format==null || w.written==0) throw new PlaybackPlan.Incompatible();
+            long duration=(w.written*1000+w.rate/2)/w.rate;
+            if (duration<100 || duration>dev.limao.cloudvinyl.music.Track.MAX_MS)
+                throw new IllegalArgumentException("自定义音频时长须为 0.1 秒到 2 小时");
+            return new Inspection((int)duration,w.rate,w.format.getChannels(),session.media.index().reusable());
+        }
+    }
+
     final class Window {
+        private boolean inspecting;
         // 12 seconds per independent timeline, filled lazily. The mixer reads at
         // most 250 ms per call. The producer stays at most 5 seconds ahead.
         private static final int PAGES = 48;
         final List<AudioPipe> readers = new ArrayList<>();
-        EncodedAudio feed;
+        volatile EncodedAudio feed;
         final EncodedAudio.Mark mark;
         final Thread worker;
         final long beginMs;
@@ -147,7 +177,7 @@ final class AudioSession implements AutoCloseable {
                 // this path. Prefer another already-open response for this byte.
                 var old=feed;
                 for (var other:windows) {
-                    if (other.feed!=old && other.feed.covers(offset)) {
+                    if (other.feed!=old && !other.feed.retired && other.feed.covers(offset)) {
                         feed=other.feed;
                         break;
                     }
@@ -161,7 +191,7 @@ final class AudioSession implements AutoCloseable {
             }
         }
         private boolean canRead(long ms) {
-            if (cancelled || failure!=null) return false;
+            if (cancelled || failure!=null || feed.retired && readers.isEmpty()) return false;
             if (format==null) return ms>=beginMs && ms<=beginMs+3500;
             // A page already in the ring is not necessarily safe to share. A new
             // channel queues another second of audio, then requests five seconds
@@ -195,15 +225,63 @@ final class AudioSession implements AutoCloseable {
             }
             return needed;
         }
-        private void publish(byte[] page) throws InterruptedException {
+        private int analyses;
+        // A replaced page can be refilled only after it has left the ring.
+        // A beat detector may still be reading outside the lock. In that
+        // case let the old page go and allocate on the decoder, never wait.
+        private byte[] publish(byte[] page) throws InterruptedException {
+            if (inspecting) {
+                if (Thread.currentThread().isInterrupted()) throw new InterruptedException();
+                written+=page.length/stride;
+                return page;
+            }
             synchronized (AudioSession.this) {
                 while (!cancelled && !needsMore()) AudioSession.this.wait();
                 if (cancelled) throw new InterruptedException();
-                pcm[(int)(pageCount++%PAGES)]=page;
+                int slot=(int)(pageCount++%PAGES);
+                byte[] spare=analyses==0?pcm[slot]:null;
+                pcm[slot]=page;
                 written+=page.length/stride;
                 long atNanos=System.nanoTime();
                 for (var reader:List.copyOf(readers)) update(reader,atNanos);
+                return spare;
             }
+        }
+        // Pages remain immutable throughout analysis. Take two references under
+        // the mixer's lock, then do all arithmetic on the client thread. No
+        // reads from the feed, cursor moves, new readers or decoder wakeups.
+        boolean analyze(BeatTrack track,long position) {
+            if (preview) return false;
+            long next=track.next(position);
+            int hz;
+            synchronized (AudioSession.this) {
+                if (cancelled || stride!=2 || rate<=0) return false;
+                hz=rate;
+                long start=(oldest()*1000+hz-1)/hz;
+                if (next<start) next=(start+BeatTrack.HOP-1)/BeatTrack.HOP*BeatTrack.HOP;
+                if (position+BeatTrack.HOP<start || position*hz/1000>=written) return false;
+                analyses++;
+            }
+            try { return analyzeHops(track,position,next,hz); }
+            finally { synchronized (AudioSession.this) { analyses--; } }
+        }
+        private boolean analyzeHops(BeatTrack track,long position,long next,int hz) {
+            for (;next<=position+BeatTrack.LOOK_AHEAD;next+=BeatTrack.HOP) {
+                byte[] page,tail;
+                int off,n,rest;
+                synchronized (AudioSession.this) {
+                    long lo=next*hz/1000,hi=(next+BeatTrack.HOP)*hz/1000;
+                    if (lo<oldest() || hi>written || cancelled) break;
+                    long relative=lo-first;
+                    int slot=(int)(relative/frames%PAGES);
+                    off=(int)(relative%frames);
+                    n=Math.min(frames-off,(int)(hi-lo));
+                    rest=(int)(hi-lo)-n;
+                    page=pcm[slot];tail=rest>0?pcm[(slot+1)%PAGES]:null;
+                }
+                track.push(next,hz,page,off,n,tail,rest);
+            }
+            return true;
         }
         // A tuned join is strictly an in-memory operation. A slow second
         // rendition must not hold up the first player's device or open a URL.
@@ -235,12 +313,15 @@ final class AudioSession implements AutoCloseable {
             Throwable reason=null;
             try {
                 int duration=feed.awaitLength();
+                if (inspecting) duration++;
                 var codec=feed.variant().encoding().codec();
                 try {
                     switch (codec) {
                         case MP3 -> decode(duration);
                         case M4A -> decodeAac(duration);
                         case FLAC -> decodeFlac(duration);
+                        case WAV -> decodeWave(duration);
+                        case OGG -> decodeVorbis(duration);
                     }
                 } catch (RuntimeException e) {
                     if (codec!=PlaybackPlan.Codec.MP3 && written==first && !cancelled)
@@ -271,6 +352,10 @@ final class AudioSession implements AutoCloseable {
         // Feed the same bounded PCM ring used by MP3. OpenAL still receives
         // mono for positioned jukeboxes and original L/R for private preview.
         private final class Pcm {
+            private static final java.lang.invoke.VarHandle SHORT=java.lang.invoke.MethodHandles.byteArrayViewVarHandle(
+                short[].class,java.nio.ByteOrder.LITTLE_ENDIAN);
+            private static final java.lang.invoke.VarHandle PAIR=java.lang.invoke.MethodHandles.byteArrayViewVarHandle(
+                int[].class,java.nio.ByteOrder.LITTLE_ENDIAN);
             private final long limit;
             private final int channels;
             private byte[] page;
@@ -296,73 +381,144 @@ final class AudioSession implements AutoCloseable {
             void add(int left,int right) throws InterruptedException {
                 if (stride==4) { put(left);put(right); }
                 else put(channels==1?left:(left+right)/2);
-                if (filled==page.length) {
-                    publish(page);
-                    page=new byte[page.length];
-                    filled=0;
+                if (filled==page.length) nextPage();
+            }
+            private void nextPage() throws InterruptedException {
+                byte[] spare=publish(page);
+                page=spare==null?new byte[page.length]:spare;
+                filled=0;
+            }
+            // One branch per contiguous span, not per sample. Preserve
+            // JAAD's per-channel rounding and clipping before downmix.
+            void block(float[] left,float[] right,int from,int end) throws InterruptedException {
+                while (from<end) {
+                    int stop=Math.min(end,from+(page.length-filled)/stride);
+                    int at=filled;
+                    byte[] dst=page;
+                    if (stride==4) {
+                        for (;from<stop;from++,at+=4) {
+                            int lr=(AacSamples.pcm(left[from])&65535)|(AacSamples.pcm(right[from])<<16);
+                            PAIR.set(dst,at,lr);
+                        }
+                    } else if (channels==1) {
+                        for (;from<stop;from++,at+=2) SHORT.set(dst,at,(short)AacSamples.pcm(left[from]));
+                    } else {
+                        for (;from<stop;from++,at+=2)
+                            SHORT.set(dst,at,(short)((AacSamples.pcm(left[from])+AacSamples.pcm(right[from]))/2));
+                    }
+                    filled=at;
+                    if (at==dst.length) nextPage();
                 }
             }
             void finish(long sample) throws Exception {
                 if (filled>0 && !cancelled) publish(Arrays.copyOf(page,filled));
-                if (!cancelled && sample+rate*2L<limit) throw new Music.PlaybackError("音源提前中断，请重试");
+                if (!inspecting && !cancelled && sample+rate*2L<limit) throw new Music.PlaybackError("音源提前中断，请重试");
             }
         }
         private void checkpoint(long sample,int offset) throws InterruptedException {
             synchronized (AudioSession.this) {
+                if (inspecting) {
+                    if (Thread.currentThread().isInterrupted()) throw new InterruptedException();
+                    return;
+                }
                 while (!cancelled && readers.isEmpty()) AudioSession.this.wait();
                 if (cancelled) throw new InterruptedException();
             }
             if (sample>=0) feed.mark(sample,offset,rate);
         }
-        private static final class AacSamples implements net.sourceforge.jaad.aac.Receiver {
+        private static final class AacSamples {
             List<float[]> channels;
             int length,hz;
-            @Override public void accept(List<float[]> samples,int count,int sampleRate) {
-                channels=samples;length=count;hz=sampleRate;
+            private static int pcm(float value) {
+                return Math.clamp(Math.round(value),Short.MIN_VALUE,Short.MAX_VALUE);
             }
-            private int sample(int channel,int i) {
-                float[] samples=channels.get(channel);
-                return Math.clamp(Math.round(samples[samples.length*i/length]),Short.MIN_VALUE,Short.MAX_VALUE);
+        }
+        private void acceptAac(AacSamples decoded,Pcm out,long sample) throws InterruptedException {
+            int n=decoded.length;
+            float[] left=decoded.channels.get(0), right=decoded.channels.get(out.channels-1);
+            if (left.length==0 || right.length==0) throw new PlaybackPlan.Incompatible();
+            int start=Math.clamp(first-sample,0,n),end=Math.clamp(out.limit-sample,0,n);
+            if (inspecting) {
+                // Every packet still went through the complete synthesis filter
+                // bank. Inspection needs the trimmed count, never PCM packing.
+                written+=Math.max(0,end-start);
+            } else if (left.length==n && right.length==n) {
+                out.block(left,right,start,end);
+            } else {
+                // Some HE-AAC layouts use different input and output lengths.
+                for (int i=start;i<end;i++)
+                    out.add(AacSamples.pcm(left[left.length*i/n]),
+                            out.channels==1?0:AacSamples.pcm(right[right.length*i/n]));
             }
         }
         private void decodeAac(int duration) throws Exception {
-            var index=feed.index().aac(feed);
+            var tables=feed.index();
+            var index=tables.aac(feed);
+            var anchor=inspecting?mark:tables.before(beginMs,mark);
             var decoder=net.sourceforge.jaad.aac.Decoder.create(index.config());
             if (decoder==null) throw new PlaybackPlan.Incompatible();
+            var config=decoder.getConfig();
+            var elements=new SyntacticElements(config);
             var decoded=new AacSamples();
+            var bits=new AacBits();
+            byte[] data=new byte[2048];
             Pcm out=null;
-            long sample=mark.sample();
+            long sample=anchor.sample();
             int next=-1;
             DataInputStream in=null;
             try {
-                for (int i=index.start(mark.offset());!cancelled && i<index.offsets().length;i++) {
-                    int offset=index.offsets()[i];
+                var fragments=index.fragments();
+                var packets=fragments==null?index.fixed():fragments.first(feed,anchor.offset(),this::resume);
+                int i=packets.start(anchor.offset());
+                boolean initial=anchor.offset()==0;
+                while (!cancelled) {
+                    if (i==packets.offsets().length) {
+                        if (fragments==null) break;
+                        packets=fragments.page(feed,packets.next(),this::resume);
+                        if (packets==null) break;
+                        i=0;
+                    }
+                    int offset=packets.offsets()[i];
                     if (next!=offset) {
                         if (in!=null) in.close();
                         in=new DataInputStream(feed.cursor(new EncodedAudio.Mark(0,offset,0),this::resume));
                     }
-                    int n=index.sizes()[i];
-                    byte[] data=new byte[n];
-                    in.readFully(data);
+                    int n=packets.sizes()[i];
+                    if (n<1 || n>65536) throw new PlaybackPlan.Incompatible();
+                    if (n>data.length) data=new byte[Math.max(n,data.length*2)];
+                    in.readFully(data,0,n);
                     next=offset+n;
-                    decoded.length=0;
-                    decoder.decodeFrame(data,decoded);
+                    // Use JAAD's public syntax and synthesis stages directly.
+                    // This avoids copying or padding the packet, and lets
+                    // incomplete input propagate even on the final frame.
+                    bits.start(data,n);
+                    if (n>=4 && ADIFHeader.isPresent(bits))
+                        config.setAudioDecoderInfo(ADIFHeader.readHeader(bits).getFirstPCE());
+                    if (!config.getProfile().isDecodingSupported()) throw new PlaybackPlan.Incompatible();
+                    elements.startNewFrame();
+                    elements.decode(bits);
+                    decoded.channels=elements.process();
+                    decoded.length=config.getSampleLength();
+                    decoded.hz=config.getOutputFrequency().getFrequency();
                     if (decoded.length<=0 || decoded.length>4096) throw new PlaybackPlan.Incompatible();
                     int channels=decoded.channels.size();
                     if (out==null) {
                         out=new Pcm(decoded.hz,channels,duration);
-                        if (i==0) sample=-(long)index.delay()*rate/index.timescale();
+                        if (initial) sample=-(long)index.delay()*rate/index.timescale();
                     }
                     if (rate!=decoded.hz || channels!=out.channels) throw new PlaybackPlan.Incompatible();
-                    if ((i&31)==0) checkpoint(sample,offset);
-                    for (int j=(int)Math.max(0,first-sample);j<decoded.length && sample+j<out.limit;j++)
-                        out.add(decoded.sample(0,j),channels>1?decoded.sample(1,j):0);
+                    if ((i&31)==0) {
+                        checkpoint(sample,offset);
+                        if (inspecting) tables.remember(sample,offset,rate);
+                    }
+                    acceptAac(decoded,out,sample);
                     sample+=decoded.length;
                     if (sample>=out.limit) break;
+                    i++;
                     // AAC access units have a fixed sample count. Skip packet
                     // data on late joins, keeping a second of synthesis preroll.
                     if (sample+2L*rate<first) {
-                        int skip=(int)Math.min(index.offsets().length-i-1,(first-sample-rate)/decoded.length);
+                        int skip=(int)Math.min(packets.offsets().length-i,(first-sample-rate)/decoded.length);
                         i+=skip;
                         sample+=(long)skip*decoded.length;
                     }
@@ -370,6 +526,60 @@ final class AudioSession implements AutoCloseable {
             } finally { if (in!=null) in.close(); }
             if (out==null) throw new PlaybackPlan.Incompatible();
             out.finish(sample);
+        }
+        private void decodeWave(int duration) throws Exception {
+            var wave=feed.index().wave(feed);
+            var out=new Pcm(wave.rate(),wave.channels(),duration);
+            long sample=Math.min(first,wave.length()/wave.frame());
+            int offset=wave.start()+Math.toIntExact(sample*wave.frame());
+            int remaining=wave.start()+wave.length()-offset;
+            var page=ByteBuffer.allocate(4096*wave.frame()).order(java.nio.ByteOrder.LITTLE_ENDIAN);
+            try (var data=new DataInputStream(feed.cursor(new EncodedAudio.Mark(sample,offset,rate),this::resume))) {
+                while (!cancelled && remaining>0 && sample<out.limit) {
+                    checkpoint(sample,offset);
+                    int bytes=Math.min(remaining,page.capacity());
+                    data.readFully(page.array(),0,bytes);
+                    page.clear().limit(bytes);
+                    while (page.hasRemaining() && sample<out.limit) {
+                        out.add(wave.sample(page),wave.channels()==1?0:wave.sample(page));
+                        sample++;
+                    }
+                    offset+=bytes;
+                    remaining-=bytes;
+                }
+            }
+            out.finish(sample);
+        }
+        // Vanilla's Vorbis decoder requires the stream headers. Never persist a
+        // partial-page checkpoint that cannot reinitialize the decoder.
+        private void decodeVorbis(int duration) throws Exception {
+            try (var in=feed.cursor(new EncodedAudio.Mark(0,0,0),this::resume);
+                 var vorbis=new net.minecraft.client.sounds.JOrbisAudioStream(in)) {
+                var info=vorbis.getFormat();
+                var out=new Pcm((int)info.getSampleRate(),info.getChannels(),duration);
+                long sample=0;
+                final class Block implements it.unimi.dsi.fastutil.floats.FloatConsumer {
+                    final short[] data=new short[32768];
+                    int count;
+                    @Override public void accept(float v) {
+                        if (count>=data.length) throw new PlaybackPlan.Incompatible();
+                        data[count++]=(short)Math.clamp(Math.round(v*32767f),-32768,32767);
+                    }
+                }
+                var block=new Block();
+                int index=0;
+                while (!cancelled && sample<out.limit) {
+                    if ((index++&31)==0) checkpoint(-1,0);
+                    block.count=0;
+                    if (!vorbis.readChunk(block)) break;
+                    if (block.count%out.channels!=0) throw new PlaybackPlan.Incompatible();
+                    for (int i=0;i<block.count && sample<out.limit;i+=out.channels) {
+                        if (sample>=first) out.add(block.data[i],out.channels==1?0:block.data[i+1]);
+                        sample++;
+                    }
+                }
+                out.finish(sample);
+            }
         }
         private void decodeFlac(int duration) throws Exception {
             var index=feed.index().flac(feed);
@@ -399,6 +609,8 @@ final class AudioSession implements AutoCloseable {
                     sample+=frame.header.blockSize;
                 }
                 if (sample==mark.sample() && !cancelled) throw new PlaybackPlan.Incompatible();
+                if (inspecting && info.getTotalSamples()>0 && info.getTotalSamples()!=sample)
+                    throw new Music.PlaybackError("FLAC 帧数不符，文件可能已损坏");
                 out.finish(sample);
             }
         }
@@ -482,8 +694,9 @@ final class AudioSession implements AutoCloseable {
                             buffer[filled++]=(byte)v;buffer[filled++]=(byte)(v>>8);
                         }
                         if (filled==buffer.length) {
-                            publish(buffer);
-                            buffer=new byte[buffer.length];filled=0;
+                            byte[] spare=publish(buffer);
+                            buffer=spare==null?new byte[buffer.length]:spare;
+                            filled=0;
                         }
                     }
                     sample+=n;
@@ -491,7 +704,7 @@ final class AudioSession implements AutoCloseable {
                 } finally { bits.closeFrame(); }
             }
             if (filled>0 && !cancelled) publish(Arrays.copyOf(buffer,filled));
-            if (!cancelled && rate>0 && sample*1000/rate+2000<duration)
+            if (!inspecting && !cancelled && rate>0 && sample*1000/rate+2000<duration)
                 throw new Music.PlaybackError("音源提前中断，请重试");
         }
     }

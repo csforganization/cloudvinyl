@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.AudioPipeTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:40.663Z" time="0.764">
+<testsuite name="dev.limao.cloudvinyl.client.AudioPipeTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:45:59.685Z" time="0.4">
   <properties />
-  <testcase name="partialAudioAfterSuccessfulStartKeepsAnActionableFailure()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.377" />
-  <testcase name="handlesInvalidStreamAndConnectionFailure()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.003" />
-  <testcase name="slowNetworkKeepsAllFourVanillaBuffersAliveAndResumesRealPcm()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.171" />
-  <testcase name="seekingAndTrialStopAtGrantLength()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.117" />
-  <testcase name="lateJoinUsesMonophonicPositionedPcm()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.085" />
+  <testcase name="partialAudioAfterSuccessfulStartKeepsAnActionableFailure()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.148" />
+  <testcase name="handlesInvalidStreamAndConnectionFailure()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.001" />
+  <testcase name="slowNetworkKeepsAllFourVanillaBuffersAliveAndResumesRealPcm()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.093" />
+  <testcase name="seekingAndTrialStopAtGrantLength()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.076" />
+  <testcase name="lateJoinUsesMonophonicPositionedPcm()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.076" />
   <testcase name="emptyMp3AndMalformedDurationReportDifferentReasons()" classname="dev.limao.cloudvinyl.client.AudioPipeTest" time="0.002" />
   <system-out />
   <system-err />

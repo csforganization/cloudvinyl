@@ -1,63 +1,89 @@
-[cvsitable]
-[04:23:37] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 0b, id: "minecraft:diamond_block"}, {count: 1, Slot: 1b, id: "minecraft:amethyst_block"}, {count: 1, Slot: 2b, id: "minecraft:jukebox"}, {count: 1, Slot: 3b, id: "minecraft:emerald"}, {count: 1, Slot: 4b, id: "minecraft:redstone"}]
-[04:23:43] [Server thread/INFO]: CV_TEST inv GuestTest op=false blank=0 gold=0 ordinary=0
-[04:23:43] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 2b, id: "minecraft:jukebox"}, {count: 1, Slot: 3b, id: "minecraft:emerald"}, {count: 1, Slot: 4b, id: "minecraft:redstone"}]
-[04:23:49] [Server thread/INFO]: CV_TEST inv GuestTest op=false blank=0 gold=0 ordinary=0
-[04:23:51] [Server thread/INFO]: CV_TEST inv GuestTest op=false blank=1 gold=0 ordinary=0
-[04:23:51] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 2b, id: "minecraft:jukebox"}, {count: 1, Slot: 3b, id: "minecraft:emerald"}, {count: 1, Slot: 4b, id: "minecraft:redstone"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
-[04:23:57] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
-[04:24:00] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
-[04:24:04] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
-[04:24:08] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
-[04:24:12] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 5b, id: "cloudvinyl:channel_station"}, {count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
-[04:24:14] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 5b, id: "cloudvinyl:channel_station"}, {count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[fcoretable]
+[00:23:15] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 0b, id: "minecraft:diamond_block"}, {count: 1, Slot: 1b, id: "minecraft:amethyst_block"}, {count: 1, Slot: 2b, id: "minecraft:jukebox"}, {count: 1, Slot: 3b, id: "minecraft:emerald"}, {count: 1, Slot: 4b, id: "minecraft:redstone"}]
+[00:23:21] [Server thread/INFO]: CV_TEST inv GuestTest op=false blank=0 gold=0 ordinary=0
+[00:23:21] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 2b, id: "minecraft:jukebox"}, {count: 1, Slot: 3b, id: "minecraft:emerald"}, {count: 1, Slot: 4b, id: "minecraft:redstone"}]
+[00:23:27] [Server thread/INFO]: CV_TEST inv GuestTest op=false blank=0 gold=0 ordinary=0
+[00:23:29] [Server thread/INFO]: CV_TEST inv GuestTest op=false blank=1 gold=0 ordinary=0
+[00:23:29] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 2b, id: "minecraft:jukebox"}, {count: 1, Slot: 3b, id: "minecraft:emerald"}, {count: 1, Slot: 4b, id: "minecraft:redstone"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:23:34] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:23:38] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:23:42] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:23:47] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:23:50] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 5b, id: "cloudvinyl:channel_station"}, {count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:23:55] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 5b, id: "cloudvinyl:channel_station"}, {count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:23:58] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 4b, id: "cloudvinyl:spotlight"}, {count: 1, Slot: 5b, id: "cloudvinyl:channel_station"}, {count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:24:04] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 4b, id: "cloudvinyl:spotlight"}, {count: 1, Slot: 5b, id: "cloudvinyl:channel_station"}, {count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:24:08] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 3b, id: "cloudvinyl:unsealer"}, {count: 1, Slot: 4b, id: "cloudvinyl:spotlight"}, {count: 1, Slot: 5b, id: "cloudvinyl:channel_station"}, {count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
+[00:24:10] [Server thread/INFO]: GuestTest has the following entity data: [{count: 1, Slot: 3b, id: "cloudvinyl:unsealer"}, {count: 1, Slot: 4b, id: "cloudvinyl:spotlight"}, {count: 1, Slot: 5b, id: "cloudvinyl:channel_station"}, {count: 1, Slot: 6b, id: "cloudvinyl:binder"}, {count: 1, Slot: 7b, id: "cloudvinyl:engraver"}, {count: 1, Slot: 8b, id: "cloudvinyl:blank_record"}]
 
-[cvsitableop]
-[04:23:39] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,amethyst_block,,,
-[04:23:43] [Render thread/INFO]: CV_TEST DO request crafting 0
-[04:23:46] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,gold_block,,,
-[04:23:49] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,amethyst_block,,,
-[04:23:53] [Render thread/INFO]: CV_TEST DO request engraverRecipe 0 ,,,jukebox,emerald,,,redstone,
-[04:23:58] [Render thread/INFO]: CV_TEST DO request binderRecipe -2 ,,,gold_ingot,,ender_pearl,,,
-[04:24:01] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
-[04:24:04] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
-[04:24:07] [Render thread/INFO]: CV_TEST DO request channelRecipe -3 ,,,gold_ingot,,ender_eye,,,
-[04:24:09] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
-[04:24:12] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
+[fcoretableop]
+[00:23:18] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,amethyst_block,,,
+[00:23:21] [Render thread/INFO]: CV_TEST DO request crafting 0
+[00:23:23] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,gold_block,,,
+[00:23:27] [Render thread/INFO]: CV_TEST DO request blankRecipe 0 ,,,diamond_block,,amethyst_block,,,
+[00:23:31] [Render thread/INFO]: CV_TEST DO request engraverRecipe 0 ,,,jukebox,emerald,,,redstone,
+[00:23:36] [Render thread/INFO]: CV_TEST DO request binderRecipe -2 ,,,gold_ingot,,ender_pearl,,,
+[00:23:39] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
+[00:23:42] [Render thread/INFO]: CV_TEST DO request toggleRecipe -2
+[00:23:45] [Render thread/INFO]: CV_TEST DO request channelRecipe -3 ,,,gold_ingot,,ender_eye,,,
+[00:23:47] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
+[00:23:51] [Render thread/INFO]: CV_TEST DO request toggleRecipe -3
+[00:23:53] [Render thread/INFO]: CV_TEST DO request spotlightRecipe -4 ,,,gold_ingot,,spyglass,,,
+[00:23:56] [Render thread/INFO]: CV_TEST DO request toggleRecipe -4
+[00:23:59] [Render thread/INFO]: CV_TEST DO request toggleRecipe -4
+[00:24:02] [Render thread/INFO]: CV_TEST DO request unsealerRecipe -5 ,,,gold_ingot,,echo_shard,,,
+[00:24:04] [Render thread/INFO]: CV_TEST DO request toggleRecipe -5
+[00:24:08] [Render thread/INFO]: CV_TEST DO request toggleRecipe -5
 
-[cvsitableguest]
-[04:23:38] [Render thread/INFO]: CV_TEST screen CraftingScreen world=true loaded=true
-[04:23:38] [Render thread/INFO]: CV_TEST DO pickslot 37
-[04:23:38] [Render thread/INFO]: CV_TEST DO pickslot 4
-[04:23:38] [Render thread/INFO]: CV_TEST DO pickslot 38
-[04:23:38] [Render thread/INFO]: CV_TEST DO pickslot 6
-[04:23:42] [Render thread/INFO]: CV_TEST DO pickslot 0
-[04:23:42] [Render thread/INFO]: CV_TEST DO pickslot 45
-[04:23:48] [Render thread/INFO]: CV_TEST DO pickslot 0
-[04:23:48] [Render thread/INFO]: CV_TEST DO pickslot 45
-[04:23:50] [Render thread/INFO]: CV_TEST DO pickslot 0
-[04:23:50] [Render thread/INFO]: CV_TEST DO pickslot 45
-[04:23:52] [Render thread/INFO]: CV_TEST DO pickslot 39
-[04:23:52] [Render thread/INFO]: CV_TEST DO pickslot 4
-[04:23:52] [Render thread/INFO]: CV_TEST DO pickslot 40
-[04:23:52] [Render thread/INFO]: CV_TEST DO pickslot 5
-[04:23:53] [Render thread/INFO]: CV_TEST DO pickslot 41
-[04:23:53] [Render thread/INFO]: CV_TEST DO pickslot 8
-[04:23:56] [Render thread/INFO]: CV_TEST DO pickslot 0
-[04:23:56] [Render thread/INFO]: CV_TEST DO pickslot 44
-[04:23:57] [Render thread/INFO]: CV_TEST DO pickslot 37
-[04:23:57] [Render thread/INFO]: CV_TEST DO pickslot 4
-[04:23:58] [Render thread/INFO]: CV_TEST DO pickslot 38
-[04:23:58] [Render thread/INFO]: CV_TEST DO pickslot 6
-[04:24:00] [Render thread/INFO]: CV_TEST DO pickslot 0
-[04:24:00] [Render thread/INFO]: CV_TEST DO pickslot 43
-[04:24:03] [Render thread/INFO]: CV_TEST DO pickslot 0
-[04:24:03] [Render thread/INFO]: CV_TEST DO pickslot 43
-[04:24:05] [Render thread/INFO]: CV_TEST DO pickslot 37
-[04:24:06] [Render thread/INFO]: CV_TEST DO pickslot 4
-[04:24:06] [Render thread/INFO]: CV_TEST DO pickslot 38
-[04:24:06] [Render thread/INFO]: CV_TEST DO pickslot 6
-[04:24:08] [Render thread/INFO]: CV_TEST DO pickslot 0
-[04:24:08] [Render thread/INFO]: CV_TEST DO pickslot 42
-[04:24:11] [Render thread/INFO]: CV_TEST DO pickslot 0
-[04:24:11] [Render thread/INFO]: CV_TEST DO pickslot 42
+[fcoretableguest]
+[00:23:16] [Render thread/INFO]: CV_TEST screen CraftingScreen world=true loaded=true
+[00:23:16] [Render thread/INFO]: CV_TEST DO pickslot 37
+[00:23:17] [Render thread/INFO]: CV_TEST DO pickslot 4
+[00:23:17] [Render thread/INFO]: CV_TEST DO pickslot 38
+[00:23:17] [Render thread/INFO]: CV_TEST DO pickslot 6
+[00:23:20] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:20] [Render thread/INFO]: CV_TEST DO pickslot 45
+[00:23:26] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:26] [Render thread/INFO]: CV_TEST DO pickslot 45
+[00:23:28] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:28] [Render thread/INFO]: CV_TEST DO pickslot 45
+[00:23:29] [Render thread/INFO]: CV_TEST DO pickslot 39
+[00:23:29] [Render thread/INFO]: CV_TEST DO pickslot 4
+[00:23:30] [Render thread/INFO]: CV_TEST DO pickslot 40
+[00:23:30] [Render thread/INFO]: CV_TEST DO pickslot 5
+[00:23:30] [Render thread/INFO]: CV_TEST DO pickslot 41
+[00:23:30] [Render thread/INFO]: CV_TEST DO pickslot 8
+[00:23:33] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:33] [Render thread/INFO]: CV_TEST DO pickslot 44
+[00:23:35] [Render thread/INFO]: CV_TEST DO pickslot 37
+[00:23:35] [Render thread/INFO]: CV_TEST DO pickslot 4
+[00:23:35] [Render thread/INFO]: CV_TEST DO pickslot 38
+[00:23:35] [Render thread/INFO]: CV_TEST DO pickslot 6
+[00:23:37] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:38] [Render thread/INFO]: CV_TEST DO pickslot 43
+[00:23:41] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:41] [Render thread/INFO]: CV_TEST DO pickslot 43
+[00:23:44] [Render thread/INFO]: CV_TEST DO pickslot 37
+[00:23:44] [Render thread/INFO]: CV_TEST DO pickslot 4
+[00:23:44] [Render thread/INFO]: CV_TEST DO pickslot 38
+[00:23:44] [Render thread/INFO]: CV_TEST DO pickslot 6
+[00:23:46] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:46] [Render thread/INFO]: CV_TEST DO pickslot 42
+[00:23:49] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:49] [Render thread/INFO]: CV_TEST DO pickslot 42
+[00:23:52] [Render thread/INFO]: CV_TEST DO pickslot 37
+[00:23:52] [Render thread/INFO]: CV_TEST DO pickslot 4
+[00:23:52] [Render thread/INFO]: CV_TEST DO pickslot 38
+[00:23:53] [Render thread/INFO]: CV_TEST DO pickslot 6
+[00:23:54] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:55] [Render thread/INFO]: CV_TEST DO pickslot 41
+[00:23:58] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:23:58] [Render thread/INFO]: CV_TEST DO pickslot 41
+[00:24:00] [Render thread/INFO]: CV_TEST DO pickslot 37
+[00:24:01] [Render thread/INFO]: CV_TEST DO pickslot 4
+[00:24:01] [Render thread/INFO]: CV_TEST DO pickslot 38
+[00:24:01] [Render thread/INFO]: CV_TEST DO pickslot 6
+[00:24:03] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:24:03] [Render thread/INFO]: CV_TEST DO pickslot 40
+[00:24:07] [Render thread/INFO]: CV_TEST DO pickslot 0
+[00:24:07] [Render thread/INFO]: CV_TEST DO pickslot 40

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="dev.limao.cloudvinyl.client.PlaybackLayoutTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:46:07.301Z" time="0.001">
+  <properties />
+  <testcase name="cardSlidersSwitchesNetworkAndActionsNeverCoverEachOther()" classname="dev.limao.cloudvinyl.client.PlaybackLayoutTest" time="0.001" />
+  <system-out />
+  <system-err />
+</testsuite>

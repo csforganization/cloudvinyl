@@ -53,13 +53,14 @@ public final class CloudClient implements ClientModInitializer {
     }
 
     public static void marks(Stamp stamp,java.util.function.Consumer<Component> tip) {
-        if (stamp.bound()) tip.accept(Component.translatable("cloudvinyl.owner",stamp.ownerLabel()).withStyle(net.minecraft.ChatFormatting.GOLD));
+        if (stamp.bound()) tip.accept(Component.translatable(stamp.receiver()?"cloudvinyl.receiver_owner":"cloudvinyl.owner",stamp.ownerLabel()).withStyle(net.minecraft.ChatFormatting.GOLD));
         if (stamp.loop()) tip.accept(Component.translatable(stamp.follows()?"cloudvinyl.loop_stored":"cloudvinyl.loop")
             .withStyle(stamp.follows()?net.minecraft.ChatFormatting.GRAY:net.minecraft.ChatFormatting.GREEN));
         if (stamp.channel().isPresent()) {
             String key=switch(stamp.role()) {
                 case MASTER -> "cloudvinyl.channel.master";
                 case FOLLOWER -> "cloudvinyl.channel.follower";
+                case RECEIVER -> "cloudvinyl.channel.receiver";
                 case NONE -> "cloudvinyl.channel";
             };
             tip.accept(Component.translatable(key,stamp.code()).withStyle(stamp.master()?
@@ -73,24 +74,61 @@ public final class CloudClient implements ClientModInitializer {
             .withStyle(standard?net.minecraft.ChatFormatting.AQUA:net.minecraft.ChatFormatting.GOLD);
     }
 
+    public static Component unsealerEditions() {
+        return Component.translatable(catalog.allowStandardUnsealer?"cloudvinyl.unseal.both":"cloudvinyl.unseal.collector")
+            .withStyle(net.minecraft.ChatFormatting.GOLD);
+    }
+
+    public static Component blankHint() {
+        return Component.translatable("cloudvinyl.tune_bulk").withStyle(net.minecraft.ChatFormatting.LIGHT_PURPLE);
+    }
     @Override public void onInitializeClient() {
         net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback.EVENT.register((stack,context,flags,lines)->{
             var disc=Disc.read(stack);
-            if (disc!=null) marks(disc.stamp(),lines::add);
-            else if (stack.getItem()==CloudVinyl.BINDER_ITEM || stack.getItem()==CloudVinyl.CHANNEL_ITEM) {
+            if (disc!=null) {
+                marks(disc.stamp(),lines::add);
+                if (disc.stamp().bound())
+                    lines.add(Component.translatable("cloudvinyl.break_warning").withStyle(net.minecraft.ChatFormatting.RED));
+            }
+            else if (stack.getItem()==CloudVinyl.BLANK) {
+                var group=Receiver.channel(stack);
+                if (group!=null) {
+                    marks(Receiver.mark(group),lines::add);
+                    lines.add(Component.translatable("cloudvinyl.receiver_hint").withStyle(net.minecraft.ChatFormatting.GRAY));
+                    lines.add(Component.translatable("cloudvinyl.receiver_binding").withStyle(net.minecraft.ChatFormatting.GRAY));
+                } else if (catalog.allowBlankTuner) lines.add(blankHint());
+            } else if (stack.getItem()==CloudVinyl.SPOTLIGHT_ITEM) {
+                var channel=SpotlightEntity.channel(stack);
+                if (channel!=null) marks(Stamp.NONE.tune(channel),lines::add);
+                lines.add(Component.translatable(channel!=null?"cloudvinyl.lamp.use":"cloudvinyl.lamp.tune").withStyle(net.minecraft.ChatFormatting.AQUA));
+                lines.add(Component.translatable("cloudvinyl.lamp.place").withStyle(net.minecraft.ChatFormatting.GRAY));
+            } else if (stack.getItem()==CloudVinyl.UNSEALER_ITEM) {
+                lines.add(unsealerEditions());
+                lines.add(Component.translatable("cloudvinyl.unseal.info").withStyle(net.minecraft.ChatFormatting.AQUA));
+                lines.add(Component.translatable("cloudvinyl.unseal.owner").withStyle(net.minecraft.ChatFormatting.GRAY));
+            } else if (stack.getItem()==CloudVinyl.BINDER_ITEM || stack.getItem()==CloudVinyl.CHANNEL_ITEM) {
                 boolean tune=stack.getItem()==CloudVinyl.CHANNEL_ITEM;
                 lines.add(stationEditions(tune));
-                if (tune) lines.add(Component.translatable("cloudvinyl.tune_master").withStyle(net.minecraft.ChatFormatting.GOLD));
+                if (tune) {
+                    lines.add(Component.translatable("cloudvinyl.tune_master").withStyle(net.minecraft.ChatFormatting.GOLD));
+                    if (catalog.allowBlankTuner) lines.add(blankHint());
+                    lines.add(Component.translatable(catalog.allowBlankTuner?"cloudvinyl.tune_extend":"cloudvinyl.tune_fixed").withStyle(net.minecraft.ChatFormatting.AQUA));
+                }
                 lines.add(Component.translatable(tune?"cloudvinyl.jade.channel_empty":"cloudvinyl.jade.binder_empty").withStyle(net.minecraft.ChatFormatting.GRAY));
                 lines.add(Component.translatable(tune?"cloudvinyl.tune_hint":"cloudvinyl.bind_hint").withStyle(net.minecraft.ChatFormatting.DARK_AQUA));
             }
         });
         if (Music.source.getClass()==NetEaseMetadata.class) Music.source=new NetEase();
         Preferences.load();
+        AudioClient.register();
         DirectionalBass.enabled(Preferences.data.bassCompensation);
         NativeReverb.enable(Preferences.data.nativeAcceleration);
         InventoryLauncher.register();
         CollectorModel.register();
+        DanceStage.register();
+        net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientChunkEvents.CHUNK_LOAD.register((level,chunk)->SpotlightRenderer.changed());
+        net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientChunkEvents.CHUNK_UNLOAD.register((level,chunk)->SpotlightRenderer.changed());
+        net.minecraft.client.renderer.blockentity.BlockEntityRenderers.register(CloudVinyl.SPOTLIGHT_ENTITY,ctx->new SpotlightRenderer());
         ClientLevelEvents.AFTER_CLIENT_LEVEL_CHANGE.register((mc,level)->
             Listening.enterLevel(level.dimension().identifier().toString()));
         adminKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.cloudvinyl.open", InputConstants.Type.KEYSYM,
@@ -107,14 +145,17 @@ public final class CloudClient implements ClientModInitializer {
             while (adminKey.consumeClick()) {
                 if (mc.player != null && mc.gui.screen() == null) request("open", 0, "");
             }
+            AudioClient.tick();
             CollectionView.tick(mc);
             Listening.tick();
+            DanceStage.tick(mc);
             RecordCaptions.tick(mc);
             if (library!=null) library.tick();
             if (inventoryRequest!=null && PixelScreen.now()>inventoryDeadline) inventoryRequest=null;
         });
         ClientPlayNetworking.registerGlobalReceiver(Wire.Reply.TYPE, (reply, ctx) -> receive(reply));
         ClientPlayNetworking.registerGlobalReceiver(Wire.Mix.TYPE, (mix,ctx) -> mixed(mix));
+        ClientPlayNetworking.registerGlobalReceiver(Wire.CustomMix.TYPE, (packet,ctx) -> mixed(packet.mix()));
         ClientPlayNetworking.registerGlobalReceiver(Wire.TunedMix.TYPE, (packet,ctx) -> mixed(packet.mix()));
         ClientPlayNetworking.registerGlobalReceiver(Wire.LegacyMix.TYPE, (old,ctx) -> mixed(old.mix()));
         // When exiting directly the normal client queue may no longer be drained.
@@ -126,6 +167,8 @@ public final class CloudClient implements ClientModInitializer {
         mixPackets=mixEvents=0;
         inventoryRequest=null;
         Listening.clear();
+        AudioClient.clear();
+        DanceStage.clear();
         if (library!=null) library.flush();
         Covers.clear();
         dev.limao.cloudvinyl.music.Music.clear();
@@ -148,6 +191,17 @@ public final class CloudClient implements ClientModInitializer {
         switch (reply.action()) {
             case "play" -> Listening.receive(new Wire.Mix(java.util.List.of(
                 Catalog.JSON.fromJson(reply.json(), Wire.Playback.class)),reply.arrivalNanos()));
+            case "tunerOpen","tunerState" -> {
+                var state=Catalog.JSON.fromJson(reply.json(),TuningPanel.State.class);
+                if (reply.action().equals("tunerOpen")) mc.gui.setScreen(new TunerScreen(state));
+                else if (mc.gui.screen() instanceof TunerScreen tuner) tuner.update(state);
+            }
+            case "tunerClosed" -> {
+                if (mc.gui.screen() instanceof TunerScreen tuner && tuner.session()==Catalog.JSON.fromJson(reply.json(),Long.class)) {
+                    mc.gui.setScreen(null);
+                    message("已离开调谐台或使用权限已变化");
+                }
+            }
             case "message" -> reply(Catalog.JSON.fromJson(reply.json(), String.class));
             case "revision" -> catalog.revision=Catalog.JSON.fromJson(reply.json(),Long.class);
             case "admin", "bench", "sync", "machine" -> {
@@ -171,7 +225,7 @@ public final class CloudClient implements ClientModInitializer {
                     shop.updated(state);
                 } else if (mc.gui.screen() instanceof ShopScreen shop) shop.updated(state);
                 else if (mc.gui.screen() instanceof SettingsScreen settings) settings.machineUpdated(state);
-                else if (!operator && (mc.gui.screen() instanceof RecipeScreen || mc.gui.screen() instanceof PolicyScreen))
+                else if (!operator && (mc.gui.screen() instanceof RecipeScreen || mc.gui.screen() instanceof PolicyScreen || mc.gui.screen() instanceof EquipmentScreen || mc.gui.screen() instanceof CustomMusicScreen || mc.gui.screen() instanceof RemoveCustomScreen))
                     mc.gui.setScreen(null);
                 if (state.message() != null && !state.message().isBlank()) reply(state.message());
             }

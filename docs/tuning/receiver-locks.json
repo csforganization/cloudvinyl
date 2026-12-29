@@ -1,0 +1,75 @@
+{
+  "instance": "l8crxlock",
+  "sha256": "b78c9d0c5cbd25d81e4156aad2318fa77d1fdb41feaacc61894f24b14f94874d",
+  "serverSha256": "2c3fbb6d135d9237b27a1a1c58a797b1436398c9c7988242eb7e0116145220ab",
+  "testSha256": "64f5a6858a39ab99da0ffca53e4dedbb4dc7a7758f2eff33418ba4f7d07e1aa4",
+  "checks": [
+    "The receiver mirrors the owner, shows a lock and removal warning. Other players and a hopper cannot extract it",
+    "Owner withdrawal merged the unmodified receiver into a stack of 15 in a full inventory. Reinsertion locked it again",
+    "A bound standard master replaced the collector owner immediately. The first owner was refused and new owner could retrieve after rejoining",
+    "OP could withdraw during playback. Switching to an unbound master restored vanilla ejection for everyone",
+    "Explosion and non-owner creative mining removed cabinets without dropping locked receivers or masters. Destroying the master unlocked remaining receivers",
+    "Non-owner survival mining drops exactly one cabinet and no locked disc. Idle receiver control drops one cabinet and one receiver"
+  ],
+  "observations": {
+    "idle": "deck=1 disc=blank playing=false ticks=0 code=21F3FC47 role=RECEIVER locked=false owner=",
+    "first": "deck=1 disc=blank playing=true ticks=7 code=21F3FC47 role=RECEIVER locked=true owner=VinylTest",
+    "deniedVinylTest": "deck=1 disc=blank playing=true ticks=46 code=21F3FC47 role=RECEIVER locked=true owner=VinylTest",
+    "hopper": "deck=1 disc=blank playing=true ticks=61 code=21F3FC47 role=RECEIVER locked=true owner=VinylTest",
+    "merged": "blank slot=0 count=16 code=21F3FC47 playable=true\ndiscs=0 hand=8",
+    "return": "deck=1 disc=blank playing=true ticks=100 code=21F3FC47 role=RECEIVER locked=true owner=VinylTest",
+    "second": "deck=1 disc=blank playing=true ticks=7 code=21F3FC47 role=RECEIVER locked=true owner=GuestTest",
+    "deniedGuestTest": "deck=1 disc=blank playing=true ticks=45 code=21F3FC47 role=RECEIVER locked=true owner=GuestTest",
+    "back": "deck=1 disc=blank playing=true ticks=138 code=21F3FC47 role=RECEIVER locked=true owner=GuestTest",
+    "free": "deck=1 disc=blank playing=true ticks=7 code=21F3FC47 role=RECEIVER locked=false owner=",
+    "freeDrop": "drops cabinets=0 discs=0 blanks=1",
+    "stop": "deck=1 disc=blank playing=false ticks=0 code=21F3FC47 role=RECEIVER locked=false owner=",
+    "relock": "deck=1 disc=blank playing=true ticks=7 code=21F3FC47 role=RECEIVER locked=true owner=VinylTest",
+    "explodedReceiver": "drops cabinets=0 discs=0 blanks=0",
+    "afterExplosion": "deck=1 disc=blank playing=true ticks=26 code=21F3FC47 role=RECEIVER locked=true owner=VinylTest",
+    "brokenReceiver": "drops cabinets=0 discs=0 blanks=0",
+    "restoredReceiver": "deck=1 disc=blank playing=true ticks=59 code=21F3FC47 role=RECEIVER locked=true owner=VinylTest",
+    "brokenMaster": "drops cabinets=0 discs=0 blanks=0",
+    "masterRemoved": "deck=1 disc=blank playing=false ticks=0 code=21F3FC47 role=RECEIVER locked=false owner=",
+    "explodedMaster": "drops cabinets=0 discs=0 blanks=0",
+    "lastOwner": "deck=1 disc=blank playing=true ticks=7 code=21F3FC47 role=RECEIVER locked=true owner=VinylTest",
+    "survivalReceiver": "drops cabinets=1 discs=0 blanks=0",
+    "survivalMaster": "drops cabinets=1 discs=0 blanks=0",
+    "survivalIdle": "drops cabinets=1 discs=0 blanks=1"
+  },
+  "jade": {
+    "idle": "jade box=1 text=唱片机.  同步频道 · 21F3FC47 · 接收盘.  等待主控播放.  Minecraft. ",
+    "first": "jade box=1 text=唱片机.  随主控绑定 · VinylTest.  同步频道 · 21F3FC47 · 接收盘.  直接拆机将销毁绑定唱片.  典藏版   00:00 / 02:00.  甲站 · 典藏 · 测试信号.  山壁混响 65% · AVX2 · 直达.   Minecraft. ",
+    "second": "jade box=1 text=唱片机.  随主控绑定 · GuestTest.  同步频道 · 21F3FC47 · 接收盘.  直接拆机将销毁绑定唱片.  标准版   00:00 / 02:00.  乙站 · 标准 · 测试信号.  正在播放.   Minecraft. ",
+    "rejoin": "jade box=1 text=唱片机.  随主控绑定 · GuestTest.  同步频道 · 21F3FC47 · 接收盘.  直接拆机将销毁绑定唱片.  标准版   00:04 / 02:00.  乙站 · 标准 · 测试信号.  正在播放.   Minecraft. ",
+    "free": "jade box=1 text=唱片机.  同步频道 · 21F3FC47 · 接收盘.  典藏版   00:00 / 02:00.  自由播放 · 测试信号.  山壁混响 65% · AVX2 · 直达.   Minecraft. ",
+    "stop": "jade box=1 text=唱片机.  同步频道 · 21F3FC47 · 接收盘.  等待主控播放.  Minecraft. ",
+    "after-break": "jade box=1 text=唱片机.  同步频道 · 21F3FC47 · 接收盘.  等待主控播放.  Minecraft. "
+  },
+  "models": {
+    "idle": "cabinet server=true personal=true tracked=0 originLoaded=true\nbox x=1 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={cloudvinyl:block/mark_link=4, minecraft:block/jukebox_side=17, minecraft:block/jukebox_top=1}",
+    "first": "cabinet server=true personal=true tracked=2 originLoaded=true\nbox x=1 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, cloudvinyl:block/mark_link=4, cloudvinyl:block/mark_lock=4, minecraft:block/jukebox_side=49, minecraft:block/jukebox_top=5}",
+    "second": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=1 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={cloudvinyl:block/mark_link=4, cloudvinyl:block/mark_lock=4, minecraft:block/jukebox_side=17, minecraft:block/jukebox_top=1}",
+    "rejoin": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=1 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={cloudvinyl:block/mark_link=4, cloudvinyl:block/mark_lock=4, minecraft:block/jukebox_side=17, minecraft:block/jukebox_top=1}",
+    "free": "cabinet server=true personal=true tracked=3 originLoaded=true\nbox x=1 edition=true sprite=minecraft:block/jukebox_side brass=20 faces={cloudvinyl:block/collector_inlay=20, cloudvinyl:block/mark_link=4, minecraft:block/jukebox_side=49, minecraft:block/jukebox_top=5}",
+    "stop": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=1 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={cloudvinyl:block/mark_link=4, minecraft:block/jukebox_side=17, minecraft:block/jukebox_top=1}",
+    "after-break": "cabinet server=true personal=true tracked=1 originLoaded=true\nbox x=1 edition=false sprite=minecraft:block/jukebox_side brass=0 faces={cloudvinyl:block/mark_link=4, minecraft:block/jukebox_side=17, minecraft:block/jukebox_top=1}"
+  },
+  "requests": [
+    {
+      "/api/v3/song/detail": 3,
+      "/api/song/enhance/player/url": 5,
+      "/signal/900001": 3,
+      "/signal/900002": 1,
+      "/signal/900003": 1
+    },
+    {
+      "/api/v3/song/detail": 3,
+      "/api/song/enhance/player/url": 5,
+      "/signal/900001": 3,
+      "/signal/900002": 1,
+      "/signal/900003": 1
+    }
+  ],
+  "result": "pass"
+}

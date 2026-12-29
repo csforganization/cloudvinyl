@@ -1,81 +1,81 @@
-[cvsialignment0]
-[04:24:00] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:24:00] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:24:00] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:24:04] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:04] [Render thread/INFO]: CV_TEST clock id=900001 pos=4783 epoch=1798489444702 bytes=398456 pipe=1347988219 start=646 state=playing sample=2502
-[04:24:10] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:10] [Render thread/INFO]: CV_TEST clock id=900001 pos=10750 epoch=1798489450525 bytes=144900 pipe=336721498 start=9362 state=playing sample=1301
-[04:24:16] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:16] [Render thread/INFO]: CV_TEST clock id=900001 pos=16791 epoch=1798489456564 bytes=233100 pipe=2146450614 start=14370 state=playing sample=2830
-[04:24:22] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:22] [Render thread/INFO]: CV_TEST clock id=900001 pos=23069 epoch=1798489462862 bytes=144900 pipe=327959686 start=21655 state=playing sample=2242
-[04:24:28] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:28] [Render thread/INFO]: CV_TEST clock id=900001 pos=28941 epoch=1798489468715 bytes=252000 pipe=1521380946 start=26358 state=playing sample=436
-[04:24:32] [Render thread/INFO]: CV_TEST DO directional true
-[04:24:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:24:35] [Render thread/INFO]: CV_TEST clock id=900001 pos=35269 epoch=1798489475040 bytes=233100 pipe=2095622361 start=32870 state=playing sample=1419
-[04:24:41] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:24:41] [Render thread/INFO]: CV_TEST clock id=900001 pos=41587 epoch=1798489481385 bytes=165372 pipe=1512373073 start=40140 state=playing sample=503
-[04:24:47] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:24:47] [Render thread/INFO]: CV_TEST clock id=900001 pos=48093 epoch=1798489487874 bytes=258300 pipe=860972593 start=45420 state=playing sample=1049
-[04:24:53] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:24:54] [Render thread/INFO]: CV_TEST clock id=900001 pos=54322 epoch=1798489494092 bytes=151200 pipe=870807589 start=52887 state=playing sample=33
-[04:24:59] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:25:00] [Render thread/INFO]: CV_TEST clock id=900001 pos=60330 epoch=1798489500107 bytes=144900 pipe=11223574 start=58916 state=playing sample=2712
-[04:25:06] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:25:06] [Render thread/INFO]: CV_TEST clock id=900001 pos=66673 epoch=1798489506452 bytes=239400 pipe=2049621546 start=64231 state=playing sample=150
-[04:25:12] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:25:12] [Render thread/INFO]: CV_TEST clock id=900001 pos=72664 epoch=1798489512439 bytes=151200 pipe=698307715 start=71162 state=playing sample=3326
-[04:25:18] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:25:18] [Render thread/INFO]: CV_TEST clock id=900001 pos=78556 epoch=1798489518329 bytes=233100 pipe=598805057 start=76150 state=playing sample=2360
-[04:25:21] [Render thread/INFO]: CV_TEST DO directional false
-[04:25:24] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:24] [Render thread/INFO]: CV_TEST clock id=900001 pos=84885 epoch=1798489524659 bytes=239400 pipe=683281693 start=82423 state=playing sample=1562
-[04:25:30] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:30] [Render thread/INFO]: CV_TEST clock id=900001 pos=90869 epoch=1798489530642 bytes=151200 pipe=558776643 start=89405 state=playing sample=1444
-[04:25:36] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:36] [Render thread/INFO]: CV_TEST clock id=900001 pos=97127 epoch=1798489536898 bytes=264600 pipe=713147747 start=94404 state=playing sample=251
-[04:25:42] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:42] [Render thread/INFO]: CV_TEST clock id=900001 pos=103143 epoch=1798489542930 bytes=157500 pipe=320298057 start=101640 state=playing sample=176
+[fcorealignment0]
+[00:13:03] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23457832
+[00:13:03] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23457870
+[00:13:03] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23457989
+[00:13:07] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:08] [Render thread/INFO]: CV_TEST clock id=900001 pos=4628 epoch=1798560788066 bytes=407908 pipe=973317660 start=360 state=playing sample=1529
+[00:13:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:14] [Render thread/INFO]: CV_TEST clock id=900001 pos=11008 epoch=1798560794351 bytes=166944 pipe=836058380 start=9555 state=playing sample=2550
+[00:13:21] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:21] [Render thread/INFO]: CV_TEST clock id=900001 pos=18091 epoch=1798560801433 bytes=308700 pipe=1061994972 start=14805 state=playing sample=3132
+[00:13:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:28] [Render thread/INFO]: CV_TEST clock id=900001 pos=24869 epoch=1798560808218 bytes=207884 pipe=1385939072 start=22890 state=playing sample=5129
+[00:13:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:34] [Render thread/INFO]: CV_TEST clock id=900001 pos=31243 epoch=1798560814595 bytes=258288 pipe=1949883868 start=28810 state=playing sample=154
+[00:13:38] [Render thread/INFO]: CV_TEST DO directional true
+[00:13:41] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:13:41] [Render thread/INFO]: CV_TEST clock id=900001 pos=38538 epoch=1798560821905 bytes=296088 pipe=1061880965 start=35613 state=playing sample=2422
+[00:13:47] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:13:48] [Render thread/INFO]: CV_TEST clock id=900001 pos=44773 epoch=1798560828130 bytes=171664 pipe=12958309 start=43277 state=playing sample=2071
+[00:13:54] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:13:54] [Render thread/INFO]: CV_TEST clock id=900001 pos=51391 epoch=1798560834721 bytes=296084 pipe=139526146 start=48522 state=playing sample=543
+[00:14:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:01] [Render thread/INFO]: CV_TEST clock id=900001 pos=58027 epoch=1798560841404 bytes=207888 pipe=1805083792 start=56053 state=playing sample=4657
+[00:14:07] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:07] [Render thread/INFO]: CV_TEST clock id=900001 pos=64271 epoch=1798560847618 bytes=170096 pipe=1633990330 start=62840 state=playing sample=33
+[00:14:13] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:14] [Render thread/INFO]: CV_TEST clock id=900001 pos=70799 epoch=1798560854133 bytes=264600 pipe=156465666 start=68035 state=playing sample=2133
+[00:14:20] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:20] [Render thread/INFO]: CV_TEST clock id=900001 pos=77289 epoch=1798560860632 bytes=157500 pipe=492919516 start=75755 state=playing sample=1587
+[00:14:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:27] [Render thread/INFO]: CV_TEST clock id=900001 pos=84021 epoch=1798560867355 bytes=256712 pipe=1543520821 start=81535 state=playing sample=2824
+[00:14:30] [Render thread/INFO]: CV_TEST DO directional false
+[00:14:33] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:14:33] [Render thread/INFO]: CV_TEST clock id=900001 pos=90626 epoch=1798560873972 bytes=245700 pipe=1778946379 start=88073 state=playing sample=2175
+[00:14:40] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:14:40] [Render thread/INFO]: CV_TEST clock id=900001 pos=96886 epoch=1798560880229 bytes=174812 pipe=1017537956 start=95350 state=playing sample=2379
+[00:14:46] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:14:46] [Render thread/INFO]: CV_TEST clock id=900001 pos=103573 epoch=1798560886920 bytes=277196 pipe=1859462598 start=100851 state=playing sample=3401
+[00:14:53] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:14:53] [Render thread/INFO]: CV_TEST clock id=900001 pos=109955 epoch=1798560893301 bytes=185836 pipe=1759095728 start=108324 state=playing sample=630
 
-[cvsialignment1]
-[04:24:02] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001
-[04:24:02] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001
-[04:24:02] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001
-[04:24:05] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:05] [Render thread/INFO]: CV_TEST clock id=900001 pos=5321 epoch=1798489445197 bytes=207900 pipe=692683858 start=3201 state=playing sample=2259
-[04:24:10] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:11] [Render thread/INFO]: CV_TEST clock id=900001 pos=11274 epoch=1798489451051 bytes=277200 pipe=868206448 start=8358 state=playing sample=2418
-[04:24:16] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:17] [Render thread/INFO]: CV_TEST clock id=900001 pos=17264 epoch=1798489457055 bytes=189000 pipe=1840038791 start=15376 state=playing sample=1360
-[04:24:23] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:23] [Render thread/INFO]: CV_TEST clock id=900001 pos=23399 epoch=1798489463290 bytes=289800 pipe=892447395 start=20365 state=playing sample=1293
-[04:24:29] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:24:29] [Render thread/INFO]: CV_TEST clock id=900001 pos=29382 epoch=1798489469160 bytes=195300 pipe=1481620155 start=27397 state=playing sample=2444
-[04:24:32] [Render thread/INFO]: CV_TEST DO directional true
-[04:24:35] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:24:35] [Render thread/INFO]: CV_TEST clock id=900001 pos=35777 epoch=1798489475561 bytes=182700 pipe=805518327 start=33915 state=playing sample=3099
-[04:24:41] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:24:41] [Render thread/INFO]: CV_TEST clock id=900001 pos=42143 epoch=1798489481914 bytes=289800 pipe=12958309 start=39132 state=playing sample=822
-[04:24:48] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:24:48] [Render thread/INFO]: CV_TEST clock id=900001 pos=48700 epoch=1798489488476 bytes=207900 pipe=529776352 start=46623 state=playing sample=377
-[04:24:54] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:24:54] [Render thread/INFO]: CV_TEST clock id=900001 pos=54823 epoch=1798489494599 bytes=283500 pipe=1740913711 start=51874 state=playing sample=1150
-[04:25:00] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:25:00] [Render thread/INFO]: CV_TEST clock id=900001 pos=60813 epoch=1798489500587 bytes=277200 pipe=959305852 start=57938 state=playing sample=537
-[04:25:06] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:25:07] [Render thread/INFO]: CV_TEST clock id=900001 pos=67243 epoch=1798489507011 bytes=182700 pipe=1498366796 start=65438 state=playing sample=747
-[04:25:12] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:25:12] [Render thread/INFO]: CV_TEST clock id=900001 pos=73164 epoch=1798489512936 bytes=289800 pipe=1806721363 start=70113 state=playing sample=2233
-[04:25:18] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
-[04:25:18] [Render thread/INFO]: CV_TEST clock id=900001 pos=79053 epoch=1798489518835 bytes=195300 pipe=1149347675 start=77110 state=playing sample=562
-[04:25:21] [Render thread/INFO]: CV_TEST DO directional false
-[04:25:25] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:25] [Render thread/INFO]: CV_TEST clock id=900001 pos=85426 epoch=1798489525197 bytes=201600 pipe=130149131 start=83396 state=playing sample=1175
-[04:25:30] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:31] [Render thread/INFO]: CV_TEST clock id=900001 pos=91366 epoch=1798489531142 bytes=283500 pipe=711886411 start=88421 state=playing sample=209
-[04:25:37] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:37] [Render thread/INFO]: CV_TEST clock id=900001 pos=97637 epoch=1798489537406 bytes=220500 pipe=128894807 start=95371 state=playing sample=2544
-[04:25:43] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
-[04:25:43] [Render thread/INFO]: CV_TEST clock id=900001 pos=103655 epoch=1798489543426 bytes=283500 pipe=819532501 start=100650 state=playing sample=3031
+[fcorealignment1]
+[00:13:06] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23460399
+[00:13:06] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23460455
+[00:13:06] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23460535
+[00:13:08] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:08] [Render thread/INFO]: CV_TEST clock id=900001 pos=5018 epoch=1798560788654 bytes=218908 pipe=1037884601 start=3014 state=playing sample=558
+[00:13:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:14] [Render thread/INFO]: CV_TEST clock id=900001 pos=11477 epoch=1798560794823 bytes=292944 pipe=230482597 start=8620 state=playing sample=1642
+[00:13:21] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:21] [Render thread/INFO]: CV_TEST clock id=900001 pos=18602 epoch=1798560801951 bytes=226800 pipe=1815229026 start=16276 state=playing sample=1746
+[00:13:28] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:29] [Render thread/INFO]: CV_TEST clock id=900001 pos=25756 epoch=1798560809091 bytes=404752 pipe=1087673351 start=21613 state=playing sample=2186
+[00:13:35] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:13:35] [Render thread/INFO]: CV_TEST clock id=900001 pos=31867 epoch=1798560815276 bytes=215760 pipe=1574199218 start=29817 state=playing sample=4484
+[00:13:38] [Render thread/INFO]: CV_TEST DO directional true
+[00:13:42] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:13:42] [Render thread/INFO]: CV_TEST clock id=900001 pos=39158 epoch=1798560822524 bytes=218908 pipe=9874381 start=37086 state=playing sample=3380
+[00:13:48] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:13:48] [Render thread/INFO]: CV_TEST clock id=900001 pos=45380 epoch=1798560828718 bytes=310264 pipe=528030986 start=42322 state=playing sample=1449
+[00:13:55] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:13:55] [Render thread/INFO]: CV_TEST clock id=900001 pos=51926 epoch=1798560835290 bytes=229936 pipe=675017033 start=49538 state=playing sample=4892
+[00:14:01] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:01] [Render thread/INFO]: CV_TEST clock id=900001 pos=58626 epoch=1798560841967 bytes=340200 pipe=710769706 start=55014 state=playing sample=1494
+[00:14:07] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:08] [Render thread/INFO]: CV_TEST clock id=900001 pos=64814 epoch=1798560848155 bytes=283500 pipe=1335776427 start=61857 state=playing sample=1150
+[00:14:14] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:14] [Render thread/INFO]: CV_TEST clock id=900001 pos=71384 epoch=1798560854714 bytes=220500 pipe=229622697 start=69095 state=playing sample=3015
+[00:14:21] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:21] [Render thread/INFO]: CV_TEST clock id=900001 pos=77836 epoch=1798560861194 bytes=308700 pipe=1705940058 start=74556 state=playing sample=3132
+[00:14:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=true hrtf=true hrtfStatus=1
+[00:14:27] [Render thread/INFO]: CV_TEST clock id=900001 pos=84604 epoch=1798560867954 bytes=218916 pipe=892517864 start=82552 state=playing sample=2906
+[00:14:31] [Render thread/INFO]: CV_TEST DO directional false
+[00:14:34] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:14:34] [Render thread/INFO]: CV_TEST clock id=900001 pos=91196 epoch=1798560874538 bytes=229932 pipe=1487525368 start=89012 state=playing sample=3043
+[00:14:40] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:14:40] [Render thread/INFO]: CV_TEST clock id=900001 pos=97560 epoch=1798560880895 bytes=327588 pipe=1103754562 start=94317 state=playing sample=1255
+[00:14:47] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:14:47] [Render thread/INFO]: CV_TEST clock id=900001 pos=104240 epoch=1798560887590 bytes=209464 pipe=1679939068 start=102327 state=playing sample=1517
+[00:14:53] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[0.5, -59.5, 2.5] relative=0 directional=false hrtf=false hrtfStatus=0
+[00:14:54] [Render thread/INFO]: CV_TEST clock id=900001 pos=110834 epoch=1798560894171 bytes=352780 pipe=1485360262 start=107263 state=playing sample=2771

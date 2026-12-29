@@ -1,9 +1,9 @@
 {
-  "instance": "cvsimetadata",
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "instance": "fcoremetadata",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
   "hot": 200,
   "new": 100,
-  "rising": 100,
+  "rising": 99,
   "lists": 30,
   "detail": 10,
   "query": 50,

@@ -1,75 +1,75 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
   "runs": [
     {
       "loader": "0.19.3",
       "api": "0.154.0",
-      "instance": "cvsig0193a01540",
+      "instance": "fcoreg0193a01540",
       "result": "pass",
-      "cloudvinyl": 21,
-      "total": 22
+      "cloudvinyl": 37,
+      "total": 38
     },
     {
       "loader": "0.19.3",
       "api": "0.161.2",
-      "instance": "cvsig0193a01612",
+      "instance": "fcoreg0193a01612",
       "result": "pass",
-      "cloudvinyl": 21,
-      "total": 22
+      "cloudvinyl": 37,
+      "total": 38
     },
     {
       "loader": "0.19.4",
       "api": "0.154.0",
-      "instance": "cvsig0194a01540",
+      "instance": "fcoreg0194a01540",
       "result": "pass",
-      "cloudvinyl": 21,
-      "total": 22
+      "cloudvinyl": 37,
+      "total": 38
     },
     {
       "loader": "0.19.4",
       "api": "0.161.2",
-      "instance": "cvsig0194a01612",
+      "instance": "fcoreg0194a01612",
       "result": "pass",
-      "cloudvinyl": 21,
-      "total": 22
+      "cloudvinyl": 37,
+      "total": 38
     },
     {
       "loader": "0.19.5",
       "api": "0.154.0",
-      "instance": "cvsig0195a01540",
+      "instance": "fcoreg0195a01540",
       "result": "pass",
-      "cloudvinyl": 21,
-      "total": 22
+      "cloudvinyl": 37,
+      "total": 38
     },
     {
       "loader": "0.19.5",
       "api": "0.161.2",
-      "instance": "cvsig0195a01612",
+      "instance": "fcoreg0195a01612",
       "result": "pass",
-      "cloudvinyl": 21,
-      "total": 22
+      "cloudvinyl": 37,
+      "total": 38
     },
     {
       "loader": "0.20.1",
       "api": "0.154.0",
-      "instance": "cvsig0201a01540",
+      "instance": "fcoreg0201a01540",
       "result": "pass",
-      "cloudvinyl": 21,
-      "total": 22
+      "cloudvinyl": 37,
+      "total": 38
     },
     {
       "loader": "0.20.1",
       "api": "0.161.2",
-      "instance": "cvsig0201a01612",
+      "instance": "fcoreg0201a01612",
       "result": "pass",
-      "cloudvinyl": 21,
-      "total": 22
+      "cloudvinyl": 37,
+      "total": 38
     },
     {
       "loader": "0.19.2",
       "api": "0.154.0",
-      "instance": "cvsig0192a01540",
+      "instance": "fcoreg0192a01540",
       "result": "expected rejection"
     }
   ]

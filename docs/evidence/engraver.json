@@ -1,7 +1,7 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "instance": "cvsipress",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "instance": "fcorepress",
   "checks": [
     "unbound hint, sneak with item, server binding without cost and stale simultaneous bind rejected",
     "confirmed clear, replace and five rapid requests update both open panels",
@@ -10,16 +10,16 @@
     "server restart retains the running job, breaking a completed machine returns its one correct disc"
   ],
   "times": [
-    117,
-    198,
-    98,
-    236
+    197,
+    216,
+    237,
+    138
   ],
   "states": {
     "EMPTY0": "machine phase=EMPTY bound=0 remaining=0 phaseState=EMPTY",
     "BOUND900001": "machine phase=BOUND bound=900001 remaining=0 phaseState=BOUND",
     "BOUND900002": "machine phase=BOUND bound=900002 remaining=0 phaseState=BOUND",
-    "WORKING900001": "machine phase=WORKING bound=900001 remaining=236 phaseState=WORKING",
+    "WORKING900001": "machine phase=WORKING bound=900001 remaining=138 phaseState=WORKING",
     "READY900001": "machine phase=READY bound=900001 remaining=0 phaseState=READY"
   },
   "result": "pass"

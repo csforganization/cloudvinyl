@@ -39,7 +39,7 @@ public record Disc(Track track, boolean collector, Stamp stamp) {
             Component.literal(track.artist() + "  ·  " + Track.time(track.durationMs())).withStyle(ChatFormatting.GRAY),
             Component.translatable(collector ? "cloudvinyl.collector" : "cloudvinyl.ordinary")
                 .withStyle(collector ? ChatFormatting.GOLD : ChatFormatting.DARK_AQUA),
-            Component.literal("网易云音乐  #" + track.id()).withStyle(ChatFormatting.DARK_GRAY))));
+            Component.literal(track.sourceLabel()+"  #" + track.id()).withStyle(ChatFormatting.DARK_GRAY))));
         if (stamp.master()) stack.set(DataComponents.ITEM_MODEL,CloudVinyl.id(collector?"collector_master":"record_master"));
         else if (collector) stack.set(DataComponents.ITEM_MODEL, CloudVinyl.id("collector"));
         stack.set(DataComponents.CUSTOM_MODEL_DATA, new CustomModelData(List.of(), List.of(), List.of(), List.of(track.color())));

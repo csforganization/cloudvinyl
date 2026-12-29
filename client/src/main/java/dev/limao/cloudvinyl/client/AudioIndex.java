@@ -4,16 +4,18 @@ import dev.limao.cloudvinyl.music.PlaybackPlan.Incompatible;
 import java.io.*;
 import java.nio.*;
 import java.util.Arrays;
+import java.util.TreeMap;
 
 /**
- * One bounded, immutable index per response, shared by independent playheads.
+ * Bounded, immutable packet tables shared by independent playheads.
  * Keep only packet offsets, sizes and decoder initialization data. Artwork,
  * text tags, external references and DRM tracks are never decoded.
  */
 final class AudioIndex {
-    private static final int LIMIT=4*1024*1024, MAX_PACKETS=720_000, MAX_FILE=300_000_000;
+    static final int LIMIT=4*1024*1024, MAX_PACKETS=720_000, MAX_FILE=300_000_000;
     record Flac(byte[] header,int start) {}
-    record Aac(byte[] config,int[] offsets,int[] sizes,int delay,int timescale) {
+    record Aac(byte[] config,Packets fixed,FragmentedAac fragments,int delay,int timescale) {}
+    record Packets(int[] offsets,int[] sizes,int next) {
         int start(int offset) {
             if (offset==0) return 0;
             int slot=Arrays.binarySearch(offsets,offset);
@@ -21,8 +23,36 @@ final class AudioIndex {
             return slot;
         }
     }
+    private WaveFile wave;
+    synchronized WaveFile wave(EncodedAudio media) throws IOException {
+        if (wave==null) try (var stream=media.cursor(new EncodedAudio.Mark(0,0,0))) {
+            wave=WaveFile.parse(stream);
+        }
+        return wave;
+    }
     private Flac flac;
     private Aac aac;
+    // Only populated by the single, full validation pass. A local preview
+    // can start in a later fragment without walking every preceding moof.
+    private final TreeMap<Long,EncodedAudio.Mark> verified=new TreeMap<>();
+    void remember(long sample,int offset,int rate) {
+        if (sample<0 || verified.size()>=1024) return;
+        long ms=sample*1000/rate;
+        if (verified.isEmpty() || ms-verified.lastKey()>=1000)
+            verified.put(ms,new EncodedAudio.Mark(sample,offset,rate));
+    }
+    EncodedAudio.Mark before(long beginMs,EncodedAudio.Mark mark) {
+        if (beginMs<1000 || verified.isEmpty()) return mark;
+        var entry=verified.floorEntry(beginMs-1000);
+        return entry!=null && entry.getValue().sample()>mark.sample()?entry.getValue():mark;
+    }
+    // Keep at most 256 KiB of primitive packet tables per inspected file.
+    // Large or heavily fragmented tracks use the ordinary rolling index.
+    AudioIndex reusable() {
+        if (aac==null || verified.isEmpty()) return null;
+        boolean small=aac.fragments()==null?aac.fixed().offsets().length<=32768:aac.fragments().small();
+        return small?this:null;
+    }
 
     // The initial Xing/Info metadata frame is decoded as silence by JLayer.
     // For gapless encoders, the extension gives an additional 12-bit encoder
@@ -92,7 +122,7 @@ final class AudioIndex {
                     if (size>LIMIT) throw new Incompatible();
                     byte[] bytes=input.readNBytes((int)size-header);
                     if (bytes.length!=size-header) throw new EOFException();
-                    return aac=parse(ByteBuffer.wrap(bytes));
+                    return aac=parse(ByteBuffer.wrap(bytes),(int)offset,media.byteLength());
                 }
                 if (type==0x6d646174 && size>128*1024 && !tail) { // mdat
                     input.close();
@@ -111,16 +141,16 @@ final class AudioIndex {
             throw new Incompatible();
         } finally { media.indexReady();input.close(); }
     }
-    private static ByteBuffer take(ByteBuffer input,int length) {
+    static ByteBuffer take(ByteBuffer input,int length) {
         if (length<0 || length>input.remaining()) throw new Incompatible();
         var slice=input.slice(input.position(),length);
         input.position(input.position()+length);
         return slice;
     }
-    private static int tag(String word) {
+    static int tag(String word) {
         return word.charAt(0)<<24 | word.charAt(1)<<16 | word.charAt(2)<<8 | word.charAt(3);
     }
-    private static ByteBuffer box(ByteBuffer parent,String name,boolean optional) {
+    static ByteBuffer box(ByteBuffer parent,String name,boolean optional) {
         var boxes=parent.duplicate();
         int wanted=tag(name);
         while (boxes.hasRemaining()) {
@@ -133,7 +163,7 @@ final class AudioIndex {
         if (optional) return null;
         throw new Incompatible();
     }
-    private static ByteBuffer box(ByteBuffer parent,String name) { return box(parent,name,false); }
+    static ByteBuffer box(ByteBuffer parent,String name) { return box(parent,name,false); }
     private static ByteBuffer descriptor(ByteBuffer parent,int tag) {
         if ((parent.get()&255)!=tag) throw new Incompatible();
         int length=0;
@@ -175,7 +205,7 @@ final class AudioIndex {
         if (value<1 || value>MAX_PACKETS) throw new Incompatible();
         return value;
     }
-    private static Aac parse(ByteBuffer movie) {
+    private static Aac parse(ByteBuffer movie,int afterMovie,long byteLength) {
         ByteBuffer tracks=movie.duplicate();
         for (int i=0;i<32 && tracks.hasRemaining();i++) {
             int size=tracks.getInt(), type=tracks.getInt();
@@ -199,6 +229,10 @@ final class AudioIndex {
             var table=box(box(mdia,"minf"),"stbl");
             var config=config(table);
             var sizes=box(table,"stsz");
+            if (sizes.getInt(8)==0) {
+                var fragments=new FragmentedAac(movie,track,afterMovie,byteLength);
+                return new Aac(config,null,fragments,delay,timescale);
+            }
             sizes.position(4);
             int fixed=sizes.getInt(), n=count(sizes);
             int[] offsets=new int[n], lengths=new int[n];
@@ -229,7 +263,7 @@ final class AudioIndex {
                 }
             }
             if (at!=n || remaining!=0) throw new Incompatible();
-            return new Aac(config,offsets,lengths,delay,timescale);
+            return new Aac(config,new Packets(offsets,lengths,-1),null,delay,timescale);
         }
         throw new Incompatible();
     }

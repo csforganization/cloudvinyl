@@ -120,8 +120,8 @@ final class NativeReverb {
     private final int hz,fieldBytes;
     private final Backend backend;
     private final float[] settings=new float[52];
+    private final Returns returns;
     private Profile active;
-    private Pattern current;
     private static ByteBuffer buffer(int bytes) {
         return ByteBuffer.allocateDirect(bytes).order(ByteOrder.nativeOrder());
     }
@@ -129,6 +129,7 @@ final class NativeReverb {
         if (hz<8000 || hz>192000 || backend==Backend.JAVA) throw new IllegalArgumentException();
         this.hz=hz;
         this.backend=backend;
+        returns=new Returns(hz);
         settings[33]=alpha(hz,315);
         settings[34]=1f/frames(hz,88);settings[35]=16f/frames(hz,38);
         for (int i=0;i<12;i++) settings[36+i]=delay(hz,i);
@@ -139,11 +140,13 @@ final class NativeReverb {
     private void configure(Profile p) {
         Pattern t=p.pattern();
         float[] a=settings;
-        a[0]=p.wet();a[1]=p.immersion();a[2]=alpha(hz,p.toneHz());a[3]=alpha(hz,p.cutoffHz());
+        boolean change=returns.configure(p);
+        a[0]=returns.wet;a[1]=p.immersion();a[2]=alpha(hz,p.toneHz());a[3]=alpha(hz,p.cutoffHz());
         a[4]=frames(hz,t.a());a[5]=frames(hz,t.b());a[6]=frames(hz,t.c());
         a[7]=frames(hz,t.d());a[8]=frames(hz,t.e());a[9]=frames(hz,t.pre());
-        a[10]=t.g1();a[11]=t.g2();a[12]=t.g3();a[13]=t.g4();a[14]=t.g5();a[15]=t.tail();
-        if (field==null && t.tail()>0) field=buffer(fieldBytes);
+        a[10]=t.g1()*p.wet();a[11]=t.g2()*p.wet();a[12]=t.g3()*p.wet();
+        a[13]=t.g4()*p.wet();a[14]=t.g5()*p.wet();a[15]=returns.tail;
+        if (field==null && returns.tail>0) field=buffer(fieldBytes);
         if (field!=null && p.wet()>0) {
             for (int i=0;i<8;i++) {
                 float seconds=a[36+i]/hz;
@@ -152,17 +155,17 @@ final class NativeReverb {
             }
         }
         a[32]=alpha(hz,p.directHz());a[51]=p.directGain();
-        a[50]=p.wet()>0 && !t.equals(current)?1:0;
-        if (active==null || a[50]!=0) current=t;
+        a[50]=active!=null && change?1:0;
         active=p;
     }
     boolean process(ByteBuffer pcm,Profile target) {
         if (!pcm.isDirect() || pcm.isReadOnly() || pcm.order()!=ByteOrder.nativeOrder())
             throw new IllegalArgumentException("Expected writable native PCM");
-        boolean changed=!target.equals(active);
+        boolean changed=!target.equals(active) || returns.due();
         if (changed) configure(target);
         int code=render(backend.ordinal(),voice,field,pcm,pcm.position()/2,changed?settings:null);
         if (code<0) throw new IllegalStateException("Rejected native buffer");
+        returns.advance(pcm.position()/2,changed && settings[50]!=0);
         if ((code&2)==0) field=null;
         return (code&1)!=0;
     }

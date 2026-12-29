@@ -96,14 +96,14 @@ def check_machine(jar):
             else: require(width==height and anim not in jar.namelist(),path)
     for name in ('EngraverBlockEntity','client/RoomReverb','client/RoomSampler','music/PlaybackPlan',
                  'client/VoxelRay','client/AcousticField','client/AcousticScene','client/AcousticPaths',
-                 'client/ClientPlatform','client/PlaybackQueue'):
+                 'client/ClientPlatform','client/PlaybackQueue','client/PlaybackRetry'):
         require('dev/limao/cloudvinyl/'+name+'.class' in jar.namelist(),name)
 
 def check_tables(jar):
     from PIL import Image
     base='assets/cloudvinyl/'
     paths=set(jar.namelist())
-    for name in ('binder','channel_station'):
+    for name in ('binder','channel_station','unsealer'):
         models=json.loads(jar.read(base+'blockstates/'+name+'.json'))['variants']
         require(len(models)==16,name+' states')
         for phase in ('empty','loaded','working','ready'):
@@ -121,6 +121,34 @@ def check_tables(jar):
                     else:
                         require(pic.size==(16,16) and file+'.mcmeta' not in paths,file)
         require(base+'items/'+name+'.json' in paths and 'data/cloudvinyl/loot_table/blocks/'+name+'.json' in paths,name)
+    lights=json.loads(jar.read(base+'blockstates/spotlight.json'))['variants']
+    require(len(lights)==12, 'Spotlight mounts')
+    for face,(x,y) in zip(('up','down','north','east','south','west'),((0,0),(180,0),(90,0),(90,90),(90,180),(90,270))):
+        for lit,suffix in [('false',''),('true','_lit')]:
+            model='spotlight'+suffix
+            require(lights['facing='+face+',lit='+lit]==dict(model='cloudvinyl:block/'+model,x=x,y=y),face)
+            textures=json.loads(jar.read(base+'models/block/'+model+'.json'))['textures']
+            require(textures['indicator']=='cloudvinyl:block/spotlight_indicator'+suffix,'Lamp indicator')
+            for part in ('indicator','base','lens','pivot','vents'):
+                texture=base+'textures/'+textures[part].split(':')[1]+'.png'
+                with Image.open(BytesIO(jar.read(texture))) as img:
+                    require(img.size==(16,16),texture)
+    require(base+'items/spotlight.json' in paths and 'data/cloudvinyl/loot_table/blocks/spotlight.json' in paths,'Lamp item')
+    for name in ('shaft','mist','glow','pool','spotlight'):
+        with Image.open(BytesIO(jar.read(base+'textures/entity/'+name+'.png'))) as img:
+            require(img.size==((64,16) if name=='spotlight' else (128,128)),name)
+            if name!='spotlight':
+                lo,hi=img.convert('RGBA').getchannel('A').getextrema()
+                require(lo==0 and hi>0,name+' fade')
+    for filename in ('airlight.vsh','airlight.fsh','projector.vsh','projector.fsh','layer.fsh'):
+        name=base+'shaders/core/'+filename
+        shader=jar.read(name)
+        require(shader==(ROOT/'client/src/main/resources'/name).read_bytes()
+                and b'void main()' in shader and b'#version 330' in shader,name)
+        if filename.endswith('.fsh'):
+            require(b'<cloudvinyl:stage_depth.glsl>' in shader,name+' missing depth filter')
+    depth=base+'shaders/include/stage_depth.glsl'
+    require(jar.read(depth)==(ROOT/'client/src/main/resources'/depth).read_bytes(),depth)
     for item in ('record','collector'):
         name=item+'_master'
         baked=json.loads(jar.read(base+'items/'+name+'.json'))['model']
@@ -131,6 +159,10 @@ def check_tables(jar):
                                         'layer2':'cloudvinyl:item/master'},name)
     with Image.open(BytesIO(jar.read(base+'textures/item/master.png'))) as crown:
         require(crown.size==(32,32) and crown.convert('RGBA').getchannel('A').getextrema()==(0,255),'Master crown')
+    receiver=json.loads(jar.read(base+'items/receiver.json'))['model']
+    require(receiver['model']=='cloudvinyl:item/receiver' and base+'models/item/receiver.json' in paths,'Receiver model')
+    with Image.open(BytesIO(jar.read(base+'textures/item/receiver.png'))) as chain:
+        require(chain.size==(32,32) and chain.convert('RGBA').getchannel('A').getextrema()==(0,255),'Receiver link')
     for m in (1,3,4,5,7,20,21,23):
         for bit in (0,8):
             model=json.loads(jar.read(base+f'models/block/marked_{m+bit}.json'))
@@ -144,10 +176,18 @@ def check_tables(jar):
                 require(sorted(directions)==['east','north','south','west'],key)
     for lang in ('zh_cn','en_us'):
         labels=json.loads(jar.read(base+'lang/'+lang+'.json'))
-        for key,title in [('binder','铭刻台'),('channel_station','调谐台')]:
+        require(all(labels.get(key) for key in ('item.cloudvinyl.receiver','cloudvinyl.channel.receiver',
+            'cloudvinyl.receiver_binding','cloudvinyl.receiver_owner','cloudvinyl.break_warning')),lang+' receiver')
+        for key,title in [('binder','铭刻台'),('channel_station','调谐台'),('unsealer','解印台'),('spotlight','射灯')]:
             require(labels['config.jade.plugin_cloudvinyl.'+key] and
                     (lang!='zh_cn' or labels['block.cloudvinyl.'+key]==title),title)
     for key in ('StationEntity','StationBlock','DiscProtection','ChannelClocks','Stamp','BaseRecipe',
+                'Receiver','TuningPlan','TuningPanel','MasterSessions','client/TunerScreen','client/PlaybackRetry',
+                'AudioFiles','AudioStore','AudioWire','SpotlightBlock','SpotlightEntity','music/AudioRef',
+                'client/CustomMedia','client/AudioClient','client/CustomMusicScreen','client/DirectAudio','client/WaveFile',
+                'client/EquipmentScreen','client/StageSettingsScreen','client/LightFootprint','client/StageOptics','client/FragmentedAac',
+                'client/SpotlightRenderer','client/BeamShader','client/BeatTrack','client/DanceStage','compat/OpenYsmHud',
+                'client/LightGrid','client/LampMesh','client/AacBits','client/StageDepth','client/BeamView','client/ReceiverPlane',
                 'client/AcousticMaterial','client/AcousticDebug','client/BlockAcoustics','client/DirectionalBass',
                 'client/TunedAudio','client/TunedAudio$Group','client/TunedAudio$Pages'):
         require('dev/limao/cloudvinyl/'+key+'.class' in paths,key)
@@ -173,15 +213,17 @@ def check_jar():
         require(b'Apache License' in jar.read(notice + 'Apache-2.0.txt'), 'Apache license absent')
         require(b'Version 2.1' in jar.read(notice + 'LGPL-2.1.txt'), 'LGPL absent')
         mixins = json.loads(jar.read('cloudvinyl.mixins.json'))
-        require({'JukeboxMixin','VillagerMixin','JukeboxUseMixin','LockedDestroyMixin','LockedExplosionMixin','LockedChunkMixin'} <= set(mixins['mixins']), 'Server mixins')
+        require({'JukeboxMixin','VillagerMixin','JukeboxUseMixin'} == set(mixins['mixins']), 'Server mixins')
         require({'SoundEngineMixin', 'CreativeTabsAccessor', 'ContainerAccessor', 'PauseMixin', 'ChannelMixin', 'ChunkForgetMixin',
-                 'AcousticBlockMixin','AcousticKeysMixin','RecordTitleMixin','LibraryMixin','StaticSoundMixin','SubtitleLayoutMixin','SubtitleRowAccessor','SubtitleOverlayAccessor','HudSubtitleAccessor'} <= set(mixins['client']), 'Client mixins')
+                 'AcousticBlockMixin','AcousticKeysMixin','RecordTitleMixin','LibraryMixin','StaticSoundMixin','SubtitleLayoutMixin','SubtitleRowAccessor','SubtitleOverlayAccessor','HudSubtitleAccessor',
+                 'StageRenderMixin','StagePipelineMixin','StageDepthMixin','DanceModelMixin','DanceCameraMixin','DanceHudMixin',
+                 'AacLookupMixin'} <= set(mixins['client']), 'Client mixins')
         for name in mixins['mixins'] + mixins['client']:
             require(mixins['package'].replace('.', '/') + '/' + name + '.class' in jar.namelist(), name)
         for lang in ('zh_cn','en_us'):
             text=json.loads(jar.read(f'assets/cloudvinyl/lang/{lang}.json'))
             require('config.jade.plugin_cloudvinyl.engraver' in text and all('cloudvinyl.jade.'+k in text
-                for k in ('empty','bound','working','time','ready')),lang+' Jade text')
+                for k in ('empty','bound','working','time','ready','failed','retry','voice_retry')),lang+' Jade text')
             require(all(text.get('cloudvinyl.route.'+k) for k in
                     ('light','direct','edge','reflected','transmitted','unknown')),lang+' paths')
             for key in ('jukebox','preview'):
@@ -232,7 +274,8 @@ def check_jar():
             require(host['depends']==meta['depends'] and host['entrypoints']=={'main':meta['entrypoints']['main']}
                     and not host.get('jars'),host)
             require(host['suggests']=={k:'*' for k in ('ftbquests','ftblibrary','zstdnet')},host)
-            require('dev/limao/cloudvinyl/compat/ZstdNetLink.class' in server.namelist(),'Missing network bridge')
+            for required in ('compat/ZstdNetLink','AudioStore','AudioFiles','AudioWire','SpotlightEntity','SpotlightBlock','StationEntity','music/AudioRef'):
+                require('dev/limao/cloudvinyl/'+required+'.class' in server.namelist(),required)
             common=json.loads(server.read('cloudvinyl.mixins.json'))
             require(common['mixins']==mixins['mixins'] and 'client' not in common,common)
             require('data/cloudvinyl/jukebox_song/stream.json' in server.namelist(),'Missing server data')
@@ -490,11 +533,11 @@ def check_hall_loops(reports):
 
 def check_paths(reports):
     desktop=json.loads((DOCS/'examples/client.defaults.json').read_text())
-    for name,expected in [('desktop',True),('pojav',False)]:
+    for name in ('desktop','pojav'):
         data=reports['platforms']['runs'][name]
-        require(data['migrate']['pathTracing']==expected and
-                data['reopen']['pathTracing']==data['saved']['pathTracing']==(not expected) and
-                data['reset']==dict(desktop,pathTracing=expected),name+' preferences')
+        require(data['fresh']['pathTracing'] and data['migrate']['pathTracing'] and
+                not data['reopen']['pathTracing'] and not data['saved']['pathTracing'] and
+                data['reset']==dict(desktop,beamShader=name=='desktop'),name+' preferences')
     paths=reports['paths']
     routes={'open':'DIRECT','closed':'TRANSMITTED','solid':'TRANSMITTED','east':'EDGE',
             'west':'EDGE','corner':'EDGE','blockedCorner':'TRANSMITTED'}
@@ -680,9 +723,9 @@ def check_cost(reports):
 def check_peers(reports):
     listeners=reports['listeners']
     peers=('desktop','pojav')
-    expected={'defaults':('EDGE',None),'both':('EDGE','EDGE'),
+    expected={'defaults':('EDGE','EDGE'),'phoneOff':('EDGE',None),'both':('EDGE','EDGE'),
               'oneClosed':('TRANSMITTED','EDGE'),'swapped':('EDGE','EDGE'),'rawWest':('EDGE','EDGE'),'rawEast':('EDGE','EDGE'),'localOnly':(None,'EDGE')}
-    require(len(listeners['checks'])==6 and set(listeners['scenes'])==set(expected),'Listener scenarios')
+    require(len(listeners['checks'])==7 and set(listeners['scenes'])==set(expected),'Listener scenarios')
     for idx,key in enumerate(peers):
         rows=[listeners['scenes'][k][key] for k in expected]
         require([r['route'] for r in rows]==[pair[idx] for pair in expected.values()] and
@@ -694,12 +737,14 @@ def check_peers(reports):
                 sum(n for url,n in requests.items() if url.startswith('/signal/'))==1,'Listener requests '+key)
     def pan(k):
         return [listeners['scenes'][k][key]['audio']['panDb'] for key in peers]
-    first,light=pan('defaults')
+    first,second=pan('defaults')
+    other,light=pan('phoneOff')
     a,b=pan('both')
     c,d=pan('oneClosed')
     e,f=pan('swapped')
     off,on=pan('localOnly')
-    require(first<0 and abs(light)<.6 and a<0 and abs(a-first)<1 and b>2 and
+    require(first<0 and second>2 and abs(other-first)<1 and abs(light)<.6 and
+            a<0 and abs(a-first)<1 and b>2 and abs(b-second)<1 and
             abs(c)<.6 and abs(b-d)<1 and e>0 and f< -2 and abs(off)<.6 and abs(on-f)<1,
             'Independent OpenAL stereo measurements')
     for raw,enabled,sign in [('rawEast','both',-1),('rawWest','swapped',1)]:
@@ -712,15 +757,18 @@ def check_peers(reports):
                 abs(u['rightDelayFrames']-v['rightDelayFrames'])<=1,'Bass correction preserves localization')
     logs=(EVIDENCE/'listeners.txt').read_text()
     require('directional=true hrtf=true' in logs and 'directional=false hrtf=false' in logs and
-            logs.count('PASS pointer pathTracing')==2 and logs.count('PASS pointer bassCompensation')==2,'Independent HRTF devices')
+            logs.count('PASS pointer pathTracing')==3 and logs.count('PASS pointer bassCompensation')==2,'Independent HRTF devices')
     trial=reports['trial']
     previous=json.loads((ROOT/'tools/dsp/hall-reference.json').read_text())['jarSha256']
     require(trial['previous']==previous!=trial['sha256'] and set(trial['pairs'])=={'client','server'}
             and len(trial['checks'])==2,'Previous universal build')
     for side,pair in trial['pairs'].items():
         if side=='client':
-            expected=[['cloudvinyl:'+key,'minecraft:'+registry] for key in ('binder','channel_station') for registry in ('item','block')]
+            expected=[['cloudvinyl:'+key,'minecraft:'+registry] for key in ('binder','channel_station','spotlight','unsealer') for registry in ('item','block')]
             expected.append(['cloudvinyl:station','minecraft:block_entity_type'])
+            expected.append(['cloudvinyl:receiver','minecraft:data_component_type'])
+            expected.append(['cloudvinyl:spotlight','minecraft:block_entity_type'])
+            expected.append(['cloudvinyl:spotlight_channel','minecraft:data_component_type'])
             require(pair['compatibility']=='rejected' and pair['missing']==sorted(expected) and
                     'requests' not in pair,'Old client must not join without the new registries')
             continue
@@ -732,7 +780,7 @@ def check_peers(reports):
             require(start['cursor']==end['cursor'] and start['sync']<end['sync'] and
                     start['pos']+5000<end['pos'] and start['bytes']<end['bytes'],'Trial clocks '+side)
     trial_log=(EVIDENCE/'trial.txt').read_text()
-    require(len(re.findall(r'Registry entry \(cloudvinyl:\w+\) is missing',trial_log))==5 and
+    require(len(re.findall(r'Registry entry \(cloudvinyl:\w+\) is missing',trial_log))==len(trial['pairs']['client']['missing']) and
             trial_log.count('openal playing=true distance=64.0')==2 and
             trial_log.count('tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0')>=1,
             'Trial independent sources and cleanup')
@@ -818,6 +866,8 @@ def check_integrations(reports):
         require('刻录完成' not in text['hiddenEngraver'] and '典藏版' not in text['hiddenBox'] and
                 '典藏版' in text['bothOn'] and (pack or '播放结束' in text['restoredBox']),name+' settings')
     z=reports['zstdnet']
+    require(z['audioSource']=='网易云与直链由客户端访问，上传文件经游戏连接读取'
+            and (EVIDENCE/'zstdnet.txt').read_text().count(z['audioSource'])>=4,'Network audio sources')
     r=z['samples']
     for k,v in dict(vanilla='VANILLA',direct='DIRECT',directPeer='VANILLA',compressed='PROXY',disconnected='OFFLINE',
                     seven='PROXY',rejoined='PROXY').items():
@@ -828,10 +878,29 @@ def check_integrations(reports):
     require(all(r[k]['network']['mode']=='ZSTD' and int(r[k]['network']['wireDownBytes'])>0
                 and int(r[k]['network']['wireUpBytes'])>0 for k in ('compressed','seven','rejoined')),'Real ZSTD session')
 
+def historical_wall(key):
+    # These pre-fix controls are archived with v1.0.3. Pin the measured
+    # reports separately from the live 1.0.4 server and probe digests.
+    expected={
+        'wall':'29dc9d381c4e0b188248483207e8899e031fbffb6e6f5b5b966b4ed493b305dc',
+        'wall-hrtf':'e81072efadaf523ede54665f8cd3a7abca2f1b22425df73fab4971f18b1c5864',
+        'wall-start':'6354ae4e7a96177c69e21385d282cbc79e154ae690aac70bd8c552dc2a79ef87',
+        'wall-start-hrtf':'94af9d821eb7b808e1a6b5c6c8f74c91021491654935ee946b954c5f22a067cb',
+        'wall-taps':'63f0d829515c150ce4121fa413032cae52c83c9519fc4e16d52790ec1c9c227d',
+    }
+    path=EVIDENCE/'baseline'/(key+'-previous.json')
+    require(digest(path)==expected[key],key+' archive hash')
+    result=json.loads(path.read_text())
+    require(result['serverSha256']=='f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44',
+            key+' reference server')
+    return result
+
+
 def check_policy_and_walls(reports):
     for sample in ('server.defaults','server.demo'):
         data=json.loads((DOCS/'examples'/(sample+'.json')).read_text())
-        require(data['allowStandardBinder'] is False and data['allowStandardTuner'] is False,sample)
+        require(data['allowStandardBinder'] is False and data['allowStandardTuner'] is False and
+                data['allowBlankTuner'] is True,sample)
     policy=reports['station-policy']
     states=policy['states']
     switches=('allowStandardBinder','allowStandardTuner')
@@ -856,9 +925,9 @@ def check_policy_and_walls(reports):
         require(case['directional']==key.endswith('hrtf') and case['testSha256']==reports['workers']['testSha256']
                 and case['serverSha256']==digest(SERVER_JAR) and case['sha256']==digest(JAR),key+' artifact')
         reference=key
-        old=json.loads((EVIDENCE/'baseline'/(reference+'-previous.json')).read_text())
+        old=historical_wall(reference)
         require(old['result']=='baseline' and old['sha256']!=case['sha256']
-                and all(old[k]==case[k] for k in ('signalSha256','fixture','scene','requests','serverSha256'))
+                and all(old[k]==case[k] for k in ('signalSha256','fixture','scene','requests'))
                 and old['directional']==reference.endswith('hrtf'),key+' matched scene')
         def queries(plays):
             return {'/api/v3/song/detail':1,'/api/song/enhance/player/url':plays,'/signal/900031/lossless.flac':plays}
@@ -902,7 +971,7 @@ def check_policy_and_walls(reports):
 
 def check_wall_demo(reports):
     current=reports['wall-taps']
-    old=json.loads((EVIDENCE/'baseline/wall-taps-previous.json').read_text())
+    old=historical_wall('wall-taps')
     demo=(DOCS/'隔墙试听.html').read_text(encoding='utf-8')
     require(current['sha256']==digest(JAR) and current['testSha256']==reports['workers']['testSha256']
             and current['serverSha256']==digest(SERVER_JAR) and old['result']=='baseline'
@@ -910,10 +979,10 @@ def check_wall_demo(reports):
             and old['sha256']!=current['sha256'] and old['sha256'] in demo and current['sha256'] in demo
             and "connect-src 'none'" in demo and 'media-src data:' in demo,'Offline wall recording builds')
     require(all(old[k]==current[k] for k in ('sourceSha256','signalSha256','geometry','sampleRate','strength',
-                                            'requests','serverSha256'))
+                                            'requests'))
             and current['sampleRate']==48000 and current['strength']==.65
             and current['geometry']==dict(ear=[.5,-58.38,-8.5],source=[.5,-59.5,2.5],floor=-60,ceiling=-52),
-            'Matched signal, listener, source, volume and server for the listening comparison')
+            'Matched signal, listener, source and volume across verified server builds')
     rows=json.loads(demo.split('const rows=',1)[1].split(';\n',1)[0])
     clips={(r['version'],r['mode'],r['scene']):r for r in rows}
     require(len(clips)==len(rows)==28,'Wall recording count')
@@ -971,7 +1040,7 @@ def check_master_bank(reports):
             and len(control)==32 and len({item[0] for item in control})==1
             and [r for _,r in control]==['MASTER']+['FOLLOWER']*31
             and 'CV_TEST HTTP' not in host and 'tray 0 READY count=32' in host
-            and '已放满 32 张' in near and '请再腾出 1 格背包空间' in near,
+            and '已放满 32 件' in near and '请再腾出 1 格背包空间' in near,
             'Capacity, all-or-nothing withdrawal and correct roles')
     code=control[0][0]
     age={}
@@ -1062,7 +1131,7 @@ def check_new_features(reports):
     require(len(stations['requests'])==2 and all(row['/signal/900001']==1 for row in stations['requests']),
             'Loop repeated media traffic')
     for k,part in [('binder-working','绑定并开启循环'),('tuner-loaded','已装入 2 张'),('tuner-working','编组中'),
-                   ('tuner-ready',codes[0]),('tuner-empty','第一张为主控'),('locked','循环播放'),('locked','主控'),
+                   ('tuner-ready',codes[0]),('tuner-empty','第一张唱片为主控'),('locked','循环播放'),('locked','主控'),
                    ('linked','同步频道'),('linked','跟随'),('waiting','等待主控播放'),('standard','标准版')]:
         require(part in stations['jade'][k],k)
     restored=reports['station-restart']
@@ -1131,6 +1200,99 @@ def check_new_features(reports):
         require(case['requests']=={'/api/v3/song/detail':1,'/api/song/enhance/player/url':1,
                                    '/signal/900031/lossless.flac':1},'Repeated requests')
 
+def check_retry(data,paused,log):
+    require(data['testSha256']==check_probes() and len(data['checks'])==15,'Retry coverage')
+    require('503' in data['jade'] and '秒后自动重试' in data['jade'],'Jade recovery countdown')
+    require(all(1000<=data[key]<4000 for key in ('initialDelayMs','detailDelayMs','grantDelayMs')),
+            'First retry delay')
+    require(data['rangeStart']>0 and 'resume id=900008 start=114688' in log and
+            'resume id=900004 start='+str(data['rangeStart']) in log,'Byte-range recovery')
+    require(all(data[k]['minSectionRms']>1 for k in ('output','continuousOutput')),'Retry audio output')
+    loop=data['acrossLoop']
+    require([s for s,t in loop]==[503,503,200] and loop[1][1]-loop[0][1]>=1000 and
+            loop[2][1]-loop[1][1]>=2000,'Loop bypassed backoff')
+    timeout=data['timeoutAttempts']
+    require(len(timeout)==2 and timeout[1][1]-timeout[0][1]>=9900,'HTTP timeout')
+    expected={'/signal/9000'+key:n for key,n in [('01',2),('02',1),('03',1),('04',2),('05',5),
+        ('06',1),('07',1),('08',2),('11',2),('12',3),('23',2),('26/low.m4a',1),('26/high.mp3',1),('27/middle.mp3',2)]}
+    require({k:n for k,n in data['requests'].items() if k.startswith('/signal/')}==expected and
+            all(log.count('CV_TEST HTTP '+k+' ')==n for k,n in data['requests'].items()) and
+            log.count('CV_TEST HTTP ')==sum(data['requests'].values()),'Unexpected retry requests')
+    rows=data['snapshots']
+    require(set(rows)=={'full','zero','grant','detail','beforeCut','afterCut','seamlessStart','seamlessEnd',
+                        'highgrant','sameFile','headerTimeout','unmuted','returnToRange'},'Retry samples')
+    for key,row in rows.items():
+        voices=1 if key=='unmuted' else 7
+        require(len(row['heads'])==3 and row['maxSpreadMs']<1 and 'failed=0' in row['mix'],key)
+        for frame in row['heads']:
+            pos=[v['sample']*1000/v['rate'] for v in frame.values()]
+            require(len(pos)==voices and max(pos)-min(pos)<1 and all(v['state']==4114 and
+                    not v['silence'] and v['queued']>v['offset']>=0 for v in frame.values()),key+' audio samples')
+    def cursors(key):return {v['cursor'] for v in rows[key]['heads'][-1].values()}
+    require(len(cursors('full') & cursors('zero'))==6 and rows['full']['requests']==rows['zero']['requests']
+            and 'tracked=32 ' in rows['full']['mix'],'Local voice recovery')
+    require(cursors('seamlessStart')==cursors('seamlessEnd') and
+            not (cursors('beforeCut') & cursors('afterCut')),'Seamless vs restarted decode windows')
+    retry=paused['retryPause']
+    require(retry['attempts']==2 and retry['wave']['peak']<=1 and len(retry['restartPositions'])==2 and
+            all(1000<=v<2500 for v in retry['restartPositions']),'Retry during singleplayer pause')
+
+def check_tuning(reports):
+    """Cross-check the physical items, effective lock, presentation and observed playback."""
+    for name, size in [('tuner-panel',5),('receiver-hall',8),('receiver-locks',6),('receiver-restart',4),
+                       ('receiver-pack',4),('tuning-upgrade',5),('pack-retry',5)]:
+        r=reports[name]
+        require(r['result']=='pass' and len(r['checks'])==size and r['sha256']==digest(JAR) and
+                r['serverSha256']==digest(SERVER_JAR) and r['testSha256']==check_probes(),name)
+    views=reports['tuner-panel']['views']
+    require(len(views['blocked']['slots'])==18 and '禁用空白唱片' in views['blocked']['issue'] and
+            300<=views['working']['total']<=600 and views['complete']['phase']=='READY' and
+            len(views['complete']['slots'])==17,'Tuner policy and in-flight job')
+    lock=reports['receiver-locks']
+    obs=lock['observations']
+    for key,owner in [('first','VinylTest'),('second','GuestTest'),('rejoin','GuestTest')]:
+        require('随主控绑定 · '+owner in lock['jade'][key] and '直接拆机将销毁绑定唱片' in lock['jade'][key]
+                and 'mark_lock=4' in lock['models'][key],key+' receiver owner')
+    for key in ('idle','free','stop','after-break'):
+        require('mark_lock' not in lock['models'][key] and 'mark_link=4' in lock['models'][key]
+                and '销毁绑定唱片' not in lock['jade'][key],key+' unlocked receiver')
+    require('count=16' in obs['merged'] and 'locked=true owner=VinylTest' in obs['hopper'] and
+            'locked=false' in obs['masterRemoved'],'Receiver extraction')
+    for key in ('explodedReceiver','explodedMaster','brokenReceiver','brokenMaster','survivalReceiver','survivalMaster'):
+        require(obs[key].endswith('discs=0 blanks=0') and
+                (not key.startswith('survival') or 'cabinets=1 ' in obs[key]),key)
+    require(obs['survivalIdle']=='drops cabinets=1 discs=0 blanks=1','Unbound vanilla drops')
+    hall=reports['receiver-hall']
+    require([job['count'] for job in hall['jobs']]==[17,2] and
+            all(300<=job['durationTicks']<=600 and job['ready'].endswith('code='+hall['code']) for job in hall['jobs'])
+            and hall['masters'].count('code='+hall['code']+' role=MASTER')==4,'Channel extension')
+    for key in ('late','B','withoutA','replaced'):
+        ticks=re.findall(r'playing=true ticks=(\d+)',hall['observations'][key])
+        require(len(ticks)==17 and len(set(ticks))==1,key+' shared receiver ticks')
+    require('playing=true' not in hall['observations']['noFallback'] and len(hall['listeners'])==7 and
+            all(0<=v['maxSpreadMs']<1 and 'feeds=1 windows=1' in v['mix'] for v in hall['listeners'].values()),
+            'Receiver positions and no fallback')
+    restored=reports['receiver-restart']['observations']
+    require(restored['unloaded'].count('locked=false')==2 and restored['stale'].count('locked=true')==1 and
+            restored['rechecked'].count('locked=false')==2,'Stale masters after restart')
+    migrated=reports['tuning-upgrade']['observations']
+    expected=[['cloudvinyl:'+item,'minecraft:'+kind] for item in ('spotlight','unsealer') for kind in ('block','item')]
+    expected += [['cloudvinyl:spotlight','minecraft:block_entity_type'],
+                 ['cloudvinyl:spotlight_channel','minecraft:data_component_type'],
+                 ['cloudvinyl:receiver','minecraft:data_component_type']]
+    require(sorted(migrated['missing'])==sorted(expected) and
+            'role=RECEIVER locked=true' in migrated['restarted'] and
+            'role=RECEIVER locked=false' in migrated['stopped'],'Legacy channel migration')
+    pack=reports['receiver-pack']
+    traffic=pack['network']
+    require(pack['receivers']==96 and traffic['waiting']['requests']=={} and traffic['stopped']['active']==0 and
+            all(traffic[k]['active']==97 and 'tracked=32 ready=7 channels=7 feeds=1 windows=1' in pack['profiles'][k]
+                for k in ('first','second')) and
+            {k:v for k,v in traffic['stopped']['requests'].items() if k.startswith('/signal/')}==
+            {'/signal/900001':1,'/signal/900002':1},'Receiver array in the modpack')
+    require(reports['pack-retry']['requests']['/signal/900001']==2,'One shared retry in the modpack')
+
+
 def check_evidence():
     expected = digest(JAR)
     # Evidence may include public catalogue names and synthetic fixture
@@ -1147,10 +1309,12 @@ def check_evidence():
                                                'quality','jade','jade-pack','engraver','paths','paths-hrtf','pulse',
                                                'listeners','trial','workers','sound-cost','path-benchmark','path-examples',
                                                'room-footprint','alignment','stations','station-restart','materials','bass',
-                                               'ceiling','hall-loops','path-keys-pack'):
+                                               'ceiling','hall-loops','path-keys-pack','retry'):
             require(report.get('serverSha256')==digest(SERVER_JAR),name+' server hash')
         if 'runs' not in report:
             require(report['result'] == 'pass', name)
+    import release_extra
+    release_extra.check(check_probes())
     check_rooms(reports)
     check_wall_demo(reports)
     check_ceiling(reports)
@@ -1163,12 +1327,14 @@ def check_evidence():
     check_footprint(reports)
     check_integrations(reports)
     check_new_features(reports)
+    check_tuning(reports)
+    check_retry(reports['retry'],reports['pause'],(EVIDENCE/'retry.txt').read_text())
     for name in ('pack', 'metadata', 'live-server', 'minimal-server', 'spatial', 'grant'):
         require(name in reports, name)
     require(reports['grant']['mediaRequests'] == 0, 'Metadata-only consent check')
     for name, n in [('http-multiplayer', 23), ('local-multiplayer', 22), ('restart', 5), ('live-server',7),
                     ('upgrade', 6), ('interactions', 10), ('admin', 11), ('direction', 6), ('many-boxes',12),('library',8),
-                    ('subtitles',9),('pause',5),('focus',8),('focus-plain',8),('focus-pack',8),
+                    ('subtitles',9),('pause',6),('focus',8),('focus-plain',8),('focus-pack',8),
                     ('recovery',6),('workbench',5),('song-filter',5),('preview-focus',6),('engraver',5)]:
         require(len(reports[name]['checks']) == n, name)
     require(len(reports['interactions']['feedback']) == 8, 'Missing feedback samples')
@@ -1192,9 +1358,10 @@ def check_evidence():
                     'server=true personal=true' in states['denied'],'cabinet permissions')
     patterns=reports['admin']['patterns']
     table=reports['workbench']
-    require(table['finalInventory']==['cloudvinyl:binder','cloudvinyl:blank_record','cloudvinyl:channel_station','cloudvinyl:engraver'] and
+    require(table['finalInventory']==['cloudvinyl:binder','cloudvinyl:blank_record','cloudvinyl:channel_station','cloudvinyl:engraver','cloudvinyl:spotlight','cloudvinyl:unsealer'] and
             [v[1] for v in table['updates']]==['blankRecipe','crafting','blankRecipe','blankRecipe','engraverRecipe',
-            'binderRecipe','toggleRecipe','toggleRecipe','channelRecipe','toggleRecipe','toggleRecipe'],
+            'binderRecipe','toggleRecipe','toggleRecipe','channelRecipe','toggleRecipe','toggleRecipe',
+            'spotlightRecipe','toggleRecipe','toggleRecipe','unsealerRecipe','toggleRecipe','toggleRecipe'],
             'Open survival crafting table and resulting inventory')
     require(patterns['blank'][3:6]==['minecraft:diamond_block','','minecraft:amethyst_block']
             and patterns['engraver'][1]=='minecraft:nether_star', 'Basic recipe editors')
@@ -1292,7 +1459,10 @@ def check_evidence():
         require('tracked=7 ready=7 channels=7 feeds=1 windows=1' in bank[key]['state']
                 and bank[key]['requests']==bank['frontRow']['requests'],key)
     require('pool=0 ' in bank['emptyAfterRows']['state'],'Last row ejected')
-    require(media('failedAfterHeartbeat').get('/signal/900011')==1 and
+    attempts=bank['failedAfterHeartbeat'].get('attemptsMs',[])
+    require(media('failedGroup').get('/signal/900011')==1 and
+            media('failedAfterHeartbeat').get('/signal/900011')==3 and
+            len(attempts)==3 and attempts[1]-attempts[0]>=1000 and attempts[2]-attempts[1]>=2000 and
             'failed=20' in bank['failedAfterHeartbeat']['state'],'Retry storm')
     require('pool=0 ' in bank['disconnected']['state'],'Pool teardown')
     require(sorted(v['audio'] for v in reports['direction']['requests'].values())==[1,2],'Device reload')
@@ -1326,7 +1496,8 @@ def check_evidence():
     for name in ('items','items-pack','items-older'):
         record=reports[name]
         require(record['pack']==(name=='items-pack') and len(record['checks'])==6, name)
-        for station,part in [('binderRecipe','ender_pearl'),('channelRecipe','ender_eye')]:
+        for station,part in [('binderRecipe','ender_pearl'),('channelRecipe','ender_eye'),
+                             ('spotlightRecipe','spyglass'),('unsealerRecipe','echo_shard')]:
             for phase,shape in [('default','3x3'),('changed','3x1')]:
                 text=record['snapshots'][station+'_'+phase]
                 require('count=1 shape='+shape in text and 'minecraft:'+part in text,name+' '+station)
@@ -1398,18 +1569,20 @@ def check_evidence():
     for row in passed:
         cases = ET.parse(EVIDENCE / 'gametest' / (row['instance'] + '.xml')).findall('.//testcase')
         names = {c.get('name') for c in cases}
-        require(len(cases) == 22 and all(not len(c) for c in cases) and 'minecraft:always_pass' in names
-                and sum(name.startswith('cloudvinyl_test:') for name in names) == 21
+        require(len(cases) == 38 and all(not len(c) for c in cases) and 'minecraft:always_pass' in names
+                and sum(name.startswith('cloudvinyl_test:') for name in names) == 37
                 and all(any(part in name.lower().replace('_','') for name in names) for part in
                         ('basicrecipes','stampcodecandrecipes','channeljoinandstop','restoredchannelorder','boundprotectionandloop',
-                         'bindandtune','standardstationpolicy','mastergatesfollowers','masterloopandwithdrawal',
-                         'masterisolationandbreak','channelrolecodec')), row)
+                         'filefollowerkeepsaudioref','directfollowerkeepsaudioref','bindandtune','standardstationpolicy','mastergatesfollowers','masterloopandwithdrawal',
+                         'masterisolationandbreak','channelrolecodec','receivercomponents','tuneandextend','bulkandpolicy',
+                         'mixedtrayrestart','detachandretune','mastertakeover','latestinsertionwins','borrowedlock',
+                         'destructiveremoval','rolechanges','tunelights','lampfollowsmaster','unsealreceiver','unsealowneronly')), row)
     count = 0
     for xml in (EVIDENCE / 'junit').glob('*.xml'):
         suite = ET.parse(xml).getroot()
         require(all(suite.get(k) == '0' for k in ('errors', 'skipped', 'failures')), xml.name)
         count += len(suite.findall('testcase'))
-    require(count == 182, f'Incorrect test count {count}')
+    require(count == 264, f'Incorrect test count {count}')
     report = (DOCS / '测试报告.md').read_text(encoding='utf8')
     require(all(digest(f) in report and str(f.stat().st_size) in report for f in SIDES), 'Update test report')
     print(f'Verified {count} unit tests, 8 GameTest suites, 32 clients, upgrade, JEI, 40 jukeboxes and both HRTF states')
@@ -1517,7 +1690,9 @@ def check_manual(files):
                 targets.add(target)
     require(linked == downloads, f'Missing release links: {downloads - linked}')
     shots = set((DOCS / 'screenshots').glob('*.png'))
-    require(len(shots) == 177 and shots <= targets, f'Missing screenshot links: {shots-targets}')
+    extra_shots = {'retry-jade', 'workbench-spotlight', 'workbench-unsealer',
+                   'jei-spotlightRecipe', 'jei-unsealerRecipe'}
+    require(len(shots) == 182 and extra_shots <= {p.stem for p in shots} and shots <= targets, f'Missing screenshot links: {shots-targets}')
     for sample in (DOCS / 'examples').glob('*.json'):
         json.loads(sample.read_text(encoding='utf8'))
     print(f'Verified all Markdown links, {len(guide.refs)} offline HTML references and {len(shots)} screenshots')
@@ -1561,14 +1736,14 @@ def project_files():
     project += under(ROOT / 'tools/dsp', {'.cpp','.java','.md','.c','.json'})
     for side in SIDES.values():
         project += [ROOT/side/'build.gradle']
-        project += under(ROOT/side/'src', {'.java', '.md', '.json', '.png', '.mcmeta', '.txt', '.csv', '.c', '.dll', '.so', '.dylib'})
+        project += under(ROOT/side/'src', {'.java', '.md', '.json', '.png', '.mcmeta', '.txt', '.csv', '.vsh', '.fsh', '.glsl', '.c', '.dll', '.so', '.dylib'})
     return project
 
 
 def main():
     check_jar()
     check_evidence()
-    manual = [ROOT / 'README.md'] + under(DOCS, {'.md', '.json', '.json5', '.xml', '.txt', '.png', '.svg', '.html'})
+    manual = [ROOT / 'README.md'] + under(DOCS, {'.md', '.json', '.json5', '.xml', '.txt', '.png', '.jpg', '.svg', '.html'})
     check_manual(manual)
     project = project_files()
     DIST.mkdir(parents=True,exist_ok=True)

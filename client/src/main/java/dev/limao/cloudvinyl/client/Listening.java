@@ -39,7 +39,10 @@ public final class Listening {
                 ?"inactive":"on";
         CloudClient.message(Component.translatable("cloudvinyl.debug."+suffix).getString());
     }
-    public static void blockChanged(BlockPos pos) {scene.changed(pos.getX(),pos.getY(),pos.getZ());}
+    public static void blockChanged(BlockPos pos) {
+        scene.changed(pos.getX(),pos.getY(),pos.getZ());
+        SpotlightRenderer.changed();
+    }
     private static float effectiveStrength() {
         var prefs=Preferences.data;
         return CloudClient.catalog.collectorReverb && prefs.collectorReverb && solo==null
@@ -51,7 +54,7 @@ public final class Listening {
         int n=0;
         // Survey while a stream is being obtained. A shared PCM window can be
         // ready synchronously, before a newly opened pipe's first normal tick.
-        for (var p:world.values()) if (p.collector && (p.audio!=null || p.loading!=null)) {
+        for (var p:world.values()) if (p.collector && p.wakeAfter<=time && (p.audio!=null || p.loading!=null)) {
             if (strength<=0 || n==WORLD_LIMIT) {
                 if (p.appliedStrength>0) {
                     p.spatial.off();
@@ -107,11 +110,18 @@ public final class Listening {
         return new Inspection(p.track,p.collector,Math.clamp(p.timeline(),0L,p.track.durationMs()),localState(p));
     }
     private static Component localState(Play p) {
-        if (p.failed) return Component.translatable("cloudvinyl.jade.failed");
         if (!Preferences.data.listen) return Component.translatable("cloudvinyl.jade.listen_off");
         if (!recordsAudible()) return Component.translatable("cloudvinyl.jade.muted");
         if (solo!=null) return Component.translatable("cloudvinyl.jade.preview");
         if (clock.paused()) return Component.translatable("cloudvinyl.jade.paused");
+        if (p.failed && p.recovery!=null) {
+            var failure=p.recovery;
+            if (!failure.automatic()) return Component.translatable("cloudvinyl.jade.failed",failure.summary())
+                .withStyle(net.minecraft.ChatFormatting.RED);
+            return Component.translatable("cloudvinyl.jade.retry",failure.summary(),failure.seconds(now()))
+                .withStyle(net.minecraft.ChatFormatting.GOLD);
+        }
+        if (p.wakeAfter>now()) return Component.translatable("cloudvinyl.jade.voice_retry");
         if (p.sound==null && p.loading==null && p.pipe==null)
             return Component.translatable("cloudvinyl.jade.no_channel");
         if (p.sound==null || p.pipe.stalled() || p.pipe.bytesRead()==0)
@@ -213,6 +223,7 @@ public final class Listening {
         long lastSync=now(), serverOffset, base, origin, elapsed, wakeAfter;
         int duration;
         boolean paused, failed, finished, cancelled, announced, listed, waitingForResume;
+        PlaybackRetry recovery;
         long requested, generation;
         double distance;
         String reason="";
@@ -229,11 +240,11 @@ public final class Listening {
         boolean stale(long time) { return time-lastSync>15_000; }
         void acquire(long time) {
             if (loading!=null || audio!=null) return;
-            var pending=loading=pool.acquire(track.id(),serial,collector,time);
+            var pending=loading=pool.acquire(track,serial,collector,time);
             pending.whenComplete((session,error)->mc().execute(()->{
                 if (pending!=loading) return;
                 loading=null;
-                if (error!=null) fail(Music.error(error));
+                if (error!=null) sourceFailed(error);
                 else audio=session;
                 changed=true;
             }));
@@ -248,7 +259,7 @@ public final class Listening {
             if (pos==null) { lastBudget=0;changed=true; }
             if (audio==null) {
                 if (pos!=null) { acquire(requested);return; }
-                audio=new AudioSession(track.id(),true);
+                audio=new AudioSession(track.id(),true,track.custom()?CustomMedia.plan(track,true):null);
             }
             var opened=pipe=new AudioPipe(clock);
             if (spatial!=null && appliedStrength>0) opened.room(spatial.profile,spatial.result);
@@ -256,8 +267,8 @@ public final class Listening {
                 mc().execute(() -> {
                     if (pipe!=opened || paused) { opened.close();return; }
                     if (err!=null) {
-                        if (err instanceof PlaybackPlan.Incompatible && fallback(opened)) return;
-                        fail(Music.error(err));return;
+                        if (PlaybackRetry.cause(err) instanceof PlaybackPlan.Incompatible && fallback(opened)) return;
+                        sourceFailed(err);return;
                     }
                     base=loaded.startMs();
                     duration=loaded.lengthMs();
@@ -284,8 +295,8 @@ public final class Listening {
                     if (play.audio==failedSession) {
                         play.silence();
                         play.audio=null;
-                    } else if (play.loading!=null && !play.loading.isCompletedExceptionally()
-                            && play.loading.getNow(null)==failedSession) play.loading=null;
+                    } else if (play.loading!=null && play.loading.state()==java.util.concurrent.Future.State.SUCCESS
+                            && play.loading.resultNow()==failedSession) play.loading=null;
                 }
                 pool.reject(failedSession);
                 changed=true;
@@ -337,6 +348,10 @@ public final class Listening {
             // completing later must not submit a new source behind the menu.
             if (clock.paused()) { waitingForResume=true;return; }
             waitingForResume=false;
+            if (pipe.error()!=null) { sourceFailed(pipe.error());return; }
+            if (pos!=null && (!listens() || stale(now()) || mc().player==null || distance(pos)>Jukeboxes.RANGE)) {
+                stop(true);changed=true;return;
+            }
             try {
                 origin=now();elapsed=0;
                 generation=deviceGeneration;
@@ -372,27 +387,77 @@ public final class Listening {
             elapsed=Math.max(elapsed,now()-origin-pipe.underrunMs()+pipe.adjustmentMs());
             return Math.min(duration,base+elapsed);
         }
-        void fail(String why) {
-            if (pos!=null && (pipe==null || pipe.error()!=null)) {
-                // A failed grant/stream also covers pending and unselected copies in
-                // the current batch. Do not walk an entire wall of boxes retrying it.
-                for (var other:world.values()) {
-                    if (other!=this && other.track.id()==track.id() && other.sound==null
-                            && (other.collector==collector || audio!=null && other.audio==audio)) {
-                        other.failed=true;other.reason=why;other.stop(false);
-                    }
-                }
-                changed=true;
+        private void sourceFailed(Throwable error) {
+            if (pos==null) { fail(Music.error(error));return; }
+            long time=now();
+            var retry=PlaybackRetry.next(recovery,error,time);
+            var broken=audio;
+            var window=pipe==null?null:pipe.window;
+            boolean shared=pool.failed(track.id(),collector,broken,error);
+            boolean resume=broken!=null && broken.retire(window) && retry.automatic();
+            int affected=0;
+            // Assign one deadline to all copies of the failed rendition, including
+            // those without a mixer slot. Leave a healthy independent cursor alone.
+            for (var other:world.values()) {
+                if (other.track.id()!=track.id() || other.collector!=collector && !shared) continue;
+                if (other!=this && (other.failed || other.sound!=null &&
+                        other.pipe.error()==null && other.pipe.window.failure==null)) continue;
+                other.stop(resume && other.audio==broken);
+                other.waitFor(retry);
+                affected++;
             }
+            changed=true;
+            // Never log a signed location or the raw exception text.
+            if (retry.failures()<=3 || retry.failures()%5==0) {
+                var cause=PlaybackRetry.cause(error);
+                CloudVinyl.LOG.warn("唱片 #{} · {} · {} · {} 台 · 第 {} 次失败 · {}",
+                    track.id(),broken==null?"获取音源":broken.variant.encoding().label(),
+                    cause instanceof Music.PlaybackError?retry.summary():cause.getClass().getSimpleName(),affected,retry.failures(),
+                    retry.automatic()?retry.seconds(time)+" 秒后重试":"停止重试");
+            }
+            if ((retry.failures()==1 || !retry.automatic()) && !clock.paused() && listens() && solo==null)
+                announce("云胶唱片 · "+localState(this).getString());
+        }
+        private void waitFor(PlaybackRetry retry) {
+            recovery=retry;
+            failed=true;
+            reason=retry.reason();
+        }
+        // A successful grant alone does not mean the audio will play. Keep the
+        // backoff through short-lived, repeatedly truncated responses.
+        private void recovered() {
+            var prior=recovery;
+            for (var other:world.values()) if (other.recovery==prior && !other.failed) other.recovery=null;
+        }
+        private void fail(String why) {
             failed=true;reason=why;
             stop(false);
-            if (pos!=null) announce("云胶唱片 · "+why);
-            else CloudVinyl.LOG.info("试听 #{} · {}",track.id(),why);
+            CloudVinyl.LOG.info("试听 #{} · {}",track.id(),why);
         }
         private void outputFailed(String why) {
+            if (pos!=null) {
+                if (pipe!=null && pipe.error()!=null) { sourceFailed(pipe.error());return; }
+                // Only this OpenAL voice was lost. Keep the shared response and
+                // all other speakers, including when the first upload failed.
+                long time=now();
+                boolean started=sound!=null && pipe.bytesRead()>0;
+                if (started && time-origin>=5000) consecutiveLosses=0;
+                silence();
+                lostAt=started?time:-1;
+                consecutiveLosses++;
+                // Retry the first loss in the same assignment pass. Letting
+                // the eighth box take this slot would evict a healthy neighbour
+                // when the lost voice returns to a full seven-channel bank.
+                wakeAfter=consecutiveLosses==1?0:
+                    time+(250L << Math.clamp(consecutiveLosses-2,0,5));
+                if (!started || consecutiveLosses>1) CloudVinyl.LOG.debug("唱片 #{} · 本机声音通道重试 {}",
+                    track.id(),consecutiveLosses);
+                changed=true;
+                return;
+            }
             // Preserve a valid preview only for a local output error. A denied
             // grant, bad response or decode failure still takes the fail path.
-            if (pos!=null || audio==null || pipe==null || pipe.error()!=null || !audio.canReplay()) {
+            if (audio==null || pipe==null || pipe.error()!=null || !audio.canReplay()) {
                 fail(why);
                 return;
             }
@@ -435,13 +500,15 @@ public final class Listening {
                 if (waitingForResume || retryAt!=0 && now()>=retryAt) tryChannel();
                 return false;
             }
-            if (pipe.error()!=null) { fail(Music.error(pipe.error()));return false; }
+            if (pipe.error()!=null) { sourceFailed(pipe.error());return false; }
             if (position()>=duration) return true;
             if (generation!=deviceGeneration) {
                 start(position());
                 return false;
             }
             long time=now();
+            if (recovery!=null && time-origin>=5000 && pipe.bytesRead()>0 && !pipe.stalled()
+                    && !pipe.closed() && mc().getSoundManager().isActive(sound)) recovered();
             // A grant, queued stream or failed decoder does not count as a listen.
             // Keep this flag across seeks, device reloads and temporary channel loss.
             if (!listed && time-origin>=350 && pipe.bytesRead()>0 && !pipe.stalled()
@@ -461,19 +528,9 @@ public final class Listening {
             checkedAt=time;
             if (pipe.closed() || time-origin>1200 && (!mc().getSoundManager().isActive(sound) || pipe.bytesRead()==0)) {
                 if (pipe.bytesRead()>0 && position()+1000>=duration) return true;
-                if (pipe.bytesRead()>0 && !sound.isStopped() && (pos!=null || resumeUntil!=0 && time<resumeUntil)) {
-                    if (pos==null) {
-                        start(position());
-                        return false;
-                    }
-                    if (timeline()>=duration) return true;
-                    // Reuse this play's authorized response. A persistently
-                    // failing device must not force a new voice every tick.
-                    if (time-origin>=5000) consecutiveLosses=0;
-                    silence();
-                    lostAt=time;
-                    wakeAfter=++consecutiveLosses==1?0:time+(250L << Math.min(5,consecutiveLosses-2));
-                    changed=true;
+                if (pos!=null && timeline()>=duration) return true;
+                if (pos==null && pipe.bytesRead()>0 && !sound.isStopped() && resumeUntil!=0 && time<resumeUntil) {
+                    start(position());
                     return false;
                 }
                 outputFailed("声音意外停止，请重试");
@@ -518,7 +575,7 @@ public final class Listening {
         long offset=event.ticks()*50L;
         if (old!=null && old.serial==event.serial()) {
             if (event.track()!=null) old.band=event.band();
-            if (event.track()!=null && old.track.id()==event.track().id() && !old.failed &&
+            if (event.track()!=null && old.track.id()==event.track().id() &&
                     (old.finished || old.timeline()>offset+20)) {
                 // Full start on the same serial is a server loop boundary. Keep
                 // the grant and compressed data, replace only the playback cursor.
@@ -548,6 +605,14 @@ public final class Listening {
         var play=new Play(event.track(),BlockPos.of(event.pos()),event.serial(),event.collector());
         play.band=event.band();
         play.lastSync=received;play.serverOffset=offset;
+        // A late follower must join the current backoff instead of bypassing it.
+        for (var other:world.values()) {
+            if (other!=old && other.failed && other.recovery!=null && other.collector==play.collector
+                    && other.track.id()==play.track.id()) {
+                play.waitFor(other.recovery);
+                break;
+            }
+        }
         world.put(event.pos(),play);
         changed=true;
     }
@@ -594,16 +659,26 @@ public final class Listening {
         for (var it=world.values().iterator();it.hasNext();) {
             var p=it.next();
             p.distance=distance(p.pos);
+            if (p.failed && p.recovery!=null && p.recovery.ready(time) && enabled &&
+                    !p.stale(time) && p.distance<=Jukeboxes.RANGE && p.timeline()<p.duration) {
+                p.failed=false;
+                p.reason="";
+                changed=true;
+            }
             if (p.stale(time)) {
                 // A later compact clock packet has no track metadata. Keep the
                 // bounded descriptor until the server removes or replaces it.
                 if (p.audio!=null || p.loading!=null) { p.stop(true);changed=true; }
             } else if ((!enabled || p.distance>Jukeboxes.RANGE) && (p.audio!=null || p.loading!=null)) {
                 p.stop(true);changed=true;
-            } else if (p.ended()) {
-                // A loop may follow in the next server tick. Keep a bounded
-                // grace window until the server confirms stop or restart.
-                p.stop(true);p.finished=true;changed=true;
+            } else {
+                if (p.pipe!=null && !p.pipe.closed())
+                    p.pipe.window.feed.demand(time,p.pipe.bytesRead()>0);
+                if (p.ended()) {
+                    // A loop may follow in the next server tick. Keep a bounded
+                    // grace window until the server confirms stop or restart.
+                    p.stop(true);p.finished=true;changed=true;
+                }
             }
         }
         Set<Play> selected=null;
@@ -625,9 +700,17 @@ public final class Listening {
             p.start(p.restartOffset(time),time*1_000_000L);
         }
     }
+    static void directPolicyChanged() {
+        if (!Preferences.data.directPlayback) {
+            for (var play:world.values()) if (play.track.custom() && play.track.audio().direct()) play.stop(false);
+            CustomMedia.disableDirect();
+        }
+        changed=true;
+    }
     private static Set<Play> nearest(long time,int limit) {
         var near=new ArrayList<Play>();
         for (var p:world.values()) {
+            if (p.track.custom() && p.track.audio().direct() && !Preferences.data.directPlayback) continue;
             if (!p.finished && !p.failed && !p.stale(time) && p.distance<=Jukeboxes.RANGE && p.timeline()<p.duration && p.wakeAfter<=time)
                 near.add(p);
         }
@@ -640,6 +723,20 @@ public final class Listening {
         for (var p:near) if (chosen.size()<limit) chosen.add(p);
         return chosen;
     }
+    static long showTime() {return now();}
+    static long analyze(int run,BeatTrack track,long leadMs) {
+        if (run<=0 || world.isEmpty()) return -1;
+        for (var play:world.values()) {
+            var pipe=play.pipe;
+            if (play.band!=run || play.sound==null || pipe==null || pipe.window==null ||
+                    pipe.closed() || pipe.stalled() || pipe.bytesRead()==0) continue;
+            long position=play.position();
+            if (pipe.tuning!=null) position=pipe.tuning.playhead(position);
+            position=Math.clamp(position+leadMs,0,Math.max(0,play.duration-1));
+            if (pipe.window.analyze(track,position)) return position;
+        }
+        return -1;
+    }
     static boolean hasSources() {return !world.isEmpty() || preview!=null && preview.sound!=null;}
     static List<RecordCaptions.Cue> captions() {
         var result=new ArrayList<RecordCaptions.Cue>(WORLD_LIMIT+1);
@@ -649,7 +746,8 @@ public final class Listening {
             // volume. In that case no grant, decoder or OpenAL source is needed.
             boolean audible=recordsAudible();
             for (var p:audible?world.values():nearest(time,WORLD_LIMIT)) {
-                if (!p.finished && !p.failed && !p.stale(time) && p.distance<=Jukeboxes.RANGE && p.timeline()<p.duration
+                if (p.track.custom() && p.track.audio().direct() && !Preferences.data.directPlayback) continue;
+            if (!p.finished && !p.failed && !p.stale(time) && p.distance<=Jukeboxes.RANGE && p.timeline()<p.duration
                         && (!audible || p.sound!=null)) result.add(p.caption);
             }
         }
@@ -736,7 +834,7 @@ public final class Listening {
         if (buffering()) {
             if (preview.retryAt!=0) return "正在等待空闲音频通道…";
             long seconds = (now()-preview.requested)/1000;
-            return (preview.pipe.connected() ? "正在缓冲" : "正在获取播放授权") + (seconds > 0 ? " · "+seconds+" 秒" : "…");
+            return (preview.pipe.connected() ? "正在缓冲" : preview.track.custom()?"正在读取"+preview.track.sourceLabel():"正在获取播放授权") + (seconds > 0 ? " · "+seconds+" 秒" : "…");
         }
         if (!recordsAudible()) return "游戏主音量或唱片机已静音";
         if (Preferences.data.previewVolume <= 0) return "试听已静音，点击喇叭恢复";

@@ -1,0 +1,571 @@
+{
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "checks": [
+    "The volume and ground projection shaders are both active on Vulkan",
+    "Layered compatibility mode remains visible on Vulkan",
+    "A real light hits the floor through glass, stops at stone and recovers after removal",
+    "Projected light fades towards the rim, including under an external beacon override",
+    "Screenshot pixels show volume through glass, no shaft behind a foreground wall",
+    "64 lamps and 64 grounded entities use one feed, all lamps receive updates under a shared budget"
+  ],
+  "render": {
+    "off": {
+      "samples": [
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 26,
+          "frameNs": 4356987
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 25,
+          "frameNs": 8848214
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 25,
+          "frameNs": 7545342
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 25,
+          "frameNs": 6842274
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 25,
+          "frameNs": 3360056
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 25,
+          "frameNs": 2814104
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 25,
+          "frameNs": 3803522
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 21,
+          "frameNs": 6391347
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 21,
+          "frameNs": 6671708
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 21,
+          "frameNs": 5665427
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 21,
+          "frameNs": 5101894
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 21,
+          "frameNs": 3426041
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 21,
+          "frameNs": 4347930
+        },
+        {
+          "lights": 0,
+          "visible": 0,
+          "age": 0,
+          "fps": 23,
+          "frameNs": 3551891
+        }
+      ],
+      "fpsMedian": 24.0,
+      "sampleMeanMs": 5.194766928571428,
+      "sampleMedianMs": 4.7294405,
+      "oldestMs": 0
+    },
+    "compatible": {
+      "samples": [
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 118,
+          "fps": 27,
+          "frameNs": 5232367
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 111,
+          "fps": 27,
+          "frameNs": 5946458
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 107,
+          "fps": 25,
+          "frameNs": 3695450
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 116,
+          "fps": 25,
+          "frameNs": 4998534
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 115,
+          "fps": 25,
+          "frameNs": 4362588
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 136,
+          "fps": 25,
+          "frameNs": 7597239
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 127,
+          "fps": 25,
+          "frameNs": 5707350
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 134,
+          "fps": 25,
+          "frameNs": 4545775
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 118,
+          "fps": 24,
+          "frameNs": 4051741
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 138,
+          "fps": 24,
+          "frameNs": 5510914
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 128,
+          "fps": 24,
+          "frameNs": 3530588
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 105,
+          "fps": 24,
+          "frameNs": 4490410
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 114,
+          "fps": 24,
+          "frameNs": 4346889
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 108,
+          "fps": 24,
+          "frameNs": 4664279
+        }
+      ],
+      "fpsMedian": 25.0,
+      "sampleMeanMs": 4.905755857142857,
+      "sampleMedianMs": 4.605027,
+      "oldestMs": 138
+    },
+    "analytic": {
+      "samples": [
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 103,
+          "fps": 27,
+          "frameNs": 3596486
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 98,
+          "fps": 27,
+          "frameNs": 4482012
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 104,
+          "fps": 27,
+          "frameNs": 5367828
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 118,
+          "fps": 27,
+          "frameNs": 5887994
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 93,
+          "fps": 29,
+          "frameNs": 4392903
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 109,
+          "fps": 29,
+          "frameNs": 3940593
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 117,
+          "fps": 29,
+          "frameNs": 3483796
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 99,
+          "fps": 29,
+          "frameNs": 4863816
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 112,
+          "fps": 29,
+          "frameNs": 5487942
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 105,
+          "fps": 29,
+          "frameNs": 4451247
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 132,
+          "fps": 29,
+          "frameNs": 4718184
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 125,
+          "fps": 26,
+          "frameNs": 5623191
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 127,
+          "fps": 26,
+          "frameNs": 3455940
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 125,
+          "fps": 26,
+          "frameNs": 3838443
+        }
+      ],
+      "fpsMedian": 28.0,
+      "sampleMeanMs": 4.542169642857143,
+      "sampleMedianMs": 4.4666295,
+      "oldestMs": 132
+    },
+    "analytic-repeat": {
+      "samples": [
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 114,
+          "fps": 26,
+          "frameNs": 3593275
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 100,
+          "fps": 27,
+          "frameNs": 2896005
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 104,
+          "fps": 27,
+          "frameNs": 4277459
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 99,
+          "fps": 27,
+          "frameNs": 6753340
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 91,
+          "fps": 27,
+          "frameNs": 3347390
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 95,
+          "fps": 27,
+          "frameNs": 3649920
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 101,
+          "fps": 27,
+          "frameNs": 3682280
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 101,
+          "fps": 29,
+          "frameNs": 3286832
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 90,
+          "fps": 29,
+          "frameNs": 2173753
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 86,
+          "fps": 29,
+          "frameNs": 3555297
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 79,
+          "fps": 29,
+          "frameNs": 3824601
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 97,
+          "fps": 29,
+          "frameNs": 3529175
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 83,
+          "fps": 29,
+          "frameNs": 2348290
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 90,
+          "fps": 33,
+          "frameNs": 2136964
+        }
+      ],
+      "fpsMedian": 28.0,
+      "sampleMeanMs": 3.5038986428571426,
+      "sampleMedianMs": 3.542236,
+      "oldestMs": 114
+    },
+    "compatible-repeat": {
+      "samples": [
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 102,
+          "fps": 29,
+          "frameNs": 4653969
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 102,
+          "fps": 29,
+          "frameNs": 4181449
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 118,
+          "fps": 29,
+          "frameNs": 3951841
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 122,
+          "fps": 29,
+          "frameNs": 6622528
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 109,
+          "fps": 28,
+          "frameNs": 3143535
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 103,
+          "fps": 28,
+          "frameNs": 3727228
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 101,
+          "fps": 28,
+          "frameNs": 3570791
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 111,
+          "fps": 28,
+          "frameNs": 3842795
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 103,
+          "fps": 28,
+          "frameNs": 3597312
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 101,
+          "fps": 28,
+          "frameNs": 3494183
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 125,
+          "fps": 28,
+          "frameNs": 3718009
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 104,
+          "fps": 28,
+          "frameNs": 2254318
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 103,
+          "fps": 28,
+          "frameNs": 3767036
+        },
+        {
+          "lights": 64,
+          "visible": 64,
+          "age": 114,
+          "fps": 28,
+          "frameNs": 4019375
+        }
+      ],
+      "fpsMedian": 28.0,
+      "sampleMeanMs": 3.896026357142857,
+      "sampleMedianMs": 3.747132,
+      "oldestMs": 125
+    }
+  },
+  "backend": {
+    "api": "Vulkan",
+    "driver": "1.4.357 NVIDIA 620.73.04"
+  },
+  "flat": "lights=1 visible=1 age=71 faces=25 depth=11.128437042236328 tiles=0 fps=25 frameNs=4544300 position=(0.5, -58.0, -9.5) Vulkan · 体积散射",
+  "corner": "lights=1 visible=1 age=101 faces=25 depth=11.128437042236328 tiles=57 fps=28 frameNs=3074965 position=(0.5, -58.0, -4.5) Vulkan · 体积散射",
+  "compatible": "lights=1 visible=1 age=156 faces=25 depth=11.128437042236328 tiles=57 fps=28 frameNs=5292792 position=(0.5, -58.0, -4.5) Vulkan · 分层雾光",
+  "colors": {
+    "front": 52.2,
+    "glass": 13.8,
+    "opaque": 0.2,
+    "occluded": 0.0,
+    "visible": 53.2
+  },
+  "falloff": [
+    77.0,
+    43.5,
+    8.1,
+    1.0
+  ],
+  "actors": "groups=1 lamps=64 audio=1 actors=64 camera=0.0 pose=null ground=false pulse=Pulse[level=0.15615395, highs=0.18972312, flash=0.0, squash=-0.15522975, sway=-0.8280412, turn=0.32, beat=1, period=500.0] position=20760 mobYaw=-36.43381 playerYaw=0.0 mobHeight=1.0861526 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+  "requests": {
+    "/api/v3/song/detail": 1,
+    "/api/song/enhance/player/url": 1,
+    "/signal/900001": 1
+  }
+}

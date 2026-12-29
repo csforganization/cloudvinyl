@@ -70,6 +70,19 @@ class NetEaseTest {
         payload.addProperty("id",346);
         assertThrows(IllegalStateException.class,()->NetEase.validateGrant(FULL,true,payload));
     }
+    @Test void transientProviderCodesAreDifferentFromAnExplicitRefusal() {
+        var entry=json(GRANT);
+        entry.remove("url");
+        for (int code:List.of(408,429,502,503)) {
+            entry.addProperty("code",code);
+            var retry=assertThrows(IllegalStateException.class,()->NetEase.validateGrant(FULL,false,entry));
+            assertFalse(retry instanceof NetEase.Denied);
+            assertTrue(Music.error(retry).contains(Integer.toString(code)));
+        }
+        entry.addProperty("code",403);
+        assertThrows(NetEase.Denied.class,()->NetEase.validateGrant(FULL,false,entry));
+        assertThrows(NetEase.Denied.class,()->NetEase.validateGrant(SAMPLE,false,json(GRANT)));
+    }
     @Test void clipCanOnlyBePreviewedAndIsBounded() {
         var payload=json(GRANT);
         payload.add("freeTrialInfo",json("{start:10,end:40}"));

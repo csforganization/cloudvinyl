@@ -33,8 +33,8 @@ def run(opt):
             a.check('screen','size=320x240')
             def state(c):
                 return json.loads(c.do('config').split('config=',1)[1].splitlines()[0])
-            def commit(c,action):
-                previous=state(c)['revision']
+            def commit(c,action,previous=None):
+                if previous is None:previous=state(c)['revision']
                 c.do(action)
                 for dest in (a,b):
                     dest.check('config','"revision":'+str(previous+1)+',')
@@ -227,9 +227,11 @@ def run(opt):
             a.check('songs','selection=900001')
             a.do('tap collection')
             a.check('notice','移出后将删除此歌配方')
-            assert '900001' in state(b)['recipes']
-            a.shot('remove-confirm')
-            cfg=commit(a,'tap collection')
+            # Read the peer once so screenshot I/O does not spend the four-second confirmation window.
+            pending=state(b)
+            assert '900001' in pending['recipes'] and pending['revision']==cfg['revision']
+            a.shot('remove-confirm',delay=0)
+            cfg=commit(a,'tap collection',pending['revision'])
             assert '900001' not in cfg['collection'] and '900001' not in cfg['recipes']
             ok('removing a collector with a saved recipe requires a second action')
     report['result']='pass'

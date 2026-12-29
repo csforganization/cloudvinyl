@@ -1,5 +1,6 @@
 """Build the portable offline handbook from the shipped Markdown, art and measured data."""
-import base64,json,re,struct
+import base64,json,re
+from PIL import Image
 from xml.etree import ElementTree as ET
 from pathlib import Path
 from markdown import markdown
@@ -109,18 +110,26 @@ def focus_bars(previous,current):
         rows.append(f'<text x="{73+97*i}" y="283" text-anchor="middle" font-size="15">{label}</text>')
     return rows
 
+report_version=re.search(r'^# CloudVinyl ([^+ ]+)',(docs/'测试报告.md').read_text()).group(1)
 chapters=[
 ('start','快速开始','../README.md'),
 ('guide','安装与管理','安装与管理.md'),
 ('quests','FTB 任务奖励','FTB任务奖励.md'),
 ('gallery','实机截图','实机截图.md'),
-('tests','测试报告','测试报告.md'),
+('stage','射灯与音源实测','演出验收.md'),
+('tuning','调谐与拆机实测','调谐验收.md'),
+('release','正式版发布验证','发布验证.md'),
+('tests',report_version+' 测试报告','测试报告.md'),
 ('build','开发与复现','开发与测试.md')]
 links={path:'#'+code for code,_,path in chapters}
 links['index.html']='#start'
 shortcuts=[
+    ('stage-help','射灯、舞池和玩家动作','射灯与舞蹈'),
+    ('custom-help','自定义音乐与音源管理','上传与直链'),
+    ('unseal-help','解印台与标记重置','解印台'),
+    ('graphics-help','光影和渲染兼容','光影与 Vulkan'),
     ('mark-help','铭刻台与唱片保护','绑定与循环'),
-    ('group-help','调谐台与同曲同步','同曲编组'),
+    ('group-help','调谐台与频道换歌','调谐与换歌'),
     ('material-help','查看声路与材质损耗','F3 + 8 声路'),
     ('bass-help','定向音频低频补偿','低频补偿'),
     ('paths-help','声学路径追踪','声学路径追踪'),
@@ -142,6 +151,7 @@ shortcuts=[
     ('collection-help','典藏唱片在创造栏和 JEI 中的显示','创造栏与 JEI'),
     ('directional-help','定向音频跟随原版','定向音频'),
     ('mix-help','同曲叠放与多曲混播','多台混播'),
+    ('retry-help','唱片机断声后怎么办','断声恢复'),
     ('controls-help','键盘和鼠标','键盘和鼠标')]
 links.update({'index.html#'+anchor:'#'+anchor for anchor,_,_ in shortcuts})
 links['index.html#performance-help']='#performance-help'
@@ -191,7 +201,8 @@ def performance_view():
 
 def playback_trace():
     """Render the actual order and counter deltas offline, without a live connection."""
-    data=json.loads((docs/'evidence/many-boxes.json').read_text())['samples']
+    source='tuning/many-boxes.json' if report_version!=release_version else 'evidence/many-boxes.json'
+    data=json.loads((docs/source).read_text())['samples']
     events=[
         ('catalog','浏览曲库','重复浏览榜单、歌单和同一个搜索结果，尚未请求音频。'),
         ('fourDuplicates','4 台同时放同一首','测试曲只有一个实际音质档，两版共用数据，4 台各自保留声源位置。'),
@@ -217,7 +228,7 @@ def playback_trace():
         ('afterClock','校时中断后恢复','模拟 16 秒未收到服务器校时，声源先静音。收到真实进度包后，7 个位置全部恢复。'),
         ('emptyAfterRows','移除后排 7 台','最后一排移除，全部通道和缓冲均已释放。'),
         ('failedGroup','20 台同曲故障，另 1 台正常','20 台同曲共收到一次 503。另 1 台的 B 正常播放，合计发起 2 次音频请求。'),
-        ('failedAfterHeartbeat','故障后再等一次校时','校时没有引发 20 台逐个重试，仍只有 B 在发声。'),
+        ('failedAfterHeartbeat','故障后再等一次校时','20 台共用重试倒计时，首次失败后只补了两次请求，分别至少间隔 1 秒和 2 秒。B 一直正常播放。'),
         ('stopped','全部取出','故障和正常曲目的记录均已清空。'),
         ('disconnected','离开服务器','退出世界后，客户端不再持有本轮播放的数据。')]
     assert [e[0] for e in events]==list(data)
@@ -253,7 +264,7 @@ def playback_trace():
 <div aria-live="polite" aria-atomic="true"><dl>{stats}</dl>
 <div class="trace-slots" role="img"></div><p class="trace-note"></p></div>
 <p class="trace-caption">每格为一个原版流式通道，字母相同表示同一首歌。新增请求按实测顺序与前一步比较，只统计此客户端发起的音频请求，包含试听和失败响应。</p>
-<a href="evidence/many-boxes.json">查看原始计数</a></section>"""
+<a href="{source}">查看原始计数</a></section>"""
 
 
 def article(code,label,path):
@@ -286,8 +297,8 @@ def article(code,label,path):
             svg=ET.parse(docs/src).getroot()
             width,height=svg.attrib['width'],svg.attrib['height']
         else:
-            with (docs/src).open('rb') as f:
-                width,height=struct.unpack('>II',f.read(24)[16:])
+            with Image.open(docs/src) as image:
+                width,height=image.size
         return f'<figure><a href="{src}" title="查看原图"><img loading="lazy" width="{width}" height="{height}" alt="{desc}" src="{src}"></a><figcaption>{desc}</figcaption></figure>'
     html=re.sub(r'<p><img alt="([^"]+)" src="([^"]+)"\s*/?></p>',picture,html)
     if code=='guide':
@@ -513,7 +524,7 @@ if(cabinet){
  cabinet.hidden=false;
 }
 if(typeof viewer.showModal==='function'){
- const links=[...document.querySelectorAll('main a[href$=".png"],main a[href$=".svg"]')];
+ const links=[...document.querySelectorAll('main a[href$=".png"],main a[href$=".jpg"],main a[href$=".jpeg"],main a[href$=".svg"]')];
  const gallery=new Map();
  for(const a of links){
   const src=a.getAttribute('href');
@@ -553,6 +564,9 @@ def build():
     chart()
     menu=''.join(f'<a href="#{id}"><b>{i:02}</b>{title}</a>' for i,(id,title,_) in enumerate(chapters,1))
     main='\n'.join(article(*chapter) for chapter in chapters)
+    shots=json.loads((docs/'evidence/screenshots.json').read_text())['images']
+    linked=set(re.findall(r'href="screenshots/([^"]+\.png)"',main))
+    assert linked==set(shots),f'Screenshot links differ from manifest: {sorted(linked ^ set(shots))}'
     result=f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

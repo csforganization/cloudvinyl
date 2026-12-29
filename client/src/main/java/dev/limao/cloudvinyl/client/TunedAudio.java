@@ -134,8 +134,45 @@ final class TunedAudio {
         // Pumping the initial pages may itself span a mixer quantum.
         align(true);
     }
+    // Only the one voice driving a visible show requests a playhead. Read
+    // OpenAL on its own executor, never on a rendering or networking thread.
+    private volatile long watchUntil,observedAt,observedMs;
+    private long[] latencyPair;
+    private volatile int outputDelay;
+    private boolean useLatency;
+    long playhead(long fallback) {
+        long now=System.nanoTime();
+        watchUntil=now+280_000_000L;
+        long at=observedAt;
+        if (at==0 || now-at>180_000_000L || pipe.blocksResume()) return Math.max(0,fallback-outputDelay);
+        return Math.max(0,observedMs+(now-at)/1_000_000L);
+    }
     void update() {
-        if (id==0 || group.voices.size()<2 || recovering || pipe.blocksResume()) return;
+        if (id==0 || recovering || pipe.blocksResume()) return;
+        if (watchUntil!=0) {
+            long at=System.nanoTime();
+            if (at<=watchUntil && at-observedAt>=35_000_000L) {
+                int queued=alGetSourcei(id,AL_BUFFERS_QUEUED);
+                if (observedAt==0) useLatency=org.lwjgl.openal.AL.getCapabilities().AL_SOFT_source_latency;
+                int offset;
+                if (useLatency) {
+                    // Query the exact same instant for offset (32.32 samples)
+                    // and device latency (ns). Never retime the music itself.
+                    if (latencyPair==null) latencyPair=new long[2];
+                    org.lwjgl.openal.SOFTSourceLatency.alGetSourcei64vSOFT(id,
+                        org.lwjgl.openal.SOFTSourceLatency.AL_SAMPLE_OFFSET_LATENCY_SOFT,latencyPair);
+                    offset=(int)(latencyPair[0]>>32);
+                    int delay=Math.clamp(latencyPair[1]/1_000_000L,0,500);
+                    outputDelay=observedAt==0?delay:(outputDelay*3+delay+2)/4;
+                } else offset=alGetSourcei(id,AL_SAMPLE_OFFSET);
+                long sample=pages.sample(queued,offset);
+                if (sample>=0) {
+                    observedMs=sample*1000/rate-outputDelay;
+                    observedAt=at;
+                }
+            }
+        }
+        if (group.voices.size()<2) return;
         long now=System.nanoTime();
         if (now<nextCheck) return;
         nextCheck=now+2_000_000_000L;

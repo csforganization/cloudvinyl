@@ -1,7 +1,7 @@
 {
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "instance": "cvsidevicedirection",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "instance": "fcoredevicedirection",
   "checks": [
     "default-disabled HRTF and world-relative OpenAL source on both clients",
     "enabling vanilla HRTF during playback resumes continuously at track position",
@@ -11,17 +11,17 @@
     "zero additional grants or audio requests on pause, seek, HRTF toggles and sound engine reload"
   ],
   "requests": {
-    "cvsideviceVinylTest": {
+    "fcoredeviceVinylTest": {
       "detail": 1,
       "grant": 2,
       "audio": 2
     },
-    "cvsideviceGuestTest": {
+    "fcoredeviceGuestTest": {
       "detail": 1,
       "grant": 1,
       "audio": 1
     }
   },
-  "toggleDriftMs": 2,
+  "toggleDriftMs": 1,
   "result": "pass"
 }

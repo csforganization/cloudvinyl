@@ -18,7 +18,7 @@ import static org.lwjgl.glfw.GLFW.*;
 public final class ShopScreen extends PixelScreen {
     public enum Page {
         HOT("热歌榜",3778678,Icon.HOT), NEW("新歌榜",3779629,Icon.NEW), RISING("飙升榜",19723756,Icon.RISE),
-        PLAYLISTS("推荐歌单",0,Icon.LISTS), FAVORITES("我的收藏",0,Icon.LIKED), RECENT("播放历史",0,Icon.CLOCK),
+        PLAYLISTS("推荐歌单",0,Icon.LISTS), CUSTOM("自定义音乐",0,Icon.DISC), FAVORITES("我的收藏",0,Icon.LIKED), RECENT("播放历史",0,Icon.CLOCK),
         COLLECTION("典藏列表",0,Icon.STAR), NATURAL("自然曲库",0,Icon.LEAF),
         QUERY("搜索结果",0,Icon.FIND), QUEUE("试听队列",0,Icon.QUEUE);
         final String label;
@@ -36,6 +36,7 @@ public final class ShopScreen extends PixelScreen {
     private final Deque<View> history=new ArrayDeque<>();
     private final Map<Page,View> tabs=new EnumMap<>(Page.class);
     private View origin;
+    private int customFilter;
     private long token,libraryVersion;
     private Wire.BenchInfo machine;
     private long unbindUntil,machineAt;
@@ -82,7 +83,7 @@ public final class ShopScreen extends PixelScreen {
         searchHint();clampScroll();
     }
     private boolean localPage() {
-        return page==Page.NATURAL || page==Page.COLLECTION || page==Page.FAVORITES || page==Page.RECENT || page==Page.QUEUE;
+        return page==Page.CUSTOM || page==Page.NATURAL || page==Page.COLLECTION || page==Page.FAVORITES || page==Page.RECENT || page==Page.QUEUE;
     }
     private int searchButtonWidth() {return narrow?25:57;}
     boolean requiresOperator() {return admin;}
@@ -164,6 +165,7 @@ public final class ShopScreen extends PixelScreen {
             Collection<Track> tracks=switch(page) {
                 case FAVORITES -> library.favorites();
                 case RECENT -> library.recent();
+                case CUSTOM -> CloudClient.catalog.custom.values();
                 case NATURAL -> CloudClient.catalog.natural.values();
                 case COLLECTION -> CloudClient.catalog.collection.values();
                 default -> List.of();
@@ -171,7 +173,9 @@ public final class ShopScreen extends PixelScreen {
             var known=new HashMap<Long,Entry>();
             for (var e:sourceSongs) known.put(e.track().id(),e);
             if (selected!=null) known.put(old,selected);
-            sourceSongs=tracks.stream().filter(t->matches(t,q)).map(t->{
+            sourceSongs=tracks.stream().filter(t->matches(t,q)).filter(t->page!=Page.CUSTOM ||
+                customFilter==0 || t.audio().direct()==(customFilter==2)).map(t->{
+                if (t.custom()) return new Entry(t,"",Access.FULL);
                 var cached=known.get(t.id());
                 if (cached!=null && cached.track().equals(t) && !cached.cover().isBlank()) return cached;
                 var detail=Music.source.cachedDetail(t.id());
@@ -180,6 +184,7 @@ public final class ShopScreen extends PixelScreen {
             }).toList();
         }
         placeholder=!q.isEmpty()?"没有匹配的歌曲":switch(page) {
+            case CUSTOM -> customFilter!=0?"暂无此来源的歌曲":admin?"添加服务器文件或音频直链":"管理员还没有添加音乐";
             case FAVORITES -> "点击歌曲旁的爱心即可收藏";
             case RECENT -> Preferences.data.recordHistory?"听过的歌曲会显示在这里":"已暂停记录播放历史";
             case QUEUE -> "试听歌曲后可查看队列";
@@ -203,6 +208,7 @@ public final class ShopScreen extends PixelScreen {
     }
     private void project() {
         songs=mode().apply(sourceSongs,Preferences.data.keepUnknown,Music.source);
+        if (!admin && mode()==SongFilter.RECORD) songs=songs.stream().filter(e->canBurn(e.track())).toList();
         clampScroll();
         if (selected==null) return;
         int i=indexOf(selected.track().id());
@@ -271,7 +277,7 @@ public final class ShopScreen extends PixelScreen {
     private void query(boolean online) {
         String q=search.getValue().strip();
         search.moveCursorToEnd(false);
-        if (localPage() && !online) {cachedCoversOnly=false;start=0;refreshLocal();reveal(cursor);clearFocus();return;}
+        if (page==Page.CUSTOM || localPage() && !online) {cachedCoversOnly=false;start=0;refreshLocal();reveal(cursor);clearFocus();return;}
         if (q.isEmpty()) {notice("请输入歌名、歌曲 ID 或网易云链接");focus(search,false);return;}
         clearFocus();
         if (page==Page.QUERY && q.equals(pendingQuery)) {
@@ -299,12 +305,12 @@ public final class ShopScreen extends PixelScreen {
         checking=song.access()==Access.UNKNOWN;
         // Arrow-key navigation and typing can pass many rows in a few ticks.
         // Only fetch an unresolved detail if this row remains selected.
-        lookupAt=checking || song.cover().isBlank() && Preferences.data.covers?now()+150:0;
+        lookupAt=!song.track().custom() && (checking || song.cover().isBlank() && Preferences.data.covers)?now()+150:0;
     }
     private void resolveDetail() {
         lookupAt=0;
         Entry song=selected;
-        if (song==null) return;
+        if (song==null || song.track().custom()) return;
         int n=detailSerial;
         Music.lookup(song.track().id()).whenCompleteAsync((detail,e)->{
             if (n!=detailSerial || selected==null) return;
@@ -441,6 +447,7 @@ public final class ShopScreen extends PixelScreen {
             case "remove" -> "已移出典藏列表 · "+pendingTitle;
             case "natural" -> "已加入自然曲库 · "+pendingTitle;
             case "unlist" -> "已移出自然曲库 · "+pendingTitle;
+            case "removeCustom" -> "已移出自定义音乐 · "+pendingTitle;
             default -> message;
         };
         super.reply(message);
@@ -515,9 +522,9 @@ public final class ShopScreen extends PixelScreen {
     private void drawShelf() {
         int a=x+4,height=foot-top;
         box(a,top,left,height,PINE);
-        int step=compact?Math.min(22,(height-27)/(admin?8:6)):Math.min(25,(height-45)/(admin?10:8));
+        int step=compact?Math.min(22,(height-27)/(admin?9:7)):Math.min(25,(height-46)/(admin?11:8));
         int p=top+(compact?3:8);
-        if (!compact) {text(narrow?"发现":"网易云音乐",a+8,p+2,SOFT);p+=17;}
+        if (!compact) {text(narrow?"发现":"音乐库",a+8,p+2,SOFT);p+=17;}
         for (var tab:Page.values()) {
             if (tab==Page.QUERY || tab==Page.QUEUE || (!admin && (tab==Page.COLLECTION || tab==Page.NATURAL))) continue;
             if (!compact && (tab==Page.FAVORITES || tab==Page.COLLECTION)) {
@@ -533,14 +540,16 @@ public final class ShopScreen extends PixelScreen {
             if (!narrow) glyph(tab.icon,a+10,ty-2,active?GOLD:tab==Page.FAVORITES?CORAL:MINT);
             text(tab.label,a+(narrow?8:28),ty,active?GOLD:WHITE);
             int count=switch(tab) {
+                case CUSTOM -> CloudClient.catalog.custom.size();
                 case COLLECTION -> CloudClient.catalog.collection.size();
                 case NATURAL -> CloudClient.catalog.natural.size();
                 case FAVORITES -> library.favoriteCount();
                 case RECENT -> library.historyCount();
                 default -> 0;
             };
-            if (count>0 && left>=90) right(count>999?"999+":""+count,a+left-7,ty,SOFT);
+            if (count>0 && left>=90 && font.width(tab.label)+font.width(""+count)<left-37) right(count>999?"999+":""+count,a+left-7,ty,SOFT);
             zone("tab."+tab.name(),a+3,p,left-6,step-1,()->show(tab));
+            if (tab==Page.CUSTOM) hint(a+3,p,left-6,step-1,"自定义音乐 · "+count+" 首\n服务器文件与音频直链");
             if (tab==Page.FAVORITES || tab==Page.RECENT)
                 hint(a+3,p,left-6,step-1,tab==Page.FAVORITES?"本机收藏 · "+count+" 首":"本机历史 · 最近 "+PersonalLibrary.HISTORY_LIMIT+" 首");
             p+=step;
@@ -568,8 +577,12 @@ public final class ShopScreen extends PixelScreen {
         int a=mid,gap=narrow?5:8,end=a+listWidth-gap,py=top+(compact?4:7),bh=compact?18:21;
         box(a,top,listWidth,foot-top,CREAM);
         int clear=end-searchButtonWidth();
-        if (!search.isFocused()) hint(a+gap,py,clear-a-gap,bh,localPage()?"输入即可筛选 · Ctrl+Enter 在网易云搜索":"搜索歌曲或歌单链接  Ctrl+F");
-        if (localPage()) {
+        if (!search.isFocused()) hint(a+gap,py,clear-a-gap,bh,page==Page.CUSTOM?"仅在本服自定义音乐中筛选":localPage()?"输入即可筛选 · Ctrl+Enter 在网易云搜索":"搜索歌曲或歌单链接  Ctrl+F");
+        if (page==Page.CUSTOM) {
+            if (admin) button("addCustom",clear,py,end-clear,bh,Icon.PLUS,narrow?"":"添加",TEAL,
+                "添加自定义音乐 · 上传文件或添加直链",busy()?null:this::addCustom);
+            else button("search",clear,py,end-clear,bh,Icon.FIND,narrow?"":"查找",TEAL,"筛选自定义音乐",this::query);
+        } else if (localPage()) {
             button("search",clear,py,end-clear,bh,Icon.FIND,narrow?"":"搜网易云",TEAL,
                 "在网易云搜索当前输入  Ctrl+Enter",()->query(true));
         } else button("search",clear,py,end-clear,bh,Icon.FIND,narrow?"":"搜索",TEAL,"搜索  Enter",this::query);
@@ -600,6 +613,16 @@ public final class ShopScreen extends PixelScreen {
                 text(confirm?"确认？":"清空",limit-bw+18,head+4,confirm?RED:WOOD);
             }
             limit-=bw+2;
+        }
+        if (page==Page.CUSTOM) {
+            int bw=limit-titleX>=162?63:19;
+            String source=switch(customFilter){case 1->"服务器文件";case 2->"音频直链";default->"全部来源";};
+            button("customSource",limit-bw,head,bw,17,customFilter==0?Icon.LISTS:customFilter==1?Icon.DOWNLOAD:Icon.AUDIO,
+                bw>19?source:"",customFilter==0?SAND:TEAL,source+" · 点击切换全部 / 文件 / 直链",()->{
+                    customFilter=(customFilter+1)%3;
+                    start=cursor=0;cachedCoversOnly=false;refreshLocal();
+                });
+            limit-=bw+3;
         }
         int hidden=sourceSongs.size()-n;
         if (filterable() && !loadError) {
@@ -640,6 +663,10 @@ public final class ShopScreen extends PixelScreen {
             center(shorten(placeholder,listWidth-10),cx,cy-3,loadError?RED:FAINT);
             hint(a+5,cy-5,listWidth-10,13,placeholder);
             if (loadError) button("retry",cx-32,cy+14,64,18,Icon.REPEAT,"重试",TEAL,"",this::refresh);
+            else if (page==Page.CUSTOM && search.getValue().isBlank()) {
+                if (customFilter!=0) button("showAll",cx-34,cy+14,68,18,null,"全部来源",TEAL,"",()->{customFilter=0;refreshLocal();});
+                else if (admin) button("newCustom",cx-41,cy+14,82,18,Icon.PLUS,"添加音乐",TEAL,"上传文件或添加直链",this::addCustom);
+            }
             else if (localPage() && search.getValue().isBlank())
                 button("browse",cx-34,cy+14,68,18,null,"去热歌榜",TEAL,"",()->show(Page.HOT));
             else if (localPage())
@@ -687,11 +714,12 @@ public final class ShopScreen extends PixelScreen {
         int sx=tx+side+5,end=a+ww-3;
         String title=pl==null?track.title():pl.title();
         String sub=pl==null?track.artist():pl.count()+" 首歌曲";
+        if (track!=null && track.custom()) sub=(track.audio().direct()?"直链":"文件")+" · "+sub;
         boolean unknown=e!=null && mode()!=SongFilter.OFF && e.access()==Access.UNKNOWN;
         boolean restricted=e!=null && (unknown || e.access()==Access.NONE || e.access()==Access.PREVIEW);
         var visit=e!=null && page==Page.RECENT?library.visit(track.id()):null;
         boolean recent=visit!=null;
-        boolean more=e!=null && (recent || ww>=211);
+        boolean more=e!=null && (recent || ww>=211 || page==Page.CUSTOM && admin);
         int likeW=e==null?0:19,moreW=more?18:0;
         int rightEdge=end-likeW-moreW-3;
         int reserve=pl!=null?18:recent && ww>=244?69:ww<184?0:35;
@@ -699,7 +727,7 @@ public final class ShopScreen extends PixelScreen {
         int by=b+(row-20)/2;
         text(shorten(title,space),sx,by,playing?TEAL:chosen?PINE:TEXT);
         text(shorten(sub,space),sx,by+11,chosen?TEAL:FAINT);
-        String note="";
+        String note=track!=null && track.custom()?"\n"+track.audio().description()+" · "+CustomMedia.size(track.audio().bytes()):"";
         if (recent) {
             String source=visit.source()==PersonalLibrary.Source.PREVIEW?"面板试听":"附近唱片机";
             String stamp=STAMP.format(Instant.ofEpochMilli(visit.playedAt()));
@@ -794,7 +822,7 @@ public final class ShopScreen extends PixelScreen {
         Entry e=menuSong;
         var song=e.track();
         boolean liked=library.liked(song.id()),current=Listening.selected(song);
-        boolean removable=page==Page.RECENT || page==Page.QUEUE;
+        boolean removable=page==Page.RECENT || page==Page.QUEUE || page==Page.CUSTOM && admin;
         int height=removable?106:86;
         modal(()->menuSong=null);
         box(menuX+2,menuY+3,118,height,0x5408100b);
@@ -805,6 +833,8 @@ public final class ShopScreen extends PixelScreen {
         option(1,"next",Icon.ENQUEUE,"下一首播放",queue.current()==null || current?null:()->nextUp(e));
         option(2,"like",liked?Icon.LIKED:Icon.LIKE,liked?"取消收藏":"加入我的收藏",()->like(song));
         option(3,"copy",Icon.COPY,"复制歌曲 ID",()->copy(song));
+        if (page==Page.CUSTOM && admin) option(4,"removeCustom",Icon.DELETE,"移出自定义音乐",
+            ()->minecraft.gui.setScreen(new RemoveCustomScreen(this,song)));
         if (page==Page.RECENT) option(4,"remove",Icon.DELETE,"移出播放历史",()->forget(song));
         if (page==Page.QUEUE) option(4,"remove",Icon.DELETE,"移出试听队列",current?null:()->{
             if (queue.remove(song.id())) {refreshLocal();notice("已移出试听队列");}
@@ -868,14 +898,14 @@ public final class ShopScreen extends PixelScreen {
         int idY=ty+23;
         boolean showId=idY+10<=accessY;
         if (showId) {
-            String value="#"+song.id();
+            String value=song.custom()?song.audio().format()+" · "+Track.time(song.durationMs()):"#"+song.id();
             center(shorten(value,bw-10),cx-4,idY,over(bx,idY-1,bw,11)?TEAL:FAINT);
             glyph(Icon.COPY,cx+Math.min(bw-10,font.width(value))/2-1,idY-2,FAINT);
         }
         int labelH=showId?34:21;
         hint(bx,ty-1,bw,labelH,song.title()+" · "+song.artist()+"\n点击复制歌曲 ID  #"+song.id());
         zone("copy",bx,ty-1,bw,labelH,()->copy(song));
-        String access=switch(selected.access()) {
+        String access=song.custom()?song.sourceLabel():switch(selected.access()) {
             case FULL -> "可完整播放";
             case PREVIEW -> "仅可试听片段";
             case NONE -> "暂无播放授权";
@@ -919,8 +949,8 @@ public final class ShopScreen extends PixelScreen {
         long id=song.id();
         var cfg=CloudClient.catalog;
         boolean in=cfg.collection.containsKey(id), natural=cfg.natural.containsKey(id);
-        boolean full=selected.access()==Access.FULL, confirm=in && removeUntil>now();
-        String cannot=checking?"正在校验播放权限":!detailError.isEmpty()?detailError:"需要网易云完整播放授权";
+        boolean full=selected.access()==Access.FULL && (!song.custom() || cfg.findCustom(id)!=null), confirm=in && removeUntil>now();
+        String cannot=song.custom()?"本服未收录此曲":checking?"正在校验播放权限":!detailError.isEmpty()?detailError:"需要网易云完整播放授权";
         button("give",bx,py,bw,bh,Icon.DOWNLOAD,pending.equals("give")?"正在领取":"领取典藏唱片",GOLD,full?"直接发到背包，不会自动加入列表":cannot,
             busy() || !full?null:()->action("give",id));
         button("collection",bx,py+step,bw,bh,confirm?Icon.ALERT:in?Icon.CHECK:Icon.PLUS,
@@ -940,13 +970,32 @@ public final class ShopScreen extends PixelScreen {
         button("lists",bx+half+3,py+step*3,bw-half-3,bh,Icon.SHIELD,"名单",SAND,"管理这首歌的刻录权限",
             busy()?null:()->minecraft.gui.setScreen(new PolicyScreen(this,id)));
     }
+    private void addCustom() {
+        if (admin && CloudClient.operator) minecraft.gui.setScreen(new CustomMusicScreen(this));
+    }
+    void removeCustom(Track song) {
+        pendingTitle=song.title();
+        request("removeCustom",song.id(),"");
+    }
+    void published(Track song) {
+        customFilter=0;start=cursor=0;cachedCoversOnly=false;
+        search.setValue("");refreshLocal();
+        int at=indexOf(song.id());
+        if (at>=0) {choose(songs.get(at));reveal(at);}
+        notice("已添加自定义音乐 · "+song.title());
+    }
+    private static boolean canBurn(Track song) {
+        if (song==null || !song.custom()) return true;
+        var catalog=CloudClient.catalog;
+        return catalog.custom.containsKey(song.id()) && (song.audio().direct()?catalog.allowDirectEngraving:catalog.allowFileEngraving);
+    }
     private void drawBench(Track song,int bx,int py,int bw,int bh,int step) {
         var bound=machine==null?null:machine.bound();
         boolean working=machine!=null && machine.phase()==EngraverBlock.Phase.WORKING;
         boolean ready=machine!=null && machine.phase()==EngraverBlock.Phase.READY;
         boolean locked=working || ready;
         boolean same=bound!=null && song!=null && bound.id()==song.id();
-        boolean enabled=CloudClient.catalog.engraving;
+        boolean enabled=CloudClient.catalog.engraving && canBurn(song);
         boolean full=song!=null && selected.access()==Access.FULL;
         int col=bound==null?FAINT:ready?TEAL:working?WOOD:TEXT;
         int remove=bound!=null && !locked?bh:0;
@@ -966,7 +1015,7 @@ public final class ShopScreen extends PixelScreen {
                 });
         }
         String info=working?"正在刻录，请稍候":ready?"关闭面板后右键取碟":
-            !enabled?"服务器已暂停玩家刻录":same?"已绑定，可重复刻录":"绑定时不消耗唱片";
+            !canBurn(song)?"服务器未开放此音源刻录":!enabled?"服务器已暂停玩家刻录":same?"已绑定，可重复刻录":"绑定时不消耗唱片";
         String why=locked?info:!enabled?info:!full?"需要完整播放授权":
             "手持空白唱片右键放入，刻录 5–15 秒\n完成后再次右键，弹出一张标准版唱片";
         long left=working && minecraft.level!=null
@@ -976,7 +1025,7 @@ public final class ShopScreen extends PixelScreen {
             bound==null?(narrow?"绑定歌曲":"绑定到刻录机"):"更换绑定歌曲";
         button("bind",bx,py+step,bw,bh,same || ready?Icon.CHECK:working?Icon.CLOCK:Icon.DISC,action,GOLD,why,
             locked || !enabled || busy() || !full || same || machine==null?null:()->action("bind",song.id()));
-        String next=working?"完成后右键取碟":ready?"右键弹出标准版唱片":
+        String next=working?"完成后右键取碟":ready?"右键弹出标准版唱片":!canBurn(song)?"仅可试听与收藏":
             bound==null?"绑定后手持空白唱片":narrow?"空白碟右键刻录":"手持空白唱片右键刻录";
         center(shorten(next,bw),bx+bw/2,py+step*2+(bh-8)/2,bound==null?FAINT:TEAL);
         hint(bx,py+step*2,bw,bh,info+"\n刻录需要 5–15 秒，完成后右键取碟");

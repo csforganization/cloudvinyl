@@ -1,8 +1,8 @@
 {
-  "instance": "cvsiremote",
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
-  "serverSha256": "f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44",
-  "testSha256": "437fe1fa0628a14adb567384509c665cb1a76490cf8cca81c38886a75931badc",
+  "instance": "fcoreremote",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
   "checks": [
     "Two overworld followers start from one Nether master. A second same-song channel remains silent",
     "Unloading only the master chunk stops both nearby sources; all three inserted items remain",
@@ -11,27 +11,27 @@
   ],
   "observations": {
     "waiting": "deck=0 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
-    "joinedA": "deck=0 disc=900001 playing=true ticks=2 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=2 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
-    "joinedB": "deck=0 disc=900001 playing=true ticks=34 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=34 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "joinedA": "deck=0 disc=900001 playing=true ticks=4 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=4 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "joinedB": "deck=0 disc=900001 playing=true ticks=23 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=23 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
     "joined": [
-      2,
-      29,
-      34
+      4,
+      18,
+      23
     ],
     "unloaded": "deck=0 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
-    "reloadedA": "deck=0 disc=900001 playing=true ticks=68 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=68 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
-    "reloadedB": "deck=0 disc=900001 playing=true ticks=91 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=91 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "reloadedA": "deck=0 disc=900001 playing=true ticks=51 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=51 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "reloadedB": "deck=0 disc=900001 playing=true ticks=62 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=62 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
     "reloaded": [
-      68,
-      86,
-      91
+      51,
+      57,
+      62
     ],
-    "restartA": "deck=0 disc=900001 playing=true ticks=485 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=485 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
-    "restartB": "deck=0 disc=900001 playing=true ticks=498 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=498 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "restartA": "deck=0 disc=900001 playing=true ticks=128 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=128 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
+    "restartB": "deck=0 disc=900001 playing=true ticks=140 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=true ticks=140 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER",
     "restart": [
-      485,
-      496,
-      498
+      128,
+      135,
+      140
     ],
     "stopped": "deck=0 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=2 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER\ndeck=4 disc=900001 playing=false ticks=0 loop=false owner= code=00000000 role=FOLLOWER"
   },

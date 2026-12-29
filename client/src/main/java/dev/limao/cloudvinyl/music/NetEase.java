@@ -11,6 +11,10 @@ import java.util.regex.Pattern;
 
 /** Only the client module can resolve a grant or open cover and audio connections. */
 public final class NetEase extends NetEaseMetadata {
+    /** The provider explicitly refused this play. A broken CDN connection is different. */
+    public static final class Denied extends IllegalStateException {
+        Denied(String message) { super(message); }
+    }
     public NetEase() {}
     NetEase(Transport transport) { super(transport); }
     NetEase(Transport transport,LongSupplier clock) { super(transport,clock); }
@@ -36,7 +40,7 @@ public final class NetEase extends NetEaseMetadata {
     @Override public PlaybackPlan plan(long id,boolean preview) {
         var entry=detail(id);
         if (entry.access()!=Access.FULL && !(preview && entry.access()==Access.PREVIEW))
-            throw new IllegalStateException(preview ? "网易云暂未提供试听授权" : "此曲目没有完整播放授权");
+            throw new Denied(preview ? "网易云暂未提供试听授权" : "此曲目没有完整播放授权");
         var choices=new ArrayList<>(entry.rates());
         // Keep preview lightweight. Trial grants must remain clips.
         if (preview && choices.remove(Integer.valueOf(128000))) choices.addFirst(128000);
@@ -44,7 +48,7 @@ public final class NetEase extends NetEaseMetadata {
     }
     Grant grant(Entry current,boolean preview,int rate) {
         if (Thread.currentThread().isInterrupted()) throw new java.util.concurrent.CancellationException();
-        if (!current.rates().contains(rate)) throw new IllegalStateException("此档音质未获授权");
+        if (!current.rates().contains(rate)) throw new Denied("此档音质未获授权");
         var urls = array(get("song/enhance/player/url?ids="+enc("["+current.track().id()+"]")+"&br="+rate), "data");
         if (urls.isEmpty() || !urls.get(0).isJsonObject()) throw new IllegalStateException("音源暂不可用");
         return validateGrant(current,preview,urls.get(0).getAsJsonObject(),rate);
@@ -60,7 +64,7 @@ public final class NetEase extends NetEaseMetadata {
             if (active==null) {
                 Entry fresh=detail(id);
                 if (fresh.access()!=Access.FULL && !(preview && fresh.access()==Access.PREVIEW))
-                    throw new PlaybackError("音源授权失效，请重试");
+                    throw new Denied("音源授权失效");
                 active=grant(fresh,preview,rate);
                 if (!encoding.equals(active.encoding())) throw new PlaybackError("音源发生变化，请重新播放");
             }
@@ -131,14 +135,17 @@ public final class NetEase extends NetEaseMetadata {
     }
     private static Grant validateGrant(Entry current, boolean preview, JsonObject grant,int requested) {
         boolean full = current.access() == Access.FULL;
-        if (!full && !(preview && current.access() == Access.PREVIEW)) throw new IllegalStateException("此曲目没有播放授权");
+        if (!full && !(preview && current.access() == Access.PREVIEW)) throw new Denied("此曲目没有播放授权");
         long id = current.track().id();
         String url = text(grant,"url");
         var trial = grant.get("freeTrialInfo");
         boolean clip = trial != null && !trial.isJsonNull();
         if (clip && !trial.isJsonObject()) throw new IllegalStateException("试听授权格式无效");
-        if (number(grant,"id",0) != id || number(grant,"code",0) != 200 || url.isBlank() ||
-            (clip && !preview) || (!clip && !full)) throw new IllegalStateException("网易云未授予本次播放权限");
+        long code=number(grant,"code",0);
+        if (code==408 || code==429 || code>=500 && code<600)
+            throw new IllegalStateException("音源暂不可用 ("+code+")");
+        if (number(grant,"id",0) != id || code != 200 || url.isBlank() ||
+            (clip && !preview) || (!clip && !full)) throw new Denied("网易云未授予本次播放权限");
         int ms = current.track().durationMs();
         if (clip) {
             long start = number(trial.getAsJsonObject(),"start",-1);

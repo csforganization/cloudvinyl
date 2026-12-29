@@ -51,6 +51,8 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--work',type=Path,default=WORK)
     ap.add_argument('--prefix',default='fin')
+    ap.add_argument('--client-prefix',help='independent four-client build matrix prefix')
+    ap.add_argument('--full-prefix',help='independent full client matrix prefix')
     ap.add_argument('--ui',default='slowui')
     ap.add_argument('--older-jei',default='check223')
     ap.add_argument('--pack-jei',help='full pack item visibility run, defaults to PREFIXpackjei')
@@ -92,7 +94,7 @@ def main():
         'spatial':'plainacoustics','spatial-hrtf':'hrtfacoustics',
         'library':'library','levels':'plainlevels','levels-hrtf':'hrtflevels','frame-stalls':'frames',
         'pause':'pause','subtitles':'subs','workbench':'table','focus':'focus',
-        'focus-plain':'plainfocus','focus-pack':'packfocus','recovery':'repair',
+        'focus-plain':'plainfocus','focus-pack':'packfocus','recovery':'repair','retry':'retry',
         'cabinet':'cabinet','cabinet-pack':'packcabinet',
         'song-filter':'filter','preview-focus':'solo','engraver':'press','quality':'quality',
         'reverb-benchmark':'bench','room-lab':'lab','geometry':'geometry','paths':'paths','paths-hrtf':'hrtfpaths',
@@ -100,16 +102,34 @@ def main():
         'listeners':'listeners','trial':'trial','sound-cost':'soundcost','workers':'workers','path-examples':'examples',
         'room-footprint':'footprint','alignment':'alignment','ceiling':'ceiling','hall-loops':'hallloops',
         'stations':'stations','station-restart':'jobrestore','materials':'materials','bass':'bass',
+        'tuner-panel':'panel','receiver-hall':'receivers','receiver-locks':'rxlock',
+        'receiver-restart':'handoff','receiver-pack':'rxpack','tuning-upgrade':'migration','pack-retry':'packretry',
         'station-policy':'permissions','wall':'wall','wall-hrtf':'hrtfwall',
         'wall-start':'wallstart','wall-start-hrtf':'hrtfwallstart',
         'path-keys-pack':'pathkeys','wall-taps':'walltaps','master-transport':'remote','master-bank':'fullband',
         'jade':'jade','jade-pack':'packjade','zstdnet':'zstd',
         'native-health':'health','native-benchmark':'native','native-cross':'cross'
     }.items():
-        read(work,p+suffix,name)
+        key=p+suffix
+        if name=='clients' and options.client_prefix: key=options.client_prefix+'-clients'
+        if name=='clients-full' and options.full_prefix: key=options.full_prefix+'-clients'
+        read(work,key,name)
     read(work,options.ui,'interactions')
     read(work,pack_jei,'items-pack')
     read(work,options.older_jei,'items-older')
+    # Only the final, upgraded clients belong in the new-version digest check.
+    for key,clients in [('tuner-panel',('guest','op')),('receiver-hall',('a','b')),
+                        ('receiver-locks',('a','b')),('receiver-restart',('a','b')),
+                        ('receiver-pack',('ear',)),('tuning-upgrade',('again','upgraded')),
+                        ('pack-retry',('ear',))]:
+        data=reports[key]
+        name=data['instance']
+        assert digest(work/name/'mods'/SERVER_JAR.name)==digest(SERVER_JAR)
+        assert digest(work/name/'mods'/PROBE.name)==data['testSha256']==digest(PROBE)
+        assert 'CV_TEST HTTP' not in (work/(name+'.log')).read_text(errors='replace')
+        for suffix in clients:
+            folder=work/(name+suffix)/'mods'
+            assert digest(folder/JAR.name)==sha and digest(folder/PROBE.name)==digest(PROBE),folder
     hall=reports['hall-loops']['instance']
     assert digest(work/hall/'mods'/SERVER_JAR.name)==digest(SERVER_JAR)
     assert digest(work/hall/'mods'/PROBE.name)==digest(work/(hall+'ear')/'mods'/PROBE.name)==digest(PROBE)
@@ -145,7 +165,7 @@ def main():
         tree.getroot().attrib.pop('hostname',None)
         tree.write(evidence/'junit'/src.name,encoding='utf-8',xml_declaration=True)
     baseline=evidence/'baseline'
-    def verify_wall(folder,data):
+    def verify_loopback(folder,data):
         d=folder/data['instance']
         ear=folder/(d.name+'ear')
         assert digest(ear/'mods'/JAR.name)==data['sha256']
@@ -155,10 +175,10 @@ def main():
         log=(folder/(ear.name+'.log')).read_text(errors='replace')
         assert all(log.count('CV_TEST HTTP '+path+' ')==count for path,count in data['requests'].items())
         assert log.count('CV_TEST HTTP ')==sum(data['requests'].values())
-    for key in ('wall','wall-hrtf','wall-start','wall-start-hrtf'):
+    for key in ('wall','wall-hrtf','wall-start','wall-start-hrtf','retry'):
         current=reports[key]
         assert current['testSha256']==digest(PROBE)
-        verify_wall(work,current)
+        verify_loopback(work,current)
     for folder,old_name,key in [(options.wall_baseline,'originalwall','wall'),
                                 (options.wall_baseline,'originalhrtfwall','wall-hrtf'),
                                 (options.start_baseline,'beforewallstart','wall-start'),
@@ -168,7 +188,7 @@ def main():
         old=json.loads(src.read_text())
         assert old['result']=='baseline' and old['sha256']!=sha
         assert all(old[k]==reports[key][k] for k in ('directional','fixture','signalSha256','scene','requests'))
-        verify_wall(folder,old)
+        verify_loopback(folder,old)
         transfer(src,baseline/(key+'-previous.json'))
     def verify_taps(folder,data):
         name=data['instance']
@@ -347,14 +367,17 @@ def main():
         'libraryop':'inventory-survival inventory-book inventory-creative favorites browse-playing queue context history clear-confirm bench-favorites compact-favorites',
         'libraryguest':'bench-history',
         'subsclient':'vanilla-captions captions-stereo captions-booth captions-vanilla captions-compact captions-item',
-        'pause':'singleplayer-paused',
-        'tableguest':'workbench-off workbench-blank workbench-retired workbench-engraver workbench-binder workbench-channel_station',
+        'pause':'singleplayer-paused','retryear':'retry-jade',
+        'tableguest':'workbench-off workbench-blank workbench-retired workbench-engraver workbench-binder '
+                     'workbench-channel_station workbench-spotlight workbench-unsealer',
         'cabinetop':'collector-cabinet cabinet-disabled cabinet-settings',
         'cabinetguest':'cabinet-limited',
         'packcabinetop':'collector-cabinet=cabinet-pack cabinet-disabled=cabinet-pack-disabled'
     }.items():
-        capture(p+suffix,labels)
-    capture(pack_jei+'client','three=jei-three first=jei-first title=creative-search jei-title jei-recipe blank-recipe creative-jei jei-custom-blank jei-custom-engraver jei-binderRecipe=jei-binder jei-channelRecipe=jei-channel')
+        capture(((options.client_prefix or p) if suffix=='menu2' else p)+suffix,labels)
+    capture(pack_jei+'client','three=jei-three first=jei-first title=creative-search jei-title jei-recipe blank-recipe '
+            'creative-jei jei-custom-blank jei-custom-engraver jei-binderRecipe=jei-binder jei-channelRecipe=jei-channel '
+            'jei-spotlightRecipe jei-unsealerRecipe')
     capture(options.ui, 'keyboard authorizing buffering no-grant held-error invalid-mp3 slow timeout=preview-timeout trial compact-error compact-settings compact-invalid')
     detail=inlay_detail(shots,evidence/'cabinet-detail.png')
     machine=engraver_detail(shots,evidence/'engraver-detail.png')
@@ -409,7 +432,7 @@ def main():
     extract('station-restart',[p+'jobrestore'+n for n in ('-before','-playing','')],
             r'CV_JOB_CHUNK_UNLOADED|Sprint completed with|CV_TEST (?:tray |deck=|slot=|discs=|PASS bound box)')
     extract('station-policy',[p+'permissions'+n for n in ('','op','guest')],
-            r'CV_TEST (?:tray |slot=|notice=|jade station=|DO (?:use |sneakuse |request allowStandard|tap allowStandard|shot station-policy))')
+            r'CV_TEST (?:tray |slot=|notice=|panel=|jade station=|DO (?:use |sneakuse |request allowStandard|tap allowStandard|shot station-policy))')
     extract('wall',[p+n+'ear' for n in ('wall','hrtfwall','wallstart','hrtfwallstart')],
             r'CV_TEST (?:HTTP |openal playing=|mix tracked=|PASS pointer (?:pathTracing|nativeAcceleration))')
     extract('materials',[p+'materialsear'],r'CV_TEST (?:HTTP |debug=|DO pathKey|PASS pointer pathTracing)')
@@ -418,9 +441,9 @@ def main():
     extract('sound-cost',[p+'soundcostear'],
             r'CV_TEST (?:HTTP |mix tracked=|openal playing=|PASS pointer (?:nativeAcceleration|pathTracing|collectorReverb)|DO trace(?:Begin|End))')
     extract('jade',[p+n for n in ('jadea','jadeb','packjadea')],
-            r'^\s+- jade |CV_TEST (?:jade length=|engraver=(?:true|false) jukebox=|PASS pointer jadeSettings)')
+            r'^\s+- jade |CV_TEST (?:jade (?:length|box|station|lamp)=|engraver=(?:true|false) jukebox=|PASS pointer jadeSettings)')
     extract('zstdnet',[p+n for n in ('zstdabsent','zstdabsenta','zstdoff','zstdoffa','zstd','zstda','zstdb')],
-            r'^\s+- zstdnet |raw vanilla login passthrough: disabled|云胶同步 ·|ZstdNet · |CV_TEST (?:network route=|HTTP |mix tracked=|machine phase=|drops blank=)')
+            r'^\s+- zstdnet |raw vanilla login passthrough: disabled|云胶同步 ·|网易云与直链由客户端访问，上传文件经游戏连接读取|ZstdNet · |CV_TEST (?:network route=|HTTP |mix tracked=|machine phase=|drops blank=)')
     extract('filter',[p+'filter'],r'CV_TEST (?:filtered=|HTTP |PASS pointer filter)')
     extract('preview-focus',[p+'soloclient',p+'solopeer'],r'CV_TEST (?:levels=|HTTP |mix tracked=|preview=)')
     extract('library',[p+'libraryop-before',p+'libraryguest',p+'libraryop'],
@@ -431,8 +454,11 @@ def main():
             r'^\s+- dynamic_fps |CV_TEST (?:focused=|paused=|clock id=|mix tracked=|stopped native voice|DO single stop|HTTP )')
     extract('recovery',[p+'repairclient'],
             r'^\s+- dynamic_fps |CV_TEST (?:focused=|paused=|clock id=|mix tracked=|stopped native voice|preview=|HTTP )')
+    extract('retry',[p+'retryear'],
+            r'CV_TEST (?:HTTP |resume id=|empty native voice|mix tracked=|jade box=)|唱片 #\d+ · ')
+    base_recipe=r'(?:blank|engraver|binder|channel|spotlight|unsealer)Recipe'
     extract('workbench',[p+n for n in ('table','tableop','tableguest')],
-            r'GuestTest has the following entity data|CV_TEST (?:DO request (?:blankRecipe|engraverRecipe|binderRecipe|channelRecipe|toggleRecipe|crafting)|DO pickslot|screen CraftingScreen|inv GuestTest)')
+            rf'GuestTest has the following entity data|CV_TEST (?:DO request (?:{base_recipe}|toggleRecipe|crafting)|DO pickslot|screen CraftingScreen|inv GuestTest)')
     extract('cabinet',[p+n for n in ('cabinetop','cabinetguest','cabinetrestart','packcabinetop')],
             r'^\s+- sodium |CV_TEST (?:cabinet |box x=|HTTP |PASS pointer collectorJukebox|panel=.*OP 等级 2|records=)')
     extract('subtitles',[p+'subsclient',p+'subs'],
@@ -447,8 +473,8 @@ def main():
             r'CV_TEST (?:openal playing=|directional=|PASS vanilla |preview channels=|preview=已暂停|sound pos=)')
     extract('disconnect',[p+'netclient'],r'CV_TEST connected=')
     extract('recipes',[p+'adminVinylTest',p+'adminGuestTest',p+'peer'],
-            r'CV_TEST (?:PASS pointer (?:blankRecipe|engraverRecipe|binderRecipe|channelRecipe|toggleRecipe|defaults|crafting|load|save)|grid=|panel=.*(?:配方|OP 等级)|DO (?:pickgrid|request (?:blankRecipe|engraverRecipe)))')
+            rf'CV_TEST (?:PASS pointer (?:{base_recipe}|toggleRecipe|defaults|crafting|load|save)|grid=|panel=.*(?:配方|OP 等级)|DO (?:pickgrid|request {base_recipe}))')
     extract('jei',[p+'jeiclient',pack_jei+'client',pack_jei+'rejoin',options.older_jei+'client'],
-            r'CV_TEST (?:JEI (?:recipes|all)=|tab=|vanilla search=|PASS pack cache)')
+            rf'CV_TEST (?:JEI (?:recipes|all)=|DO request (?:{base_recipe}|toggleRecipe)|tab=|vanilla search=|PASS pack cache)')
     print(f'{len(reports)} results, {len(manifest)} in-game captures for {sha}')
 if __name__=='__main__':main()

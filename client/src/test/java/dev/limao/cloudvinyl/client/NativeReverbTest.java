@@ -52,6 +52,42 @@ class NativeReverbTest {
         Backend cpu=enabled();
         compare(cpu==Backend.AVX2?Backend.SSE2:cpu);
     }
+    @Test void movingThroughRoomsAndOpeningsIsContinuousOnTheActualOpenAlPageSize() {
+        var cpu=enabled();
+        var hole=AcousticPathsTest.sample(AcousticPathsTest.wall(0,2)).profile();
+        var closed=AcousticPathsTest.partition(6,.65f).profile();
+        var water=Profile.between(HALL,HALL,5,true,1);
+        var route=List.of(MUSIC,GROUND,MUSIC,GROUND,hole,closed,closed,closed,closed,
+            hole,MUSIC,water,GROUND,MUSIC,hole);
+        for (int hz:new int[]{44100,48000,96000}) {
+            int frames=hz/14;
+            var dsp=new RoomEffect(hz);
+            var ref=new RoomReverb(hz,MUSIC);
+            var a=buffer(2*frames);
+            var b=buffer(2*frames);
+            double w=2*Math.PI*100/hz,coefficient=2*Math.cos(w);
+            int previous=0,last=0;
+            for (int page=0;page<5*route.size();page++) {
+                Profile target=route.get(page%route.size());
+                a.clear();
+                for (int i=0;i<frames;i++) a.putShort((short)Math.round(3500*Math.sin(w*(page*frames+i))));
+                b.clear().put(0,a,0,a.position()).position(a.position());
+                assertEquals(ref.process(a,target),dsp.process(b,target));
+                assertEquals(cpu.label,dsp.backend());
+                assertEquals(-1,a.flip().mismatch(b.flip()));
+                // A pure tone follows x[n+1] = 2 cos(w) x[n] - x[n-1].
+                // Test both samples straddling the boundary, including
+                // when a new target arrives mid-fade or behind a wall.
+                if (page!=0) {
+                    int first=b.getShort(0);
+                    assertEquals(coefficient*last-previous,first,12,"Boundary before page "+page);
+                    assertEquals(coefficient*first-last,b.getShort(2),12,"Boundary after page "+page);
+                }
+                previous=b.getShort(2*frames-4);
+                last=b.getShort(2*frames-2);
+            }
+        }
+    }
     private static void compare(Backend cpu) {
         List<Profile> scene=new ArrayList<>(List.of(GROUND,Profile.DRY,Profile.DRY,MUSIC));
         for (Space space:Space.values()) {

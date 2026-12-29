@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.music.RequestCacheTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-28T20:09:47.182Z" time="0.022">
+<testsuite name="dev.limao.cloudvinyl.music.RequestCacheTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:46:09.159Z" time="0.01">
   <properties />
-  <testcase name="thirtyTwoRequestsShareOneLookupWithoutBlockingOtherKeys()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.003" />
-  <testcase name="offlineShelfCanReuseArtworkWithoutLookingUpAnEntireList()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.002" />
-  <testcase name="playlistSeedAndSearchNeverConfuseKeysOrInventAccess()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.003" />
-  <testcase name="concurrentPlayersConsumeOneWorkerSlotAndCanCancelIndependently()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.003" />
+  <testcase name="thirtyTwoRequestsShareOneLookupWithoutBlockingOtherKeys()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.002" />
+  <testcase name="offlineShelfCanReuseArtworkWithoutLookingUpAnEntireList()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.001" />
+  <testcase name="playlistSeedAndSearchNeverConfuseKeysOrInventAccess()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.001" />
+  <testcase name="concurrentPlayersConsumeOneWorkerSlotAndCanCancelIndependently()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.002" />
   <testcase name="leavingWorldIgnoresLateResponse()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.001" />
-  <testcase name="expiredEvictedOrFailedQueriesCanBeFetchedAgain()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.002" />
-  <testcase name="identicalSongIdSharesAndShortLinksResolveOnce()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.003" />
+  <testcase name="expiredEvictedOrFailedQueriesCanBeFetchedAgain()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.001" />
+  <testcase name="identicalSongIdSharesAndShortLinksResolveOnce()" classname="dev.limao.cloudvinyl.music.RequestCacheTest" time="0.002" />
   <system-out />
   <system-err />
 </testsuite>

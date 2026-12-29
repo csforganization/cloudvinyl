@@ -1,6 +1,6 @@
 {
-  "instance": "cvsipackfocus",
-  "sha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+  "instance": "fcorepackfocus",
+  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
   "checks": [
     "two focus round trips after Esc: silent output, frozen sample, decoder and clock on both records",
     "only closing the pause menu resumes playback, without replacing a healthy channel",
@@ -15,7 +15,7 @@
     {
       "window": "focused=false pauseOnLostFocus=true paused=true screen=PauseScreen power=UNFOCUSED hovered=0",
       "wave": {
-        "frames": 116736,
+        "frames": 114688,
         "rms": 0.0,
         "stereo": [
           0.0,
@@ -26,29 +26,29 @@
       },
       "voices": {
         "900001": {
-          "pos": 3034,
-          "epoch": 1798490787119,
-          "bytes": 330750,
-          "pipe": "861321510",
-          "start": 211,
+          "pos": 3523,
+          "epoch": 1798561923869,
+          "bytes": 352800,
+          "pipe": "1479920298",
+          "start": 477,
           "state": "paused",
-          "sample": 3380
+          "sample": 1293
         },
         "900002": {
-          "pos": 2855,
-          "epoch": 1798490787119,
-          "bytes": 269324,
-          "pipe": "434855047",
-          "start": 92,
+          "pos": 3196,
+          "epoch": 1798561923869,
+          "bytes": 283500,
+          "pipe": "469735702",
+          "start": 222,
           "state": "paused",
-          "sample": 2133
+          "sample": 2091
         }
       }
     },
     {
       "window": "focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0",
       "wave": {
-        "frames": 116736,
+        "frames": 114688,
         "rms": 0.0,
         "stereo": [
           0.0,
@@ -59,22 +59,22 @@
       },
       "voices": {
         "900001": {
-          "pos": 3034,
-          "epoch": 1798490790276,
-          "bytes": 330750,
-          "pipe": "861321510",
-          "start": 211,
+          "pos": 3523,
+          "epoch": 1798561927159,
+          "bytes": 352800,
+          "pipe": "1479920298",
+          "start": 477,
           "state": "paused",
-          "sample": 3380
+          "sample": 1293
         },
         "900002": {
-          "pos": 2855,
-          "epoch": 1798490790276,
-          "bytes": 269324,
-          "pipe": "434855047",
-          "start": 92,
+          "pos": 3196,
+          "epoch": 1798561927159,
+          "bytes": 283500,
+          "pipe": "469735702",
+          "start": 222,
           "state": "paused",
-          "sample": 2133
+          "sample": 2091
         }
       }
     },
@@ -92,29 +92,29 @@
       },
       "voices": {
         "900001": {
-          "pos": 3034,
-          "epoch": 1798490793282,
-          "bytes": 330750,
-          "pipe": "861321510",
-          "start": 211,
+          "pos": 3523,
+          "epoch": 1798561930203,
+          "bytes": 352800,
+          "pipe": "1479920298",
+          "start": 477,
           "state": "paused",
-          "sample": 3380
+          "sample": 1293
         },
         "900002": {
-          "pos": 2855,
-          "epoch": 1798490793282,
-          "bytes": 269324,
-          "pipe": "434855047",
-          "start": 92,
+          "pos": 3196,
+          "epoch": 1798561930203,
+          "bytes": 283500,
+          "pipe": "469735702",
+          "start": 222,
           "state": "paused",
-          "sample": 2133
+          "sample": 2091
         }
       }
     },
     {
       "window": "focused=true pauseOnLostFocus=true paused=true screen=PauseScreen power=FOCUSED hovered=0",
       "wave": {
-        "frames": 114688,
+        "frames": 116736,
         "rms": 0.0,
         "stereo": [
           0.0,
@@ -125,60 +125,60 @@
       },
       "voices": {
         "900001": {
-          "pos": 3034,
-          "epoch": 1798490796416,
-          "bytes": 330750,
-          "pipe": "861321510",
-          "start": 211,
+          "pos": 3523,
+          "epoch": 1798561933370,
+          "bytes": 352800,
+          "pipe": "1479920298",
+          "start": 477,
           "state": "paused",
-          "sample": 3380
+          "sample": 1293
         },
         "900002": {
-          "pos": 2855,
-          "epoch": 1798490796416,
-          "bytes": 269324,
-          "pipe": "434855047",
-          "start": 92,
+          "pos": 3196,
+          "epoch": 1798561933370,
+          "bytes": 283500,
+          "pipe": "469735702",
+          "start": 222,
           "state": "paused",
-          "sample": 2133
+          "sample": 2091
         }
       }
     }
   ],
-  "packMods": 130,
+  "packMods": 131,
   "dynamicFPS": "[动态 FPS] dynamic-fps-3.11.11+minecraft-26.2.0-fabric.jar",
   "playing": {
     "frames": 114688,
-    "rms": 32.4961,
+    "rms": 32.1064,
     "stereo": [
-      34.8803,
-      29.9224
+      34.5414,
+      29.4709
     ],
-    "minSectionRms": 28.382,
-    "peak": 149
+    "minSectionRms": 29.6707,
+    "peak": 156
   },
   "begin": {
     "900001": {
-      "pos": 3034,
-      "epoch": 1798490781625,
-      "bytes": 330750,
-      "pipe": "861321510",
-      "start": 211,
+      "pos": 3523,
+      "epoch": 1798561918322,
+      "bytes": 352800,
+      "pipe": "1479920298",
+      "start": 477,
       "state": "paused",
-      "sample": 3380
+      "sample": 1293
     },
     "900002": {
-      "pos": 2855,
-      "epoch": 1798490781627,
-      "bytes": 269324,
-      "pipe": "434855047",
-      "start": 92,
+      "pos": 3196,
+      "epoch": 1798561918323,
+      "bytes": 283500,
+      "pipe": "469735702",
+      "start": 222,
       "state": "paused",
-      "sample": 2133
+      "sample": 2091
     }
   },
   "beforeSwitch": {
-    "frames": 116736,
+    "frames": 114688,
     "rms": 0.0,
     "stereo": [
       0.0,
@@ -189,57 +189,57 @@
   },
   "resume": {
     "900001": {
-      "pos": 3283,
-      "epoch": 1798490796877,
-      "bytes": 352800,
-      "pipe": "861321510",
-      "start": 211,
+      "pos": 3854,
+      "epoch": 1798561933923,
+      "bytes": 374850,
+      "pipe": "1479920298",
+      "start": 477,
       "state": "playing",
-      "sample": 3645
+      "sample": 4380
     },
     "900002": {
-      "pos": 3104,
-      "epoch": 1798490796877,
-      "bytes": 288224,
-      "pipe": "434855047",
-      "start": 92,
+      "pos": 3527,
+      "epoch": 1798561933923,
+      "bytes": 327596,
+      "pipe": "469735702",
+      "start": 222,
       "state": "playing",
-      "sample": 3502
+      "sample": 3603
     }
   },
   "after": {
     "frames": 114688,
-    "rms": 33.4732,
+    "rms": 32.7464,
     "stereo": [
-      35.8758,
-      30.8842
+      35.1307,
+      30.1744
     ],
-    "minSectionRms": 29.0262,
-    "peak": 173
+    "minSectionRms": 28.818,
+    "peak": 190
   },
   "autoPause": {
     "begin": {
       "900001": {
-        "pos": 6488,
-        "epoch": 1798490800610,
-        "bytes": 639450,
-        "pipe": "861321510",
-        "start": 211,
+        "pos": 7093,
+        "epoch": 1798561937846,
+        "bytes": 661500,
+        "pipe": "1479920298",
+        "start": 477,
         "state": "paused",
-        "sample": 1439
+        "sample": 4056
       },
       "900002": {
-        "pos": 6309,
-        "epoch": 1798490800610,
-        "bytes": 571724,
-        "pipe": "434855047",
-        "start": 92,
+        "pos": 6766,
+        "epoch": 1798561937846,
+        "bytes": 606360,
+        "pipe": "469735702",
+        "start": 222,
         "state": "paused",
-        "sample": 509
+        "sample": 136
       }
     },
     "background": {
-      "frames": 114688,
+      "frames": 116736,
       "rms": 0.0,
       "stereo": [
         0.0,
@@ -260,64 +260,64 @@
     },
     "back": {
       "900001": {
-        "pos": 6488,
-        "epoch": 1798490806149,
-        "bytes": 639450,
-        "pipe": "861321510",
-        "start": 211,
+        "pos": 7093,
+        "epoch": 1798561943380,
+        "bytes": 661500,
+        "pipe": "1479920298",
+        "start": 477,
         "state": "paused",
-        "sample": 1439
+        "sample": 4056
       },
       "900002": {
-        "pos": 6309,
-        "epoch": 1798490806149,
-        "bytes": 571724,
-        "pipe": "434855047",
-        "start": 92,
+        "pos": 6766,
+        "epoch": 1798561943380,
+        "bytes": 606360,
+        "pipe": "469735702",
+        "start": 222,
         "state": "paused",
-        "sample": 509
+        "sample": 136
       }
     }
   },
   "loss": {
     "before": {
       "900001": {
-        "pos": 7158,
-        "epoch": 1798490807017,
-        "bytes": 683550,
-        "pipe": "861321510",
-        "start": 211,
+        "pos": 7674,
+        "epoch": 1798561944149,
+        "bytes": 705600,
+        "pipe": "1479920298",
+        "start": 477,
         "state": "playing",
-        "sample": 8554
+        "sample": 7407
       },
       "900002": {
-        "pos": 6979,
-        "epoch": 1798490807017,
-        "bytes": 648892,
-        "pipe": "434855047",
-        "start": 92,
+        "pos": 7347,
+        "epoch": 1798561944149,
+        "bytes": 661480,
+        "pipe": "469735702",
+        "start": 222,
         "state": "playing",
-        "sample": 538
+        "sample": 5063
       }
     },
     "after": {
       "900001": {
-        "pos": 10059,
-        "epoch": 1798490809919,
+        "pos": 10458,
+        "epoch": 1798561946934,
         "bytes": 308700,
-        "pipe": "520321276",
-        "start": 7397,
+        "pipe": "1349592102",
+        "start": 7820,
         "state": "playing",
-        "sample": 6879
+        "sample": 5938
       },
       "900002": {
-        "pos": 9881,
-        "epoch": 1798490809919,
-        "bytes": 883560,
-        "pipe": "434855047",
-        "start": 92,
+        "pos": 10131,
+        "epoch": 1798561946934,
+        "bytes": 894572,
+        "pipe": "469735702",
+        "start": 222,
         "state": "playing",
-        "sample": 1704
+        "sample": 1843
       }
     },
     "state": "mix tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900001=1, 900002=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[1, 2]"
@@ -325,40 +325,40 @@
   "pausedLoss": {
     "before": {
       "900001": {
-        "pos": 10692,
-        "epoch": 1798490810717,
+        "pos": 11071,
+        "epoch": 1798561947737,
         "bytes": 374850,
-        "pipe": "520321276",
-        "start": 7397,
+        "pipe": "1349592102",
+        "start": 7820,
         "state": "paused",
-        "sample": 2028
+        "sample": 146
       },
       "900002": {
-        "pos": 10514,
-        "epoch": 1798490810717,
-        "bytes": 940260,
-        "pipe": "434855047",
-        "start": 92,
+        "pos": 10744,
+        "epoch": 1798561947738,
+        "bytes": 955996,
+        "pipe": "469735702",
+        "start": 222,
         "state": "paused",
-        "sample": 1578
+        "sample": 776
       }
     },
     "during": {
       "900001": {
-        "pos": 10692,
-        "epoch": 1798490815100,
+        "pos": 11071,
+        "epoch": 1798561951992,
         "bytes": 374850,
-        "pipe": "520321276",
-        "start": 7397,
+        "pipe": "1349592102",
+        "start": 7820,
         "state": "paused",
-        "sample": 2028
+        "sample": 146
       },
       "900002": {
-        "pos": 10514,
-        "epoch": 1798490815900,
-        "bytes": 965460,
-        "pipe": "434855047",
-        "start": 92,
+        "pos": 10744,
+        "epoch": 1798561952792,
+        "bytes": 1000092,
+        "pipe": "469735702",
+        "start": 222,
         "state": "none",
         "sample": 0
       }
@@ -375,27 +375,27 @@
     },
     "after": {
       "900001": {
-        "pos": 11523,
-        "epoch": 1798490816930,
+        "pos": 11930,
+        "epoch": 1798561953863,
         "bytes": 441000,
-        "pipe": "520321276",
-        "start": 7397,
+        "pipe": "1349592102",
+        "start": 7820,
         "state": "playing",
-        "sample": 5644
+        "sample": 5173
       },
       "900002": {
-        "pos": 11344,
-        "epoch": 1798490816930,
+        "pos": 11602,
+        "epoch": 1798561953863,
         "bytes": 94500,
-        "pipe": "494700684",
-        "start": 10516,
+        "pipe": "1572621048",
+        "start": 10747,
         "state": "playing",
-        "sample": 2041
+        "sample": 2981
       }
     }
   },
   "commandStop": {
-    "frames": 114688,
+    "frames": 116736,
     "rms": 0.0,
     "stereo": [
       0.0,
@@ -407,24 +407,24 @@
   "reinsert": {
     "voices": {
       "900001": {
-        "pos": 1607,
-        "epoch": 1798490825858,
+        "pos": 1621,
+        "epoch": 1798561962929,
         "bytes": 220500,
-        "pipe": "506702530",
-        "start": 95,
+        "pipe": "544239311",
+        "start": 108,
         "state": "playing",
         "sample": 646
       }
     },
     "wave": {
-      "frames": 114688,
-      "rms": 22.7812,
+      "frames": 116736,
+      "rms": 22.8861,
       "stereo": [
-        22.7812,
-        22.7812
+        22.8861,
+        22.8861
       ],
-      "minSectionRms": 20.4331,
-      "peak": 91
+      "minSectionRms": 20.3528,
+      "peak": 92
     },
     "state": "mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[3]"
   },
