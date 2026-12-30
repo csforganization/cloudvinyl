@@ -1,9 +1,9 @@
 {
   "instance": "fcoremetadata",
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
   "hot": 200,
   "new": 100,
-  "rising": 99,
+  "rising": 100,
   "lists": 30,
   "detail": 10,
   "query": 50,

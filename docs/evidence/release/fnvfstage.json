@@ -1,7 +1,7 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
-  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
   "checks": [
     "OpenYSM HUD mannequin visibly sways, compresses and rebounds with stable feet",
     "Default sway goes both ways and stays in phase for the player and sheep without rotating the view",
@@ -17,7 +17,7 @@
   ],
   "backend": {
     "api": "Vulkan",
-    "driver": "1.4.357 NVIDIA 620.73.04"
+    "driver": "1.4.357 NVIDIA 620.85.02"
   },
   "mods": {
     "dynamic_fps": "3.11.11",
@@ -35,58 +35,18 @@
     "zstdnet": "1.4.2-m2.6"
   },
   "model": "avatar=@local:StageDancer ready=true",
-  "live": "groups=1 lamps=8 audio=1 actors=7 camera=0.018788267 pose=Move[width=0.9769967, height=1.0418584, yaw=24.395771] ground=true pulse=Pulse[level=0.11036503, highs=0.05124422, flash=0.0, squash=-0.0754206, sway=0.5544493, turn=0.32, beat=0, period=500.0] position=304 mobYaw=24.395771 playerYaw=24.395771 mobHeight=1.0418584 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+  "live": "groups=1 lamps=8 audio=1 actors=7 camera=-0.10703443 pose=Move[width=1.1410683, height=0.74330187, yaw=-0.0] ground=true pulse=Pulse[level=0.026717411, highs=4.1842737E-5, flash=0.0, squash=0.4625191, sway=-0.0, turn=0.32, beat=1, period=500.0] position=460 mobYaw=-0.0 playerYaw=-0.0 mobHeight=0.74330187 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
   "hud": [
     {
       "frame": "doll-0",
-      "top": 74,
+      "top": 55,
       "foot": 170,
-      "eyeX": 52.2,
-      "height": 97,
-      "width": 79
+      "eyeX": 52.7,
+      "height": 116,
+      "width": 77
     },
     {
       "frame": "doll-1",
-      "top": 51,
-      "foot": 170,
-      "eyeX": 69.0,
-      "height": 120,
-      "width": 73
-    },
-    {
-      "frame": "doll-2",
-      "top": 66,
-      "foot": 170,
-      "eyeX": 51.5,
-      "height": 105,
-      "width": 78
-    },
-    {
-      "frame": "doll-3",
-      "top": 91,
-      "foot": 170,
-      "eyeX": 68.8,
-      "height": 80,
-      "width": 62
-    },
-    {
-      "frame": "doll-4",
-      "top": 70,
-      "foot": 170,
-      "eyeX": 51.5,
-      "height": 101,
-      "width": 78
-    },
-    {
-      "frame": "doll-5",
-      "top": 55,
-      "foot": 170,
-      "eyeX": 67.3,
-      "height": 116,
-      "width": 75
-    },
-    {
-      "frame": "doll-6",
       "top": 121,
       "foot": 171,
       "eyeX": 58.0,
@@ -94,28 +54,68 @@
       "width": 72
     },
     {
-      "frame": "doll-7",
+      "frame": "doll-2",
+      "top": 52,
+      "foot": 170,
+      "eyeX": 69.5,
+      "height": 119,
+      "width": 72
+    },
+    {
+      "frame": "doll-3",
+      "top": 59,
+      "foot": 170,
+      "eyeX": 51.7,
+      "height": 112,
+      "width": 76
+    },
+    {
+      "frame": "doll-4",
+      "top": 52,
+      "foot": 170,
+      "eyeX": 68.2,
+      "height": 119,
+      "width": 73
+    },
+    {
+      "frame": "doll-5",
       "top": 63,
       "foot": 170,
-      "eyeX": 61.0,
+      "eyeX": 59.0,
       "height": 108,
-      "width": 77
+      "width": 78
+    },
+    {
+      "frame": "doll-6",
+      "top": 122,
+      "foot": 171,
+      "eyeX": 58.7,
+      "height": 50,
+      "width": 73
+    },
+    {
+      "frame": "doll-7",
+      "top": 84,
+      "foot": 170,
+      "eyeX": 69.2,
+      "height": 87,
+      "width": 58
     }
   ],
-  "shader": "lights=8 visible=8 age=0 faces=200 depth=11.430851936340332 tiles=78 fps=27 frameNs=5142640 position=(0.5, -60.0, -8.5) Vulkan · 体积散射",
+  "shader": "lights=8 visible=8 age=0 faces=200 depth=9.61040210723877 tiles=63 fps=22 frameNs=11232188 position=(0.5, -60.0, -8.5) Vulkan · 体积散射",
   "poses": [
-    "groups=1 lamps=8 audio=1 actors=7 camera=0.0 pose=Move[width=1.0, height=1.0, yaw=-0.1702905] ground=true pulse=Pulse[level=0.041704837, highs=5.7148567E-4, flash=0.0, squash=0.0, sway=-0.0038702388, turn=0.32, beat=17, period=500.0] position=8914 mobYaw=-0.1702905 playerYaw=-0.1702905 mobHeight=1.0 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=-0.12451711 pose=Move[width=1.149345, height=0.72824097, yaw=27.234943] ground=true pulse=Pulse[level=0.5406064, highs=0.07927227, flash=0.5423461, squash=0.48965585, sway=0.618976, turn=0.6887953, beat=18, period=500.0] position=9118 mobYaw=27.234943 playerYaw=27.234943 mobHeight=0.72824097 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=0.017100625 pose=Move[width=0.98033607, height=1.035782, yaw=22.599934] ground=true pulse=Pulse[level=0.101207145, highs=0.04537966, flash=0.0, squash=-0.064471975, sway=0.51363486, turn=0.32, beat=18, period=500.0] position=9310 mobYaw=22.599934 playerYaw=22.599934 mobHeight=1.035782 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=-0.22427648 pose=Move[width=1.3050001, height=0.445, yaw=-0.384659] ground=true pulse=Pulse[level=0.8800138, highs=0.40824276, flash=0.99931234, squash=1.0, sway=-0.00874225, turn=0.9995324, beat=19, period=500.0] position=9513 mobYaw=-0.384659 playerYaw=-0.384659 mobHeight=0.445 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=0.04185181 pose=Move[width=0.9402298, height=1.1087621, yaw=-43.62155] ground=true pulse=Pulse[level=0.23791668, highs=0.0068506207, flash=0.03415054, squash=-0.1959679, sway=-0.99139893, turn=0.34322235, beat=19, period=500.0] position=9714 mobYaw=-43.62155 playerYaw=-43.62155 mobHeight=1.1087621 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=0.0 pose=Move[width=1.0, height=1.0, yaw=-0.043107748] ground=true pulse=Pulse[level=0.041703362, highs=5.715791E-4, flash=0.0, squash=0.0, sway=-9.797215E-4, turn=0.32, beat=19, period=500.0] position=9918 mobYaw=-0.043107748 playerYaw=-0.043107748 mobHeight=1.0 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=-0.11738364 pose=Move[width=1.1398339, height=0.745548, yaw=28.182829] ground=true pulse=Pulse[level=0.50105906, highs=0.06384631, flash=0.52260166, squash=0.45847198, sway=0.64051884, turn=0.67536914, beat=20, period=500.0] position=10121 mobYaw=28.182829 playerYaw=28.182829 mobHeight=0.745548 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=0.015911184 pose=Move[width=0.981969, height=1.0328104, yaw=21.690985] ground=true pulse=Pulse[level=0.101228334, highs=0.04536712, flash=0.0, squash=-0.05911802, sway=0.49297693, turn=0.32, beat=20, period=500.0] position=10313 mobYaw=21.690985 playerYaw=21.690985 mobHeight=1.0328104 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=-0.21974784 pose=Move[width=1.3014905, height=0.4513861, yaw=-0.0] ground=true pulse=Pulse[level=0.020501029, highs=9.885628E-5, flash=0.8785252, squash=0.98849356, sway=-0.0, turn=0.91739714, beat=21, period=500.0] position=10497 mobYaw=-0.0 playerYaw=-0.0 mobHeight=0.4513861 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=-0.13969365 pose=Move[width=1.1807003, height=0.6711848, yaw=-23.970932] ground=true pulse=Pulse[level=0.5813765, highs=0.10211838, flash=0.6067009, squash=0.5924598, sway=-0.5447939, turn=0.7325566, beat=21, period=500.0] position=10608 mobYaw=-23.970932 playerYaw=-23.970932 mobHeight=0.6711848 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=0.03542774 pose=Move[width=0.9536343, height=1.0843704, yaw=-35.9569] ground=true pulse=Pulse[level=0.1561527, highs=0.18971942, flash=0.0, squash=-0.15201859, sway=-0.8172023, turn=0.32, beat=21, period=500.0] position=10762 mobYaw=-35.9569 playerYaw=-35.9569 mobHeight=1.0843704 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-    "groups=1 lamps=8 audio=1 actors=7 camera=0.0 pose=Move[width=1.0, height=1.0, yaw=-0.58557945] ground=true pulse=Pulse[level=0.045579948, highs=9.218535E-4, flash=0.0, squash=0.0, sway=-0.013308624, turn=0.32, beat=21, period=500.0] position=10907 mobYaw=-0.58557945 playerYaw=-0.58557945 mobHeight=1.0 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0"
+    "groups=1 lamps=8 audio=1 actors=7 camera=0.0 pose=Move[width=1.0, height=1.0, yaw=-1.0245072] ground=true pulse=Pulse[level=0.045579948, highs=9.218535E-4, flash=0.0, squash=0.0, sway=-0.023284253, turn=0.32, beat=21, period=500.0] position=10902 mobYaw=-1.0245072 playerYaw=-1.0245072 mobHeight=1.0 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=-0.19513433 pose=Move[width=1.2514886, height=0.5423733, yaw=15.778913] ground=true pulse=Pulse[level=0.6690326, highs=0.15816864, flash=0.7576292, squash=0.82455266, sway=0.35861164, turn=0.83518785, beat=22, period=500.0] position=11083 mobYaw=15.778913 playerYaw=15.778913 mobHeight=0.5423733 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=0.043940514 pose=Move[width=0.94072604, height=1.1078591, yaw=42.90305] ground=true pulse=Pulse[level=0.21834534, highs=0.0054494133, flash=0.016459024, squash=-0.19434087, sway=0.97506934, turn=0.33119214, beat=22, period=500.0] position=11222 mobYaw=42.90305 playerYaw=42.90305 mobHeight=1.1078591 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=0.0034839204 pose=Move[width=0.99714434, height=1.0051963, yaw=11.299617] ground=true pulse=Pulse[level=0.07767255, highs=0.013071692, flash=0.0, squash=-0.009362774, sway=0.25680947, turn=0.32, beat=22, period=500.0] position=11349 mobYaw=11.299617 playerYaw=11.299617 mobHeight=1.0051963 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=-0.2278381 pose=Move[width=1.3050001, height=0.445, yaw=-2.189187] ground=true pulse=Pulse[level=0.87748003, highs=0.43913257, flash=0.97965455, squash=1.0, sway=-0.04975425, turn=0.9861651, beat=23, period=500.0] position=11529 mobYaw=-2.189187 playerYaw=-2.189187 mobHeight=0.445 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=0.016692385 pose=Move[width=0.9748623, height=1.0457425, yaw=-42.519928] ground=true pulse=Pulse[level=0.3073393, highs=0.014499536, flash=0.16614473, squash=-0.08241884, sway=-0.966362, turn=0.4329784, beat=23, period=500.0] position=11680 mobYaw=-42.519928 playerYaw=-42.519928 mobHeight=1.0457425 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=2.3043156E-4 pose=Move[width=0.99995387, height=1.000084, yaw=-6.875] ground=true pulse=Pulse[level=0.06499975, highs=0.0054822234, flash=0.0, squash=-1.5132355E-4, sway=-0.15625, turn=0.32, beat=23, period=500.0] position=11867 mobYaw=-6.875 playerYaw=-6.875 mobHeight=1.000084 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=-0.22239524 pose=Move[width=1.3048704, height=0.44523603, yaw=0.0] ground=true pulse=Pulse[level=0.65717405, highs=0.30427703, flash=0.9995747, squash=0.9995747, sway=0.0, turn=0.9997108, beat=24, period=500.0] position=12002 mobYaw=0.0 playerYaw=0.0 mobHeight=0.44523603 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=-0.044604853 pose=Move[width=1.0579121, height=0.89461905, yaw=36.35248] ground=true pulse=Pulse[level=0.42782924, highs=0.03865246, flash=0.3424891, squash=0.18987562, sway=0.82619274, turn=0.55289257, beat=24, period=500.0] position=12149 mobYaw=36.35248 playerYaw=36.35248 mobHeight=0.89461905 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=0.02476353 pose=Move[width=0.9678117, height=1.0585722, yaw=29.073381] ground=true pulse=Pulse[level=0.13166359, highs=0.12952383, flash=0.0, squash=-0.105535455, sway=0.6607587, turn=0.32, beat=24, period=500.0] position=12288 mobYaw=29.073381 playerYaw=29.073381 mobHeight=1.0585722 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=-0.19005619 pose=Move[width=1.2528982, height=0.5398083, yaw=-0.0] ground=true pulse=Pulse[level=0.022404207, highs=2.0064563E-5, flash=0.021361994, squash=0.8291743, sway=-0.0, turn=0.33452615, beat=25, period=500.0] position=12481 mobYaw=-0.0 playerYaw=-0.0 mobHeight=0.5398083 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+    "groups=1 lamps=8 audio=1 actors=7 camera=-0.067992955 pose=Move[width=1.0823375, height=0.8501728, yaw=-33.92484] ground=true pulse=Pulse[level=0.42775235, highs=0.038654827, flash=0.39938897, squash=0.26995888, sway=-0.7710191, turn=0.5915845, beat=25, period=500.0] position=12640 mobYaw=-33.92484 playerYaw=-33.92484 mobHeight=0.8501728 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0"
   ],
   "savedPreferences": [
     {
@@ -145,246 +145,237 @@
   ],
   "spin": [
     {
-      "position": 13374.0,
-      "mobYaw": 187.78484,
-      "playerYaw": 187.78484,
-      "mobHeight": 1.0,
+      "position": 15142.0,
+      "mobYaw": 223.2102,
+      "playerYaw": 223.2102,
+      "mobHeight": 0.86040384,
       "viewYaw": 0.0,
-      "camera": 0.0006496224,
-      "playerHeight": 1.0
+      "camera": -0.060675383,
+      "playerHeight": 0.86040384
     },
     {
-      "position": 13514.0,
-      "mobYaw": 212.72977,
-      "playerYaw": 212.72977,
-      "mobHeight": 0.445,
+      "position": 15307.0,
+      "mobYaw": 242.44861,
+      "playerYaw": 242.44861,
+      "mobHeight": 1.0387803,
       "viewYaw": 0.0,
-      "camera": -0.2215359,
-      "playerHeight": 0.445
+      "camera": 0.01719919,
+      "playerHeight": 1.0387803
     },
     {
-      "position": 13672.0,
-      "mobYaw": 254.84047,
-      "playerYaw": 254.84047,
-      "mobHeight": 1.0114112,
+      "position": 15458.0,
+      "mobYaw": 259.8438,
+      "playerYaw": 259.8438,
+      "mobHeight": 0.76399255,
       "viewYaw": 0.0,
-      "camera": -0.0050713494,
-      "playerHeight": 1.0114112
+      "camera": -0.096690185,
+      "playerHeight": 0.76399255
     },
     {
-      "position": 13812.0,
-      "mobYaw": 270.86597,
-      "playerYaw": 270.86597,
-      "mobHeight": 1.0338032,
+      "position": 15637.0,
+      "mobYaw": 315.613,
+      "playerYaw": 315.613,
+      "mobHeight": 0.8344192,
       "viewYaw": 0.0,
-      "camera": 0.01559681,
-      "playerHeight": 1.0338032
+      "camera": -0.07680709,
+      "playerHeight": 0.8344192
     },
     {
-      "position": 13972.0,
-      "mobYaw": 289.64355,
-      "playerYaw": 289.64355,
-      "mobHeight": 0.62069243,
+      "position": 15791.0,
+      "mobYaw": 335.58218,
+      "playerYaw": 335.58218,
+      "mobHeight": 1.0554411,
       "viewYaw": 0.0,
-      "camera": -0.14182039,
-      "playerHeight": 0.62069243
+      "camera": 0.02378214,
+      "playerHeight": 1.0554411
     },
     {
-      "position": 14110.0,
-      "mobYaw": 333.15335,
-      "playerYaw": 333.15335,
-      "mobHeight": 0.68250805,
+      "position": 15937.0,
+      "mobYaw": 351.82538,
+      "playerYaw": 351.82538,
+      "mobHeight": 0.9487868,
       "viewYaw": 0.0,
-      "camera": -0.13996233,
-      "playerHeight": 0.68250805
+      "camera": -0.019968845,
+      "playerHeight": 0.9487868
     },
     {
-      "position": 14269.0,
-      "mobYaw": 357.0761,
-      "playerYaw": 357.0761,
-      "mobHeight": 1.0778736,
+      "position": 16057.0,
+      "mobYaw": 25.138279,
+      "playerYaw": 25.138279,
+      "mobHeight": 0.45671612,
       "viewYaw": 0.0,
-      "camera": 0.03410596,
-      "playerHeight": 1.0778736
+      "camera": -0.22857888,
+      "playerHeight": 0.45671612
     },
     {
-      "position": 14409.0,
-      "mobYaw": 12.858515,
-      "playerYaw": 12.858515,
+      "position": 16245.0,
+      "mobYaw": 58.268234,
+      "playerYaw": 58.268234,
+      "mobHeight": 1.097792,
+      "viewYaw": 0.0,
+      "camera": 0.041086294,
+      "playerHeight": 1.097792
+    },
+    {
+      "position": 16397.0,
+      "mobYaw": 75.66344,
+      "playerYaw": 75.66344,
       "mobHeight": 1.0,
       "viewYaw": 0.0,
       "camera": 0.0,
       "playerHeight": 1.0
     },
     {
-      "position": 14579.0,
-      "mobYaw": 53.7278,
-      "playerYaw": 53.7278,
-      "mobHeight": 0.5245718,
+      "position": 16534.0,
+      "mobYaw": 105.164375,
+      "playerYaw": 105.164375,
+      "mobHeight": 0.44506818,
       "viewYaw": 0.0,
-      "camera": -0.2041642,
-      "playerHeight": 0.5245718
+      "camera": -0.22859862,
+      "playerHeight": 0.44506818
     },
     {
-      "position": 14708.0,
-      "mobYaw": 79.736626,
-      "playerYaw": 79.736626,
-      "mobHeight": 1.105889,
+      "position": 16707.0,
+      "mobYaw": 141.95483,
+      "playerYaw": 141.95483,
+      "mobHeight": 1.1050366,
       "viewYaw": 0.0,
-      "camera": 0.040651254,
-      "playerHeight": 1.105889
+      "camera": 0.04045683,
+      "playerHeight": 1.1050366
     },
     {
-      "position": 14868.0,
-      "mobYaw": 98.629425,
-      "playerYaw": 98.629425,
-      "mobHeight": 1.0000304,
+      "position": 16869.0,
+      "mobYaw": 160.38684,
+      "playerYaw": 160.38684,
+      "mobHeight": 1.0000033,
       "viewYaw": 0.0,
-      "camera": 0.0008620657,
-      "playerHeight": 1.0000304
+      "camera": 0.00067707896,
+      "playerHeight": 1.0000033
     },
     {
-      "position": 15006.0,
-      "mobYaw": 123.35043,
-      "playerYaw": 123.35043,
-      "mobHeight": 0.44523203,
+      "position": 16993.0,
+      "mobYaw": 181.69226,
+      "playerYaw": 181.69226,
+      "mobHeight": 0.46453232,
       "viewYaw": 0.0,
-      "camera": -0.22290492,
-      "playerHeight": 0.44523203
+      "camera": -0.21537417,
+      "playerHeight": 0.46453232
     },
     {
-      "position": 15177.0,
-      "mobYaw": 165.63661,
-      "playerYaw": 165.63661,
-      "mobHeight": 1.0336857,
+      "position": 17154.0,
+      "mobYaw": 230.17651,
+      "playerYaw": 230.17651,
+      "mobHeight": 0.9197613,
       "viewYaw": 0.0,
-      "camera": 0.0048194975,
-      "playerHeight": 1.0336857
-    },
-    {
-      "position": 15316.0,
-      "mobYaw": 181.73921,
-      "playerYaw": 181.73921,
-      "mobHeight": 1.0299201,
-      "viewYaw": 0.0,
-      "camera": 0.014447212,
-      "playerHeight": 1.0299201
-    },
-    {
-      "position": 15475.0,
-      "mobYaw": 200.63202,
-      "playerYaw": 200.63202,
-      "mobHeight": 0.5919926,
-      "viewYaw": 0.0,
-      "camera": -0.1542335,
-      "playerHeight": 0.5919926
+      "camera": -0.0450714,
+      "playerHeight": 0.9197613
     }
   ],
   "localPlayerOff": [
     {
-      "position": 17567.0,
-      "mobYaw": 242.33528,
+      "position": 19361.0,
+      "mobYaw": 255.92088,
       "playerYaw": 0.0,
-      "mobHeight": 0.48100197,
+      "mobHeight": 1.0009454,
       "viewYaw": 0.0,
-      "camera": -0.22013453,
-      "playerHeight": 0.48100197
+      "camera": 0.0015368545,
+      "playerHeight": 1.0009454
     },
     {
-      "position": 17696.0,
-      "mobYaw": 270.11243,
+      "position": 19490.0,
+      "mobYaw": 276.618,
       "playerYaw": 0.0,
-      "mobHeight": 1.0887355,
+      "mobHeight": 0.47871625,
       "viewYaw": 0.0,
-      "camera": 0.031974953,
-      "playerHeight": 1.0887355
+      "camera": -0.21293153,
+      "playerHeight": 0.47871625
     },
     {
-      "position": 17866.0,
-      "mobYaw": 289.04663,
+      "position": 19629.0,
+      "mobYaw": 316.9893,
       "playerYaw": 0.0,
-      "mobHeight": 1.0001639,
+      "mobHeight": 0.7907674,
       "viewYaw": 0.0,
-      "camera": 0.0009964327,
-      "playerHeight": 1.0001639
+      "camera": -0.09326211,
+      "playerHeight": 0.7907674
     },
     {
-      "position": 18005.0,
-      "mobYaw": 313.86307,
+      "position": 19779.0,
+      "mobYaw": 336.3371,
       "playerYaw": 0.0,
-      "mobHeight": 0.44644386,
+      "mobHeight": 1.0679469,
       "viewYaw": 0.0,
-      "camera": -0.21887523,
-      "playerHeight": 0.44644386
+      "camera": 0.029297967,
+      "playerHeight": 1.0679469
     },
     {
-      "position": 18145.0,
-      "mobYaw": 354.60513,
+      "position": 19926.0,
+      "mobYaw": 353.27148,
       "playerYaw": 0.0,
-      "mobHeight": 0.87559044,
+      "mobHeight": 0.99597627,
       "viewYaw": 0.0,
-      "camera": -0.060810454,
-      "playerHeight": 0.87559044
+      "camera": -0.0016418824,
+      "playerHeight": 0.99597627
     }
   ],
-  "jade": "jade lamp=1 run=0 text=射灯.  在调谐台与唱片一起编组.  交叉扫动 · 半径 32 格.  空手右键切换灯光模式.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@23702bae",
-  "activeJade": "jade lamp=1 run=1 text=射灯.  演出中 · 跟随音乐节拍.  同步频道 · 00000000.  定向 · 半径 32 格.  空手右键切换灯光模式.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@775f7cd7",
+  "jade": "jade lamp=1 run=0 text=射灯.  在调谐台与唱片一起编组.  交叉扫动 · 半径 32 格.  空手右键切换灯光模式.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@3ff5776c",
+  "activeJade": "jade lamp=1 run=1 text=射灯.  演出中 · 跟随音乐节拍.  同步频道 · 00000000.  定向 · 半径 32 格.  空手右键切换灯光模式.  云胶唱片.  hit=net.minecraft.world.phys.BlockHitResult@6d8dc20f",
   "serverPlayerOff": [
     {
-      "position": 41011.0,
-      "mobYaw": 152.29036,
+      "position": 44529.0,
+      "mobYaw": 126.343475,
       "playerYaw": 0.0,
-      "mobHeight": 0.445,
+      "mobHeight": 0.44518918,
       "viewYaw": 0.0,
-      "camera": -0.2230029,
-      "playerHeight": 0.445
+      "camera": -0.22895034,
+      "playerHeight": 0.44518918
     },
     {
-      "position": 41215.0,
-      "mobYaw": 197.70517,
+      "position": 44699.0,
+      "mobYaw": 163.92757,
       "playerYaw": 0.0,
-      "mobHeight": 1.1087766,
+      "mobHeight": 1.0941744,
       "viewYaw": 0.0,
-      "camera": 0.041943815,
-      "playerHeight": 1.1087766
+      "camera": 0.033300493,
+      "playerHeight": 1.0941744
     },
     {
-      "position": 41417.0,
-      "mobYaw": 220.74516,
+      "position": 44847.0,
+      "mobYaw": 180.86197,
       "playerYaw": 0.0,
-      "mobHeight": 1.0,
+      "mobHeight": 1.006209,
       "viewYaw": 0.0,
-      "camera": 0.0,
-      "playerHeight": 1
+      "camera": 0.004115821,
+      "playerHeight": 1.006209
     },
     {
-      "position": 41620.0,
-      "mobYaw": 269.56476,
+      "position": 44987.0,
+      "mobYaw": 199.88118,
       "playerYaw": 0.0,
-      "mobHeight": 0.73971426,
+      "mobHeight": 0.49637127,
       "viewYaw": 0.0,
-      "camera": -0.11999295,
-      "playerHeight": 0.73971426
+      "camera": -0.19941153,
+      "playerHeight": 0.49637127
     },
     {
-      "position": 41811.0,
-      "mobYaw": 296.86234,
+      "position": 45188.0,
+      "mobYaw": 251.42865,
       "playerYaw": 0.0,
-      "mobHeight": 1.0347892,
+      "mobHeight": 1.0714474,
       "viewYaw": 0.0,
-      "camera": 0.016617134,
-      "playerHeight": 1.0347892
+      "camera": 0.02117882,
+      "playerHeight": 1.0714474
     }
   ],
-  "dark_body": "groups=1 lamps=9 audio=1 actors=7 camera=6.7429896E-4 pose=Move[width=1.0, height=1.0, yaw=-5.5739765] ground=true pulse=Pulse[level=0.059490796, highs=0.0036317417, flash=0.0, squash=0.0, sway=-0.12668128, turn=0.32, beat=89, period=500.0] position=44873 mobYaw=-5.5739765 playerYaw=-5.5739765 mobHeight=1.0 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+  "dark_body": "groups=1 lamps=9 audio=1 actors=7 camera=-0.16769153 pose=Move[width=1.2081057, height=0.62131596, yaw=21.008223] ground=true pulse=Pulse[level=0.6246722, highs=0.12971278, flash=0.66351324, squash=0.68231356, sway=0.4774596, turn=0.771189, beat=96, period=500.0] position=48099 mobYaw=21.008223 playerYaw=21.008223 mobHeight=0.62131596 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
   "disabled": "groups=0 lamps=0 audio=0 actors=0 camera=0.0 pose=null ground=true pulse=none position=-1 mobYaw=0.0 playerYaw=0.0 mobHeight=1.0 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-  "enabled": "groups=1 lamps=9 audio=1 actors=7 camera=-0.15423426 pose=Move[width=1.1930777, height=0.648662, yaw=-22.659912] ground=true pulse=Pulse[level=0.58135444, highs=0.10211617, flash=0.6322795, squash=0.63304144, sway=-0.514998, turn=0.74995005, beat=1, period=500.0] position=51604 mobYaw=-22.659912 playerYaw=-22.659912 mobHeight=0.648662 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
-  "replaced": "groups=1 lamps=9 audio=1 actors=7 camera=0.02447858 pose=Move[width=0.9607242, height=1.0714692, yaw=43.383385] ground=true pulse=Pulse[level=0.30692565, highs=0.009456402, flash=0.12795848, squash=-0.12877323, sway=0.985986, turn=0.40701175, beat=0, period=500.0] position=188 mobYaw=43.383385 playerYaw=43.383385 mobHeight=1.0714692 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+  "enabled": "groups=1 lamps=9 audio=1 actors=7 camera=0.0 pose=Move[width=1.0, height=1.0, yaw=-0.8156562] ground=true pulse=Pulse[level=0.049864873, highs=0.0014828229, flash=0.0, squash=0.0, sway=-0.01853764, turn=0.32, beat=1, period=491.024] position=54397 mobYaw=-0.8156562 playerYaw=-0.8156562 mobHeight=1.0 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
+  "replaced": "groups=1 lamps=9 audio=1 actors=7 camera=-0.051690206 pose=Move[width=1.0658801, height=0.88012, yaw=35.582977] ground=true pulse=Pulse[level=0.42707974, highs=0.023989622, flash=0.36141628, squash=0.21600002, sway=0.808704, turn=0.56576306, beat=0, period=500.0] position=146 mobYaw=35.582977 playerYaw=35.582977 mobHeight=0.88012 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0",
   "requests": {
     "/api/v3/song/detail": 2,
     "/api/song/enhance/player/url": 2,
     "/signal/900001": 1,
     "/signal/900002": 1
   },
-  "stop": "groups=0 lamps=0 audio=0 actors=0 camera=0.0 pose=null ground=true pulse=none position=-1 mobYaw=0.0 playerYaw=0.0 mobHeight=1.0 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0"
+  "stop": "groups=0 lamps=0 audio=0 actors=0 camera=-3.9988453E-4 pose=null ground=true pulse=none position=-1 mobYaw=0.0 playerYaw=0.0 mobHeight=1.0 stageMotion=FOLLOW spin=false playerMotion=true offset=0 viewYaw=0.0"
 }

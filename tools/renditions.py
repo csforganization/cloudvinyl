@@ -229,7 +229,14 @@ def run(o):
         deep=wave('hall')
         assert deep['lateEnergy']>1000 and 1.8<tone(hall)['room']['decaySec']<2.3
         s.console('tp GuestTest 11.5 -60 21.5 0 0')
-        corner=room('hallCorner',b,lambda v:v['ear']['nearest']<1 and tone(v)['room']['space']=='HALL')
+        # A teleport updates the ear before the ray budget necessarily permits
+        # a new path. Compare the source's actual listener with the target too.
+        def at_corner(v):
+            voice=tone(v)
+            return (not v['building'] and v['ear']['nearest']<1
+                    and voice['room']['space']==voice.get('processedSpace')=='HALL'
+                    and voice['listener'][::2]==[11.5,21.5])
+        corner=room('hallCorner',b,at_corner)
         assert tone(corner)['room']['pattern']['a']<tone(hall)['room']['pattern']['a']
         s.console('tp GuestTest 0.5 -60 -1.5 0 12')
         a.do('menu','mouse 6 6','wait 0.45')

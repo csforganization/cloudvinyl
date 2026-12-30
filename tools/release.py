@@ -17,7 +17,7 @@ import statistics
 import struct
 import wave
 
-from artifacts import ROOT, VERSION, JAR, SERVER_JAR, PROBE, OPTIONAL_PROBES, probe_entries
+from artifacts import ROOT, VERSION, JAR, SERVER_JAR, PROBE, OPTIONAL_PROBES, PREVIOUS_RELEASE, probe_entries
 from build_native import TARGETS,LIBS,JAVA,filename,registry
 DOCS = ROOT / 'docs'
 EVIDENCE = DOCS / 'evidence'
@@ -880,7 +880,7 @@ def check_integrations(reports):
 
 def historical_wall(key):
     # These pre-fix controls are archived with v1.0.3. Pin the measured
-    # reports separately from the live 1.0.4 server and probe digests.
+    # reports separately from the live server and probe digests.
     expected={
         'wall':'29dc9d381c4e0b188248483207e8899e031fbffb6e6f5b5b966b4ed493b305dc',
         'wall-hrtf':'e81072efadaf523ede54665f8cd3a7abca2f1b22425df73fab4971f18b1c5864',
@@ -1293,6 +1293,85 @@ def check_tuning(reports):
     require(reports['pack-retry']['requests']['/signal/900001']==2,'One shared retry in the modpack')
 
 
+def check_acoustic_settings(reports, probe):
+    """Match the recorded settings, UI, signal and costs to the shipped release."""
+    import acoustic_demo
+    live = reports['acoustics']
+    presets = dict(ECO=[12,1,24], LOW=[12,2,36], MEDIUM=[24,3,50], HIGH=[36,3,56], ULTRA=[48,4,64])
+    require(live['testSha256'] == probe and live['profiles'] == presets and
+            live['serverSha256'] == digest(SERVER_JAR), 'Acoustic controls and inputs')
+    require(set(live['timings']) == {'1', '7'}, 'Listener workload coverage')
+    for voices, modes in live['timings'].items():
+        require(modes.keys() == presets.keys(), 'Live presets')
+        for name, runs in modes.items():
+            require(len(runs) == 3 and all(r['fields'] > 0 and r['sources'] >= int(voices)
+                    and r['ticks'] >= 35 and 0 < r['maxReads'] <= 2048 for r in runs), name)
+    samples = live['samples']
+    require(len(samples) == 8 and
+            abs(samples['low-fixed']['room']['decaySec']-samples['high-fixed']['room']['decaySec']) < .01 and
+            samples['high-adaptive']['room']['decaySec'] > 2*samples['low-adaptive']['room']['decaySec'] and
+            samples['high-adaptive']['audio']['lateEnergy'] > samples['low-adaptive']['audio']['lateEnergy'] and
+            samples['alley-adaptive']['room']['decaySec'] > samples['shelter-adaptive']['room']['decaySec'],
+            'Courtyard, street and shelter measurements')
+    page = (DOCS/'声学对比试听.html').read_text(encoding='utf8')
+    scenes = json.loads(re.search(r'const scenes=(\[.+?\]);\n', page)[1])
+    recordings = {s['key']+'-'+mode:b64decode(clip['wave'], validate=True) for s in scenes
+                  for mode,clip in zip(('fixed','adaptive'),s['clips'],strict=True)}
+    require(recordings.keys() == samples.keys() and
+            acoustic_demo.render(live, recordings, handbook=True) == page, 'Eight game recordings and preset chart')
+    compare = reports['preset-benchmark']
+    require(compare['baselineSha256'] == PREVIOUS_RELEASE['client'] and
+            compare['benchmarkSha256'] == digest(ROOT/'tools/dsp/PresetBenchmark.java') and
+            compare['driverSha256'] == digest(ROOT/'tools/preset_bench.py') and
+            compare['order'] == ['baseline','current','current','baseline']*2, 'Balanced preset benchmark')
+    for key,version,modes in [('current',VERSION,['LIGHT',*presets]),('baseline','1.0.4+mc26.2',['LIGHT','BASELINE'])]:
+        block = compare[key]
+        cases = set(product(('PARTITION','COURT','FIELD'),(1,7),(True,False),modes))
+        require(block['version'] == version and block['processes'] == 4 and block['warmupTicks'] == 691200
+                and block['ticksPerPass'] == 800 and block['passes'] == 9 and len(block['rows']) == len(cases)
+                and {(r['place'],r['voices'],r['moving'],r['mode']) for r in block['rows']} == cases, key)
+        for row in block['rows']:
+            require(len(row['cpuNsByProcess']) == 4 and row['maxReads'] <= 2048, 'Repeated measurements')
+            for times,cpu in zip(row['cpuNsByProcess'],row['cpuUsByProcess'],strict=True):
+                require(len(times) == 9 and min(times) > 0 and abs(statistics.median(times)/800000-cpu) < .000051,
+                        'CPU time per tick')
+            require(abs(row['cpuUsPerTick']-statistics.median(row['cpuUsByProcess'])) < .000006, 'Trial median')
+    sweep = reports['pcm-sweep']
+    require(sweep['benchmarkSha256'] == digest(ROOT/'tools/dsp/TuningSweep.java') and
+            sweep['backend'] == 'AVX2' and sweep['presets'] == 5 and sweep['customCombinations'] == 256 and
+            sweep['syntheticScenes'] == 12 and sweep['profilesPerRate'] == 3132 and
+            sweep['sampleRates'] == [8000,44100,48000,96000,192000] and sweep['pcmFramesCompared'] == 18691776,
+            'Native and Java PCM sweep')
+
+
+def check_release_ui(reports, probe):
+    layout = reports['library-layout']
+    rows = {'640x360':7,'456x256':5,'640x480':7,'427x320':6,'427x300':6,'320x240':4,'854x480':8}
+    require(layout['testSha256'] == probe and len(layout['checks']) == 8 and len(layout['cases']) == len(rows)
+            and {r['screen']:r['rows'] for r in layout['cases']} == rows and
+            abs(layout['transport']['delta']-5000) <= 2 and abs(layout['transport']['volume']-.60) < .001,
+            'Library layout and playback controls')
+    gui = reports['screenshots']['gui']
+    require(set(gui) == {'library.png','settings.png','stage.png','acoustics.png'} and
+            gui == {f.name:digest(f) for f in (DOCS/'gui').glob('*.png')}, 'Current GUI images')
+    library = next(r for r in layout['cases'] if r['screen'] == '640x360')
+    settings = json.loads((EVIDENCE/'release/settings.json').read_text())
+    online = next(r for r in settings['additional'] if r['screen'] == 'online-640x360')
+    require(library['scale'] == online['scale'] == 3 and gui['library.png'] == library['images']['library']
+            and gui['settings.png'] == online['sha256'], '1080p gallery at 3x GUI scale')
+    rolling = reports['rolling']
+    require(rolling['previous'] == PREVIOUS_RELEASE and rolling['testSha256'] == probe and
+            rolling['serverSha256'] == digest(SERVER_JAR) and len(rolling['checks']) == 2 and
+            rolling['pairs'].keys() == PREVIOUS_RELEASE.keys(), 'Rolling upgrade inputs')
+    for side,pair in rolling['pairs'].items():
+        require(pair['compatibility'] == 'joined' and set(pair['start']) == set(pair['end']) == {'-1','0'} and
+                pair['requests']['/signal/900001'] == pair['requests']['/signal/900002'] == 1, side)
+        for voice, start in pair['start'].items():
+            end = pair['end'][voice]
+            require(start['cursor'] == end['cursor'] and start['sync'] < end['sync'] and
+                    start['pos']+5000 < end['pos'] and start['bytes'] < end['bytes'], 'Mixed-version clock')
+
+
 def check_evidence():
     expected = digest(JAR)
     # Evidence may include public catalogue names and synthetic fixture
@@ -1314,7 +1393,10 @@ def check_evidence():
         if 'runs' not in report:
             require(report['result'] == 'pass', name)
     import release_extra
-    release_extra.check(check_probes())
+    probe = check_probes()
+    release_extra.check(probe)
+    check_acoustic_settings(reports, probe)
+    check_release_ui(reports, probe)
     check_rooms(reports)
     check_wall_demo(reports)
     check_ceiling(reports)
@@ -1335,7 +1417,7 @@ def check_evidence():
     for name, n in [('http-multiplayer', 23), ('local-multiplayer', 22), ('restart', 5), ('live-server',7),
                     ('upgrade', 6), ('interactions', 10), ('admin', 11), ('direction', 6), ('many-boxes',12),('library',8),
                     ('subtitles',9),('pause',6),('focus',8),('focus-plain',8),('focus-pack',8),
-                    ('recovery',6),('workbench',5),('song-filter',5),('preview-focus',6),('engraver',5)]:
+                    ('recovery',6),('workbench',5),('song-filter',5),('preview-focus',6),('engraver',6)]:
         require(len(reports[name]['checks']) == n, name)
     require(len(reports['interactions']['feedback']) == 8, 'Missing feedback samples')
     for name,pack in [('cabinet',False),('cabinet-pack',True)]:
@@ -1582,7 +1664,7 @@ def check_evidence():
         suite = ET.parse(xml).getroot()
         require(all(suite.get(k) == '0' for k in ('errors', 'skipped', 'failures')), xml.name)
         count += len(suite.findall('testcase'))
-    require(count == 264, f'Incorrect test count {count}')
+    require(count == 290, f'Incorrect test count {count}')
     report = (DOCS / '测试报告.md').read_text(encoding='utf8')
     require(all(digest(f) in report and str(f.stat().st_size) in report for f in SIDES), 'Update test report')
     print(f'Verified {count} unit tests, 8 GameTest suites, 32 clients, upgrade, JEI, 40 jukeboxes and both HRTF states')
@@ -1664,9 +1746,9 @@ def check_manual(files):
         if page.name=='环境试听.html':
             require(digest(JAR) in text and 'const rows=' in text,'Missing acoustic comparison')
             continue
-        if page.name=='隔墙试听.html':
+        if page.name in ('隔墙试听.html','声学对比试听.html'):
             require(page.name in {unquote(ref) for ref in guide.refs},
-                    'Link the wall comparison in the offline handbook')
+                    'Link the offline comparison in the handbook: '+page.name)
             continue
         require('{{' not in text, f'Placeholder in {page}')
         if page == html:
@@ -1685,6 +1767,8 @@ def check_manual(files):
             if link.fragment:
                 fragment=unquote(link.fragment)
                 require((target == html and fragment in guide.ids) or
+                        (target == DOCS/'安装与管理.md' and re.fullmatch(r'[\u4e00-\u9fff]+',fragment)
+                         and '### '+fragment in target.read_text(encoding='utf8').splitlines()) or
                         (target == DOCS/'环境试听.html' and fragment=='paths' and 'id="paths"' in target.read_text()),ref)
             if page == html:
                 targets.add(target)
@@ -1743,6 +1827,10 @@ def project_files():
 def main():
     check_jar()
     check_evidence()
+    write_bundle()
+
+
+def write_bundle():
     manual = [ROOT / 'README.md'] + under(DOCS, {'.md', '.json', '.json5', '.xml', '.txt', '.png', '.jpg', '.svg', '.html'})
     check_manual(manual)
     project = project_files()

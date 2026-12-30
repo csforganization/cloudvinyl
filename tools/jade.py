@@ -25,9 +25,7 @@ def run(o):
         a=stack.enter_context(Instance(root+suffix,'client',*common,'--jade','--connect','--height','800' if o.pack else '960',port=o.port))
         if o.pack:
             a.ready()
-            for _ in range(3):
-                if 'net.lopymine.mossylib.announcement.AnnouncementScreen' not in a.do('screen'):break
-                a.do('wait 7','click 320 292','wait 0.5')
+            a.continue_pack_announcements()
         a.ready(True)
         def leave():
             a.do('clear','leave')

@@ -1,7 +1,7 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
-  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
   "runs": [
     {
       "mode": "off",
@@ -13,18 +13,18 @@
       "crc": 2905799849,
       "lightingCrc": 0,
       "extract": {
-        "medianUs": 7.487,
-        "p95Us": 12.517,
+        "medianUs": 8.386,
+        "p95Us": 14.83,
         "meanBytes": 8192.0
       },
       "draw": {
-        "medianUs": 126.905,
-        "p95Us": 208.332,
+        "medianUs": 148.845,
+        "p95Us": 245.957,
         "meanBytes": 2048.6
       },
       "total": {
-        "medianUs": 134.415,
-        "p95Us": 221.84,
+        "medianUs": 158.118,
+        "p95Us": 260.638,
         "meanBytes": 10240.6
       }
     },
@@ -38,19 +38,19 @@
       "crc": 4183947210,
       "lightingCrc": 307535083,
       "extract": {
-        "medianUs": 208.671,
-        "p95Us": 266.507,
+        "medianUs": 338.987,
+        "p95Us": 451.431,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 206.845,
-        "p95Us": 245.453,
-        "meanBytes": 8094.6
+        "medianUs": 395.55,
+        "p95Us": 478.761,
+        "meanBytes": 155730.2
       },
       "total": {
-        "medianUs": 416.722,
-        "p95Us": 504.344,
-        "meanBytes": 61408.1
+        "medianUs": 729.897,
+        "p95Us": 910.324,
+        "meanBytes": 209043.7
       }
     },
     {
@@ -63,19 +63,19 @@
       "crc": 2335693369,
       "lightingCrc": 3890621049,
       "extract": {
-        "medianUs": 226.73,
-        "p95Us": 386.979,
+        "medianUs": 327.525,
+        "p95Us": 466.015,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 424.137,
-        "p95Us": 749.493,
-        "meanBytes": 5173.7
+        "medianUs": 687.309,
+        "p95Us": 895.785,
+        "meanBytes": 449639.7
       },
       "total": {
-        "medianUs": 646.046,
-        "p95Us": 1113.191,
-        "meanBytes": 58487.2
+        "medianUs": 1015.701,
+        "p95Us": 1340.603,
+        "meanBytes": 502953.2
       }
     },
     {
@@ -88,19 +88,19 @@
       "crc": 307535083,
       "lightingCrc": 307535083,
       "extract": {
-        "medianUs": 235.067,
-        "p95Us": 428.069,
+        "medianUs": 315.794,
+        "p95Us": 435.65,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 108.958,
-        "p95Us": 231.657,
-        "meanBytes": 10142.6
+        "medianUs": 166.661,
+        "p95Us": 257.575,
+        "meanBytes": 157778.2
       },
       "total": {
-        "medianUs": 335.606,
-        "p95Us": 654.404,
-        "meanBytes": 63456.1
+        "medianUs": 482.247,
+        "p95Us": 674.856,
+        "meanBytes": 211091.7
       }
     },
     {
@@ -113,18 +113,18 @@
       "crc": 2905799849,
       "lightingCrc": 0,
       "extract": {
-        "medianUs": 7.689,
-        "p95Us": 11.704,
+        "medianUs": 14.103,
+        "p95Us": 24.113,
         "meanBytes": 8192.0
       },
       "draw": {
-        "medianUs": 129.956,
-        "p95Us": 156.733,
+        "medianUs": 216.884,
+        "p95Us": 263.94,
         "meanBytes": 2048.6
       },
       "total": {
-        "medianUs": 137.704,
-        "p95Us": 164.441,
+        "medianUs": 231.125,
+        "p95Us": 284.73,
         "meanBytes": 10240.6
       }
     },
@@ -138,19 +138,19 @@
       "crc": 4183947210,
       "lightingCrc": 307535083,
       "extract": {
-        "medianUs": 251.598,
-        "p95Us": 406.58,
+        "medianUs": 335.177,
+        "p95Us": 443.319,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 239.997,
-        "p95Us": 444.117,
-        "meanBytes": 8094.6
+        "medianUs": 391.973,
+        "p95Us": 472.541,
+        "meanBytes": 155730.2
       },
       "total": {
-        "medianUs": 501.804,
-        "p95Us": 842.638,
-        "meanBytes": 61408.1
+        "medianUs": 736.704,
+        "p95Us": 891.601,
+        "meanBytes": 209043.7
       }
     },
     {
@@ -163,19 +163,19 @@
       "crc": 2335693369,
       "lightingCrc": 3890621049,
       "extract": {
-        "medianUs": 219.083,
-        "p95Us": 309.911,
+        "medianUs": 364.401,
+        "p95Us": 487.082,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 409.547,
-        "p95Us": 596.717,
-        "meanBytes": 5173.7
+        "medianUs": 825.27,
+        "p95Us": 892.854,
+        "meanBytes": 449639.7
       },
       "total": {
-        "medianUs": 633.792,
-        "p95Us": 867.976,
-        "meanBytes": 58487.2
+        "medianUs": 1184.12,
+        "p95Us": 1341.894,
+        "meanBytes": 502953.2
       }
     },
     {
@@ -188,19 +188,19 @@
       "crc": 307535083,
       "lightingCrc": 307535083,
       "extract": {
-        "medianUs": 213.654,
-        "p95Us": 300.167,
+        "medianUs": 255.211,
+        "p95Us": 386.733,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 84.116,
-        "p95Us": 136.088,
-        "meanBytes": 10142.6
+        "medianUs": 130.188,
+        "p95Us": 198.641,
+        "meanBytes": 157778.2
       },
       "total": {
-        "medianUs": 297.261,
-        "p95Us": 428.864,
-        "meanBytes": 63456.1
+        "medianUs": 390.215,
+        "p95Us": 575.133,
+        "meanBytes": 211091.7
       }
     },
     {
@@ -213,18 +213,18 @@
       "crc": 2905799849,
       "lightingCrc": 0,
       "extract": {
-        "medianUs": 7.469,
-        "p95Us": 12.858,
+        "medianUs": 13.915,
+        "p95Us": 17.555,
         "meanBytes": 8192.0
       },
       "draw": {
-        "medianUs": 126.451,
-        "p95Us": 141.897,
+        "medianUs": 233.165,
+        "p95Us": 257.211,
         "meanBytes": 2048.6
       },
       "total": {
-        "medianUs": 133.939,
-        "p95Us": 152.179,
+        "medianUs": 247.266,
+        "p95Us": 273.592,
         "meanBytes": 10240.6
       }
     },
@@ -238,19 +238,19 @@
       "crc": 4183947210,
       "lightingCrc": 307535083,
       "extract": {
-        "medianUs": 220.18,
-        "p95Us": 298.86,
+        "medianUs": 283.024,
+        "p95Us": 405.662,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 220.125,
-        "p95Us": 289.446,
-        "meanBytes": 8094.6
+        "medianUs": 322.648,
+        "p95Us": 462.209,
+        "meanBytes": 155730.2
       },
       "total": {
-        "medianUs": 441.914,
-        "p95Us": 584.553,
-        "meanBytes": 61408.1
+        "medianUs": 604.829,
+        "p95Us": 846.17,
+        "meanBytes": 209043.7
       }
     },
     {
@@ -263,19 +263,19 @@
       "crc": 2335693369,
       "lightingCrc": 3890621049,
       "extract": {
-        "medianUs": 232.337,
-        "p95Us": 343.933,
+        "medianUs": 366.217,
+        "p95Us": 496.089,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 427.781,
-        "p95Us": 600.822,
-        "meanBytes": 5173.7
+        "medianUs": 810.526,
+        "p95Us": 875.958,
+        "meanBytes": 449639.7
       },
       "total": {
-        "medianUs": 662.226,
-        "p95Us": 921.713,
-        "meanBytes": 58487.2
+        "medianUs": 1176.553,
+        "p95Us": 1328.829,
+        "meanBytes": 502953.2
       }
     },
     {
@@ -288,19 +288,19 @@
       "crc": 307535083,
       "lightingCrc": 307535083,
       "extract": {
-        "medianUs": 221.058,
-        "p95Us": 367.449,
+        "medianUs": 323.557,
+        "p95Us": 460.381,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 87.285,
-        "p95Us": 168.417,
-        "meanBytes": 10142.6
+        "medianUs": 166.844,
+        "p95Us": 275.851,
+        "meanBytes": 157778.2
       },
       "total": {
-        "medianUs": 309.709,
-        "p95Us": 539.758,
-        "meanBytes": 63456.1
+        "medianUs": 502.28,
+        "p95Us": 677.868,
+        "meanBytes": 211091.7
       }
     },
     {
@@ -313,18 +313,18 @@
       "crc": 2905799849,
       "lightingCrc": 0,
       "extract": {
-        "medianUs": 7.648,
-        "p95Us": 10.003,
+        "medianUs": 11.836,
+        "p95Us": 14.173,
         "meanBytes": 8192.0
       },
       "draw": {
-        "medianUs": 128.934,
-        "p95Us": 132.074,
+        "medianUs": 183.104,
+        "p95Us": 200.66,
         "meanBytes": 2048.6
       },
       "total": {
-        "medianUs": 136.713,
-        "p95Us": 142.552,
+        "medianUs": 195.122,
+        "p95Us": 213.431,
         "meanBytes": 10240.6
       }
     },
@@ -338,19 +338,19 @@
       "crc": 4183947210,
       "lightingCrc": 307535083,
       "extract": {
-        "medianUs": 220.351,
-        "p95Us": 302.707,
+        "medianUs": 292.351,
+        "p95Us": 390.584,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 219.799,
-        "p95Us": 334.728,
-        "meanBytes": 8094.6
+        "medianUs": 337.985,
+        "p95Us": 401.775,
+        "meanBytes": 155730.2
       },
       "total": {
-        "medianUs": 441.255,
-        "p95Us": 592.976,
-        "meanBytes": 61408.1
+        "medianUs": 627.821,
+        "p95Us": 778.333,
+        "meanBytes": 209043.7
       }
     },
     {
@@ -363,19 +363,19 @@
       "crc": 2335693369,
       "lightingCrc": 3890621049,
       "extract": {
-        "medianUs": 214.736,
-        "p95Us": 289.314,
+        "medianUs": 262.806,
+        "p95Us": 412.203,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 406.008,
-        "p95Us": 459.178,
-        "meanBytes": 5173.7
+        "medianUs": 527.535,
+        "p95Us": 806.981,
+        "meanBytes": 449639.7
       },
       "total": {
-        "medianUs": 624.743,
-        "p95Us": 721.743,
-        "meanBytes": 58487.2
+        "medianUs": 806.586,
+        "p95Us": 1183.817,
+        "meanBytes": 502953.2
       }
     },
     {
@@ -388,19 +388,19 @@
       "crc": 307535083,
       "lightingCrc": 307535083,
       "extract": {
-        "medianUs": 207.863,
-        "p95Us": 275.247,
+        "medianUs": 228.552,
+        "p95Us": 355.948,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 83.984,
-        "p95Us": 121.132,
-        "meanBytes": 10142.6
+        "medianUs": 105.353,
+        "p95Us": 191.999,
+        "meanBytes": 157778.2
       },
       "total": {
-        "medianUs": 293.403,
-        "p95Us": 381.476,
-        "meanBytes": 63456.1
+        "medianUs": 332.762,
+        "p95Us": 523.56,
+        "meanBytes": 211091.7
       }
     },
     {
@@ -413,19 +413,19 @@
       "crc": 788375768,
       "lightingCrc": 1329119328,
       "extract": {
-        "medianUs": 88.738,
-        "p95Us": 150.121,
+        "medianUs": 172.215,
+        "p95Us": 193.136,
         "meanBytes": 23021.4
       },
       "draw": {
-        "medianUs": 149.334,
-        "p95Us": 241.936,
-        "meanBytes": 8156.6
+        "medianUs": 299.933,
+        "p95Us": 310.522,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 239.495,
-        "p95Us": 361.513,
-        "meanBytes": 31178.0
+        "medianUs": 470.992,
+        "p95Us": 493.352,
+        "meanBytes": 49502.0
       }
     },
     {
@@ -438,19 +438,19 @@
       "crc": 1220617696,
       "lightingCrc": 3862193436,
       "extract": {
-        "medianUs": 10.553,
-        "p95Us": 85.26,
+        "medianUs": 19.487,
+        "p95Us": 177.521,
         "meanBytes": 10115.3
       },
       "draw": {
-        "medianUs": 148.842,
-        "p95Us": 236.195,
-        "meanBytes": 8156.6
+        "medianUs": 301.669,
+        "p95Us": 313.319,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 159.775,
-        "p95Us": 256.088,
-        "meanBytes": 18271.9
+        "medianUs": 322.946,
+        "p95Us": 481.419,
+        "meanBytes": 36595.9
       }
     },
     {
@@ -463,19 +463,19 @@
       "crc": 788375768,
       "lightingCrc": 1329119328,
       "extract": {
-        "medianUs": 85.378,
-        "p95Us": 118.787,
+        "medianUs": 159.106,
+        "p95Us": 183.38,
         "meanBytes": 23021.4
       },
       "draw": {
-        "medianUs": 149.15,
-        "p95Us": 160.627,
-        "meanBytes": 8156.6
+        "medianUs": 263.929,
+        "p95Us": 298.083,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 235.104,
-        "p95Us": 280.328,
-        "meanBytes": 31178.0
+        "medianUs": 422.955,
+        "p95Us": 466.801,
+        "meanBytes": 49502.0
       }
     },
     {
@@ -488,19 +488,19 @@
       "crc": 1220617696,
       "lightingCrc": 3862193436,
       "extract": {
-        "medianUs": 10.47,
-        "p95Us": 84.586,
+        "medianUs": 19.138,
+        "p95Us": 164.025,
         "meanBytes": 10115.3
       },
       "draw": {
-        "medianUs": 148.396,
-        "p95Us": 185.101,
-        "meanBytes": 8156.6
+        "medianUs": 276.545,
+        "p95Us": 307.716,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 159.338,
-        "p95Us": 233.361,
-        "meanBytes": 18271.9
+        "medianUs": 301.943,
+        "p95Us": 450.939,
+        "meanBytes": 36595.9
       }
     },
     {
@@ -513,19 +513,19 @@
       "crc": 788375768,
       "lightingCrc": 1329119328,
       "extract": {
-        "medianUs": 86.026,
-        "p95Us": 122.478,
+        "medianUs": 91.647,
+        "p95Us": 144.186,
         "meanBytes": 23021.4
       },
       "draw": {
-        "medianUs": 149.199,
-        "p95Us": 184.709,
-        "meanBytes": 8156.6
+        "medianUs": 156.326,
+        "p95Us": 232.628,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 235.337,
-        "p95Us": 306.433,
-        "meanBytes": 31178.0
+        "medianUs": 249.069,
+        "p95Us": 376.059,
+        "meanBytes": 49502.0
       }
     },
     {
@@ -538,19 +538,19 @@
       "crc": 1220617696,
       "lightingCrc": 3862193436,
       "extract": {
-        "medianUs": 10.512,
-        "p95Us": 84.172,
+        "medianUs": 19.035,
+        "p95Us": 174.029,
         "meanBytes": 10115.3
       },
       "draw": {
-        "medianUs": 148.45,
-        "p95Us": 186.336,
-        "meanBytes": 8156.6
+        "medianUs": 294.725,
+        "p95Us": 306.526,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 159.581,
-        "p95Us": 232.195,
-        "meanBytes": 18271.9
+        "medianUs": 314.502,
+        "p95Us": 471.415,
+        "meanBytes": 36595.9
       }
     },
     {
@@ -563,19 +563,19 @@
       "crc": 788375768,
       "lightingCrc": 1329119328,
       "extract": {
-        "medianUs": 83.062,
-        "p95Us": 97.77,
+        "medianUs": 95.677,
+        "p95Us": 168.936,
         "meanBytes": 23021.4
       },
       "draw": {
-        "medianUs": 145.229,
-        "p95Us": 151.291,
-        "meanBytes": 8156.6
+        "medianUs": 157.532,
+        "p95Us": 277.081,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 228.804,
-        "p95Us": 249.175,
-        "meanBytes": 31178.0
+        "medianUs": 255.581,
+        "p95Us": 445.86,
+        "meanBytes": 49502.0
       }
     },
     {
@@ -588,123 +588,123 @@
       "crc": 1220617696,
       "lightingCrc": 3862193436,
       "extract": {
-        "medianUs": 10.549,
-        "p95Us": 84.941,
+        "medianUs": 10.987,
+        "p95Us": 122.952,
         "meanBytes": 10115.3
       },
       "draw": {
-        "medianUs": 148.979,
-        "p95Us": 182.439,
-        "meanBytes": 8156.6
+        "medianUs": 150.791,
+        "p95Us": 278.577,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 160.001,
-        "p95Us": 235.798,
-        "meanBytes": 18271.9
+        "medianUs": 165.012,
+        "p95Us": 303.182,
+        "meanBytes": 36595.9
       }
     }
   ],
   "summary": {
     "off": {
       "extract": {
-        "medianUs": 7.5675,
-        "p95Us": 12.1105,
+        "medianUs": 12.875499999999999,
+        "p95Us": 16.1925,
         "meanBytes": 8192.0
       },
       "draw": {
-        "medianUs": 127.9195,
-        "p95Us": 149.315,
+        "medianUs": 199.994,
+        "p95Us": 251.584,
         "meanBytes": 2048.6
       },
       "total": {
-        "medianUs": 135.564,
-        "p95Us": 158.31,
+        "medianUs": 213.1235,
+        "p95Us": 267.115,
         "meanBytes": 10240.6
       }
     },
     "analytic": {
       "extract": {
-        "medianUs": 220.2655,
-        "p95Us": 300.7835,
+        "medianUs": 313.764,
+        "p95Us": 424.4905,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 219.962,
-        "p95Us": 312.087,
-        "meanBytes": 8094.6
+        "medianUs": 364.97900000000004,
+        "p95Us": 467.375,
+        "meanBytes": 155730.2
       },
       "total": {
-        "medianUs": 441.5845,
-        "p95Us": 588.7645,
-        "meanBytes": 61408.1
+        "medianUs": 678.859,
+        "p95Us": 868.8855,
+        "meanBytes": 209043.7
       }
     },
     "layered": {
       "extract": {
-        "medianUs": 222.9065,
-        "p95Us": 326.922,
+        "medianUs": 345.96299999999997,
+        "p95Us": 476.5485,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 416.842,
-        "p95Us": 598.7695,
-        "meanBytes": 5173.7
+        "medianUs": 748.9175,
+        "p95Us": 884.406,
+        "meanBytes": 449639.7
       },
       "total": {
-        "medianUs": 639.9190000000001,
-        "p95Us": 894.8444999999999,
-        "meanBytes": 58487.2
+        "medianUs": 1096.127,
+        "p95Us": 1334.716,
+        "meanBytes": 502953.2
       }
     },
     "floor": {
       "extract": {
-        "medianUs": 217.356,
-        "p95Us": 333.808,
+        "medianUs": 285.5025,
+        "p95Us": 411.1915,
         "meanBytes": 53313.5
       },
       "draw": {
-        "medianUs": 85.7005,
-        "p95Us": 152.2525,
-        "meanBytes": 10142.6
+        "medianUs": 148.4245,
+        "p95Us": 228.108,
+        "meanBytes": 157778.2
       },
       "total": {
-        "medianUs": 303.485,
-        "p95Us": 484.31100000000004,
-        "meanBytes": 63456.1
+        "medianUs": 436.231,
+        "p95Us": 624.9945,
+        "meanBytes": 211091.7
       }
     },
     "fixed": {
       "extract": {
-        "medianUs": 85.702,
-        "p95Us": 120.6325,
+        "medianUs": 127.39150000000001,
+        "p95Us": 176.15800000000002,
         "meanBytes": 23021.4
       },
       "draw": {
-        "medianUs": 149.17450000000002,
-        "p95Us": 172.668,
-        "meanBytes": 8156.6
+        "medianUs": 210.7305,
+        "p95Us": 287.582,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 235.22050000000002,
-        "p95Us": 293.3805,
-        "meanBytes": 31178.0
+        "medianUs": 339.268,
+        "p95Us": 456.33050000000003,
+        "meanBytes": 49502.0
       }
     },
     "fixed-calm": {
       "extract": {
-        "medianUs": 10.5305,
-        "p95Us": 84.7635,
+        "medianUs": 19.0865,
+        "p95Us": 169.027,
         "meanBytes": 10115.3
       },
       "draw": {
-        "medianUs": 148.64600000000002,
-        "p95Us": 185.7185,
-        "meanBytes": 8156.6
+        "medianUs": 285.635,
+        "p95Us": 307.121,
+        "meanBytes": 26480.6
       },
       "total": {
-        "medianUs": 159.678,
-        "p95Us": 234.5795,
-        "meanBytes": 18271.9
+        "medianUs": 308.22249999999997,
+        "p95Us": 461.177,
+        "meanBytes": 36595.9
       }
     }
   },
@@ -720,7 +720,7 @@
   ],
   "backend": {
     "api": "Vulkan",
-    "driver": "1.4.357 NVIDIA 620.73.04"
+    "driver": "1.4.357 NVIDIA 620.85.02"
   },
   "requests": {
     "/api/v3/song/detail": 1,

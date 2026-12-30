@@ -26,11 +26,14 @@ public final class RecipeScreen extends PixelScreen {
     private final String[] grid;
     private record Ingredient(String id,String name,ItemStack stack) {}
     private final Map<String,Ingredient> materials=new LinkedHashMap<>();
-    private final Deque<String[]> undo=new ArrayDeque<>();
+    private final List<Ingredient> recent=new ArrayList<>();
+    private final Deque<String[]> undo=new ArrayDeque<>(),redo=new ArrayDeque<>();
     private List<Ingredient> results;
     private EditBox filter;
-    private int start,cols,rows,cell,gx,gy,px,py,side,drawButton=-1,previous=-1;
-    private boolean compact,changes;
+    private WorkshopLayout page;
+    private WorkshopLayout.Recipe layout;
+    private int start,cursor,cols,rows,cell,gx,gy,px,py,side,drawButton=-1,previous=-1;
+    private boolean changes,erasing;
     private long discardUntil,disableUntil;
     private Ingredient brush;
     private String[] original;
@@ -51,15 +54,13 @@ public final class RecipeScreen extends PixelScreen {
         original=grid.clone();
     }
     @Override protected void init() {
-        area(508,311);
-        compact=h<283;
-        cell=compact?22:31;
-        gx=x+(w<370?10:16);gy=y+(compact?69:78);
-        px=gx+3*cell+(w<370?45:58);
-        side=x+w-(gx-x)-px;
-        py=y+(compact?63:70);
-        cols=Math.max(1,side/20);
-        rows=Math.max(1,(y+h-(compact?57:68)-py)/20);
+        var bounds=WorkshopLayout.recipeSize(width,height);
+        area(bounds.width(),bounds.height());
+        page=WorkshopLayout.fit(x,y,w,h);
+        layout=page.recipe();
+        cell=layout.cell();gx=layout.gx();gy=layout.gy();
+        px=layout.materials();side=layout.side();py=layout.gridY();
+        cols=layout.cols();rows=layout.rows();
         if (materials.isEmpty()) {
             for (var item:BuiltInRegistries.ITEM) {
                 if (item==Items.AIR) continue;
@@ -69,29 +70,57 @@ public final class RecipeScreen extends PixelScreen {
                 materials.put(id,new Ingredient(id,name,stack));
             }
         }
-        int old=start;
+        int old=cursor,pad=page.actionHeight()+3;
         String q=filter==null?"":filter.getValue();
-        filter=field(px,y+(compact?37:42),side,compact?19:21,"搜索物品名或 ID",q,160,true);
+        filter=field(px+pad,page.top(),side-pad,page.actionHeight(),"搜索材料名称或 ID",q,160,true);
         filter.setResponder(this::search);
-        search(q);start=old/(cols*rows)*(cols*rows);scroll(0);
+        search(q);
+        selectResult(old);
         drawButton=-1;
     }
+    @Override public void resize(int width,int height) {
+        boolean editing=filter!=null && filter.isFocused();
+        int at=editing?filter.getCursorPosition():0;
+        boolean selected=editing && !filter.getHighlighted().isEmpty();
+        int focused=focusedCell();
+        super.resize(width,height);
+        if (editing) {
+            focus(filter,selected);
+            if (!selected) filter.moveCursorTo(at,false);
+        } else if (focused>=0) focusButton("row.bench."+focused);
+    }
     private void search(String s) {
-        String q=s.strip().toLowerCase(Locale.ROOT);
-        // Enter should choose the diamond itself before e.g. diamond ore or a diamond block.
+        String q=s.strip().toLowerCase(Locale.ROOT),path=":"+q;
+        // Prefer a full identifier, then a bare exact path or localized name, before partial matches.
         results=q.isEmpty()?List.copyOf(materials.values()):materials.values().stream()
             .filter(i->i.id.contains(q) || i.name.contains(q))
-            .sorted(Comparator.comparingInt(i->i.id.equals(q) || i.name.equals(q)?0:1)).toList();
-        start=0;
+            .sorted(Comparator.comparingInt(i->i.id.equals(q)?0:i.name.equals(q) || i.id.endsWith(path)?1:2)).toList();
+        cursor=start=0;
+    }
+    private void selectResult(int index) {
+        cursor=Math.clamp(index,0,Math.max(0,results.size()-1));
+        start=cursor/(cols*rows)*(cols*rows);
+    }
+    private void choose(Ingredient item) {
+        brush=item;
+        erasing=false;
+        recent.remove(item);
+        recent.addFirst(item);
+        if (recent.size()>9) recent.removeLast();
     }
     private void checkpoint() {
         undo.addLast(grid.clone());
         if (undo.size()>48) undo.removeFirst();
+        redo.clear();
         discardUntil=disableUntil=0;
     }
-    private void undo() {
-        if (undo.isEmpty() || busy()) return;
-        System.arraycopy(undo.removeLast(),0,grid,0,9);
+    private void restore(boolean forward) {
+        var from=forward?redo:undo;
+        if (from.isEmpty() || busy()) return;
+        drawButton=-1;
+        (forward?undo:redo).addLast(grid.clone());
+        System.arraycopy(from.removeLast(),0,grid,0,9);
+        discardUntil=disableUntil=0;
     }
     private boolean dirty() {return !Arrays.equals(grid,original);}
     private boolean listed() {return target.basic() || CloudClient.catalog.collection.containsKey(target.id);}
@@ -99,14 +128,14 @@ public final class RecipeScreen extends PixelScreen {
     private boolean conflict() {return !busy() && !onServer().equals(Arrays.asList(original));}
     private boolean empty() {return Arrays.stream(grid).allMatch(String::isEmpty);}
     @Override public void onClose() {
-        if (dirty() && now()>discardUntil && CloudClient.operator) {
+        if (dirty() && (now()>discardUntil || doubleClick) && CloudClient.operator) {
             discardUntil=now()+4000;notice("配方尚未保存，再点一次关闭将放弃修改");return;
         }
         minecraft.gui.setScreen(CloudClient.operator?parent:null);
     }
     private void scroll(int delta) {
-        int page=cols*rows;
-        start=Math.clamp(start+delta*page,0,Math.max(0,(results.size()-1)/page*page));
+        int size=cols*rows;
+        selectResult(Math.clamp(start+delta*size,0,Math.max(0,(results.size()-1)/size*size)));
     }
     private void save(boolean disable) {
         if (busy()) return;
@@ -115,6 +144,7 @@ public final class RecipeScreen extends PixelScreen {
         if (!disable && empty()) {notice("请先放入合成材料");return;}
         if (target.basic() && (disable || !dirty())) {notice("当前配方没有修改");return;}
         if (disable && now()>disableUntil) {disableUntil=now()+4000;notice("再次确认后将删除已保存配方");return;}
+        drawButton=-1;
         saving=disable?"":String.join(",",grid);
         request(target.action,target.id,saving);
     }
@@ -131,21 +161,66 @@ public final class RecipeScreen extends PixelScreen {
         saving=null;
         super.reply(message);
     }
+    private int focusedCell() {
+        if (focusedButton()) for (int i=0;i<9;i++) if (keyboardFocused("row.bench."+i)) return i;
+        return -1;
+    }
+    private void stamp(int slot,boolean erase) {
+        if (busy() || !erase && brush==null) return;
+        drawButton=-1;
+        changes=false;
+        put(slot,erase?"":brush.id);
+    }
     @Override public boolean keyPressed(KeyEvent event) {
         if (event.hasControlDownWithQuirk()) {
             if (event.key()==GLFW_KEY_F) {focus(filter,true);return true;}
             if (event.key()==GLFW_KEY_S) {save(false);return true;}
-            if (event.key()==GLFW_KEY_Z && !filter.isFocused()) {undo();return true;}
+            if (!filter.isFocused() && (event.key()==GLFW_KEY_Z || event.key()==GLFW_KEY_Y)) {
+                restore(event.key()==GLFW_KEY_Y || event.hasShiftDown());
+                return true;
+            }
         }
-        if (filter.isFocused() && (event.key()==GLFW_KEY_ENTER || event.key()==GLFW_KEY_KP_ENTER)) {
-            if (!results.isEmpty()) {brush=results.getFirst();clearFocus();}
-            else notice("没有匹配的物品");
+        if (event.key()==GLFW_KEY_PAGE_UP || event.key()==GLFW_KEY_PAGE_DOWN) {
+            scroll(event.key()==GLFW_KEY_PAGE_UP?-1:1);
+            return true;
+        }
+        int slot=focusedCell();
+        if (slot>=0) {
+            if (event.key()==GLFW_KEY_DELETE || event.key()==GLFW_KEY_BACKSPACE) {
+                stamp(slot,true);
+                return true;
+            }
+            int next=switch (event.key()) {
+                case GLFW_KEY_LEFT->slot%3==0?slot:slot-1;
+                case GLFW_KEY_RIGHT->slot%3==2?slot:slot+1;
+                case GLFW_KEY_UP->slot<3?slot:slot-3;
+                case GLFW_KEY_DOWN->slot>=6?slot:slot+3;
+                default->-1;
+            };
+            if (next>=0) {focusButton("row.bench."+next);return true;}
+        }
+        if (filter.isFocused()) {
+            if (event.isUp() || event.isDown()) {
+                selectResult(cursor+(event.isDown()?1:-1));
+                return true;
+            }
+            if (event.isConfirmation()) {
+                if (!results.isEmpty()) {choose(results.get(cursor));focusButton("row.bench.4");}
+                else notice("没有匹配的物品");
+                return true;
+            }
+        } else if (!focusedButton() && (event.key()==GLFW_KEY_HOME || event.key()==GLFW_KEY_END)) {
+            selectResult(event.key()==GLFW_KEY_HOME?0:results.size()-1);
             return true;
         }
         return super.keyPressed(event);
     }
     @Override public boolean mouseScrolled(double a,double b,double dx,double dy) {
-        if (a>=px && a<px+side && b>=py-4 && b<y+h-35) {scroll(-(int)Math.signum(dy));return true;}
+        if (a>=px && a<px+side && b>=page.top()+page.actionHeight() && b<page.footer() && dy!=0) {
+            int pages=wheelSteps("materials",-dy);
+            if (pages!=0) scroll(pages);
+            return true;
+        }
         return super.mouseScrolled(a,b,dx,dy);
     }
     private int cellAt(MouseButtonEvent e) {
@@ -154,7 +229,7 @@ public final class RecipeScreen extends PixelScreen {
     }
     private void paint(int slot) {
         if (slot<0) {previous=-1;return;}
-        String id=drawButton==1?"":brush.id;
+        String id=drawButton==1 || erasing?"":brush.id;
         if (previous>=0 && (previous/3==slot/3 || previous%3==slot%3 || Math.abs(previous%3-slot%3)==Math.abs(previous/3-slot/3))) {
             if (Math.max(Math.abs(previous%3-slot%3),Math.abs(previous/3-slot/3))==2) put((previous+slot)/2,id);
         }
@@ -167,17 +242,19 @@ public final class RecipeScreen extends PixelScreen {
         grid[index]=id;
     }
     @Override public boolean mouseClicked(MouseButtonEvent event,boolean dbl) {
+        drawButton=-1;
         int slot=cellAt(event);
         if (slot<0 || event.button()>GLFW_MOUSE_BUTTON_MIDDLE) return super.mouseClicked(event,dbl);
         clearFocus();
+        clearKeyboardFocus();
         if (busy()) return true;
         if (event.button()==GLFW_MOUSE_BUTTON_MIDDLE) {
             var held=materials.get(grid[slot]);
-            if (held!=null) brush=held;
+            if (held!=null) choose(held);
             else notice("请在已有材料的格子上取样");
             return true;
         }
-        if (event.button()==0 && brush==null) {notice("请先在右侧选择材料");return true;}
+        if (event.button()==0 && brush==null && !erasing) {notice("请先在右侧选择材料");return true;}
         drawButton=event.button();changes=false;previous=-1;
         paint(slot);return true;
     }
@@ -195,79 +272,151 @@ public final class RecipeScreen extends PixelScreen {
         box(a+1,b+1,size-3,size-3,lit?LIME:hover?WHITE:PAPER);
         if (!item.isEmpty()) {
             g.fakeItem(item,a+(size-16)/2,b+(size-16)/2);
-            if (hover) g.setTooltipForNextFrame(font,item,mx,my);
-        } else if (hover && brush!=null) {
+            if (hover && drawButton<0) g.setTooltipForNextFrame(font,item,mx,my);
+        } else if (hover && brush!=null && !erasing && drawButton!=1 && !busy()) {
             g.fakeItem(brush.stack,a+(size-16)/2,b+(size-16)/2);
             box(a+1,b+1,size-3,size-3,0x80fff6e2);
         }
     }
-    @Override protected void draw() {
-        int span=px-gx-11;
-        boolean basic=target.basic();
-        boolean enabled=basic?active():CloudClient.catalog.recipes.containsKey(target.id);
-        boolean defaults=basic && target.defaults.equals(Arrays.asList(grid));
+    private void workbench(boolean basic,boolean enabled,boolean defaults) {
+        int a=page.left(),span=layout.span();
         String name=target.name+(basic?(defaults?" · 默认":" · 自定义"):"");
-        fitted(name,gx,y+(compact?40:45),span,TEXT);
-        String state=!listed()?"已移出典藏列表":conflict()?"其他管理员已修改":dirty()?"有未保存的修改":
-            enabled?"已启用有序配方":basic?"基础配方已关闭":"当前不可合成";
+        fitted(name,a,page.top()+2,span,TEXT);
+        int cy=layout.state()+(layout.toggleHeight()-8)/2;
         if (basic) {
-            int toggleWidth=Math.min(span,87);
-            toggleButton("toggleRecipe",gx,gy-19,toggleWidth,16,enabled?"可合成":"不可合成",enabled,
+            int toggleWidth=Math.clamp(span*3/5,76,116);
+            toggleButton("toggleRecipe",a,layout.state(),toggleWidth,layout.toggleHeight(),enabled?"可合成":"不可合成",enabled,
                 "只影响"+target.name+" · 关闭后保留配方。开关立即生效，编辑的材料需另行保存",
-                busy() || conflict()?null:()->{if (!doubleClick) request("toggleRecipe",target.id,"");});
-            if (span>toggleWidth+14 && (dirty() || conflict()))
-                fitted(conflict()?"冲突":"未存",gx+toggleWidth+3,gy-15,span-toggleWidth-3,conflict()?RED:WOOD);
-        } else fitted(state,gx,gy-15,span,!listed() || conflict()?RED:dirty()?WOOD:enabled?TEAL:FAINT);
-        for (int i=0;i<9;i++) {
-            int a=gx+i%3*cell,b=gy+i/3*cell;
-            var material=materials.get(grid[i]);
-            icon(material==null?ItemStack.EMPTY:material.stack,a,b,cell,false);
-            if (material==null && !grid[i].isEmpty()) {
-                glyph(Icon.ALERT,a+cell/2-6,b+cell/2-6,RED);
-                hint(a,b,cell,cell,"客户端缺少物品 "+grid[i]);
+                busy() || conflict()?null:()->request("toggleRecipe",target.id,""));
+            if (dirty() || conflict()) {
+                String change=conflict()?"冲突":span-toggleWidth>=48?"尚未保存":"未存";
+                fitted(change,a+toggleWidth+page.gap(),cy,span-toggleWidth-page.gap(),conflict()?RED:WOOD);
             }
+        } else {
+            String state=!listed()?"已移出典藏列表":conflict()?"其他管理员已修改":dirty()?"有未保存的修改":
+                enabled?"已启用有序配方":"当前不可合成";
+            fitted(state,a,cy,span,!listed() || conflict()?RED:dirty()?WOOD:enabled?TEAL:FAINT);
         }
-        int lane=gx+cell*3;
-        glyph(Icon.RIGHT,lane,gy+cell*3/2-6,WOOD);
-        icon(target.output,lane+13,gy+cell*3/2-11,22,true);
-        int y2=gy+3*cell+(compact?3:9);
-        if (brush!=null) {
-            icon(brush.stack,gx,y2,20,true);
-            fitted(brush.stack.getHoverName().getString(),gx+24,y2+6,span-24,TEXT);
-        } else text("在右侧选择材料",gx,y2+5,FAINT);
-        text("左键涂抹，右键擦除",gx,y2+(compact?21:27),FAINT);
-        text("中键取样",gx,y2+(compact?35:41),FAINT);
-        if (!compact) fitted("Ctrl+Z 撤销  Ctrl+S 保存",gx,y2+56,span,FAINT);
-        box(px-7,y+40,1,h-80,LINE);
-        for (int i=0;i<cols*rows && i+start<results.size();i++) {
-            var item=results.get(i+start);
-            int sx=px+(i%cols)*20,sy=py+(i/cols)*20;
-            icon(item.stack,sx,sy,20,brush==item);
-            zone("item."+i,sx,sy,19,19,()->brush=item);
+        for (int i=0;i<9;i++) {
+            int sx=gx+i%3*cell,sy=gy+i/3*cell;
+            var material=materials.get(grid[i]);
+            icon(material==null?ItemStack.EMPTY:material.stack,sx,sy,cell,false);
+            if (material==null && !grid[i].isEmpty()) {
+                glyph(Icon.ALERT,sx+cell/2-6,sy+cell/2-6,RED);
+                hint(sx,sy,cell,cell,"客户端缺少物品 "+grid[i]);
+            }
+            if (!busy() && (erasing || brush!=null)) {
+                int index=i;
+                zone("row.bench."+index,sx,sy,cell,cell,()->stamp(index,erasing));
+            }
+            if ((erasing || drawButton==1) && over(sx,sy,cell,cell)) outline(sx,sy,cell-1,cell-1,RED);
         }
-        if (results.isEmpty()) center("没有匹配的物品",px+side/2,py+rows*10-4,FAINT);
-        int py2=y+h-(compact?52:61),page=cols*rows;
-        plain("prior",px,py2,19,17,Icon.LEFT,TEAL,"上一页",start==0?null:()->scroll(-1));
-        plain("more",px+side-19,py2,19,17,Icon.RIGHT,TEAL,"下一页",start+page>=results.size()?null:()->scroll(1));
-        if (!results.isEmpty()) center((start/page+1)+" / "+((results.size()-1)/page+1)+"  ·  "+results.size()+" 件",px+side/2,py2+4,FAINT);
-        int by=y+h-(compact?29:33),bh=compact?19:21;
-        int bw=(x+w-(gx-x)-gx-12)/4;
-        button("undo",gx,by,bw,bh,Icon.UNDO,"撤销",SAND,"撤销上一步  Ctrl+Z",undo.isEmpty() || busy()?null:this::undo);
-        button("empty",gx+bw+4,by,bw,bh,Icon.ERASE,"清空",SAND,"清空九宫格，保留已存配方",empty() || busy()?null:()->{checkpoint();Arrays.fill(grid,"");});
-        if (basic) button("defaults",gx+2*(bw+4),by,bw,bh,Icon.REPEAT,"恢复默认",SAND,
+        int lane=gx+cell*3,mid=gy+cell*3/2,product=layout.product();
+        glyph(Icon.RIGHT,lane+page.gap()/2,mid-6,WOOD);
+        icon(target.output,lane+12+page.gap(),mid-product/2,product,true);
+        int top=layout.brush(),size=page.actionHeight(),eraser=span<122?30:41;
+        box(a,top,span-eraser-3,size,erasing?SAND:PAPER);
+        int label=a+4;
+        if (brush!=null && !erasing) {
+            icon(brush.stack,a,top,size,true);
+            label=a+size+4;
+        }
+        String tool=erasing?"擦除模式":brush==null?"选择右侧材料":brush.stack.getHoverName().getString();
+        fitted(tool,label,top+size/2-4,a+span-eraser-label-5,erasing?RED:brush==null?FAINT:TEXT);
+        button("eraser",a+span-eraser,top,eraser,size,erasing?Icon.CHECK:Icon.ERASE,
+            erasing?"取消":"擦除",erasing?TEAL:SAND,"切换擦除模式。再次点击或选择材料即可退出",
+            busy()?null:()->{if (!doubleClick) erasing=!erasing;});
+        int info=layout.help(),step=layout.lineHeight();
+        if (focusedCell()>=0) {
+            fitted("方向键移动 · 回车放置",a,info,span,TEAL);
+            fitted("Delete 擦除 · Esc 退出",a,info+step,span,FAINT);
+        } else {
+            fitted(filter.isFocused()?"上下选材 · 回车取样":erasing?"左键拖动擦除":"左键点击或拖动放置",
+                a,info,span,filter.isFocused()?TEAL:erasing?RED:FAINT);
+            fitted("右键擦除 · 中键取样",a,info+step,span,FAINT);
+        }
+        if (layout.shortcuts()) fitted("Ctrl+Z 撤销  Ctrl+S 保存",a,info+step*2,span,FAINT);
+    }
+    private void palette() {
+        int height=page.actionHeight(),tile=layout.tile(),size=cols*rows;
+        int divider=(page.left()+layout.span()+px)/2;
+        box(divider,page.top(),1,page.footer()-page.gap()-page.top(),LINE);
+        plain("find",px,page.top(),height,height,Icon.FIND,TEAL,"搜索材料  Ctrl+F\n上下键选择，回车取材",()->focus(filter,true));
+        for (int i=0;i<size && i+start<results.size();i++) {
+            int index=i+start;
+            var item=results.get(index);
+            int sx=layout.gridX()+i%cols*tile,sy=py+i/cols*tile;
+            icon(item.stack,sx,sy,tile,!erasing && brush==item);
+            if (filter.isFocused() && index==cursor) outline(sx,sy,tile-1,tile-1,BRASS);
+            zone("item."+i,sx,sy,tile,tile,()->{choose(item);cursor=index;});
+        }
+        if (results.isEmpty()) {
+            int center=py+rows*tile/2;
+            center("没有匹配的物品",px+side/2,center-16,FAINT);
+            button("clearSearch",px+(side-96)/2,center,96,height,Icon.CLEAR,"清空搜索",SAND,"",()->clearField(filter));
+        }
+        int b=layout.paging(),prior=page.end()-layout.pageWidth(),more=page.end()-height;
+        int last=sampleBar(b);
+        String count=results.size()+" 件";
+        if (font.width("共 "+count)<=prior-last-page.gap())
+            right("共 "+count,prior-page.gap(),b+height/2-4,FAINT);
+        button("prior",prior,b,height,height,Icon.LEFT,"",SAND,"上一页  Page Up",start==0?null:()->scroll(-1));
+        button("more",more,b,height,height,Icon.RIGHT,"",SAND,"下一页  Page Down",start+size>=results.size()?null:()->scroll(1));
+        String position=results.isEmpty()?"0 / 0":(start/size+1)+" / "+((results.size()-1)/size+1);
+        center(shorten(position,more-prior-height-2),(prior+height+more)/2,b+height/2-4,FAINT);
+        hint(prior+height,b,more-prior-height,height,"第 "+position+" 页，共 "+count+"。滚轮可翻页");
+    }
+    // Reuse an ingredient without replacing the current search. The draft's
+    // original materials remain reachable even before the first brush stroke.
+    private int sampleBar(int top) {
+        var samples=new ArrayList<>(recent);
+        for (var id:grid) {
+            if (samples.size()>=layout.samples()) break;
+            var item=materials.get(id);
+            if (item!=null && !samples.contains(item)) samples.add(item);
+        }
+        if (samples.isEmpty()) return px;
+        int size=layout.tile(),a=px+26,b=top+(page.actionHeight()-size)/2;
+        text("取样",px,top+page.actionHeight()/2-4,TEAL);
+        hint(px,top,24,page.actionHeight(),"最近选择和配方中的材料。点击取样，保留当前搜索");
+        for (int i=0;i<Math.min(layout.samples(),samples.size());i++) {
+            var item=samples.get(i);
+            icon(item.stack,a,b,size,!erasing && item==brush);
+            zone("sample."+i,a,b,size,size,()->{if (!doubleClick) choose(item);});
+            a+=size;
+        }
+        return a+page.gap();
+    }
+    private void actions(boolean basic,boolean enabled,boolean defaults) {
+        int a=page.left(),b=page.footer(),bh=page.actionHeight(),gap=page.gap();
+        int bw=(layout.span()-gap)/2,step=bw+gap;
+        int available=side-2*gap,clear=available/4,wide=available/3;
+        int reset=px+clear+gap,saveX=reset+wide+gap;
+        button("undo",a,b,bw,bh,Icon.UNDO,"撤销",SAND,"撤销上一步  Ctrl+Z",undo.isEmpty() || busy()?null:()->restore(false));
+        button("redo",a+step,b,layout.span()-step,bh,Icon.REPEAT,"重做",SAND,"重做  Ctrl+Y 或 Ctrl+Shift+Z",redo.isEmpty() || busy()?null:()->restore(true));
+        button("empty",px,b,clear,bh,Icon.ERASE,"清空",SAND,"清空九宫格，保留已存配方",empty() || busy()?null:()->{checkpoint();Arrays.fill(grid,"");});
+        if (basic) button("defaults",reset,b,wide,bh,Icon.REPEAT,"恢复默认",SAND,
             "填回默认材料，保存后生效，可撤销",defaults || busy() || conflict()?null:()->{
                 checkpoint();target.defaults.toArray(grid);notice("已填入默认配方，保存后生效");
             });
-        else button("disable",gx+2*(bw+4),by,bw,bh,null,disableUntil>now()?"确认禁用":"禁用配方",RED,"删除已保存的配方",!enabled || busy() || conflict()?null:()->save(true));
+        else button("disable",reset,b,wide,bh,null,disableUntil>now()?"确认禁用":"禁用配方",RED,"删除已保存的配方",
+            !enabled || busy() || conflict()?null:()->{if (!doubleClick) save(true);});
         if (listed() && conflict())
-            button("load",gx+3*(bw+4),by,bw,bh,Icon.REPEAT,"重新载入",WOOD,"载入服务器配方，可按 Ctrl+Z 找回之前的修改",()->{
+            button("load",saveX,b,page.end()-saveX,bh,Icon.REPEAT,"重新载入",WOOD,"载入服务器配方，可按 Ctrl+Z 找回之前的修改",()->{
                 checkpoint();
-                var current=onServer();
-                for (int j=0;j<9;j++) grid[j]=current.get(j);
+                onServer().toArray(grid);
                 original=grid.clone();notice("已载入服务器配方");
             });
-        else button("save",gx+3*(bw+4),by,bw,bh,Icon.CHECK,basic?"保存配方":"保存并启用",TEAL,
+        else button("save",saveX,b,page.end()-saveX,bh,Icon.CHECK,basic?"保存配方":"保存并启用",TEAL,
             basic && !enabled?"保存后可在上方独立开启合成  Ctrl+S":"保存配方  Ctrl+S",
             busy() || empty() || !listed() || basic && !dirty()?null:()->save(false));
+    }
+    @Override protected void draw() {
+        boolean basic=target.basic();
+        boolean enabled=basic?active():CloudClient.catalog.recipes.containsKey(target.id);
+        boolean defaults=basic && target.defaults.equals(Arrays.asList(grid));
+        workbench(basic,enabled,defaults);
+        palette();
+        actions(basic,enabled,defaults);
     }
 }

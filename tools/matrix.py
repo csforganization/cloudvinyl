@@ -6,6 +6,16 @@ from qa import ROOT,WORK,JAR,SERVER_JAR,Instance,digest,fresh
 loaders=['0.19.3','0.19.4','0.19.5','0.20.1']
 apis=['0.154.0','0.161.2']
 menus=['','20.0.0','20.0.4','20.0.5']
+QUICK=tuple((loaders[i],apis[i//2],menus[i]) for i in range(4))
+COMPACT=('0.19.5','0.161.2','20.0.4')
+
+def selected_rows(report):
+    """Use exactly the same combinations and order as the short client run."""
+    rows=report['runs']
+    indexed={(r['loader'],r['api'],r['modmenu'] or ''):r for r in rows if r['result']=='pass'}
+    assert len(indexed)==len(rows) and set(indexed)==set(itertools.product(loaders,apis,menus))
+    return [indexed[combo] for combo in QUICK]
+
 def server(versions):
     loader,api=versions
     name=options.prefix+'g'+loader.replace('.','')+'a'+api.replace('.','')
@@ -32,7 +42,7 @@ def server(versions):
 
 def client(test):
     i,(loader,api,menu)=test
-    compact=(loader,api,menu)==('0.19.5','0.161.2','20.0.4')
+    compact=(loader,api,menu)==COMPACT
     name=options.prefix+'menu'+str(i)
     d=fresh(name)
     extra=['--menu',menu] if menu else []
@@ -82,6 +92,5 @@ if __name__=='__main__':
     if options.kind!='clients':
         run('servers',server,options.jobs,[*itertools.product(loaders,apis),('0.19.2',apis[0])])
     if options.kind!='servers':
-        clients=itertools.product(loaders,apis,menus) if options.full else (
-            (loaders[i],apis[i//2],menus[i]) for i in range(4))
+        clients=itertools.product(loaders,apis,menus) if options.full else QUICK
         run('clients',client,options.jobs,enumerate(clients))

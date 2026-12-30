@@ -68,10 +68,7 @@ def run(o):
     with Instance(name, 'server', *flags, port=o.port).ready() as s, \
             Instance(ear.name, 'client', *flags, '--connect', '--directional', port=o.port) as c:
         c.ready()
-        for _ in range(3):
-            if 'AnnouncementScreen' not in c.do('screen'):
-                break
-            c.do('wait 7', 'click 320 292', 'wait .5')
+        c.continue_pack_announcements()
         c.ready(True)
         try:
             result['packMods'] = len(list((ear/'mods').glob('*.jar'))) - 2

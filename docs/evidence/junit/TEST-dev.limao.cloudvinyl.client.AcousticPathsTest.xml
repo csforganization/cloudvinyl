@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.AcousticPathsTest" tests="26" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:45:59.563Z" time="0.121">
+<testsuite name="dev.limao.cloudvinyl.client.AcousticPathsTest" tests="26" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:26:51.506Z" time="0.143">
   <properties />
-  <testcase name="hardBudgetDefersWorkAndNeverPublishesAHalfTracedPath()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.004" />
-  <testcase name="androidDetectionForGraphicsAndNativeLibrariesIsIndependentOfCpuArchitecture()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.002" />
-  <testcase name="stationarySevenVoicesShareTheSurveyWithNoReadsBetweenUpdates()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.003" />
-  <testcase name="changedBlocksTriggerEarlyRefreshAndDisablingStopsTracing()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.002" />
+  <testcase name="hardBudgetDefersWorkAndNeverPublishesAHalfTracedPath()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.008" />
+  <testcase name="androidDetectionForGraphicsAndNativeLibrariesIsIndependentOfCpuArchitecture()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
+  <testcase name="stationarySevenVoicesShareTheSurveyWithNoReadsBetweenUpdates()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.004" />
+  <testcase name="changedBlocksTriggerEarlyRefreshAndDisablingStopsTracing()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
   <testcase name="doorOpenPanelAndSolidWallHaveThreeDistinctTransmissions()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.0" />
-  <testcase name="lateBandIsBoundedAndNeverCarriesOverFromAnEarlierSurvey()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.002" />
+  <testcase name="lateBandIsBoundedAndNeverCarriesOverFromAnEarlierSurvey()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
   <testcase name="aHalfSlabAndSixBlocksOfAirDoNotCountAsSevenSolidBlocks()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.0" />
-  <testcase name="wallIsAppliedFromTheFirstSampleAndRestoresWithoutRestarting()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.028" />
-  <testcase name="aWalkThroughTheSameHallRetainsItsMaterialResponseDuringDiffuseSweeps()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.012" />
-  <testcase name="sevenSimultaneousStartsAreFilteredBeforeTheFirstTwoFullTracesFinish()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
-  <testcase name="theWallReducesBassAndAttenuatesHighFrequenciesMore()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.006" />
+  <testcase name="wallIsAppliedFromTheFirstSampleAndRestoresWithoutRestarting()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.03" />
+  <testcase name="aWalkThroughTheSameHallRetainsItsMaterialResponseDuringDiffuseSweeps()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.016" />
+  <testcase name="sevenSimultaneousStartsAreFilteredBeforeTheFirstTwoFullTracesFinish()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.002" />
+  <testcase name="theWallReducesBassAndAttenuatesHighFrequenciesMore()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.007" />
   <testcase name="finiteReflectorNeedsBothClearLegsAndAPhysicalBouncePoint()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
-  <testcase name="sealedPartitionsKeepAttenuatingAfterThreeBlocksWithNoWetLeak()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
-  <testcase name="doorOnEitherSideBendsTheSoundTowardAnActualOpening()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.0" />
+  <testcase name="sealedPartitionsKeepAttenuatingAfterThreeBlocksWithNoWetLeak()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.002" />
+  <testcase name="doorOnEitherSideBendsTheSoundTowardAnActualOpening()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
   <testcase name="ceilingPathClearsTheFarEdgeOfTheBarrierAndHasThePredictedDelay()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
   <testcase name="smallMovementsAlongAnEaveDoNotToggleTheRoomAndStoppingCommitsTheNewSpace()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.002" />
   <testcase name="negativeCoordinatesAndCornerTiesNeverHitAnAdjacentVoxel()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
   <testcase name="aDoorChangeWhileDiffusePathsAreInFlightNeverReusesTheOldOpening()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
   <testcase name="cornerCanBeReachedButASecondBarrierInvalidatesThePath()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
-  <testcase name="sprintingPastSevenEmittersKeepsTheRoomButTeleportingDropsTheOldSweep()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.008" />
+  <testcase name="sprintingPastSevenEmittersKeepsTheRoomButTeleportingDropsTheOldSweep()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.007" />
   <testcase name="openDoorStillHasAnEdgeAndSlabsHaveAFreeHalf()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
-  <testcase name="sevenDistantEmittersMakeProgressUnderContinuousMovementAndUpdates()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.032" />
+  <testcase name="sevenDistantEmittersMakeProgressUnderContinuousMovementAndUpdates()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.033" />
   <testcase name="unknownCellsDoNotMakeAReflectingOrMufflingWall()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
-  <testcase name="crossingACellBeforeTheNextSurveyDoesNotMoveTheWallOrFloor()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
-  <testcase name="sharedThreeBounceFieldLosesEnergyAtOpeningsAndSoftWalls()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.002" />
+  <testcase name="crossingACellBeforeTheNextSurveyDoesNotMoveTheWallOrFloor()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.002" />
+  <testcase name="sharedThreeBounceFieldLosesEnergyAtOpeningsAndSoftWalls()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
   <testcase name="anUnobservedChangeDoesNotInvalidateCachedRays()" classname="dev.limao.cloudvinyl.client.AcousticPathsTest" time="0.001" />
   <system-out />
   <system-err />

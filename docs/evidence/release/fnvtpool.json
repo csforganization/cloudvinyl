@@ -1,7 +1,7 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
-  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
   "checks": [
     "analytic: far water, plain and stained glass, close glass and water, half pane, multiple layers, wall and recovery",
     "layered: far water, plain and stained glass, close glass and water, half pane, multiple layers, wall and recovery"
@@ -9,9 +9,9 @@
   "views": {
     "dry": {
       "analytic": {
-        "red": 73.12,
-        "upper": 73.65,
-        "lower": 61.53,
+        "red": 73.09,
+        "upper": 74.47,
+        "lower": 61.48,
         "background": [
           14.98,
           15.0,
@@ -31,31 +31,31 @@
     },
     "pond": {
       "analytic": {
-        "red": 73.03,
-        "upper": 71.64,
-        "lower": 61.87,
+        "red": 73.07,
+        "upper": 72.76,
+        "lower": 61.65,
         "background": [
-          5.11,
-          7.63,
-          12.8
+          5.15,
+          7.66,
+          12.85
         ]
       },
       "layered": {
-        "red": 54.74,
-        "upper": 48.52,
+        "red": 54.76,
+        "upper": 48.57,
         "lower": 38.48,
         "background": [
-          5.11,
-          7.63,
-          12.8
+          5.15,
+          7.66,
+          12.85
         ]
       }
     },
     "window": {
       "analytic": {
-        "red": 72.92,
-        "upper": 71.54,
-        "lower": 62.01,
+        "red": 72.96,
+        "upper": 71.26,
+        "lower": 61.98,
         "background": [
           14.69,
           15.03,
@@ -75,9 +75,9 @@
     },
     "stained": {
       "analytic": {
-        "red": 72.94,
-        "upper": 73.38,
-        "lower": 61.77,
+        "red": 72.9,
+        "upper": 71.86,
+        "lower": 61.99,
         "background": [
           10.86,
           12.85,
@@ -97,9 +97,9 @@
     },
     "front": {
       "analytic": {
-        "red": 41.05,
-        "upper": 41.74,
-        "lower": 33.99,
+        "red": 40.92,
+        "upper": 40.9,
+        "lower": 34.21,
         "background": [
           10.84,
           12.86,
@@ -119,67 +119,67 @@
     },
     "both": {
       "analytic": {
-        "red": 41.17,
-        "upper": 40.91,
-        "lower": 34.08,
+        "red": 41.06,
+        "upper": 41.74,
+        "lower": 34.01,
         "background": [
-          5.26,
-          8.83,
-          12.22
+          5.24,
+          8.76,
+          12.2
         ]
       },
       "layered": {
-        "red": 32.26,
-        "upper": 28.29,
-        "lower": 22.53,
+        "red": 32.24,
+        "upper": 28.26,
+        "lower": 22.54,
         "background": [
-          5.26,
-          8.83,
-          12.22
+          5.24,
+          8.76,
+          12.2
         ]
       }
     },
     "edge": {
       "analytic": {
-        "red": 64.36,
-        "upper": 39.93,
-        "lower": 61.93,
+        "red": 64.62,
+        "upper": 41.5,
+        "lower": 61.48,
         "background": [
-          5.22,
-          7.98,
-          12.7
+          5.21,
+          8.03,
+          12.73
         ]
       },
       "layered": {
-        "red": 48.72,
-        "upper": 28.25,
-        "lower": 38.48,
+        "red": 48.73,
+        "upper": 28.26,
+        "lower": 38.49,
         "background": [
-          5.22,
-          7.98,
-          12.7
+          5.21,
+          8.03,
+          12.73
         ]
       }
     },
     "waterfront": {
       "analytic": {
-        "red": 41.03,
-        "upper": 40.64,
-        "lower": 34.37,
+        "red": 40.97,
+        "upper": 40.7,
+        "lower": 34.04,
         "background": [
-          3.13,
-          6.13,
-          11.73
+          3.11,
+          6.09,
+          11.55
         ]
       },
       "layered": {
-        "red": 32.58,
-        "upper": 28.52,
-        "lower": 22.86,
+        "red": 32.43,
+        "upper": 28.49,
+        "lower": 22.82,
         "background": [
-          3.13,
-          6.13,
-          11.73
+          3.11,
+          6.09,
+          11.55
         ]
       }
     },
@@ -207,9 +207,9 @@
     },
     "restored": {
       "analytic": {
-        "red": 73.12,
-        "upper": 73.87,
-        "lower": 61.53,
+        "red": 72.91,
+        "upper": 72.38,
+        "lower": 61.92,
         "background": [
           14.98,
           15.0,
@@ -230,7 +230,7 @@
   },
   "backend": {
     "api": "Vulkan",
-    "driver": "1.4.357 NVIDIA 620.73.04"
+    "driver": "1.4.357 NVIDIA 620.85.02"
   },
   "mods": {},
   "improvedTransparency": true,

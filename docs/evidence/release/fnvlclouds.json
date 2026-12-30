@@ -1,11 +1,11 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
-  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
   "expectAttenuation": false,
   "backend": {
     "api": "Vulkan",
-    "driver": "1.4.357 NVIDIA 620.73.04"
+    "driver": "1.4.357 NVIDIA 620.85.02"
   },
   "requests": {
     "/api/v3/song/detail": 1,
@@ -30,9 +30,9 @@
         ],
         "channel": "R",
         "samples": 1350,
-        "clearGain": 95.159,
-        "gain": 95.484,
-        "ratio": 1.0034
+        "clearGain": 95.536,
+        "gain": 95.844,
+        "ratio": 1.0032
       },
       "clearSide": {
         "x": [
@@ -41,9 +41,9 @@
         ],
         "channel": "R",
         "samples": 675,
-        "clearGain": 40.526,
-        "gain": 40.83,
-        "ratio": 1.0075
+        "clearGain": 40.55,
+        "gain": 41.126,
+        "ratio": 1.0142
       },
       "cloudSide": {
         "x": [
@@ -52,9 +52,9 @@
         ],
         "channel": "R",
         "samples": 675,
-        "clearGain": 95.181,
-        "gain": 95.834,
-        "ratio": 1.0069
+        "clearGain": 95.576,
+        "gain": 95.521,
+        "ratio": 0.9994
       }
     },
     "layered": {

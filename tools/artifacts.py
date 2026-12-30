@@ -6,6 +6,13 @@ from tempfile import NamedTemporaryFile
 from zipfile import ZipFile
 ROOT=Path(__file__).resolve().parents[1]
 VERSION=next(v.split('=',1)[1] for v in (ROOT/'gradle.properties').read_text().splitlines() if v.startswith('version='))
+# Pinned inputs for the 1.0.4 to 1.0.5 rolling-upgrade test.
+PREVIOUS_RELEASE = {
+    'client': '2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2',
+    'server': '315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0',
+}
+
+
 def artifact(side):
     return ROOT/side/'build/libs'/f'CloudVinyl-{side.capitalize()}-{VERSION}.jar'
 JAR=artifact('client')

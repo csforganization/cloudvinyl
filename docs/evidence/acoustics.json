@@ -1,0 +1,835 @@
+{
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
+  "samples": {
+    "low-fixed": {
+      "audio": {
+        "peak": 8019,
+        "sha256": "ee3a8e73e95bad0eb551410860138f4a0e7e418aa0e958c55071796a36f340e5",
+        "lateEnergy": 190370
+      },
+      "room": {
+        "space": "CLIFF",
+        "wet": 0.16320854,
+        "decaySec": 0.81057,
+        "cutoffHz": 4725.1367,
+        "toneHz": 7830.8403,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 25.930948,
+          "c": 27.67832,
+          "d": 43.12589,
+          "e": 73.18504,
+          "pre": 14.429251,
+          "g1": 0.577225,
+          "g2": 0.52593243,
+          "g3": -0.52168775,
+          "g4": 0.23149125,
+          "g5": -0.23149125,
+          "tail": 0.58507794
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "settings": {
+        "preset": "CUSTOM",
+        "rays": 24,
+        "bounces": 3,
+        "range": 50,
+        "adaptation": 0,
+        "occlusion": 100,
+        "diffraction": 100,
+        "reflections": 100,
+        "decay": 100
+      }
+    },
+    "low-adaptive": {
+      "audio": {
+        "peak": 8019,
+        "sha256": "10667f2adaa2469d829647295b1483f2223325be89fa231a894b54a854b6d96b",
+        "lateEnergy": 7862
+      },
+      "room": {
+        "space": "CLIFF",
+        "wet": 0.12379204,
+        "decaySec": 0.45219728,
+        "cutoffHz": 4725.1367,
+        "toneHz": 7830.8403,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 25.930948,
+          "c": 27.67832,
+          "d": 43.12589,
+          "e": 73.18504,
+          "pre": 13.262132,
+          "g1": 0.577225,
+          "g2": 0.52593243,
+          "g3": -0.52168775,
+          "g4": 0.23149125,
+          "g5": -0.23149125,
+          "tail": 0.63523334
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "settings": {
+        "preset": "CUSTOM",
+        "rays": 24,
+        "bounces": 3,
+        "range": 50,
+        "adaptation": 65,
+        "occlusion": 100,
+        "diffraction": 100,
+        "reflections": 100,
+        "decay": 100
+      }
+    },
+    "high-fixed": {
+      "audio": {
+        "peak": 8019,
+        "sha256": "319b11cb2b4be271bf61d1c27c7b67d31c95b7efa4e20638bfbede8250047b14",
+        "lateEnergy": 192964
+      },
+      "room": {
+        "space": "CLIFF",
+        "wet": 0.16320854,
+        "decaySec": 0.81057,
+        "cutoffHz": 4610.548,
+        "toneHz": 7640.9355,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 25.930948,
+          "c": 27.67832,
+          "d": 43.12589,
+          "e": 83.06718,
+          "pre": 14.429251,
+          "g1": 0.577225,
+          "g2": 0.52593243,
+          "g3": -0.52168775,
+          "g4": 0.23149125,
+          "g5": -0.24367501,
+          "tail": 0.5937984
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "settings": {
+        "preset": "CUSTOM",
+        "rays": 24,
+        "bounces": 3,
+        "range": 50,
+        "adaptation": 0,
+        "occlusion": 100,
+        "diffraction": 100,
+        "reflections": 100,
+        "decay": 100
+      }
+    },
+    "high-adaptive": {
+      "audio": {
+        "peak": 8019,
+        "sha256": "cc4bea1c690114cd609f369c79b854e6465699f92e3c46b5c0b472aae4ba210d",
+        "lateEnergy": 5530202
+      },
+      "room": {
+        "space": "CLIFF",
+        "wet": 0.19558218,
+        "decaySec": 1.2786336,
+        "cutoffHz": 4610.548,
+        "toneHz": 7640.9355,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 25.930948,
+          "c": 27.67832,
+          "d": 43.12589,
+          "e": 83.06718,
+          "pre": 19.278986,
+          "g1": 0.577225,
+          "g2": 0.52593243,
+          "g3": -0.52168775,
+          "g4": 0.23149125,
+          "g5": -0.24367501,
+          "tail": 1.1344723
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "settings": {
+        "preset": "CUSTOM",
+        "rays": 24,
+        "bounces": 3,
+        "range": 50,
+        "adaptation": 65,
+        "occlusion": 100,
+        "diffraction": 100,
+        "reflections": 100,
+        "decay": 100
+      }
+    },
+    "alley-fixed": {
+      "audio": {
+        "peak": 8019,
+        "sha256": "71c05a83ddbc9d9558e234783f1bb151e2c3a515e2ea2a30727e07722e3ba4b8",
+        "lateEnergy": 39704
+      },
+      "room": {
+        "space": "CLIFF",
+        "wet": 0.13778327,
+        "decaySec": 0.66476625,
+        "cutoffHz": 4686.3433,
+        "toneHz": 7766.549,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 27.67832,
+          "c": 68.519325,
+          "d": 75.27504,
+          "e": 92.15473,
+          "pre": 20.84225,
+          "g1": 0.577225,
+          "g2": 0.52168775,
+          "g3": -0.24367501,
+          "g4": 0.23149125,
+          "g5": -0.23149125,
+          "tail": 0.44534877
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "settings": {
+        "preset": "CUSTOM",
+        "rays": 24,
+        "bounces": 3,
+        "range": 50,
+        "adaptation": 0,
+        "occlusion": 100,
+        "diffraction": 100,
+        "reflections": 100,
+        "decay": 100
+      }
+    },
+    "alley-adaptive": {
+      "audio": {
+        "peak": 8019,
+        "sha256": "05169001504da6d3439c706c948e588f1b7853faff736b564d43378226da5b06",
+        "lateEnergy": 30526
+      },
+      "room": {
+        "space": "CLIFF",
+        "wet": 0.12350005,
+        "decaySec": 0.5505257,
+        "cutoffHz": 4686.3433,
+        "toneHz": 7766.549,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 27.67832,
+          "c": 68.519325,
+          "d": 75.27504,
+          "e": 92.15473,
+          "pre": 20.419891,
+          "g1": 0.577225,
+          "g2": 0.52168775,
+          "g3": -0.24367501,
+          "g4": 0.23149125,
+          "g5": -0.23149125,
+          "tail": 0.73427314
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "settings": {
+        "preset": "CUSTOM",
+        "rays": 24,
+        "bounces": 3,
+        "range": 50,
+        "adaptation": 65,
+        "occlusion": 100,
+        "diffraction": 100,
+        "reflections": 100,
+        "decay": 100
+      }
+    },
+    "shelter-fixed": {
+      "audio": {
+        "peak": 8019,
+        "sha256": "89256f5a98c21b0031d7deb7ad09d2b4eab6ee55033571010bf16221f2d1933e",
+        "lateEnergy": 0
+      },
+      "room": {
+        "space": "CLIFF",
+        "wet": 0.08298457,
+        "decaySec": 0.3039791,
+        "cutoffHz": 4692.8755,
+        "toneHz": 7777.3745,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 13.653825,
+          "c": 29.67614,
+          "d": 31.142738,
+          "e": 49.427174,
+          "pre": 73.15,
+          "g1": 0.577225,
+          "g2": 0.47957394,
+          "g3": -0.23149125,
+          "g4": 0.24367501,
+          "g5": -0.24367501,
+          "tail": 0.078023314
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "settings": {
+        "preset": "CUSTOM",
+        "rays": 24,
+        "bounces": 3,
+        "range": 50,
+        "adaptation": 0,
+        "occlusion": 100,
+        "diffraction": 100,
+        "reflections": 100,
+        "decay": 100
+      }
+    },
+    "shelter-adaptive": {
+      "audio": {
+        "peak": 8019,
+        "sha256": "e3142b329b631738b924a57d6ae5b0d2049848ebc29091e22769711747be664c",
+        "lateEnergy": 49588
+      },
+      "room": {
+        "space": "CLIFF",
+        "wet": 0.13626929,
+        "decaySec": 0.5047025,
+        "cutoffHz": 4692.8755,
+        "toneHz": 7777.3745,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2,
+          "b": 13.653825,
+          "c": 29.67614,
+          "d": 31.142738,
+          "e": 49.427174,
+          "pre": 37.806,
+          "g1": 0.577225,
+          "g2": 0.47957394,
+          "g3": -0.23149125,
+          "g4": 0.24367501,
+          "g5": -0.24367501,
+          "tail": 0.8777497
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "settings": {
+        "preset": "CUSTOM",
+        "rays": 24,
+        "bounces": 3,
+        "range": 50,
+        "adaptation": 65,
+        "occlusion": 100,
+        "diffraction": 100,
+        "reflections": 100,
+        "decay": 100
+      }
+    }
+  },
+  "timings": {
+    "1": {
+      "ECO": [
+        {
+          "ticks": 51,
+          "meanUs": 95.246,
+          "p95Us": 160.525,
+          "p99Us": 1304.8,
+          "maxUs": 2155.849,
+          "idle": 20,
+          "maxReads": 460,
+          "sumReads": 5302,
+          "deferred": 0,
+          "sources": 19,
+          "fields": 6,
+          "maxTickGapMs": 107
+        },
+        {
+          "ticks": 51,
+          "meanUs": 40.235,
+          "p95Us": 123.139,
+          "p99Us": 302.302,
+          "maxUs": 452.947,
+          "idle": 22,
+          "maxReads": 474,
+          "sumReads": 5142,
+          "deferred": 1,
+          "sources": 15,
+          "fields": 6,
+          "maxTickGapMs": 132
+        },
+        {
+          "ticks": 51,
+          "meanUs": 36.718,
+          "p95Us": 99.076,
+          "p99Us": 230.386,
+          "maxUs": 345.786,
+          "idle": 22,
+          "maxReads": 460,
+          "sumReads": 5331,
+          "deferred": 1,
+          "sources": 17,
+          "fields": 6,
+          "maxTickGapMs": 79
+        }
+      ],
+      "LOW": [
+        {
+          "ticks": 51,
+          "meanUs": 83.803,
+          "p95Us": 195.702,
+          "p99Us": 862.721,
+          "maxUs": 1276.328,
+          "idle": 22,
+          "maxReads": 622,
+          "sumReads": 6489,
+          "deferred": 2,
+          "sources": 17,
+          "fields": 5,
+          "maxTickGapMs": 76
+        },
+        {
+          "ticks": 52,
+          "meanUs": 36.173,
+          "p95Us": 110.172,
+          "p99Us": 119.779,
+          "maxUs": 120.265,
+          "idle": 24,
+          "maxReads": 542,
+          "sumReads": 6315,
+          "deferred": 0,
+          "sources": 15,
+          "fields": 6,
+          "maxTickGapMs": 88
+        },
+        {
+          "ticks": 49,
+          "meanUs": 33.391,
+          "p95Us": 98.521,
+          "p99Us": 114.267,
+          "maxUs": 118.856,
+          "idle": 17,
+          "maxReads": 457,
+          "sumReads": 6671,
+          "deferred": 0,
+          "sources": 16,
+          "fields": 6,
+          "maxTickGapMs": 134
+        }
+      ],
+      "MEDIUM": [
+        {
+          "ticks": 53,
+          "meanUs": 50.003,
+          "p95Us": 145.899,
+          "p99Us": 163.444,
+          "maxUs": 172.429,
+          "idle": 17,
+          "maxReads": 647,
+          "sumReads": 10345,
+          "deferred": 0,
+          "sources": 14,
+          "fields": 4,
+          "maxTickGapMs": 183
+        },
+        {
+          "ticks": 51,
+          "meanUs": 101.878,
+          "p95Us": 142.169,
+          "p99Us": 1534.967,
+          "maxUs": 2915.645,
+          "idle": 19,
+          "maxReads": 738,
+          "sumReads": 9497,
+          "deferred": 1,
+          "sources": 16,
+          "fields": 3,
+          "maxTickGapMs": 139
+        },
+        {
+          "ticks": 51,
+          "meanUs": 44.459,
+          "p95Us": 109.722,
+          "p99Us": 319.726,
+          "maxUs": 527.08,
+          "idle": 18,
+          "maxReads": 738,
+          "sumReads": 9203,
+          "deferred": 1,
+          "sources": 16,
+          "fields": 3,
+          "maxTickGapMs": 79
+        }
+      ],
+      "HIGH": [
+        {
+          "ticks": 51,
+          "meanUs": 61.672,
+          "p95Us": 195.579,
+          "p99Us": 394.639,
+          "maxUs": 562.784,
+          "idle": 20,
+          "maxReads": 925,
+          "sumReads": 11402,
+          "deferred": 1,
+          "sources": 16,
+          "fields": 3,
+          "maxTickGapMs": 124
+        },
+        {
+          "ticks": 51,
+          "meanUs": 63.083,
+          "p95Us": 126.862,
+          "p99Us": 375.999,
+          "maxUs": 381.741,
+          "idle": 17,
+          "maxReads": 924,
+          "sumReads": 12811,
+          "deferred": 2,
+          "sources": 18,
+          "fields": 3,
+          "maxTickGapMs": 92
+        },
+        {
+          "ticks": 52,
+          "meanUs": 40.447,
+          "p95Us": 99.127,
+          "p99Us": 112.129,
+          "maxUs": 114.611,
+          "idle": 15,
+          "maxReads": 924,
+          "sumReads": 13541,
+          "deferred": 0,
+          "sources": 15,
+          "fields": 4,
+          "maxTickGapMs": 63
+        }
+      ],
+      "ULTRA": [
+        {
+          "ticks": 50,
+          "meanUs": 80.991,
+          "p95Us": 189.729,
+          "p99Us": 573.923,
+          "maxUs": 832.57,
+          "idle": 19,
+          "maxReads": 1326,
+          "sumReads": 19871,
+          "deferred": 1,
+          "sources": 17,
+          "fields": 3,
+          "maxTickGapMs": 84
+        },
+        {
+          "ticks": 51,
+          "meanUs": 55.896,
+          "p95Us": 159.541,
+          "p99Us": 188.29,
+          "maxUs": 195.928,
+          "idle": 22,
+          "maxReads": 1326,
+          "sumReads": 18444,
+          "deferred": 0,
+          "sources": 15,
+          "fields": 3,
+          "maxTickGapMs": 108
+        },
+        {
+          "ticks": 51,
+          "meanUs": 44.543,
+          "p95Us": 110.178,
+          "p99Us": 143.345,
+          "maxUs": 160.642,
+          "idle": 20,
+          "maxReads": 1255,
+          "sumReads": 19751,
+          "deferred": 0,
+          "sources": 17,
+          "fields": 3,
+          "maxTickGapMs": 98
+        }
+      ]
+    },
+    "7": {
+      "ECO": [
+        {
+          "ticks": 51,
+          "meanUs": 63.446,
+          "p95Us": 130.205,
+          "p99Us": 155.774,
+          "maxUs": 157.694,
+          "idle": 4,
+          "maxReads": 534,
+          "sumReads": 13107,
+          "deferred": 0,
+          "sources": 92,
+          "fields": 6,
+          "maxTickGapMs": 94
+        },
+        {
+          "ticks": 52,
+          "meanUs": 45.885,
+          "p95Us": 76.959,
+          "p99Us": 89.621,
+          "maxUs": 99.287,
+          "idle": 4,
+          "maxReads": 568,
+          "sumReads": 12449,
+          "deferred": 0,
+          "sources": 87,
+          "fields": 5,
+          "maxTickGapMs": 125
+        },
+        {
+          "ticks": 53,
+          "meanUs": 51.585,
+          "p95Us": 83.672,
+          "p99Us": 96.937,
+          "maxUs": 105.174,
+          "idle": 1,
+          "maxReads": 530,
+          "sumReads": 14061,
+          "deferred": 0,
+          "sources": 99,
+          "fields": 6,
+          "maxTickGapMs": 110
+        }
+      ],
+      "LOW": [
+        {
+          "ticks": 50,
+          "meanUs": 112.507,
+          "p95Us": 136.827,
+          "p99Us": 1276.629,
+          "maxUs": 1501.219,
+          "idle": 2,
+          "maxReads": 685,
+          "sumReads": 16129,
+          "deferred": 2,
+          "sources": 87,
+          "fields": 6,
+          "maxTickGapMs": 93
+        },
+        {
+          "ticks": 51,
+          "meanUs": 54.446,
+          "p95Us": 84.339,
+          "p99Us": 87.808,
+          "maxUs": 89.884,
+          "idle": 2,
+          "maxReads": 654,
+          "sumReads": 16394,
+          "deferred": 0,
+          "sources": 90,
+          "fields": 6,
+          "maxTickGapMs": 92
+        },
+        {
+          "ticks": 52,
+          "meanUs": 86.496,
+          "p95Us": 89.134,
+          "p99Us": 1071.908,
+          "maxUs": 1959.013,
+          "idle": 9,
+          "maxReads": 650,
+          "sumReads": 14621,
+          "deferred": 1,
+          "sources": 81,
+          "fields": 5,
+          "maxTickGapMs": 199
+        }
+      ],
+      "MEDIUM": [
+        {
+          "ticks": 52,
+          "meanUs": 63.644,
+          "p95Us": 92.989,
+          "p99Us": 127.023,
+          "maxUs": 154.364,
+          "idle": 1,
+          "maxReads": 800,
+          "sumReads": 18663,
+          "deferred": 0,
+          "sources": 87,
+          "fields": 4,
+          "maxTickGapMs": 75
+        },
+        {
+          "ticks": 51,
+          "meanUs": 85.477,
+          "p95Us": 160.417,
+          "p99Us": 573.965,
+          "maxUs": 669.662,
+          "idle": 1,
+          "maxReads": 888,
+          "sumReads": 18328,
+          "deferred": 2,
+          "sources": 89,
+          "fields": 4,
+          "maxTickGapMs": 100
+        },
+        {
+          "ticks": 52,
+          "meanUs": 59.604,
+          "p95Us": 101.749,
+          "p99Us": 141.854,
+          "maxUs": 182.407,
+          "idle": 2,
+          "maxReads": 858,
+          "sumReads": 18688,
+          "deferred": 0,
+          "sources": 92,
+          "fields": 3,
+          "maxTickGapMs": 110
+        }
+      ],
+      "HIGH": [
+        {
+          "ticks": 52,
+          "meanUs": 80.838,
+          "p95Us": 106.028,
+          "p99Us": 452.41,
+          "maxUs": 607.283,
+          "idle": 3,
+          "maxReads": 1041,
+          "sumReads": 20372,
+          "deferred": 1,
+          "sources": 93,
+          "fields": 3,
+          "maxTickGapMs": 88
+        },
+        {
+          "ticks": 51,
+          "meanUs": 66.546,
+          "p95Us": 104.038,
+          "p99Us": 117.249,
+          "maxUs": 125.707,
+          "idle": 1,
+          "maxReads": 1033,
+          "sumReads": 21529,
+          "deferred": 0,
+          "sources": 92,
+          "fields": 3,
+          "maxTickGapMs": 106
+        },
+        {
+          "ticks": 52,
+          "meanUs": 61.732,
+          "p95Us": 106.755,
+          "p99Us": 114.338,
+          "maxUs": 120.279,
+          "idle": 2,
+          "maxReads": 1029,
+          "sumReads": 20449,
+          "deferred": 0,
+          "sources": 90,
+          "fields": 3,
+          "maxTickGapMs": 196
+        }
+      ],
+      "ULTRA": [
+        {
+          "ticks": 52,
+          "meanUs": 74.552,
+          "p95Us": 133.204,
+          "p99Us": 151.767,
+          "maxUs": 166.063,
+          "idle": 0,
+          "maxReads": 1442,
+          "sumReads": 31180,
+          "deferred": 0,
+          "sources": 93,
+          "fields": 4,
+          "maxTickGapMs": 87
+        },
+        {
+          "ticks": 50,
+          "meanUs": 128.743,
+          "p95Us": 128.575,
+          "p99Us": 1554.488,
+          "maxUs": 2281.289,
+          "idle": 3,
+          "maxReads": 1382,
+          "sumReads": 29552,
+          "deferred": 2,
+          "sources": 80,
+          "fields": 4,
+          "maxTickGapMs": 123
+        },
+        {
+          "ticks": 51,
+          "meanUs": 64.11,
+          "p95Us": 125.24,
+          "p99Us": 142.714,
+          "maxUs": 157.847,
+          "idle": 6,
+          "maxReads": 1213,
+          "sumReads": 26703,
+          "deferred": 0,
+          "sources": 89,
+          "fields": 3,
+          "maxTickGapMs": 149
+        }
+      ]
+    }
+  },
+  "method": "Vanilla stereo OpenAL, 48 kHz. Same noise tap. Late energy from 250 to 750 ms after onset. Three runs per sampling preset and source count with the same listener movement.",
+  "environment": {
+    "system": "Linux x86_64",
+    "cpu": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+    "jvm": [
+      "-Xmx2304M",
+      "-XX:ActiveProcessorCount=4"
+    ],
+    "graphics": "Vulkan"
+  },
+  "profiles": {
+    "ECO": [
+      12,
+      1,
+      24
+    ],
+    "LOW": [
+      12,
+      2,
+      36
+    ],
+    "MEDIUM": [
+      24,
+      3,
+      50
+    ],
+    "HIGH": [
+      36,
+      3,
+      56
+    ],
+    "ULTRA": [
+      48,
+      4,
+      64
+    ]
+  },
+  "result": "pass"
+}

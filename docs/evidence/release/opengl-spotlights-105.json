@@ -1,0 +1,144 @@
+{
+  "version": "1.0.5+mc26.2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
+  "environment": "Linux x86_64, Minecraft 26.2, Fabric Loader 0.20.1, Fabric API 0.161.2+26.2, 1280 × 800, isolated Xvfb and dedicated loopback server, synthetic test audio",
+  "notes": [
+    "逐轮读取游戏日志中的图形设备和驱动，核对正式版双端 JAR、测试模组、回环音源请求、原始 JSON 和每张实机截图。",
+    "四个统计值分别为最小值、中位数、P95、最大值。截图集摘要按文件名升序排列，每行由不含扩展名的文件名、空格、SHA-256 和换行组成，再计算 SHA-256。",
+    "根据两块海晶灯在同一帧中的位置推算灯心，测量灯罩轮廓之外到第一处强光的距离下界。间隙超过 20 像素视为脱离。",
+    "地面投影主要检查中心 280 × 165 区域。扩大范围后另查 580 × 430 俯视和 580 × 328 侧视区域，排除洞口和邻近像素，以 3 × 3 中值检查平面和开洞两组的强度跳变，以及洞外强度差的绝对值。内圈间隙洞只测试石砖俯视。",
+    "OpenGL 使用 Mesa llvmpipe 软件渲染，无法据此推断显卡性能。北、东朝向测试体积散射，南、西、上、下朝向测试分层雾光。地板灯隔着保留原版碰撞、使用空白测试纹理的玻璃观测。地面投影覆盖蓝色运动地胶和石砖，未启用外部光影。",
+    "完整保留原始截图。横移时有一张图的右侧海晶灯被画面边缘切掉，使用同一帧内左侧和上方的海晶灯定位，并核实右侧可见的部分。另在 107 帧中将该方法与左右标记法交叉核对，灯心位置差的中位数为 0.461 像素，最大为 9.439 像素。光束脱离阈值保持 20 像素。",
+    "发布前候选包测试中，自然生成的小猪曾经过侧视画面左下角。正式包在布灯前清理隔离测试世界的初始生物，汇总只计入正式包采集的 54 张地面截图。"
+  ],
+  "officiallyPassedScreenshots": 321,
+  "offlineSupplementScreenshots": 0,
+  "totalScreenshots": 321,
+  "runs": {
+    "fglanchor.json": {
+      "jsonSha256": "3d17f85c2a5b8ac242d88d90f081ae705913c2c8b13d08e0d9d7953f4c9ae00b",
+      "screenshots": 147,
+      "screenshotSetSha256": "4e67247947391527587a03ee3501b1c02c1b21fdd215c1e62bcdcbc9088b2b33",
+      "graphicsDevice": "llvmpipe (LLVM 23.1.7, 256 bits) (Mesa)",
+      "backend": {
+        "api": "OpenGL",
+        "driver": "4.6 (Core Profile) Mesa 26.3.3-arch3.1"
+      },
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "alignment": {
+        "cases": [
+          "both",
+          "bobOnly",
+          "danceOnly",
+          "sprint",
+          "sprintControl"
+        ],
+        "detached": 0,
+        "gapPx": [
+          0.0,
+          0.01,
+          0.04,
+          0.1
+        ],
+        "nearRatio": [
+          0.97,
+          1.01,
+          1.03,
+          1.03
+        ]
+      },
+      "status": "pass"
+    },
+    "fglcourt.json": {
+      "jsonSha256": "9fa874e37af5f85fbad50d8486e97cb9df8a62158a063501aa5933e97f4c7cbd",
+      "screenshots": 54,
+      "screenshotSetSha256": "200503020d3a70319f51102a54af861123cc9bdc75242da9a87068aed2fb1332",
+      "graphicsDevice": "llvmpipe (LLVM 23.1.7, 256 bits) (Mesa)",
+      "backend": {
+        "api": "OpenGL",
+        "driver": "4.6 (Core Profile) Mesa 26.3.3-arch3.1"
+      },
+      "mods": {
+        "ballsports-liequan": "1.0.7"
+      },
+      "improvedTransparency": false,
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "surface": {
+        "cases": 18,
+        "flatMaxEdge": 7,
+        "flatEdgesOver9": 0,
+        "outsideLossOver9": 0,
+        "outsideMeanChangeMax": 2.459,
+        "minPitDrop": 44.05,
+        "gapDrop": {
+          "bricks-gap-top-analytic": 49.46,
+          "bricks-gap-top-layered": 51.19
+        }
+      },
+      "extendedArea": {
+        "cases": 18,
+        "flatMedianEdgesOver9": 0,
+        "pitMedianEdgesOver9": 0,
+        "outsideAbsDeltaOver9": 0,
+        "maxOutsideAbsDelta": 8,
+        "pitOrIntactMedianMaxEdge": 8
+      },
+      "extended": {
+        "cases": 18,
+        "pitOrIntactMedianMaxEdge": 8,
+        "pitOrIntactMedianEdgesOver9": 0,
+        "outsideAbsDeltaOver9": 0
+      },
+      "status": "pass"
+    },
+    "fglrmounts.json": {
+      "jsonSha256": "b6c88f6dd8a8ceb0cb5b53da44519f08e5b2058b740e8e725ae71d40adf0e7ff",
+      "screenshots": 120,
+      "screenshotSetSha256": "639bc4cefd86a59e08bc6c91e92845a2e7251f49be99a84b774d70cc92dafc16",
+      "graphicsDevice": "llvmpipe (LLVM 23.1.7, 256 bits) (Mesa)",
+      "backend": {
+        "api": "OpenGL",
+        "driver": "4.6 (Core Profile) Mesa 26.3.3-arch3.1"
+      },
+      "analytic": false,
+      "requests": {
+        "/api/v3/song/detail": 1,
+        "/api/song/enhance/player/url": 1,
+        "/signal/900001": 1
+      },
+      "alignment": {
+        "cases": [
+          "south",
+          "west",
+          "down",
+          "up"
+        ],
+        "detached": 0,
+        "gapPx": [
+          0.0,
+          0.01,
+          0.0605,
+          0.12
+        ],
+        "nearRatio": [
+          0.85,
+          0.99,
+          1.04,
+          1.05
+        ]
+      },
+      "status": "pass"
+    }
+  },
+  "result": "pass"
+}

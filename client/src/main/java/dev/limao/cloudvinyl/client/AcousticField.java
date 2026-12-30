@@ -1,43 +1,50 @@
 package dev.limao.cloudvinyl.client;
 
 import static dev.limao.cloudvinyl.client.RoomSampler.*;
+import static dev.limao.cloudvinyl.client.AcousticSettings.Parameter.*;
 
 /**
  * Reverse paths are shared by every record. Each ray has a fixed low-discrepancy
- * direction and up to three surface bounces. A path that escapes through a hole
+ * direction and a bounded number of bounces. A path that escapes through a hole
  * contributes no more energy. Missing chunks contribute no observations.
  */
 final class AcousticField {
-    static final int PATHS=24, ORDER=3;
-    private static final double[] X=new double[PATHS],Y=new double[PATHS],Z=new double[PATHS];
-    static {
-        for (int i=0;i<PATHS;i++) {
-            // Interlace upper and lower hemispheres in every small batch.
-            double y=(i%2==0?1:-1)*(i/2+.5)/(PATHS/2);
-            double r=Math.sqrt(1-y*y),theta=(i+.5)*2.399963229728653;
-            X[i]=Math.cos(theta)*r;Y[i]=y;Z[i]=Math.sin(theta)*r;
-        }
-    }
+    final int paths,order,reach;
+    private final double[] dirX,dirY,dirZ;
     static final class Node {
         double x,y,z,distance;
         float energy;
     }
     private final VoxelRay ray=new VoxelRay();
-    final Node[] nodes=new Node[PATHS*ORDER];
-    private int complete,valid,hits,continued,lateFaces;
+    final Node[] nodes;
+    private int complete,valid,hits,continued,lateFaces,escapes;
     double originX,originY,originZ;
     private float pressure,span,journeys,absorbed,scattered,highs,materialWeight,lateWeight;
+    private float surviving,repeatEnergy,repeatSpan;
     // Refreshed as a unit. These values never depend on the number of boxes.
     float closure,returnEnergy,flight,absorption,roughness,hfGain,lateGain;
+    float decaySec,diffuse,confidence;
     boolean ready;
-    AcousticField() {
+    AcousticField() {this(AcousticSettings.DEFAULT);}
+    AcousticField(AcousticSettings settings) {
+        paths=settings.get(RAYS);order=settings.get(BOUNCES);reach=settings.get(RANGE);
+        dirX=new double[paths];dirY=new double[paths];dirZ=new double[paths];
+        for (int i=0;i<paths;i++) {
+            // Redistribute every resolution over both hemispheres. A prefix
+            // of the high quality set would sample only the horizon.
+            double y=(i%2==0?1:-1)*(i/2+.5)/(paths/2);
+            double r=Math.sqrt(1-y*y),theta=(i+.5)*2.399963229728653;
+            dirX[i]=Math.cos(theta)*r;dirY[i]=y;dirZ[i]=Math.sin(theta)*r;
+        }
+        nodes=new Node[paths*order];
         for (int i=0;i<nodes.length;i++) nodes[i]=new Node();
         ray.diffuse();
     }
     void start(double x,double y,double z) {
         originX=x;originY=y;originZ=z;
-        complete=valid=hits=continued=lateFaces=0;
+        complete=valid=hits=continued=lateFaces=escapes=0;
         pressure=span=journeys=absorbed=scattered=highs=materialWeight=lateWeight=0;
+        surviving=repeatEnergy=repeatSpan=0;
         ready=false;
     }
     boolean moved(double x,double y,double z) {
@@ -47,24 +54,30 @@ final class AcousticField {
         double dx=x-originX,dy=y-originY,dz=z-originZ;
         return dx*dx+dy*dy+dz*dz<=radius*radius;
     }
-    boolean done() {return complete==PATHS;}
+    boolean done() {return complete==paths;}
     void advance(Surface surface,int count) {
-        int end=Math.min(PATHS,complete+count);
+        int end=Math.min(paths,complete+count);
         while (complete<end) {
-            int index=complete,offset=index*ORDER;
+            int index=complete,offset=index*order;
             double x=originX,y=originY,z=originZ;
-            double vx=X[index],vy=Y[index],vz=Z[index];
+            double vx=dirX[index],vy=dirY[index],vz=dirZ[index];
             double distance=0;
             float energy=1;
             int steps=0,late=0;
             float sum=0,loss=0,diffusion=0,high=0,weights=0,journey=0,later=0;
-            boolean unknown=false;
-            for (int i=0;i<ORDER;i++) {
-                double range=Math.min(50,94-distance);
+            float retained=0,repeated=0;
+            boolean unknown=false,escaped=false;
+            for (int i=0;i<order;i++) {
+                double range=Math.min(reach,94-distance);
                 if (range<.05) break;
                 ray.boundaries=(index+i)%3!=0;
                 int hit=ray.cast(surface,x,y,z,x+vx*range,y+vy*range,z+vz*range,false);
-                if (hit<=0) {unknown=hit<0;break;}
+                if (hit<=0) {
+                    unknown=hit<0;
+                    // Running out of total path length is not an opening.
+                    escaped=hit==0 && range==reach;
+                    break;
+                }
                 double dx=ray.hitX-x,dy=ray.hitY-y,dz=ray.hitZ-z;
                 distance+=Math.sqrt(dx*dx+dy*dy+dz*dz);
                 // The reflected ray starts just outside the touched face.
@@ -78,8 +91,8 @@ final class AcousticField {
                 // Deterministic cosine-like scattering in the outward hemisphere.
                 // Keep the lobe stable when a stationary room is resampled.
                 if (r>0) {
-                    int j=(index*11+i*7+3)%PATHS;
-                    double nx=X[j],ny=Y[j],nz=Z[j];
+                    int j=(index*11+i*7+3)%paths;
+                    double nx=dirX[j],ny=dirY[j],nz=dirZ[j];
                     if (axis==1) nx=Math.copySign(Math.abs(nx)+.10,ray.face);
                     else if (axis==2) ny=Math.copySign(Math.abs(ny)+.10,ray.face);
                     else nz=Math.copySign(Math.abs(nz)+.10,ray.face);
@@ -103,18 +116,24 @@ final class AcousticField {
                 high+=material.hfGain*weight;
                 // Scatter already changes direction. Each reflection pays
                 // the table absorption once, not again at every mix stage.
-                energy*=material.reflection*ray.mediumHF();
+                float reflect=material.reflection*ray.mediumHF();
+                retained+=reflect;
+                energy*=reflect;
+                if (i>0) repeated+=energy;
                 sum+=energy;
                 var node=nodes[offset+i];
                 node.x=x;node.y=y;node.z=z;node.distance=distance;node.energy=energy;
                 steps++;
             }
             complete++;
-            for (int i=unknown?0:steps;i<ORDER;i++) nodes[offset+i].energy=0;
+            for (int i=unknown?0:steps;i<order;i++) nodes[offset+i].energy=0;
             if (!unknown) {
                 valid++;
+                if (escaped) escapes++;
                 if (steps>0) {
                     hits++;
+                    surviving+=retained;repeatEnergy+=repeated;
+                    repeatSpan+=distance-nodes[offset].distance;
                     continued+=steps-1;
                     pressure+=sum;absorbed+=loss;scattered+=diffusion;highs+=high;materialWeight+=weights;
                     span+=distance;journeys+=journey;
@@ -122,16 +141,30 @@ final class AcousticField {
                 }
             }
         }
-        if (done() && valid>=PATHS/2) {
-            closure=(hits+.5f*continued)/(2*valid);
-            returnEnergy=pressure/(valid*ORDER);
+        if (done() && valid>=paths/2) {
+            closure=(hits+.5f*continued)/((1+.5f*(order-1))*valid);
+            returnEnergy=pressure/(valid*order);
             int faces=Math.max(1,hits+continued);
             flight=span/faces;
             absorption=absorbed/Math.max(.0001f,materialWeight);
             roughness=scattered/Math.max(.0001f,materialWeight);
             hfGain=materialWeight==0?1:(float)Math.sqrt(Math.pow(.99,journeys/faces)*highs/materialWeight);
-            float capture=(hits+continued)/(2f*valid*ORDER);
+            float capture=(hits+continued)/(2f*valid*order);
             lateGain=lateFaces==0?0:20*(float)Math.sqrt(lateWeight/lateFaces)*capture;
+            // Estimate the free path between surfaces. The first segment
+            // starts at the ear, often very close to the floor. Only rely
+            // on it when there are too few subsequent flights to average.
+            float mean=flight;
+            if (continued>0) mean+=Math.min(1,continued/(float)valid)*(repeatSpan/continued-flight);
+            // Eyring approximation. Each mean flight takes mean/343 s.
+            // A 60 dB energy drop is 1e-6. Escaping segments retain zero,
+            // unloaded chunks and unfinished paths make no observation.
+            float survival=Math.clamp(surviving/(faces+escapes),.001f,.999f);
+            decaySec=(float)Math.clamp(Math.log(1e-6)*mean/(343*Math.log(survival)),.12,3.4);
+            // For one bounce, require confirmed hits covering more than a
+            // hemisphere. Unknown cells above a floor cannot count as a roof.
+            diffuse=order>1?repeatEnergy/(valid*(order-1)):returnEnergy*Math.max(0,2f*hits/paths-1);
+            confidence=valid/(float)paths;
             ready=true;
         }
     }

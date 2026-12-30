@@ -17,6 +17,9 @@
   "danceMotion": "FOLLOW",
   "stageOffsetMs": 0,
   "pathTracing": true,
+  "acoustics": {
+    "preset": "AUTO"
+  },
   "reverbStrength": 0.65,
   "songFilter": "OFF",
   "keepUnknown": true

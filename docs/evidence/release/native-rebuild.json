@@ -1,9 +1,9 @@
 {
   "result": "pass",
-  "version": "1.0.4+mc26.2",
-  "artifact": "CloudVinyl-Client-1.0.4+mc26.2.jar",
-  "jarSha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "method": "Each native library was cross-compiled from client/src/main/native/reverb.c with tools/build_native.py. Rebuilt bytes were compared against source-tree resources and final client JAR entries. The real JAR libraries were statically inspected. The generated Java registry and the hashes in the packaged NativeBinaries class were checked.",
+  "version": "1.0.5+mc26.2",
+  "artifact": "CloudVinyl-Client-1.0.5+mc26.2.jar",
+  "jarSha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "method": "Rebuilt all eight libraries for this release in a fresh directory with tools/build_native.py and the same isolated Clang/LLD 23.1.5 installation as the previous candidate. Inspected the libraries extracted from the release JAR and compared the complete bytes with the clean rebuild and source-tree resources. Verified the generated Java registry and each packaged registry hash.",
   "toolchain": {
     "clang": "clang version 23.1.5",
     "lld": "LLD 23.1.5 (compatible with GNU linkers)",
@@ -14,7 +14,7 @@
     "tools/build_native.py": "596c5d2c094296095653ed92648c99abd55dd387111eb48929fe9f86371be40d",
     "client/src/main/java/dev/limao/cloudvinyl/client/NativeBinaries.java": "0536a86fe0d315016ef5f00f8ba87846515381fae6982bb977e3b690e23179fb"
   },
-  "limits": "Rebuild and binary checks cover eight libraries. Runtime coverage is reported separately. macOS dylibs were checked statically only. Loading on macOS, OS policy and code signing acceptance are untested.",
+  "limits": "The two macOS libraries have rebuild and static inspection coverage only. Runtime loading, OS policy and code-signing acceptance on macOS remain untested.",
   "checks": {
     "linux-x86_64": {
       "file": "linux-x86_64.so",

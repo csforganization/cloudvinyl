@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="dev.limao.cloudvinyl.client.AcousticSettingsTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:26:51.649Z" time="0.99">
+  <properties />
+  <testcase name="allPresetsRespondToWallHeightAndRetainAnOpenSky()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.003" />
+  <testcase name="theSameRoomLabelFollowsContinuousWallHeightAndTheActualImpulseTail()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.021" />
+  <testcase name="badEntriesStayLocalAndSavedValuesAreBounded()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.027" />
+  <testcase name="shorterProbeRangeReducesWorkWithoutTruncatingTheSourcePath()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.002" />
+  <testcase name="everyCombinationOfParameterLimitsProducesStableAudioDuringLiveChanges()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.915" />
+  <testcase name="exhaustingTheTravelBudgetInALargeEnclosedChamberDoesNotRepresentAnExit()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.001" />
+  <testcase name="eachDeviceTierRespectsLauncherLimitsAndDoesNotTreatEveryArmCpuAsAPhone()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.0" />
+  <testcase name="editingAnythingIsCustomUntilAPresetIsExplicitlyChosen()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.003" />
+  <testcase name="aClosedHallRetainsItsDiffuseTailAndStillAllowsFullAdaptation()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.001" />
+  <testcase name="everyDepthFitsTheDebugPath()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.001" />
+  <testcase name="aRaisedWindowAndAnOffsetStairwellNeedThreeClearSegments()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.001" />
+  <testcase name="wallOpeningAndReflectionControlsAreIndependent()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.003" />
+  <testcase name="aFloorAloneNeverMakesExtraEchoesEvenWithHalfTheFieldUnavailable()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.001" />
+  <testcase name="largeSweepsAndLiveEditsStayWithinBudgetAndPublishOnlyCompleteFields()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.004" />
+  <testcase name="theSurveyDistinguishesRoofAndSideCoverageWithoutExtraRays()" classname="dev.limao.cloudvinyl.client.AcousticSettingsTest" time="0.002" />
+  <system-out />
+  <system-err>Dec 31, 2026 12:26:51 AM dev.limao.cloudvinyl.client.NativeReverb enable
+INFO: 云胶唱片 · 环境混响自检通过，使用 AVX2
+</system-err>
+</testsuite>

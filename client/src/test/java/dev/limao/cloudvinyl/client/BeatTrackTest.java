@@ -28,9 +28,8 @@ class BeatTrackTest {
         var mode=Preferences.Motion.FOLLOW;
         for(boolean server:new boolean[]{true,false}) {
             assertEquals(server,mode.spins(server));
-            assertFalse(mode.next().spins(server));
-            assertTrue(mode.next().next().spins(server));
-            assertEquals(mode,mode.next().next().next());
+            assertFalse(Preferences.Motion.SWAY.spins(server));
+            assertTrue(Preferences.Motion.SPIN.spins(server));
         }
     }
     @Test void playerAndMobStayInPhaseEvenAtTheEdgeOfTheDanceFloor() {

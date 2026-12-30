@@ -12,6 +12,8 @@ extra=['--pack'] if pack else ['--loader','0.19.3','--api','0.154.0']
 data={'instance':name,'sha256':digest(JAR)}
 with Instance(name,'client','--fixture','--stage','smoke' if pack else 'metadata',*extra) as c:
     c.ready()
+    if pack:
+        c.continue_pack_announcements()
     c.do('mouse 10 10','key')
     if pack:
         data['mods']=len(list((d/'mods').glob('*.jar')))-2

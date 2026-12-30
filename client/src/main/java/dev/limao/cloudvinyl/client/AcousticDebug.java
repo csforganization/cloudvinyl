@@ -57,10 +57,10 @@ final class AcousticDebug {
     static void field(AcousticField field) {
         if (field==null) return;
         Vec3 ear=new Vec3(field.originX,field.originY,field.originZ);
-        for (int i=0;i<AcousticField.PATHS;i++) {
+        for (int i=0;i<field.paths;i++) {
             Vec3 last=ear;
-            for (int k=0;k<AcousticField.ORDER;k++) {
-                var node=field.nodes[i*AcousticField.ORDER+k];
+            for (int k=0;k<field.order;k++) {
+                var node=field.nodes[i*field.order+k];
                 if (node.energy<.035f) break;
                 Vec3 end=new Vec3(node.x,node.y,node.z);
                 int alpha=24+Math.round(68*node.energy);

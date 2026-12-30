@@ -1,223 +1,223 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
-  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
   "frames": {
     "court-range-top-flat-off": {
       "sha256": "7295c1c702eee9d2b801e25f634d5128f89d91e7c56399903d8249579446b853",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=8 frameNs=46984895 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=9 frameNs=53776018 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
     },
     "court-range-top-flat-analytic": {
-      "sha256": "bdf5b9b49b98f4e4ca1b933938e5b40f17bb61c84ae2f747f22462a54b1ee55a",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=16 frameNs=48698979 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
+      "sha256": "55faf1ebbeaf90bf205c517f80613d0eac6d019af6a1d9bfcd0c5e7260ee2eed",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=15 frameNs=59518515 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
     },
     "court-range-top-flat-layered": {
       "sha256": "c89aa4250790d26d850b59184eddf51a48a1adfb5f41339e82e43a790fac5140",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=14 frameNs=58481822 position=(-17.04, -49.0, 13.33) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=11 frameNs=83340685 position=(-17.04, -49.0, 13.33) 兼容模式 · 分层雾光"
     },
     "court-range-top-pit-off": {
       "sha256": "ab3871f814539e74421d541ac01bebf9fdcf39bbe5c8b75814fd2459c7c9a3e5",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=12 frameNs=46780696 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=13 frameNs=26275138 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
     },
     "court-range-top-pit-analytic": {
-      "sha256": "bc8be95243b0dca772b7b84853d24a1ae8716640cd731216ad47dbfddd734bd5",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=18 frameNs=56738350 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
+      "sha256": "ff8ab1f92f6ce3e48e81d323075ca6c75f38c22ae48cc64bdf39333637486fbd",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=22 frameNs=33789580 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
     },
     "court-range-top-pit-layered": {
       "sha256": "067c539af95be3f13341806b492b47fcf9d34cc02663fac6f7f0b41286f964fc",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=14 frameNs=58835331 position=(-17.04, -49.0, 13.33) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=25 frameNs=52255036 position=(-17.04, -49.0, 13.33) 兼容模式 · 分层雾光"
     },
     "court-range-side-flat-off": {
-      "sha256": "21c6019e34c7aa566ab8e893348c7cb8f76891ec7c9985e7099751bd92d40da2",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=12 frameNs=58959958 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
+      "sha256": "1995dd4fd9f5849f64f0bded1824214f3984b2bf61fffcc4dc34799d8fc0a6bc",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=13 frameNs=33300300 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
     },
     "court-range-side-flat-analytic": {
-      "sha256": "ecd614a0100f4dab56e6a59f1ff565c3a3af311601f51eee6cffda4c2731c4ed",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=14 frameNs=69625302 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
+      "sha256": "03890399bd79a6456352c7bb3e43916299ba576e53ef497762fd9cd39217b33f",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=21 frameNs=32973051 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
     },
     "court-range-side-flat-layered": {
-      "sha256": "d26a5c8feb31d484afafc4ebb42c20a2959ca416446b11fd8d32c33542b3bca5",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=13 frameNs=77763437 position=(-17.04, -55.0, -0.6699999999999999) 兼容模式 · 分层雾光"
+      "sha256": "f4260e05f7e6ce2bd192ed470fe738a09fc75dc3894a935c8702b7a77d97345b",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=14 frameNs=122906503 position=(-17.04, -55.0, -0.6699999999999999) 兼容模式 · 分层雾光"
     },
     "court-range-side-pit-off": {
-      "sha256": "940006b1e6a070d6084cab3c26f44f387d773725f653b605dbd5bf2e78f11913",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=9 frameNs=59186133 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
+      "sha256": "86c11a5cc5329d0a176e94916be62abfcb073559a4fd98b9e597b16bcf72fc76",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=12 frameNs=27320954 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
     },
     "court-range-side-pit-analytic": {
-      "sha256": "498409f2a565471116c37f379d35e5a21e409b5b6c162f51a2d6ca922ce53de5",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=11 frameNs=77567423 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
+      "sha256": "ff4785a31c26ad10ac871231533cde2654623be7ab0d145616f63247761258cb",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=26 frameNs=43549307 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
     },
     "court-range-side-pit-layered": {
-      "sha256": "b81ca2cfec7cceadce84c8d9b46f95e0e5b63ab023e3ade1d7ea17292bd0328a",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=9 frameNs=121449651 position=(-17.04, -55.0, -0.6699999999999999) 兼容模式 · 分层雾光"
+      "sha256": "6fd7bb18f21c8ab6ae889b38a0adc3109807ac0408d32c52defdae6e9dc929a2",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=18 frameNs=43632916 position=(-17.04, -55.0, -0.6699999999999999) 兼容模式 · 分层雾光"
     },
     "court-near-top-flat-off": {
       "sha256": "c2d43f63d4a1550d62ffbbf1b7946757eeac143ceafa53e8aad24bffa11e1aaf",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=10 frameNs=44865775 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=20 frameNs=22836075 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
     },
     "court-near-top-flat-analytic": {
-      "sha256": "810211bd392076a71cc717f7410edf5cb6a1d2686a7128459323d0dd501976ae",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=16 frameNs=91337708 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
+      "sha256": "30367314c59dc0b44750532b2a59e7fbb38b8c04521bd660534c457dc925ac1d",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=26 frameNs=42252276 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
     },
     "court-near-top-flat-layered": {
       "sha256": "fb20bcf36b9ba4e4c4c60f55f45c99a991d12155f8e2cb15b3bc185a608c55c2",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=10 frameNs=77802843 position=(17.98, -49.0, 5.72) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=19 frameNs=55344997 position=(17.98, -49.0, 5.72) 兼容模式 · 分层雾光"
     },
     "court-near-top-pit-off": {
       "sha256": "f42aed8f668f93a8b5490ba12312052ea6e3a099dcd4f8cf86348b7a34b24fc7",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=9 frameNs=72201176 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=11 frameNs=44811261 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
     },
     "court-near-top-pit-analytic": {
-      "sha256": "62a7778fba677b27b51c9cbb5ff2e0223ee5543e086651bcb7640fafdcb105e9",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=12 frameNs=74214182 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
+      "sha256": "c0ef65858e85952d4884b663a30e1605984b46595908308e813ec3ac60f1f0b3",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=18 frameNs=39003280 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
     },
     "court-near-top-pit-layered": {
       "sha256": "3af4cb76045e7d9c8052ccfad8fcb3695dc17477ee1f7597f2c2631db3a83777",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=10 frameNs=67232272 position=(17.98, -49.0, 5.72) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=15 frameNs=48307588 position=(17.98, -49.0, 5.72) 兼容模式 · 分层雾光"
     },
     "court-near-side-flat-off": {
-      "sha256": "b9931d4e4e4146fcd57581b359f78efde30972e00635a2847030adb2c1b7eacd",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=8 frameNs=72401852 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
+      "sha256": "a0c88ad94dcf474a39fc7f673fb5bc81f03847ffd99ed9097635358a2dd7992f",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=19 frameNs=53540530 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
     },
     "court-near-side-flat-analytic": {
-      "sha256": "2cd27ff5fe5400016e45871797868b67fadd2f4ed305dcc06c21cbd5f307a30b",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=10 frameNs=93325268 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
+      "sha256": "732f86c513633d37091106c01020d5b8d8e1905da244d2e688bcb567e0cee8ac",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=13 frameNs=32280672 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
     },
     "court-near-side-flat-layered": {
-      "sha256": "dd216b68bf3eb75c53fbe8074bf8841fe3e19215d788e077d8fe3de257da6efb",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=8 frameNs=108658017 position=(17.98, -55.0, -8.280000000000001) 兼容模式 · 分层雾光"
+      "sha256": "cb7bd9ce99851519cfc2d1ad010ae423f313ca5bad67d3ab4be02c1052e409a9",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=11 fps=19 frameNs=44667604 position=(17.98, -55.0, -8.280000000000001) 兼容模式 · 分层雾光"
     },
     "court-near-side-pit-off": {
-      "sha256": "87521d688a49961d2421443bb2bb7856e9f81e215e9b1dd311c37057d485c462",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=8 frameNs=83075540 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
+      "sha256": "72813f12bb2ae0e8a24d6ec5ba7e38b16f4233501546a501e7bccaa3236bd7c3",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=22 frameNs=32014594 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
     },
     "court-near-side-pit-analytic": {
-      "sha256": "87a5852bf787ffc5133c441b46dfce83d986f29228180e14526da8659bf0b057",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=12 frameNs=70926805 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
+      "sha256": "3f611fad55ec72f98cf295efe2623affecf3e7ca8e7b294b033cce77cbb35e1a",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=24 frameNs=43346291 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
     },
     "court-near-side-pit-layered": {
-      "sha256": "e5f85e666d33f9a7023f98d6ca8001fd46e0dad80f451938b77f57ecd87d2b19",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=10 frameNs=88576146 position=(17.98, -55.0, -8.280000000000001) 兼容模式 · 分层雾光"
+      "sha256": "cd921fcef0a01022551983c38b117218dfcd097d939d68c7bdaee0f8f846cf69",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=32.0 tiles=27 fps=18 frameNs=88933149 position=(17.98, -55.0, -8.280000000000001) 兼容模式 · 分层雾光"
     },
     "bricks-range-top-flat-off": {
       "sha256": "3877cf80ab07c449f3f46a013148b0d71e24ddc852cc769ac0fa6047e4a5371b",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=13 frameNs=34175588 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=15 frameNs=55331341 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
     },
     "bricks-range-top-flat-analytic": {
-      "sha256": "2ffda684884df770919a38ee8cb4d6f4f6f29ae9fe72c5f93e0c816fc818294c",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=14 frameNs=74741613 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
+      "sha256": "b824b97a0e408cbd3b43939c696fc02e46e0ef79650e8c0b825d14facfe00f1a",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=17 frameNs=69444782 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
     },
     "bricks-range-top-flat-layered": {
       "sha256": "9407df9f9624238de1e4fa825015552552fd283341581bec0988fdb885fab930",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=11 frameNs=74022874 position=(-17.04, -49.0, 13.33) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=15 frameNs=48616384 position=(-17.04, -49.0, 13.33) 兼容模式 · 分层雾光"
     },
     "bricks-range-top-pit-off": {
       "sha256": "42d1a05defd1faabca1b7514e403cc8a286874b33854d6957bc01104075aefb8",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=10 frameNs=54868030 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=15 frameNs=41933086 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
     },
     "bricks-range-top-pit-analytic": {
-      "sha256": "6b50e744ef109e51f3f470b013fcf3a25c11a52a2f5c45ed4b9502d7e61b2715",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=13 frameNs=67638922 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
+      "sha256": "d009171c6baf8735b6d081950e2bb6f6644670de5152b4aef8b0861788174cb1",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=21 frameNs=55036130 position=(-17.04, -49.0, 13.33) 光锥体积散射 · 无需光影包"
     },
     "bricks-range-top-pit-layered": {
       "sha256": "67b85a62262adb05d7791bb160c30bbddb744c5c932ed935b32464f71e72e264",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=11 frameNs=76395471 position=(-17.04, -49.0, 13.33) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=17 frameNs=48695771 position=(-17.04, -49.0, 13.33) 兼容模式 · 分层雾光"
     },
     "bricks-range-side-flat-off": {
-      "sha256": "1f82a04365e24b578c80b73d376f7c9ae1b54f40025f21ada3f2942846473e53",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=11 frameNs=42671782 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
+      "sha256": "38d4fe2699cd5c8beeba6367e2ad18fc9d37da30cd1b26c44a12070ea4d0df69",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=19 frameNs=18341237 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
     },
     "bricks-range-side-flat-analytic": {
-      "sha256": "cd0a7924aa4a0ef87f27fb39da435d849f67fc63b797b06f472b2254bc49d992",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=12 frameNs=95640755 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
+      "sha256": "738af98a3f721a1e4cc0fc9254b4d46ccbad87b8c202ec89a79604226d42fd8c",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=29 frameNs=29281181 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
     },
     "bricks-range-side-flat-layered": {
-      "sha256": "30d81d1c5a1a7abe69689bed3dceb19b1cca5864d26c97d15d7911400559f957",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=29.11056900024414 tiles=7 fps=9 frameNs=51253346 position=(-17.04, -55.0, -0.6699999999999999) 兼容模式 · 分层雾光"
+      "sha256": "4d2a666926cd596a40c85e813b6c132cf9556aad77783177d9bdc9c727d6c8e4",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=7 fps=26 frameNs=35709518 position=(-17.04, -55.0, -0.6699999999999999) 兼容模式 · 分层雾光"
     },
     "bricks-range-side-pit-off": {
-      "sha256": "48910267992afbef97948d5f121c1531b698a22ac83333353118d5b7a571e83b",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=11 frameNs=54807297 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
+      "sha256": "e43af35ce240b35658763719343085ec123c5ba8d31ca446d6b0e3a60014a5d2",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=20 frameNs=20359461 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
     },
     "bricks-range-side-pit-analytic": {
-      "sha256": "7e7afbcea9c66e1d5990841ad71dfb91ef80adf1749fbf7c01e7d082b89a7f01",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=17 frameNs=104396548 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
+      "sha256": "c1617b06eb9eb15810a321b38d29301708671c22b36d38d4387228a06a020912",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=27 frameNs=27691860 position=(-17.04, -55.0, -0.6699999999999999) 光锥体积散射 · 无需光影包"
     },
     "bricks-range-side-pit-layered": {
-      "sha256": "b1d5802e07275c60db21e13fc12549732644716b17fbfe1e5786c4a55df982f3",
-      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=30.550230026245117 tiles=18 fps=11 frameNs=91916716 position=(-17.04, -55.0, -0.6699999999999999) 兼容模式 · 分层雾光"
+      "sha256": "d1fb9142f43c66fc1479a9438df9b552ce6e301e454b75bc53c75d2f8dc2a708",
+      "diagnostic": "lights=2 visible=2 age=0 faces=21 depth=8.201387405395508 tiles=18 fps=28 frameNs=41364564 position=(-17.04, -55.0, -0.6699999999999999) 兼容模式 · 分层雾光"
     },
     "bricks-near-top-flat-off": {
       "sha256": "f947cd559fae49af7762b2fe0e7da24ca3f2468e9eea492e46004f5bba1fed15",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=14 frameNs=46566469 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=22 frameNs=34859621 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
     },
     "bricks-near-top-flat-analytic": {
-      "sha256": "e5855a305ee1d2072624483df4e798b17d1c266b2803d0920005ff1cc49e83fc",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=16 frameNs=58045441 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
+      "sha256": "ca2e4c5bbc7bc5a4d069ecfb71e03751a30e91d615b32bd9d0b0d862a9ebff93",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=30 frameNs=23915677 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
     },
     "bricks-near-top-flat-layered": {
       "sha256": "7c22196eabd2b75c610dde298997ea9821b181176b3511db86a2a37bb53fb43f",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=12 frameNs=55702948 position=(17.98, -49.0, 5.72) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=29 frameNs=29832019 position=(17.98, -49.0, 5.72) 兼容模式 · 分层雾光"
     },
     "bricks-near-top-pit-off": {
       "sha256": "1ea944f5094616de56d2f8d860cea094406b62d1ab504693b8028e7bc8cdbbab",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=16 frameNs=31237329 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=29 frameNs=11884077 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
     },
     "bricks-near-top-pit-analytic": {
-      "sha256": "81ff2eeb191cf451af976cd83f0b2723c2f735699a1e853b10f9e216dd27dcc3",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=25 frameNs=61979809 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
+      "sha256": "1c7b8cb40b6985c70739cec4d46b793886736074a5467a4d44d7e0a99c8d9cdf",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=30 frameNs=23669701 position=(17.98, -49.0, 5.72) 光锥体积散射 · 无需光影包"
     },
     "bricks-near-top-pit-layered": {
       "sha256": "436d37c6da0e80ff015241a5c98131b75f95a00c20de9414e9257654bf302e88",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=14 frameNs=67626381 position=(17.98, -49.0, 5.72) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=28 frameNs=28017224 position=(17.98, -49.0, 5.72) 兼容模式 · 分层雾光"
     },
     "bricks-near-side-flat-off": {
-      "sha256": "c7aa1e8306f2f289328fedf48a51ddff4d0cab134e02412ce82b2e8cf37e308a",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=12 frameNs=54376801 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
+      "sha256": "af2f7491c5a03c8838a160d3e8e969437e7702a296cc59184db982c9e21bb6ac",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=22 frameNs=20124111 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
     },
     "bricks-near-side-flat-analytic": {
-      "sha256": "348a17855b359a31284875aff18a96da5eb90ba9c067821bb733fbbf67608047",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=13 frameNs=79568127 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
+      "sha256": "6bf43b6eb5574b8721b247d99500653d51fef59236499697c10540e207fd511d",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=29 frameNs=33259616 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
     },
     "bricks-near-side-flat-layered": {
-      "sha256": "a78b56cf8d1008a2a48d7c8c778242e676147f44fe36b91fdbb6a7493e0b1499",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=13 frameNs=69109362 position=(17.98, -55.0, -8.280000000000001) 兼容模式 · 分层雾光"
+      "sha256": "4bfc1b3dcc0fc7c9826d3f22323b307db8fbe913ea0f2ee1f2160e1e2f25d5b3",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.738767623901367 tiles=11 fps=24 frameNs=62724537 position=(17.98, -55.0, -8.280000000000001) 兼容模式 · 分层雾光"
     },
     "bricks-near-side-pit-off": {
-      "sha256": "ca55afc367dffe3c6421ec9fb85aba96b20b63840347347a9f9536cd0754547a",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=8 frameNs=55906885 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
+      "sha256": "f3703e9c71818ee8da3e628de03518e5677eafa4a1206d53ef4b3b3319af1f61",
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=19 frameNs=29811638 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
     },
     "bricks-near-side-pit-analytic": {
-      "sha256": "a7a8ce63540707ea86a2db7d80954c3dba53da9af6d65795bef8aa9ea11622e4",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=14 frameNs=75550540 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
+      "sha256": "2d9cb77058360a70b9b2fa6979eab2bcad4a553000973300cd91fb877afbc3eb",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=24 frameNs=29083427 position=(17.98, -55.0, -8.280000000000001) 光锥体积散射 · 无需光影包"
     },
     "bricks-near-side-pit-layered": {
-      "sha256": "4e09e11e8d2b694fc01584a84f5d78035fc05600f6e01e08255d93293e93cf43",
-      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=11 frameNs=90021719 position=(17.98, -55.0, -8.280000000000001) 兼容模式 · 分层雾光"
+      "sha256": "e5e38b1df9dda16bef3c472d3633a723e418690f17772e8ed7dba1d0312e0be0",
+      "diagnostic": "lights=2 visible=2 age=0 faces=25 depth=24.774415969848633 tiles=27 fps=23 frameNs=32115509 position=(17.98, -55.0, -8.280000000000001) 兼容模式 · 分层雾光"
     },
     "bricks-gap-top-flat-off": {
       "sha256": "fb78b1e96f239bd7ca8f334cdd4bba636f6d9b7d961298bd7f994b81b4eee6f1",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=9 frameNs=42738856 position=(1.5, -49.0, 1.5) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=20 frameNs=21308798 position=(1.5, -49.0, 1.5) 光锥体积散射 · 无需光影包"
     },
     "bricks-gap-top-flat-analytic": {
-      "sha256": "10a2863718dcb78822bc2a8a8e6d894bcc86c156db0bb086efc933da92125ace",
-      "diagnostic": "lights=1 visible=1 age=0 faces=25 depth=22.128437042236328 tiles=0 fps=18 frameNs=85567275 position=(1.5, -49.0, 1.5) 光锥体积散射 · 无需光影包"
+      "sha256": "454981c49edef68003799fa17d727f0b2e2db2f99254ecaaf3a84e367ebcc204",
+      "diagnostic": "lights=1 visible=1 age=118 faces=25 depth=22.128437042236328 tiles=0 fps=30 frameNs=28605374 position=(1.5, -49.0, 1.5) 光锥体积散射 · 无需光影包"
     },
     "bricks-gap-top-flat-layered": {
       "sha256": "deb94068e1d91d2cbf28fe7b88cbbacc50e5db6c0d729d5328152e65c12a317b",
-      "diagnostic": "lights=1 visible=1 age=0 faces=25 depth=22.128437042236328 tiles=0 fps=11 frameNs=118588876 position=(1.5, -49.0, 1.5) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=1 visible=1 age=406 faces=25 depth=22.128437042236328 tiles=0 fps=23 frameNs=49116323 position=(1.5, -49.0, 1.5) 兼容模式 · 分层雾光"
     },
     "bricks-gap-top-pit-off": {
       "sha256": "059581f82326f756e5fa1b7ca1b0d1ec10a3c6f5eeb3595a95ad61b240cbf061",
-      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=8 frameNs=62986648 position=(1.5, -49.0, 1.5) 光锥体积散射 · 无需光影包"
+      "diagnostic": "lights=0 visible=0 age=0 faces=0 depth=0.0 tiles=0 fps=17 frameNs=16307238 position=(1.5, -49.0, 1.5) 光锥体积散射 · 无需光影包"
     },
     "bricks-gap-top-pit-analytic": {
-      "sha256": "7bb218d9f2bde38680722bb1f0dda2f1338acbe56c93d712e04c85da79fe5016",
-      "diagnostic": "lights=1 visible=1 age=0 faces=25 depth=22.128437042236328 tiles=0 fps=14 frameNs=110675026 position=(1.5, -49.0, 1.5) 光锥体积散射 · 无需光影包"
+      "sha256": "6cac4d1ca5161f8c5b5967ea06747a9e9e91d5a823aa36d9400958a39354dd62",
+      "diagnostic": "lights=1 visible=1 age=137 faces=25 depth=22.128437042236328 tiles=0 fps=30 frameNs=29556365 position=(1.5, -49.0, 1.5) 光锥体积散射 · 无需光影包"
     },
     "bricks-gap-top-pit-layered": {
       "sha256": "ed0a91b328e6d39d8ec9ca562ee3bdfadca8521de93b0f6771c48cd07f060006",
-      "diagnostic": "lights=1 visible=1 age=0 faces=25 depth=22.128437042236328 tiles=0 fps=9 frameNs=100982426 position=(1.5, -49.0, 1.5) 兼容模式 · 分层雾光"
+      "diagnostic": "lights=1 visible=1 age=366 faces=25 depth=22.128437042236328 tiles=0 fps=25 frameNs=43046338 position=(1.5, -49.0, 1.5) 兼容模式 · 分层雾光"
     }
   },
   "measurements": {
@@ -226,9 +226,9 @@
       "maxEdge": 2,
       "edgesOver9": 0,
       "outsideLossOver9": 0,
-      "outsideMeanChange": 0.216,
-      "centreFlat": 56.9,
-      "centrePit": 9.58
+      "outsideMeanChange": 0.297,
+      "centreFlat": 56.3,
+      "centrePit": 9.45
     },
     "court-range-top-layered": {
       "flatP90": 54.0,
@@ -244,9 +244,9 @@
       "maxEdge": 3,
       "edgesOver9": 0,
       "outsideLossOver9": 0,
-      "outsideMeanChange": 0.159,
-      "centreFlat": 57.62,
-      "centrePit": 9.78
+      "outsideMeanChange": 0.28,
+      "centreFlat": 57.7,
+      "centrePit": 9.92
     },
     "court-range-side-layered": {
       "flatP90": 41.0,
@@ -262,9 +262,9 @@
       "maxEdge": 3,
       "edgesOver9": 0,
       "outsideLossOver9": 0,
-      "outsideMeanChange": 0.144,
-      "centreFlat": 73.69,
-      "centrePit": 15.65
+      "outsideMeanChange": 0.363,
+      "centreFlat": 73.47,
+      "centrePit": 15.13
     },
     "court-near-top-layered": {
       "flatP90": 68.0,
@@ -280,9 +280,9 @@
       "maxEdge": 4,
       "edgesOver9": 0,
       "outsideLossOver9": 0,
-      "outsideMeanChange": 0.104,
-      "centreFlat": 67.27,
-      "centrePit": 10.16
+      "outsideMeanChange": 0.344,
+      "centreFlat": 68.03,
+      "centrePit": 10.31
     },
     "court-near-side-layered": {
       "flatP90": 47.0,
@@ -298,9 +298,9 @@
       "maxEdge": 2,
       "edgesOver9": 0,
       "outsideLossOver9": 0,
-      "outsideMeanChange": 0.206,
-      "centreFlat": 57.02,
-      "centrePit": 9.49
+      "outsideMeanChange": 0.234,
+      "centreFlat": 56.48,
+      "centrePit": 9.51
     },
     "bricks-range-top-layered": {
       "flatP90": 58.0,
@@ -316,9 +316,9 @@
       "maxEdge": 3,
       "edgesOver9": 0,
       "outsideLossOver9": 0,
-      "outsideMeanChange": 0.147,
-      "centreFlat": 57.65,
-      "centrePit": 9.86
+      "outsideMeanChange": 0.327,
+      "centreFlat": 57.71,
+      "centrePit": 9.74
     },
     "bricks-range-side-layered": {
       "flatP90": 41.0,
@@ -334,9 +334,9 @@
       "maxEdge": 3,
       "edgesOver9": 0,
       "outsideLossOver9": 0,
-      "outsideMeanChange": 0.236,
-      "centreFlat": 73.53,
-      "centrePit": 15.27
+      "outsideMeanChange": 0.427,
+      "centreFlat": 72.93,
+      "centrePit": 15.66
     },
     "bricks-near-top-layered": {
       "flatP90": 67.0,
@@ -352,9 +352,9 @@
       "maxEdge": 4,
       "edgesOver9": 0,
       "outsideLossOver9": 0,
-      "outsideMeanChange": 0.13,
-      "centreFlat": 67.61,
-      "centrePit": 10.48
+      "outsideMeanChange": 0.341,
+      "centreFlat": 67.63,
+      "centrePit": 10.06
     },
     "bricks-near-side-layered": {
       "flatP90": 47.0,
@@ -370,9 +370,9 @@
       "maxEdge": 3,
       "edgesOver9": 0,
       "outsideLossOver9": 0,
-      "outsideMeanChange": 0.734,
+      "outsideMeanChange": 2.459,
       "centreFlat": 121.33,
-      "centrePit": 69.11
+      "centrePit": 71.87
     },
     "bricks-gap-top-layered": {
       "flatP90": 76.0,
@@ -386,10 +386,10 @@
   },
   "backend": {
     "api": "OpenGL",
-    "driver": "4.6 (Core Profile) Mesa 26.3.1-arch3.5"
+    "driver": "4.6 (Core Profile) Mesa 26.3.3-arch3.1"
   },
   "mods": {
-    "ballsports-liequan": "1.0.7-beta.1"
+    "ballsports-liequan": "1.0.7"
   },
   "improvedTransparency": false,
   "requests": {

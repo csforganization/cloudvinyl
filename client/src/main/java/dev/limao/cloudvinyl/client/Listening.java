@@ -72,6 +72,7 @@ public final class Listening {
         }
         var player=mc().player;
         if (scene.debug && player.isReducedDebugInfo()) scene.debug=false;
+        scene.configure(prefs.acoustics);
         try {
             scene.update(blocks.bind(mc().level),player.getX(),player.getEyeY(),player.getZ(),time,
                 player.isUnderWater(),strength,prefs.pathTracing,AcousticScene.SLICE_NS);
@@ -89,14 +90,30 @@ public final class Listening {
             p.appliedStrength=strength;
         }
     }
-    static String environment() {
-        if (solo!=null) return "";
+    private static Play nearestCollector() {
+        if (solo!=null) return null;
         Play nearest=null;
         for (var p:world.values()) if (p.collector && p.sound!=null && p.appliedStrength>0 &&
                 p.pipe.processedSpace()!=null && (nearest==null || p.distance<nearest.distance)) nearest=p;
+        return nearest;
+    }
+    static String acousticInfo() {
+        var nearest=nearestCollector();
+        if (nearest==null) return "本机设置 · F3 + 8 查看声路";
+        var profile=nearest.spatial.profile;
+        String tail=profile.wet()*profile.pattern().tail()>0?
+            "尾音约 "+Math.round(profile.decaySec()*10)/10f+" 秒":"无混响尾音";
+        return spaceLabel(nearest,profile.space()).getString()+" · "+routeLabel(nearest).getString()+" · "+tail;
+    }
+    static String environment() {
+        var nearest=nearestCollector();
         if (nearest==null) return "";
         var space=nearest.pipe.processedSpace();
-        return space==null?"":space.label+" · "+routeLabel(nearest).getString();
+        return space==null?"":spaceLabel(nearest,space).getString()+" · "+routeLabel(nearest).getString();
+    }
+    private static Component spaceLabel(Play play,RoomReverb.Space heard) {
+        String key=play.pipe.path()!=null && heard==scene.ear.space()?scene.ear.environmentKey():heard.key;
+        return Component.translatable("cloudvinyl.space."+key);
     }
     private static Component routeLabel(Play p) {
         return Component.translatable("cloudvinyl.route."+p.pipe.routeLabel());
@@ -132,7 +149,7 @@ public final class Listening {
             return Component.translatable("cloudvinyl.jade.effect_off");
         var scene=p.pipe.processedSpace();
         if (scene==null) return Component.translatable("cloudvinyl.jade.dry");
-        var label=Component.translatable("cloudvinyl.space."+scene.name().toLowerCase(Locale.ROOT));
+        var label=spaceLabel(p,scene);
         return Component.translatable("cloudvinyl.jade.reverb",label,Math.round(p.appliedStrength*100),p.pipe.reverbBackend()).append(" · ").append(routeLabel(p));
     }
     // Only the sound thread reads this reference outside the client thread.

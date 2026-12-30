@@ -1,5 +1,5 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
   "host": "Linux x86_64",
   "method": "Actual desktop clients. Android launcher marker simulated through POJAV_NATIVEDIR.",
   "runs": {
@@ -35,6 +35,17 @@
         "danceMotion": "FOLLOW",
         "stageOffsetMs": 0,
         "pathTracing": false,
+        "acoustics": {
+          "preset": "CUSTOM",
+          "rays": 12,
+          "bounces": 1,
+          "range": 24,
+          "adaptation": 65,
+          "occlusion": 100,
+          "diffraction": 100,
+          "reflections": 100,
+          "decay": 95
+        },
         "reverbStrength": 0.49,
         "songFilter": "OFF",
         "keepUnknown": true
@@ -64,6 +75,9 @@
         "danceMotion": "FOLLOW",
         "stageOffsetMs": 0,
         "pathTracing": true,
+        "acoustics": {
+          "preset": "AUTO"
+        },
         "reverbStrength": 0.65,
         "songFilter": "OFF",
         "keepUnknown": true
@@ -101,6 +115,17 @@
         "danceMotion": "FOLLOW",
         "stageOffsetMs": 0,
         "pathTracing": false,
+        "acoustics": {
+          "preset": "CUSTOM",
+          "rays": 12,
+          "bounces": 1,
+          "range": 24,
+          "adaptation": 65,
+          "occlusion": 100,
+          "diffraction": 100,
+          "reflections": 100,
+          "decay": 95
+        },
         "reverbStrength": 0.49,
         "songFilter": "OFF",
         "keepUnknown": true
@@ -130,6 +155,9 @@
         "danceMotion": "FOLLOW",
         "stageOffsetMs": 0,
         "pathTracing": true,
+        "acoustics": {
+          "preset": "AUTO"
+        },
         "reverbStrength": 0.65,
         "songFilter": "OFF",
         "keepUnknown": true

@@ -3,7 +3,7 @@ package dev.limao.cloudvinyl.client;
 /** Optional client-thread snapshot of accepted paths, in listener-to-source
  * order. Never sent to audio or over the network. The default cost is null. */
 final class AcousticSketch {
-    final double[] path=new double[15],echoes=new double[6*3];
+    final double[] path=new double[3*(AcousticSettings.Parameter.BOUNCES.max+2)],echoes=new double[6*3];
     int points,count;
     double hitX,hitY,hitZ;
     boolean hit;

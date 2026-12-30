@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.SongFilterTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:46:09.123Z" time="0.002">
+<testsuite name="dev.limao.cloudvinyl.client.SongFilterTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:27:03.661Z" time="0.001">
   <properties />
-  <testcase name="cachedRightsOnlyAffectTheMatchingRowAndNeverReplaceTheOriginalPage()" classname="dev.limao.cloudvinyl.client.SongFilterTest" time="0.0" />
-  <testcase name="trialsCanBePreviewedButCannotBeBurned()" classname="dev.limao.cloudvinyl.client.SongFilterTest" time="0.001" />
+  <testcase name="cachedRightsOnlyAffectTheMatchingRowAndNeverReplaceTheOriginalPage()" classname="dev.limao.cloudvinyl.client.SongFilterTest" time="0.001" />
+  <testcase name="trialsCanBePreviewedButCannotBeBurned()" classname="dev.limao.cloudvinyl.client.SongFilterTest" time="0.0" />
   <testcase name="disabledDoesNotEvenInspectTheCache()" classname="dev.limao.cloudvinyl.client.SongFilterTest" time="0.0" />
   <system-out />
   <system-err />

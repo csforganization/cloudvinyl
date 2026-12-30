@@ -1,50 +1,84 @@
 package dev.limao.cloudvinyl.client;
 
-/** Local comfort controls never change the world's light engine or other players. */
-final class StageSettingsScreen extends PixelScreen {
-    private final SettingsScreen parent;
-    StageSettingsScreen(SettingsScreen parent) {super("演出与音源");this.parent=parent;}
-    @Override protected void init() {area(406,298);}
-    @Override public void onClose() {Preferences.save();minecraft.gui.setScreen(parent);}
+import dev.limao.cloudvinyl.client.Preferences.Motion;
+
+/** Local comfort controls never change world lighting or other players. */
+final class StageSettingsScreen extends PlaybackPage {
+    private int first,step,bh;
+    StageSettingsScreen(SettingsScreen parent) {super(Tab.STAGE,parent);}
+    @Override protected void init() {
+        super.init();
+        first=layout.panelY()+layout.scale(16,19);
+        step=(layout.infoY()-first)/4;
+        bh=step-17;
+    }
+    private void caption(int a,int row,String help) {
+        fitted(help,a+4,first+row*step+bh+3,half-8,FAINT);
+    }
+    private void toggle(int a,int row,String key,String title,boolean value,String help,Runnable action) {
+        toggleButton(key,a,first+row*step,half,bh,title,value,help,action);
+        caption(a,row,help);
+    }
+    private void heading(int a,String title,String scope) {
+        int ty=layout.panelY()+2;
+        text(title,a+3,ty,PINE);
+        right(scope,a+half-3,ty,TEAL);
+        box(a,ty+11,half,1,LINE);
+    }
+    private void motion(int index,Motion option,String label,String help) {
+        int from=rightColumn+index*(half+2)/3,to=rightColumn+(index+1)*(half+2)/3-2;
+        var p=Preferences.data;
+        button("danceMotion."+option.name(),from,first+step,to-from,bh,null,label,
+            p.danceMotion==option?TEAL:SAND,help,()->p.danceMotion=option);
+    }
     @Override protected void draw() {
         var p=Preferences.data;
-        int a=x+13,span=w-26,top=y+41,step=(h-78)/7;
-        box(a,top,span,20,PINE);
-        text("本机偏好",a+6,top+6,GOLD);
         var c=CloudClient.catalog;
-        right(!c.spotlights?"服务器已停用射灯":c.dancing?"舞池半径 "+c.spotlightRange+" 格":"服务器已停用动作",a+span-6,top+6,MINT);
-        String[] titles={"射灯光束","内置着色器","舒缓灯效","角色蹦迪","第一人称起伏","直链自动播放"};
-        String[] help={"关闭后仍保留方块照明",BeamShader.status(),"缓慢扫动并减少明暗变化","只改变外观和动作","随音乐上下移动，不转动视角","允许连接外部音频站点"};
-        boolean[] on={p.stageLights,p.beamShader,p.calmLights,p.danceModels,p.danceCamera,p.directPlayback};
-        String[] keys={"stageLights","beamShader","calmLights","danceModels","danceCamera","directPlayback"};
-        Runnable[] flip={()->p.stageLights=!p.stageLights,()->p.beamShader=!p.beamShader,()->p.calmLights=!p.calmLights,()->p.danceModels=!p.danceModels,
-            ()->p.danceCamera=!p.danceCamera,()->{p.directPlayback=!p.directPlayback;Listening.directPolicyChanged();}};
-        int control=span*44/100;
-        for (int i=0;i<keys.length;i++) {
-            int yy=top+(i+1)*step;
-            toggleButton(keys[i],a,yy,control,20,titles[i],on[i],help[i],flip[i]);
-            int col=a+control+5,room=span-control-5;
-            if (keys[i].equals("danceModels")) {
-                String action=p.danceMotion.spins(c.spinDancers)?"单向旋转":"左右摆动";
-                String label=(p.danceMotion==Preferences.Motion.FOLLOW?"随服 · ":"本机 · ")+action;
-                button("danceMotion",col,yy,room,20,Icon.REPEAT,label,SAND,
-                    "依次切换跟随服务器、左右摆动、单向旋转\n只影响本机看到的模型",()->p.danceMotion=p.danceMotion.next());
-            } else if (keys[i].equals("danceCamera")) {
-                toggleButton("playerMotion",col,yy,room,20,"玩家跟随动作",p.playerMotion && c.playerMotion,
-                    c.playerMotion?"让玩家和 YSM 小人也摆动或旋转\n关闭后仍随节拍起伏，视角始终不会转动":"服务器只允许玩家随节拍起伏",
-                    c.playerMotion?()->p.playerMotion=!p.playerMotion:null);
-            } else fitted(help[i],col+3,yy+6,room-4,FAINT);
+        heading(left,"灯光与音源",c.spotlights?"半径 "+c.spotlightRange+" 格":"射灯已停用");
+        toggle(left,0,"stageLights","射灯光束",p.stageLights,"关闭后保留方块照明",()->p.stageLights=!p.stageLights);
+        toggle(left,1,"beamShader","内置着色器",p.beamShader,BeamShader.status(),()->p.beamShader=!p.beamShader);
+        toggle(left,2,"calmLights","舒缓灯效",p.calmLights,"减慢扫动，减少明暗变化",()->p.calmLights=!p.calmLights);
+        toggle(left,3,"directPlayback","直链自动播放",p.directPlayback,"允许连接外部音频站点",()->{
+            p.directPlayback=!p.directPlayback;Listening.directPolicyChanged();
+        });
+
+        String action=p.danceMotion.spins(c.spinDancers)?"单向旋转":"左右摆动";
+        heading(rightColumn,"角色动作",!c.dancing?"全服关闭":p.danceModels?action:"本机关闭");
+        toggle(rightColumn,0,"danceModels","角色蹦迪",p.danceModels,"仅影响本机的模型动作",()->p.danceModels=!p.danceModels);
+        motion(0,Motion.FOLLOW,half>=159?"跟随服务器":"跟随","跟随服务器的动作设置");
+        motion(1,Motion.SWAY,"左右摆动","固定为左右摆动");
+        motion(2,Motion.SPIN,"单向旋转","固定为单向旋转");
+        caption(rightColumn,1,"服务器当前为"+(c.spinDancers?"单向旋转":"左右摆动"));
+        toggle(rightColumn,2,"playerMotion","玩家跟随动作",p.playerMotion && c.playerMotion,
+            c.playerMotion?"玩家和 YSM 角色也参与":"全服仅允许随节拍起伏",
+            c.playerMotion?()->p.playerMotion=!p.playerMotion:null);
+        toggle(rightColumn,3,"danceCamera","第一人称起伏",p.danceCamera,"随音乐起伏，不转动视角",()->p.danceCamera=!p.danceCamera);
+
+        int foot=layout.footerY(),size=layout.footerHeight(),cy=foot+size/2;
+        int control=w>=380?46:32,value=w>=380?57:48;
+        int ax=left+45,cx=end-doneWidth()-value-control-9,bx=cx+control+3;
+        String sync="动作晚了就提前，抢拍就延后，每步 10 毫秒。仅调整本机灯光和动作";
+        info("动作晚了就提前，抢拍就延后。点击毫秒数归零",FAINT);
+        text("节拍校准",left+2,cy-4,TEXT);
+        button("stageEarlier",ax,foot,control,size,Icon.LEFT,"提前",SAND,sync,
+            p.stageOffsetMs<=-250?null:()->offset(p.stageOffsetMs-10));
+        int a=ax+control+5,len=cx-a-5;
+        bar("bar.stage",a,cy,len,size,(p.stageOffsetMs+250)/500f,TEAL,
+            fraction->offset(Math.round(fraction*50)*10-250),true);
+        keyboardSlider("bar.stage",dir->offset(p.stageOffsetMs+10*dir));
+        hint(a,foot,len,size,sync);
+        button("stageLater",cx,foot,control,size,Icon.RIGHT,"延后",SAND,sync,
+            p.stageOffsetMs>=250?null:()->offset(p.stageOffsetMs+10));
+        button("stageReset",bx,foot,value,size,null,(p.stageOffsetMs>0?"+":"")+p.stageOffsetMs+" ms",PAPER,
+            "点击恢复自动同步",()->offset(0));
+        done();
+    }
+    private void offset(int ms) {Preferences.data.stageOffsetMs=Math.clamp(ms,-250,250);}
+    @Override public boolean mouseScrolled(double a,double b,double dx,double dy) {
+        if (dy!=0 && a>=left && a<end-doneWidth()-6 && b>=layout.footerY() && b<layout.footerY()+layout.footerHeight()) {
+            offset(Preferences.data.stageOffsetMs+wheelSteps("bar.stage",dy)*10);
+            return true;
         }
-        int foot=y+h-32;
-        String sync="动作晚了就提前，抢拍就延后。每次 10 毫秒\n只调整本机光束、模型与视角，不改变音频";
-        text("节拍校准",a+1,foot+6,TEXT);
-        hint(a,foot,51,20,sync);
-        button("stageEarlier",a+52,foot,42,20,Icon.LEFT,"提前",SAND,sync,
-            p.stageOffsetMs<=-250?null:()->p.stageOffsetMs=Math.max(-250,p.stageOffsetMs-10));
-        button("stageReset",a+96,foot,62,20,null,(p.stageOffsetMs>0?"+":"")+p.stageOffsetMs+" ms",PAPER,
-            "点击恢复自动同步",()->p.stageOffsetMs=0);
-        button("stageLater",a+160,foot,42,20,Icon.RIGHT,"延后",SAND,sync,
-            p.stageOffsetMs>=250?null:()->p.stageOffsetMs=Math.min(250,p.stageOffsetMs+10));
-        button("return",a+209,foot,span-209,20,Icon.CHECK,"完成",TEAL,"保存个人偏好",this::onClose);
+        return super.mouseScrolled(a,b,dx,dy);
     }
 }

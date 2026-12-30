@@ -1,7 +1,9 @@
 {
   "cpu": "QEMU AArch64 Cortex-A53",
-  "jarSha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "method": "Match QEMU in_asm translated basic blocks to the library bytes extracted from the exact JAR. Count distinct translated NEON fmul .4s offsets, not dynamic instruction executions. JNI shim with Linux ELF loader, no Android runtime or host speed claim.",
+  "version": "1.0.5+mc26.2",
+  "artifact": "CloudVinyl-Client-1.0.5+mc26.2.jar",
+  "jarSha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "method": "Matched QEMU in_asm translation blocks to the exact ELF text bytes of the extracted release libraries and checked their instruction offsets against the disassembly. Counts identify distinct translated NEON fmul .4s offsets. No dynamic execution count or throughput claim. Both runs used a JNI shim and the Linux ELF loader.",
   "checks": {
     "android-arm64": {
       "method": "QEMU AArch64 with Linux loader",
@@ -78,7 +80,22 @@
       "distinctNeonFmul4sOffsets": 28
     }
   },
-  "result": "pass",
-  "artifact": "CloudVinyl-Client-1.0.4+mc26.2.jar",
-  "version": "1.0.4+mc26.2"
+  "traceReuse": {
+    "sourceJarSha256": "d606d62e37f6f99baf1ff805a7ced54980b8acec5764ca4e0596f2f4dcd0106a",
+    "sourceReportSha256": "0a381918dfb147f7f930fdd5ac3411a394dc808f44f354376b9379ae65ce1492",
+    "differentJarEntries": [
+      "dev/limao/cloudvinyl/client/AcousticPaths.class"
+    ],
+    "action": "Reused raw QEMU in_asm traces from the preceding candidate after verifying the complete library bytes, rebuilt test executables and regenerated Java vectors. Matched both traces again to the final JAR libraries. PCM checks were executed separately against the final JAR.",
+    "vectorsSha256": "bf41335569cba374a37b744cace5e614f7551da46e0b668d91216909dbb5a3f9",
+    "traceSha256": {
+      "android-arm64": "c9eb540add51bf65f3fe6573d2522b64bf1c55415a34f1afa236851abc75fa79",
+      "linux-arm64": "b2f0998493441e3124512823cff007c1c4e67b8ff41f03605860b2bf0be58379"
+    },
+    "executableSha256": {
+      "android-arm64": "a02a58ae079ce9722f4f54cc9761e08b8f7893399d273fe449dde1712702e590",
+      "linux-arm64": "77647eedcccc924fd3a6e5a4bf269a47813ac3a9e2bbd30e65af0f9008f2ad2b"
+    }
+  },
+  "result": "pass"
 }

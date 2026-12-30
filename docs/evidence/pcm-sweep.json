@@ -1,0 +1,18 @@
+{
+  "result": "pass",
+  "backend": "AVX2",
+  "presets": 5,
+  "customCombinations": 256,
+  "syntheticScenes": 12,
+  "sampleRates": [
+    8000,
+    44100,
+    48000,
+    96000,
+    192000
+  ],
+  "profilesPerRate": 3132,
+  "pcmFramesCompared": 18691776,
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "benchmarkSha256": "ed7e35ba59479672c505e5bbf09fa4324ab4d14e77cea9ceb8eec250ab62e1e0"
+}

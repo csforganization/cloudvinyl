@@ -1,27 +1,31 @@
 package dev.limao.cloudvinyl.client;
 
-/** One set of scaled GUI coordinates for drawing, hit tests and wheel input.
- * Reserve the footer and the connection line before sizing the five switch rows. */
-record PlaybackLayout(int panelY,int panelHeight,int volumeY,int strengthY,
-                      int firstRow,int rowHeight,int gap,int networkY,int footerY) {
-    static final int MAX_HEIGHT=308;
-    private static final int MIN_HEIGHT=240-8;
-
+/** Only shrink for the smallest Minecraft GUIs. Tab positions and the footer
+ * stay fixed when switching between the three local settings pages. */
+record PlaybackLayout(int y,int height) {
+    static final int MAX_WIDTH=432, MAX_HEIGHT=268;
+    private static final int MIN_HEIGHT=232;
+    static int widthFor(int gui) {return Math.clamp(gui-28,312,MAX_WIDTH);}
+    static int heightFor(int gui) {return Math.clamp(gui-20,MIN_HEIGHT,MAX_HEIGHT);}
     static PlaybackLayout fit(int y,int height) {
-        int extra=Math.clamp(height-MIN_HEIGHT,0,MAX_HEIGHT-MIN_HEIGHT);
-        int panel=y+36+extra/24;
-        int card=28+extra/6;
-        int volume=panel+card+11+extra/24;
-        int strength=volume+17+extra/15;
-        int first=strength+10+extra/19;
-        int footer=y+height-30-extra/38;
-        int gap=2+extra/32;
-        int available=footer-first-(17+extra/12);
-        int row=(available-4*gap)/5;
-        int last=first+5*row+4*gap;
-        return new PlaybackLayout(panel,card,volume,strength,first,row,gap,
-            last+(footer-last-8)/2,footer);
+        return new PlaybackLayout(y,Math.clamp(height,MIN_HEIGHT,MAX_HEIGHT));
     }
-
-    int row(int index) {return firstRow+index*(rowHeight+gap);}
+    int scale(int small,int large) {
+        int span=MAX_HEIGHT-MIN_HEIGHT;
+        return small+((large-small)*(height-MIN_HEIGHT)+span/2)/span;
+    }
+    int gutter(int w) {return Math.clamp((w-100)/24,9,13);}
+    int columnGap(int w) {return Math.clamp((w-112)/32,6,10);}
+    int gap() {return scale(2,3);}
+    int panelY() {return y+scale(36,39);}
+    int panelHeight() {return scale(28,33);}
+    int target() {return scale(14,16);}
+    int labelY() {return panelY()+panelHeight()+scale(10,13);}
+    int sliderY() {return labelY()+target();}
+    int firstRow() {return sliderY()+scale(10,13);}
+    int footerHeight() {return scale(20,22);}
+    int footerY() {return y+height-scale(7,10)-footerHeight();}
+    int infoY() {return footerY()-scale(15,17);}
+    int rowHeight() {return (infoY()-firstRow()-3*gap()-scale(4,6))/4;}
+    int row(int index) {return firstRow()+index*(rowHeight()+gap());}
 }

@@ -1,4 +1,4 @@
-"""Collect and verify 1.0.4 music, station, rendering and native test results."""
+"""Collect and verify music, station, rendering and native test results."""
 import argparse
 import json
 from pathlib import Path
@@ -9,8 +9,8 @@ from build_native import LIBS, TARGETS, filename, digest
 EXTRA = ROOT / 'docs/evidence/release'
 CORE = ('music', 'fragmented', 'settings', 'unseal', 'roomwalk')
 NATIVE = ('native-arm64-trace.json', 'native-rebuild.json')
-VULKAN = 'nvidia-spotlights-104.json'
-GL = 'opengl-spotlights-104.json'
+VULKAN = 'nvidia-spotlights-105.json'
+GL = 'opengl-spotlights-105.json'
 RUNS = {
     VULKAN: {'fnvaanchor', 'fnvmmounts', 'fnvbstagebench', 'fnvccourt', 'fnvfstage',
              'fnvhpool', 'fnvlclouds', 'fnvooptics', 'fnvscourt', 'fnvtpool'},
@@ -27,15 +27,70 @@ def collect(work, prefix, extra):
     EXTRA.mkdir(exist_ok=True, parents=True)
     for key in CORE:
         copyfile(work / (prefix + key + '.json'), EXTRA / (key + '.json'))
-    copyfile(extra / 'fdirvroomwalk.json', EXTRA / 'roomwalk-hrtf.json')
-    copyfile(extra / 'fbeat2beat.json', EXTRA / 'beat.json')
+    copyfile(work / (prefix + 'vroomwalk.json'), EXTRA / 'roomwalk-hrtf.json')
+    copyfile(work / (prefix + 'beat.json'), EXTRA / 'beat.json')
     for key in NATIVE:
         copyfile(extra / 'native' / key, EXTRA / key)
     for name, runs in RUNS.items():
         copyfile(extra / name, EXTRA / name)
         for stem in runs:
-            folder = extra / 'opengl-supplement' if stem in ('fglanchor', 'fglrmounts') else extra
-            copyfile(folder / (stem + '.json'), EXTRA / (stem + '.json'))
+            copyfile(extra / (stem + '.json'), EXTRA / (stem + '.json'))
+
+
+def frame_count(key, raw):
+    """Reconcile each capture with the complete set of measured cases.
+
+    A sprint stops at a fixed distance. Frame counts depend on the renderer.
+    Verify every lane and movement constraint before counting its frames.
+    """
+    if key.endswith(('anchor.json', 'mounts.json')):
+        series, checks = raw['series'], raw['checks']
+        require(set(series) == set(checks) and raw['requests']['/signal/900001'] == 1, key)
+        if key.endswith('anchor.json'):
+            from stage_anchor import CASES, SPRINT, LANES, validate
+            require(not raw['baseline'] and set(series) == set(CASES) | set(SPRINT), key)
+            require(all(len(series[k]) == 36 for k in CASES), key)
+            for case in SPRINT:
+                require({int(f['file'].split('-')[1]) for f in series[case]} == set(range(len(LANES))), case)
+            validate(raw)
+        else:
+            require(set(series) == {'south', 'west', 'up', 'down'}, key)
+            for case, c in checks.items():
+                require(len(series[case]) == 30 and c['travel'] > 10 and c['cameraRange'] > .15
+                        and c['heightRange'] > .35 and c['lensRangeX'] > 300
+                        and min(c['left']['frames'], c['right']['frames']) >= 2, case)
+        require(all(len(series[k]) == c['frames'] and c['detached'] == 0 for k, c in checks.items()), key)
+        frames = [frame for rows in series.values() for frame in rows]
+        require(len({f['file'] for f in frames}) == len(frames) and all(f['gapPx'] <= 20 for f in frames),
+                'Beam anchor ' + key)
+        return len(frames)
+    if key.endswith('court.json'):
+        from stage_court import verify
+        require(len(raw['measurements']) == 18 and len(raw['frames']) == 54, key)
+        for case, measurement in raw['measurements'].items():
+            verify(case, measurement)
+        return len(raw['frames'])
+    if key.endswith('stage.json'):
+        require(len(raw['checks']) == 11 and len(raw['hud']) >= 8, key)
+        return 32 + len(raw['hud'])
+    if key.endswith('pool.json'):
+        from stage_transparency import verify
+        require(len(raw['views']) == 10, key)
+        verify(dict(checks=[], views=raw['views']))
+        return 3 * len(raw['views'])
+    if key.endswith('stagebench.json'):
+        require(len(raw['runs']) == 24 and all(r['lamps'] == 64 and r['frames'] == 240 for r in raw['runs']), key)
+        return 0
+    if key.endswith('clouds.json'):
+        from stage_clouds import validate
+        require(not raw['expectAttenuation'], key)
+        validate(raw)
+        return 9
+    if key.endswith('optics.json'):
+        require(len(raw['checks']) == 6 and len(raw['render']) == 5
+                and all(len(m['samples']) == 14 for m in raw['render'].values()), key)
+        return 19
+    raise ValueError('Unknown graphics run ' + key)
 
 
 def check(probe):
@@ -62,10 +117,20 @@ def check(probe):
     require(len(unseal['checks']) == 4 and len(unseal['jobs']) == 3 and
             all(300 <= n <= 600 for n in unseal['jobs']), 'Unsealing times')
     screen = files['settings.json']
-    require(len(screen['checks']) == 4 and len(screen['cases']) == 8 and
+    require(len(screen['checks']) == 8 and len(screen['cases']) == 8 and
             {c['screen'] for c in screen['cases']} ==
             {mode+'-'+size for mode in ('online','offline')
              for size in ('640x480','427x320','427x300','320x240')}, 'Playback settings layouts')
+    require(len(screen['additional']) == 4 and {c['screen'] for c in screen['additional']} ==
+            {mode+'-'+size for mode in ('online','offline') for size in ('640x360','455x256')},
+            'Three-times GUI scale with and without a connection')
+    for case in screen['cases'] + screen['additional']:
+        playback, stage, tracing = (case[k] for k in ('rects', 'stage', 'acoustics'))
+        require(playback['done'] == stage['done'] == tracing['done'] and
+                tracing['return'] == stage['return'] and tracing['stageSettings'] == playback['stageSettings']
+                and all('bar.'+k in tracing for k in ('rays','bounces','range','adaptation',
+                                                      'occlusion','diffraction','reflections','decay')),
+                'Acoustic settings and stable controls ' + case['screen'])
     for key, directional in (('roomwalk.json', False), ('roomwalk-hrtf.json', True)):
         r = files[key]
         require(r['directional'] is directional and not r['baseline'], key)
@@ -96,19 +161,21 @@ def check(probe):
         summary = files[name]
         runs = summary['runs']
         require(summary['version'] == VERSION and set(runs) == {k+'.json' for k in expected}, name)
-        require(sum(r['screenshots'] for r in runs.values()) == summary['totalScreenshots'] ==
-                (528 if name == VULKAN else 319), 'Frame count ' + name)
+        require(summary['result'] == 'pass' and sum(r['screenshots'] for r in runs.values())
+                == summary['totalScreenshots'], 'Frame count ' + name)
         for key, r in runs.items():
             require(digest(EXTRA/key) == r['jsonSha256'] and files[key]['backend']['api'] ==
                     r['backend']['api'] == ('Vulkan' if name == VULKAN else 'OpenGL'), key)
-            if 'alignment' in r:
+            require(r['screenshots'] == frame_count(key, files[key]), 'Frame count ' + key)
+            if 'series' in files[key]:
                 require(r['alignment']['detached'] == 0, 'Beam anchor ' + key)
-            if 'surface' in r:
+            if 'measurements' in files[key]:
                 s = r['surface']
                 require(s['cases'] == 18 and s['flatEdgesOver9'] == s['outsideLossOver9'] == 0, key)
-    require(files[GL]['officiallyPassedScreenshots'] == 54 and
-            files[GL]['offlineSupplementScreenshots'] == 265, 'OpenGL evidence scope')
-    print('Verified', len(files), 'additional test reports, including offline observations')
+    require(files[GL]['officiallyPassedScreenshots'] == files[GL]['totalScreenshots'] and
+            files[GL]['offlineSupplementScreenshots'] == 0, 'OpenGL evidence scope')
+    print('Verified', len(files), 'additional test reports with',
+          sum(files[k]['totalScreenshots'] for k in RUNS), 'in-game graphics captures')
 
 
 if __name__ == '__main__':

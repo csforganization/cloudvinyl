@@ -5,7 +5,7 @@ base=pathlib.Path(__file__).resolve().parents[1]
 root=base/'.work/offline-ui'
 browser=os.environ.get('CV_CHROMIUM') or shutil.which('chromium') or shutil.which('google-chrome')
 
-def test(mode,profile):
+def test(mode,profile,local_page=None):
     with socket.socket() as f:
         f.bind(('127.0.0.1',0))
         port=f.getsockname()[1]
@@ -45,12 +45,62 @@ def test(mode,profile):
                 '--no-default-browser-check','--user-data-dir='+profile,'--disable-default-apps','--disable-component-update',
                 '--disable-client-side-phishing-detection','--mute-audio','--autoplay-policy=no-user-gesture-required',
                 '--host-resolver-rules=MAP * ~NOTFOUND','--window-size=1280,1040']}}}})['sessionId']
-        call('POST','url',{'url':(base/'docs'/{'demo':'环境试听.html','guide':'index.html','walls':'隔墙试听.html'}[mode]).as_uri()})
+        url=local_page if mode=='acoustics' else base/'docs'/{'demo':'环境试听.html','guide':'index.html','walls':'隔墙试听.html'}[mode]
+        call('POST','url',{'url':url.resolve().as_uri()})
         for w,h in ((1300,960),(390,920),(320,830)):
             size(w,h)
             assert run('return document.documentElement.scrollWidth<=window.innerWidth'),w
             snap(mode+str(w))
-        if mode=='walls':
+        if mode=='acoustics':
+            assert run("return scenes.length===4 && el('choices').children.length===4 && audio.paused && audio.volume===.55")
+            for w,h in ((320,830),(390,920),(1300,960)):
+                size(w,h)
+                for n,selector in ((1,'#one'),(7,'#seven')):
+                    click(selector)
+                    assert run("""const [n,selector]=arguments;
+                        return document.querySelector(selector).getAttribute('aria-pressed')==='true' &&
+                        document.documentElement.scrollWidth<=innerWidth && el('costRows').children.length===5 &&
+                        Array.from(el('costRows').rows).every((row,i)=>row.cells[0].textContent===costs[i].label &&
+                          row.cells[2].textContent===costs[i][n][0].toFixed(1) &&
+                          row.cells[3].textContent===costs[i][n][1].toFixed(1) &&
+                          row.cells[4].textContent===costs[i][n][2].toFixed(0) &&
+                          Array.from(row.cells).every(c=>c.scrollWidth<=c.clientWidth+1))""",n,selector),(w,n)
+                run("el('costRows').scrollIntoView({block:'center'})")
+                snap('cost'+str(w))
+                run('window.scrollTo(0,0)')
+            size(320,830)
+            def expect(i,k):
+                until=time.monotonic()+2
+                while True:
+                    state=run("""return [scene,active,audio.paused,audio.duration,audio.currentTime,
+                        el('take'+active)?.getAttribute('aria-pressed'),audio.error?.code||0]""")
+                    if state[:4]==[i,k,False,3] and state[4]>0 and state[5:]==['true',0]:break
+                    assert time.monotonic()<until,(i,k,state)
+                    time.sleep(.05)
+            for i in range(4):
+                click('#choices button:nth-child('+str(i+1)+')')
+                assert run("""return document.documentElement.scrollWidth<=innerWidth &&
+                    document.querySelectorAll('.plot rect').length===300 && audio.paused &&
+                    [...document.querySelectorAll('.duration b')].every((el,k)=>
+                      el.textContent===scenes[scene].clips[k].decay.toFixed(2)+' 秒')""")
+                for k in range(2):
+                    click('#take'+str(k));expect(i,k)
+                    assert run("return audio.src.endsWith(scenes[scene].clips[active].wave)")
+            click('#compare');expect(3,0)
+            run('audio.currentTime=2.93');time.sleep(.35);expect(3,1)
+            click('#yards');expect(0,1)
+            run('audio.currentTime=2.93');time.sleep(.35);expect(1,1)
+            run("el('volume').value='31';el('volume').dispatchEvent(new Event('input'))")
+            assert run("return audio.volume===.31 && el('vol').textContent==='31%'")
+            click('#compare');click('#stop')
+            assert run("return audio.paused && active===-1 && queue.length===0 && el('stop').disabled")
+            click('#yards');click('#choices button:nth-child(3)')
+            assert run("return scene===2 && audio.paused && active===-1 && queue.length===0")
+            click('#take1');run('audio.currentTime=2.93');time.sleep(.4)
+            assert run("return audio.paused && active===-1 && el('state').textContent==='播放完成'")
+            assert run('return performance.getEntriesByType("resource").every(e=>!e.name.startsWith("http"))')
+            print('PASS 8 original recordings, paired and cross-scene playback, cancellation, volume, 10 measured timing pairs and 3 offline layouts')
+        elif mode=='walls':
             assert run("return rows.length===28 && choices.children.length===7 && audio.paused && !active && audio.volume===.65")
             def expect(v):
                 deadline=time.monotonic()+2
@@ -182,12 +232,14 @@ def test(mode,profile):
             click('nav a[href="#release"]')
             assert run('''return location.hash==='#release' && !!document.querySelector('#release h1') &&
                 !!document.querySelector('#tests a[href="#release"]')''')
-            for picture in ('retry-jade','workbench-spotlight','workbench-unsealer','jei-spotlightRecipe','jei-unsealerRecipe'):
-                path='screenshots/'+picture+'.png'
+            photos=['screenshots/'+name+'.png' for name in
+                    ('retry-jade','workbench-spotlight','workbench-unsealer','jei-spotlightRecipe','jei-unsealerRecipe')]
+            photos+=['gui/'+name+'.png' for name in ('library','settings','acoustics','stage')]
+            for path in photos:
                 click(f'main a[href="{path}"]')
                 assert run('''const frame=document.querySelector("dialog img");
                     return document.querySelector("dialog").open && frame.getAttribute("src")===arguments[0]
-                        && frame.complete && frame.naturalWidth>0 && frame.naturalHeight>0''',path),picture
+                        && frame.complete && frame.naturalWidth>0 && frame.naturalHeight>0''',path),path
                 click('dialog [data-close]')
             click('nav a[href="#stage"]')
             assert run("return location.hash==='#stage' && document.querySelector('#stage').textContent.includes('射灯')")
@@ -205,11 +257,16 @@ def test(mode,profile):
             assert run("return document.querySelector('dialog img').src.endsWith('lock-second.png')")
             click('dialog [data-close]')
             for name in ('stage-help','custom-help','unseal-help','graphics-help','mark-help','group-help',
-                         'material-help','bass-help','paths-help','jade-help','zstd-help','native-help',
+                         'material-help','bass-help','paths-help','acoustics-help','controls-help','jade-help','zstd-help','native-help',
                          'reverb-help','mix-help','retry-help'):
                 click(f'.quick a[href="#{name}"]')
                 assert run('return location.hash')=='#'+name
             assert run('return [...document.links].filter(a=>a.hash && a.href.split("#")[0]===location.href.split("#")[0]).every(a=>document.getElementById(a.hash.slice(1)))')
+            assert run('''const section=document.querySelector('#acoustics-help');
+                const tables=[...section.parentNode.querySelectorAll('table')].filter(t=>section.compareDocumentPosition(t)&4);
+                return tables[0].tBodies[0].rows.length===5 && tables[1].tBodies[0].rows.length===8 &&
+                       [...tables[0].querySelectorAll('code')].map(c=>c.textContent).join(' ')==='ECO LOW MEDIUM HIGH ULTRA' &&
+                       !!document.querySelector('#start a[href="#acoustics-help"]')''')
             click('figure a')
             assert run('return document.querySelector("dialog").open')
             click('dialog [data-next]')
@@ -302,10 +359,15 @@ def test(mode,profile):
             driver.wait(timeout=10)
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('page',choices=('demo','guide','walls','all'))
-    page=parser.parse_args().page
+    parser.add_argument('page',choices=('demo','guide','walls','acoustics','all'))
+    parser.add_argument('--file',type=pathlib.Path,help='Local acoustic demo generated by acoustic_demo.py')
+    args=parser.parse_args()
+    page=args.page
+    acoustic_page=args.file or base/'docs/声学对比试听.html'
+    if page in ('acoustics','all') and not acoustic_page.is_file():
+        parser.error('Generate docs/声学对比试听.html or provide a local acoustic demo using --file')
     if not browser or not shutil.which('chromedriver'):
         parser.error('Install matching Chromium and chromedriver, or set CV_CHROMIUM')
     root.mkdir(parents=True,exist_ok=True)
-    for mode in (['demo','walls','guide'] if page=='all' else [page]):
-        with tempfile.TemporaryDirectory(dir=root) as profile:test(mode,profile)
+    for mode in (['demo','walls','acoustics','guide'] if page=='all' else [page]):
+        with tempfile.TemporaryDirectory(dir=root) as profile:test(mode,profile,acoustic_page)

@@ -45,9 +45,7 @@ def run(o):
         def init(c):
             if o.pack:
                 c.ready()
-                for _ in range(3):
-                    if 'net.lopymine.mossylib.announcement.AnnouncementScreen' not in c.do('screen'): break
-                    c.do('wait 7','click 320 292','wait 0.5')
+                c.continue_pack_announcements()
             c.ready(True)
             c.wait('JEI observer ready',timeout=45)
             info['jei']=re.search(r'- jei ([^\s]+)',c.read())[1]

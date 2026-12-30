@@ -50,11 +50,9 @@ def edge_marks(strip):
                     if (sides[:,left]>16).mean()>.6 and (sides[:,right]< -16).mean()>.6:
                         yield ((left+right+3)*.5,315+(top+bottom+3)*.5,w,h)
 
-def anchor(rgb,sprint,vertical=False):
-    # Two sea lanterns flank the light on a black wall. Fit both in the
-    # same frame, not from the player's position sampled on another tick.
-    # One of them can be in the beam, so try several brightness levels.
-    val=rgb[315:485].min(axis=2)
+def bright_marks(rgb,top,bottom):
+    # A sea lantern can be in the beam, so try several brightness levels.
+    val=rgb[top:bottom].min(axis=2)
     points=[]
     for threshold in (85,120,155,195,225):
         mask=val>threshold
@@ -62,7 +60,39 @@ def anchor(rgb,sprint,vertical=False):
             if not 25<=len(cols)<=137:continue
             rows=max(groups(mask[:,cols].sum(axis=1)>len(cols)*.45),key=len)
             if .7 < len(rows)/len(cols) < 1.4:
-                points.append(((int(cols[0])+int(cols[-1]))*.5,315+(int(rows[0])+int(rows[-1]))*.5,len(cols),len(rows)))
+                points.append(((int(cols[0])+int(cols[-1]))*.5,top+(int(rows[0])+int(rows[-1]))*.5,len(cols),len(rows)))
+    return points
+
+def diagonal_reference(side,upper):
+    # In the lateral walk the middle lantern is two blocks above the
+    # lamp. Each side lantern is three blocks away on the same plane.
+    # Solve the projected block axes directly, including camera roll.
+    dx,dy=upper[0]-side[0],upper[1]-side[1]
+    horizontal=3 if dx>0 else -3
+    right=np.array([horizontal*dx-2*dy,2*dx+horizontal*dy])/13
+    return np.asarray(side[:2])+horizontal*right,6*right
+
+def clipped_reference(rgb,points):
+    # Only accept two complete square markers plus the visible remnant
+    # of the third marker at the predicted edge of the frame.
+    def square(p):
+        return min(p[2:])>=75 and max(p[2:])<=109 and abs(p[2]-p[3])<=4
+    upper=bright_marks(rgb,95,295)
+    for side in filter(square,points):
+        for above in filter(square,upper):
+            mid,(width,roll)=diagonal_reference(side,above)
+            if not (598<width<648 and abs(roll)<24): continue
+            x,y=2*mid-np.asarray(side[:2])
+            if not (0<=x<width/12 or rgb.shape[1]-width/12<x<rgb.shape[1]): continue
+            edge=rgb[round(y)-28:round(y)+28,0 if x<width/12 else -1]
+            if (edge.min(axis=1)>85).mean()>.8:
+                return mid,width
+    raise AssertionError(('Wall marks could not be identified',points))
+
+def anchor(rgb,sprint,vertical=False):
+    # Fit at least two sea lanterns in the same frame. The player position
+    # sampled on another tick is never used to locate the lamp.
+    points=bright_marks(rgb,315,485)
     # The glowing lens itself may look like a third marker. Apply the
     # known wall spacing before scoring candidates by how square they are.
     lo,hi=(550,710) if vertical else (225,740) if sprint else (598,648)
@@ -72,28 +102,31 @@ def anchor(rgb,sprint,vertical=False):
     pairs=compatible(points)
     if not pairs:
         pairs=compatible(list(edge_marks(rgb[315:485])))
-    assert pairs, ("Wall marks could not be identified",points)
     def score(pair):
         a,b=pair
         width=(b[0]-a[0])/6
         return abs(a[1]-b[1])+sum(abs(v-width) for v in a[2:]+b[2:])
-    a,b=min(pairs,key=score)
-    mid=np.mean([a[:2],b[:2]],axis=0)
-    spacing=b[0]-a[0]
+    if pairs:
+        a,b=min(pairs,key=score)
+        mid=np.mean([a[:2],b[:2]],axis=0)
+        spacing=b[0]-a[0]
+    else:
+        assert not (sprint or vertical), ("Wall marks could not be identified",points)
+        mid,spacing=clipped_reference(rgb,points)
     # The 6 m wall reference projects to ~623 px on the lateral walk.
     # Sprint changes both FOV and distance. Use the observed spacing for
     # the scale and an approximate sprint focal length for the small
     # parallax correction to the lens 0.868 m in front of the wall.
     center=np.array([639.5,399.5])
     distance=6*571/spacing if vertical else 6*530/spacing if sprint else 5.5
-    return center+(mid-center)*distance/(distance-.868),spacing
+    return center+(mid-center)*distance/(distance-.868),spacing,not pairs
 
 def measure(path,sprint,vertical=False):
     with Image.open(path) as im:
         assert im.size==(1280,800),im.size
         rgb=np.asarray(im.convert('RGB'))
     try:
-        (x,y),spacing=anchor(rgb,sprint,vertical)
+        (x,y),spacing,diagonal=anchor(rgb,sprint,vertical)
     except AssertionError as exc:
         raise AssertionError(path.name,*exc.args) from exc
     scale=spacing/623 if sprint or vertical else 1
@@ -118,7 +151,8 @@ def measure(path,sprint,vertical=False):
     # radius outside the head mask, not a geometric world-space distance.
     gap=max(0,float(np.sqrt(radius2[j,i]))-radius)
     def px(value): return round(float(value),2)
-    return dict(lensX=px(x),lensY=px(y),nearestX=left+int(i),nearestY=top+int(j),
+    return dict(**({'reference':'side+upper'} if diagonal else {}),
+                lensX=px(x),lensY=px(y),nearestX=left+int(i),nearestY=top+int(j),
                 gapPx=px(gap),spacing=px(spacing),maskPx=px(radius),peak=px(peak),nearRatio=px(ring/peak))
 
 def series(c,s,label,bob,dance,*,ground=-60,cross=-4.5,axis='x',left=1,count=36):

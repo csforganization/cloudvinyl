@@ -26,6 +26,7 @@ args.add_argument('--kick',action='store_true',help='original synthetic 2 Hz bas
 args.add_argument('--directional',action='store_true')
 args.add_argument('--minimal-particles',action='store_true',help='exclude notes from block texture comparison shots')
 args.add_argument('--user',default='VinylTest')
+args.add_argument('--width',type=int,default=1280)
 args.add_argument('--height',type=int,default=800)
 args.add_argument('--port',type=int,default=25862)
 args.add_argument('--stage',default='')
@@ -73,7 +74,8 @@ if o.trial_jar:
     expected=json.loads((ROOT/'tools/dsp/hall-reference.json').read_text())['jarSha256']
     last_split={'client':'50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa',
                 'server':'f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44'}
-    if hashlib.sha256(o.trial_jar.read_bytes()).hexdigest() not in (expected,last_split[side]):
+    from artifacts import PREVIOUS_RELEASE
+    if hashlib.sha256(o.trial_jar.read_bytes()).hexdigest() not in (expected,last_split[side],PREVIOUS_RELEASE[side]):
         args.error('Trial build mismatch')
     cp(o.trial_jar)
 else:
@@ -150,7 +152,7 @@ else:
         settings=d/'options.txt'
         settings.write_text(settings.read_text().replace("maxFps:30","maxFps:"+str(target)))
     j+=['net.fabricmc.loader.impl.launch.knot.KnotClient','--version','26.2','--gameDir',str(d),'--assetsDir',str(LOOM/'assets'),
-       '--assetIndex','26.2-32','--accessToken','0','--username',o.user,'--width','1280','--height',str(o.height)]
+       '--assetIndex','26.2-32','--accessToken','0','--username',o.user,'--width',str(o.width),'--height',str(o.height)]
     if os.getenv("CV_GRAPHICS_API") and o.fixture:
         backend=os.environ["CV_GRAPHICS_API"].upper()
         if backend not in ("VULKAN","OPENGL"): raise ValueError("Unknown graphics API")

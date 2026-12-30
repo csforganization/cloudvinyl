@@ -1,0 +1,101 @@
+{
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "previous": {
+    "client": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+    "server": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0"
+  },
+  "method": "Independent old client and old server trials. Two loopback signals, normal and collector editions.",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
+  "checks": [
+    "1.0.4 client: join, OP status, two positioned sounds, heartbeat, two independent stops",
+    "1.0.4 server: join, OP status, two positioned sounds, heartbeat, two independent stops"
+  ],
+  "pairs": {
+    "client": {
+      "instance": "fcorerollingclient",
+      "compatibility": "joined",
+      "requests": {
+        "/api/v3/song/detail": 2,
+        "/api/song/enhance/player/url": 2,
+        "/signal/900002": 1,
+        "/signal/900001": 1
+      },
+      "start": {
+        "-1": {
+          "pos": 732,
+          "sync": 441341,
+          "cursor": 1205739861,
+          "bytes": 69300,
+          "offset": 0
+        },
+        "0": {
+          "pos": 733,
+          "sync": 441341,
+          "cursor": 296266073,
+          "bytes": 69300,
+          "offset": 0
+        }
+      },
+      "end": {
+        "-1": {
+          "pos": 6834,
+          "sync": 445745,
+          "cursor": 1205739861,
+          "bytes": 604800,
+          "offset": 4400
+        },
+        "0": {
+          "pos": 6835,
+          "sync": 445745,
+          "cursor": 296266073,
+          "bytes": 604800,
+          "offset": 4400
+        }
+      }
+    },
+    "server": {
+      "instance": "fcorerollingserver",
+      "compatibility": "joined",
+      "requests": {
+        "/api/v3/song/detail": 2,
+        "/api/song/enhance/player/url": 2,
+        "/signal/900002": 1,
+        "/signal/900001": 1
+      },
+      "start": {
+        "-1": {
+          "sync": 478810,
+          "pos": 590,
+          "offset": 0,
+          "bytes": 56700,
+          "cursor": 1405122794
+        },
+        "0": {
+          "sync": 478810,
+          "pos": 592,
+          "offset": 0,
+          "bytes": 56700,
+          "cursor": 1270529327
+        }
+      },
+      "end": {
+        "-1": {
+          "sync": 485407,
+          "pos": 6709,
+          "offset": 6600,
+          "bytes": 598500,
+          "cursor": 1405122794
+        },
+        "0": {
+          "sync": 485407,
+          "pos": 6711,
+          "offset": 6600,
+          "bytes": 598500,
+          "cursor": 1270529327
+        }
+      }
+    }
+  },
+  "result": "pass"
+}

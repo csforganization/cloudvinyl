@@ -6,6 +6,7 @@ from multiplayer import options, profile
 from qa import Instance, JAR, SERVER_JAR, WORK, digest, fresh
 from artifacts import PROBE
 from renditions import http
+from settings_layout import bounds
 
 def stage_model(client):
     """Original geometric mannequin. Never read the player's model directory."""
@@ -134,9 +135,7 @@ def run(o):
             '--user','VinylTest','--connect','--kick','--height','960' if not pack else '800','--jade',port=o.port) as a,ExitStack() as cleanup:
         if pack:
             a.ready()
-            for _ in range(3):
-                if 'AnnouncementScreen' not in a.do('screen'):break
-                a.do('wait 7','click 320 292','wait .5')
+            a.continue_pack_announcements()
         a.ready(True)
         if pack:
             # The pack's cache threads must also retire after a test assertion.
@@ -230,9 +229,9 @@ def run(o):
             ok('Three stationary exhibits stop and resume on floor removal and replacement, while landed sheep keep dancing')
         a.do('menu')
         key('stageSettings')
-        key('danceMotion')
+        key('danceMotion.SWAY')
         motion('SWAY',False,True)
-        key('danceMotion')
+        key('danceMotion.SPIN')
         key('stageEarlier')
         key('return')
         a.do('clear')
@@ -265,7 +264,7 @@ def run(o):
         key('stageSettings')
         key('playerMotion')
         key('stageReset')
-        key('danceMotion')
+        key('danceMotion.FOLLOW')
         key('return')
         a.do('clear')
         saved('FOLLOW',True,0)
@@ -310,9 +309,40 @@ def run(o):
         key('policy');key('equipment')
         a.shot('equipment')
         if not pack:
-            a.do('scale 4','mouse 2 2')
-            a.check('screen','size=320x240')
+            assert {'rangeUp','rangeDown','lightUp','lightDown','return'}<=bounds(a,640,480).keys()
+            a.do('tap rangeUp','scale 3','mouse 2 2')
+            a.check('fieldvalue 0','field=33 ')
+            assert {'rangeUp','rangeDown','spotlightRange'}<=bounds(a,427,320).keys()
+            a.check('config','"spotlightRange":32,')
+            a.shot('equipment-three')
+            a.do('tap rangeDown','tap rangeLabel','scale 4','mouse 2 2')
+            a.check('fieldvalue 0','field=32 focused=true')
+            controls=bounds(a,320,240)
+            assert {'spinDancers','spotlightRecipe','unsealerRecipe','rangeUp','rangeDown'}<=controls.keys()
+            for step in ('Up','Down'):
+                assert controls['light'+step][0]==controls['range'+step][0]
             a.shot('equipment-compact')
+            x,y,w,h=controls['rangeDown']
+            wheel=f"scroll {(x+w+controls['rangeUp'][0])//2} {y+h//2} "
+            for delta,n in [(.25,32),(.75,33),(-1,32)]:
+                a.check(wheel+str(delta),'scrolled=true')
+                a.check('fieldvalue 0',f'field={n} focused=true')
+            a.check('config','"spotlightRange":32,')
+            a.do('field 0 1280','press 83 2')
+            a.check('notice','请输入 1 至 128 的整数')
+            a.check('fieldvalue 0','field=1280 focused=true')
+            a.do('field 0 32','press 265 1','press 264','tap return')
+            a.check('notice','覆盖半径尚未保存')
+            a.check('fieldvalue 0','field=41 ')
+            a.do('tap spotlightRecipe','tap close')
+            a.check('screen','EquipmentScreen')
+            a.check('fieldvalue 0','field=41 ')
+            a.check('config','"spotlightRange":32,')
+            a.do('tap return')
+            a.check('screen','EquipmentScreen')
+            a.check('notice','覆盖半径尚未保存')
+            a.do('tap undoRange')
+            a.check('fieldvalue 0','field=32 ')
         key('spinDancers')
         motion('FOLLOW',True,True)
         key('playerMotion')
@@ -367,7 +397,7 @@ def run(o):
             a.do('scale 4','mouse 2 2')
             a.check('screen','size=320x240')
             a.shot('stage-compact')
-            for target in ('beamShader','beamShader','danceMotion','danceMotion','danceMotion','playerMotion','playerMotion',
+            for target in ('beamShader','beamShader','danceMotion.SWAY','danceMotion.SPIN','danceMotion.FOLLOW','playerMotion','playerMotion',
                            'stageEarlier','stageLater','stageReset'):
                 key(target)
             a.do('scale 2','mouse 2 2')

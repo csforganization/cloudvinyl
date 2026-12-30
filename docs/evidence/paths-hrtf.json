@@ -1,6 +1,6 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
   "instance": "fcorehrtfpaths",
   "method": "OpenAL Soft HRTF, synthetic pink noise, seven collector voices, three songs, 1750 ms render stalls",
   "readings": {
@@ -8,10 +8,10 @@
       "absorption": 0.0,
       "backend": "AVX2",
       "bitrate": 64000,
-      "bytes": 315000,
+      "bytes": 321300,
       "codec": "MP3",
       "collector": true,
-      "cursor": 1180251085,
+      "cursor": 1867276676,
       "directGain": 1.0,
       "directHF": 1.0,
       "dsp": true,
@@ -52,7 +52,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 3778,
+      "position": 3631,
       "processedSpace": "HALL",
       "radius": 7.089033766575834,
       "reason": "",
@@ -61,8 +61,8 @@
       "returnHF": 0.391807,
       "room": {
         "space": "HALL",
-        "wet": 0.26927322,
-        "decaySec": 1.8125772,
+        "wet": 0.25137812,
+        "decaySec": 1.5906225,
         "cutoffHz": 2397.5437,
         "toneHz": 3440.0654,
         "immersion": 0.0,
@@ -73,26 +73,26 @@
           "c": 24.653654,
           "d": 26.09364,
           "e": 27.701921,
-          "pre": 19.406424,
+          "pre": 20.285433,
           "g1": 0.43,
           "g2": 0.35927653,
           "g3": -0.3520607,
           "g4": 0.3498247,
           "g5": -0.40646124,
-          "tail": 2.6596298
+          "tail": 2.3803272
         },
         "directGain": 1.0,
         "directHz": 1650.0
       },
       "route": "DIRECT",
-      "session": 774056994,
-      "sourceSample": 23045639,
+      "session": 1699384552,
+      "sourceSample": 3641136,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 0.0,
-      "window": 1913177327,
+      "window": 1621882467,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -101,10 +101,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 64000,
-      "bytes": 630000,
+      "bytes": 636300,
       "codec": "MP3",
       "collector": true,
-      "cursor": 1180251085,
+      "cursor": 1867276676,
       "directGain": 0.43069455,
       "directHF": 0.24563053,
       "dsp": true,
@@ -145,7 +145,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 7358,
+      "position": 7210,
       "processedSpace": "ROOM",
       "radius": 7.0890337665758345,
       "reason": "",
@@ -155,7 +155,7 @@
       "room": {
         "space": "ROOM",
         "wet": 1.0,
-        "decaySec": 0.8427543,
+        "decaySec": 0.9736862,
         "cutoffHz": 3386.5547,
         "toneHz": 4446.82,
         "immersion": 0.7543695,
@@ -166,26 +166,26 @@
           "c": 1.0,
           "d": 1.0,
           "e": 1.0,
-          "pre": 27.158009,
+          "pre": 38.478085,
           "g1": 0.0,
           "g2": 0.3520607,
           "g3": -0.0,
           "g4": 0.0,
           "g5": -0.0,
-          "tail": 0.25356913
+          "tail": 0.26517352
         },
         "directGain": 0.43069455,
         "directHz": 1605.1741
       },
       "route": "REFLECTED",
-      "session": 774056994,
-      "sourceSample": 23049500,
+      "session": 1699384552,
+      "sourceSample": 3645003,
       "steer": 0.14625672,
       "virtualX": 0.5,
       "virtualY": -52.0,
       "virtualZ": -1.2824207505789618,
       "wallMetres": 1.0127192,
-      "window": 1913177327,
+      "window": 1621882467,
       "x": 0.5,
       "y": -52.002,
       "z": -1.2824207505789618
@@ -194,10 +194,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 64000,
-      "bytes": 945000,
+      "bytes": 951300,
       "codec": "MP3",
       "collector": true,
-      "cursor": 1180251085,
+      "cursor": 1867276676,
       "directGain": 0.43069455,
       "directHF": 0.24563053,
       "dsp": true,
@@ -238,7 +238,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 10937,
+      "position": 10764,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
@@ -271,14 +271,14 @@
         "directHz": 1605.1741
       },
       "route": "TRANSMITTED",
-      "session": 774056994,
-      "sourceSample": 23053145,
+      "session": 1699384552,
+      "sourceSample": 3648506,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0127192,
-      "window": 1913177327,
+      "window": 1621882467,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -287,10 +287,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 64000,
-      "bytes": 1447412,
+      "bytes": 1449000,
       "codec": "MP3",
       "collector": true,
-      "cursor": 1180251085,
+      "cursor": 1867276676,
       "directGain": 0.43069455,
       "directHF": 0.24563053,
       "dsp": true,
@@ -331,7 +331,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 16583,
+      "position": 16401,
       "processedSpace": "ROOM",
       "radius": 7.0890337665758345,
       "reason": "",
@@ -341,7 +341,7 @@
       "room": {
         "space": "ROOM",
         "wet": 1.0,
-        "decaySec": 0.8497472,
+        "decaySec": 0.93240976,
         "cutoffHz": 3592.6707,
         "toneHz": 8500.0,
         "immersion": 0.7543695,
@@ -352,26 +352,26 @@
           "c": 1.0,
           "d": 1.0,
           "e": 1.0,
-          "pre": 10.54385,
+          "pre": 20.66662,
           "g1": 0.5667837,
           "g2": 0.0,
           "g3": -0.0,
           "g4": 0.0,
           "g5": -0.0,
-          "tail": 0.25659245
+          "tail": 0.25498804
         },
         "directGain": 0.43069455,
         "directHz": 1605.1741
       },
       "route": "EDGE",
-      "session": 774056994,
-      "sourceSample": 23059165,
+      "session": 1699384552,
+      "sourceSample": 3654593,
       "steer": 0.7544041,
       "virtualX": 3.5,
       "virtualY": -59.16,
       "virtualZ": -0.015000000000000013,
       "wallMetres": 1.0127192,
-      "window": 1913177327,
+      "window": 1621882467,
       "x": 3.5,
       "y": -59.16,
       "z": -0.015000000000000013
@@ -380,10 +380,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 64000,
-      "bytes": 1919912,
+      "bytes": 1915200,
       "codec": "MP3",
       "collector": true,
-      "cursor": 1180251085,
+      "cursor": 1867276676,
       "directGain": 0.43069455,
       "directHF": 0.24563053,
       "dsp": true,
@@ -424,7 +424,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 21967,
+      "position": 21687,
       "processedSpace": "ROOM",
       "radius": 7.0890337665758345,
       "reason": "",
@@ -434,7 +434,7 @@
       "room": {
         "space": "ROOM",
         "wet": 1.0,
-        "decaySec": 0.84734666,
+        "decaySec": 0.9181198,
         "cutoffHz": 3497.174,
         "toneHz": 8500.0,
         "immersion": 0.7543695,
@@ -445,26 +445,26 @@
           "c": 1.0,
           "d": 1.0,
           "e": 1.0,
-          "pre": 10.54385,
+          "pre": 21.020798,
           "g1": 0.5667837,
           "g2": 0.0,
           "g3": -0.0,
           "g4": 0.0,
           "g5": -0.0,
-          "tail": 0.25530198
+          "tail": 0.2558899
         },
         "directGain": 0.43069455,
         "directHz": 1605.1741
       },
       "route": "EDGE",
-      "session": 774056994,
-      "sourceSample": 23062980,
+      "session": 1699384552,
+      "sourceSample": 3658201,
       "steer": 0.7544041,
       "virtualX": -2.5,
       "virtualY": -59.16,
       "virtualZ": -0.015000000000000013,
       "wallMetres": 1.0127192,
-      "window": 1913177327,
+      "window": 1621882467,
       "x": -2.5,
       "y": -59.16,
       "z": -0.015000000000000013
@@ -473,25 +473,25 @@
   "levels": {
     "open": {
       "frames": 61440,
-      "rms": 23.33,
+      "rms": 22.39,
       "stereo": [
-        23.33,
-        23.33
+        22.39,
+        22.39
       ],
       "panDb": 0.0,
-      "highLowDb": -18.94,
-      "minRms": 20.39
+      "highLowDb": -18.31,
+      "minRms": 19.54
     },
     "over": {
       "frames": 61440,
-      "rms": 12.48,
+      "rms": 12.47,
       "stereo": [
-        12.48,
-        12.48
+        12.47,
+        12.47
       ],
       "panDb": 0.0,
-      "highLowDb": -25.56,
-      "minRms": 9.17
+      "highLowDb": -26.02,
+      "minRms": 9.54
     },
     "closed": {
       "frames": 61440,
@@ -501,36 +501,36 @@
         7.98
       ],
       "panDb": 0.0,
-      "highLowDb": -28.24,
-      "minRms": 5.93
+      "highLowDb": -28.61,
+      "minRms": 6.11
     },
     "east": {
       "frames": 153600,
-      "rms": 15.36,
+      "rms": 15.4,
       "stereo": [
-        15.97,
-        14.74
+        16.0,
+        14.77
       ],
       "panDb": -0.7,
-      "highLowDb": -19.04,
-      "minRms": 12.41,
-      "lowPanDb": -0.48,
+      "highLowDb": -18.99,
+      "minRms": 12.56,
+      "lowPanDb": -0.49,
       "midPanDb": -3.54,
-      "treblePanDb": -6.97,
+      "treblePanDb": -6.96,
       "rightDelayFrames": 11
     },
     "west": {
       "frames": 153600,
-      "rms": 14.95,
+      "rms": 15.04,
       "stereo": [
-        14.2,
-        15.67
+        14.31,
+        15.73
       ],
-      "panDb": 0.85,
-      "highLowDb": -19.2,
-      "minRms": 12.82,
-      "lowPanDb": 0.53,
-      "midPanDb": 3.57,
+      "panDb": 0.82,
+      "highLowDb": -19.17,
+      "minRms": 13.14,
+      "lowPanDb": 0.55,
+      "midPanDb": 3.59,
       "treblePanDb": 6.94,
       "rightDelayFrames": -11
     }
@@ -538,182 +538,182 @@
   "withoutShelf": {
     "east": {
       "frames": 153600,
-      "rms": 9.66,
+      "rms": 9.72,
       "stereo": [
-        11.61,
-        7.22
+        11.65,
+        7.3
       ],
-      "panDb": -4.13,
-      "highLowDb": -18.66,
-      "minRms": 9.07,
-      "lowPanDb": -0.96,
-      "midPanDb": -3.62,
-      "treblePanDb": -6.98,
+      "panDb": -4.07,
+      "highLowDb": -18.54,
+      "minRms": 9.18,
+      "lowPanDb": -0.95,
+      "midPanDb": -3.67,
+      "treblePanDb": -7.0,
       "rightDelayFrames": 11
     },
     "west": {
       "frames": 153600,
-      "rms": 9.64,
+      "rms": 9.73,
       "stereo": [
-        7.17,
-        11.6
+        7.26,
+        11.68
       ],
-      "panDb": 4.19,
-      "highLowDb": -18.28,
-      "minRms": 9.08,
+      "panDb": 4.13,
+      "highLowDb": -18.82,
+      "minRms": 9.33,
       "lowPanDb": 1.07,
-      "midPanDb": 3.68,
-      "treblePanDb": 7.0,
+      "midPanDb": 3.67,
+      "treblePanDb": 7.01,
       "rightDelayFrames": -11
     }
   },
   "stalls": {
     "tracing": {
       "output": {
-        "frames": 165888,
-        "rms": 46.9216,
+        "frames": 159744,
+        "rms": 40.2673,
         "stereo": [
-          47.312,
-          46.528
+          39.3021,
+          41.2099
         ],
-        "minSectionRms": 33.0543,
-        "peak": 168
+        "minSectionRms": 31.5676,
+        "peak": 193
       },
       "cursors": {
-        "-1": 1407031799,
-        "-2": 753480866,
-        "-3": 27642108,
-        "0": 1180251085,
-        "1": 929251419,
-        "2": 816442450,
-        "3": 1777874489
+        "-1": 226604059,
+        "-2": 1008893352,
+        "-3": 660619335,
+        "0": 1867276676,
+        "1": 306258696,
+        "2": 299328395,
+        "3": 36967241
       },
       "requests": {
         "/api/v3/song/detail": 3,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900003": 1,
-        "/signal/900002": 1
+        "/signal/900002": 1,
+        "/signal/900003": 1
       },
       "paths": 7,
       "dsp": 7
     },
     "switchToLight": {
       "output": {
-        "frames": 165888,
-        "rms": 84.8631,
+        "frames": 157696,
+        "rms": 79.1833,
         "stereo": [
-          85.0696,
-          84.6562
+          79.4236,
+          78.9423
         ],
-        "minSectionRms": 52.1733,
-        "peak": 378
+        "minSectionRms": 48.2959,
+        "peak": 358
       },
       "cursors": {
-        "-1": 1407031799,
-        "-2": 753480866,
-        "-3": 27642108,
-        "0": 1180251085,
-        "1": 929251419,
-        "2": 816442450,
-        "3": 1777874489
+        "-1": 226604059,
+        "-2": 1008893352,
+        "-3": 660619335,
+        "0": 1867276676,
+        "1": 306258696,
+        "2": 299328395,
+        "3": 36967241
       },
       "requests": {
         "/api/v3/song/detail": 3,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900003": 1,
-        "/signal/900002": 1
+        "/signal/900002": 1,
+        "/signal/900003": 1
       },
       "paths": 0,
       "dsp": 7
     },
     "resumePaths": {
       "output": {
-        "frames": 167936,
-        "rms": 54.0347,
+        "frames": 157696,
+        "rms": 50.8089,
         "stereo": [
-          54.6336,
-          53.4292
+          50.532,
+          51.0844
         ],
-        "minSectionRms": 34.6774,
+        "minSectionRms": 29.6225,
         "peak": 316
       },
       "cursors": {
-        "-1": 1407031799,
-        "-2": 753480866,
-        "-3": 27642108,
-        "0": 1180251085,
-        "1": 929251419,
-        "2": 816442450,
-        "3": 1777874489
+        "-1": 226604059,
+        "-2": 1008893352,
+        "-3": 660619335,
+        "0": 1867276676,
+        "1": 306258696,
+        "2": 299328395,
+        "3": 36967241
       },
       "requests": {
         "/api/v3/song/detail": 3,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900003": 1,
-        "/signal/900002": 1
+        "/signal/900002": 1,
+        "/signal/900003": 1
       },
       "paths": 7,
       "dsp": 7
     },
     "bypass": {
       "output": {
-        "frames": 165888,
-        "rms": 72.4392,
+        "frames": 159744,
+        "rms": 71.1875,
         "stereo": [
-          72.6605,
-          72.2173
+          71.4462,
+          70.928
         ],
-        "minSectionRms": 48.004,
-        "peak": 382
+        "minSectionRms": 45.3295,
+        "peak": 296
       },
       "cursors": {
-        "-1": 1407031799,
-        "-2": 753480866,
-        "-3": 27642108,
-        "0": 1180251085,
-        "1": 929251419,
-        "2": 816442450,
-        "3": 1777874489
+        "-1": 226604059,
+        "-2": 1008893352,
+        "-3": 660619335,
+        "0": 1867276676,
+        "1": 306258696,
+        "2": 299328395,
+        "3": 36967241
       },
       "requests": {
         "/api/v3/song/detail": 3,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900003": 1,
-        "/signal/900002": 1
+        "/signal/900002": 1,
+        "/signal/900003": 1
       },
       "paths": 0,
       "dsp": 0
     },
     "restore": {
       "output": {
-        "frames": 163840,
-        "rms": 52.3871,
+        "frames": 159744,
+        "rms": 52.2238,
         "stereo": [
-          52.8735,
-          51.8962
+          52.1038,
+          52.3436
         ],
-        "minSectionRms": 38.3987,
-        "peak": 271
+        "minSectionRms": 32.8437,
+        "peak": 306
       },
       "cursors": {
-        "-1": 1407031799,
-        "-2": 753480866,
-        "-3": 27642108,
-        "0": 1180251085,
-        "1": 929251419,
-        "2": 816442450,
-        "3": 1777874489
+        "-1": 226604059,
+        "-2": 1008893352,
+        "-3": 660619335,
+        "0": 1867276676,
+        "1": 306258696,
+        "2": 299328395,
+        "3": 36967241
       },
       "requests": {
         "/api/v3/song/detail": 3,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900003": 1,
-        "/signal/900002": 1
+        "/signal/900002": 1,
+        "/signal/900003": 1
       },
       "paths": 7,
       "dsp": 7
@@ -728,17 +728,17 @@
     "/api/v3/song/detail": 3,
     "/api/song/enhance/player/url": 3,
     "/signal/900001": 1,
-    "/signal/900003": 1,
-    "/signal/900002": 1
+    "/signal/900002": 1,
+    "/signal/900003": 1
   },
   "cursors": {
-    "-1": 1407031799,
-    "-2": 753480866,
-    "-3": 27642108,
-    "0": 1180251085,
-    "1": 929251419,
-    "2": 816442450,
-    "3": 1777874489
+    "-1": 226604059,
+    "-2": 1008893352,
+    "-3": 660619335,
+    "0": 1867276676,
+    "1": 306258696,
+    "2": 299328395,
+    "3": 36967241
   },
   "result": "pass"
 }

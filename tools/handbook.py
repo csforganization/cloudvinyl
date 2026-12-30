@@ -133,6 +133,7 @@ shortcuts=[
     ('material-help','查看声路与材质损耗','F3 + 8 声路'),
     ('bass-help','定向音频低频补偿','低频补偿'),
     ('paths-help','声学路径追踪','声学路径追踪'),
+    ('acoustics-help','调整声学参数','声学参数'),
     ('jade-help','Jade 方块提示','Jade 设置'),
     ('zstd-help','ZstdNet 游戏连接','ZstdNet 联动'),
     ('native-help','原生混响加速','原生加速'),
@@ -154,6 +155,8 @@ shortcuts=[
     ('retry-help','唱片机断声后怎么办','断声恢复'),
     ('controls-help','键盘和鼠标','键盘和鼠标')]
 links.update({'index.html#'+anchor:'#'+anchor for anchor,_,_ in shortcuts})
+links['安装与管理.md#调整声学参数']='#acoustics-help'
+links['安装与管理.md#键盘和鼠标']='#controls-help'
 links['index.html#performance-help']='#performance-help'
 
 def performance_view():
@@ -184,7 +187,7 @@ def performance_view():
 <strong>{title}</strong><div class="perf-buttons" role="group" aria-label="{title}">{controls}</div>
 <div aria-live="polite" aria-atomic="true">{bars}</div><p>{caption}</p></div>'''
     rays=render('ray-comparison','同一批射线，哪种处理更快？',
-                '按中位耗时比较，数值越小越快。游戏每刻通常推进四条共享反射路径，整组共 24 条。这里仅测第一次碰撞，GPU 两组均包含结果读回。',
+                '按中位耗时比较，数值越小越快。中档预设每刻最多推进四条共享反射路径，整组共 24 条。这里仅测第一次碰撞，GPU 两组均包含结果读回。',
                 ['Java 路径代码','C 对照程序','GPU 网格常驻','GPU 更新网格'],' μs',gpu,1)
     effect=render('dsp-comparison','改变声源数量，混响占用多少单核时间？',
                   '48 kHz。固定组持续模拟音乐厅，切换组每两页改变一次实测声路。常规每页约 71 毫秒，慢帧约 125 毫秒。仅计混响和复制。',

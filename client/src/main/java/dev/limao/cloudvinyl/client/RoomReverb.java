@@ -9,10 +9,8 @@ import java.nio.ByteBuffer;
  */
 final class RoomReverb {
     enum Space {
-        FIELD("旷野"), FOREST("林地"), CLIFF("山壁"), ROOM("室内"),
-        HALL("音乐厅"), CAVE("岩洞"), TUNNEL("隧道"), WATER("水下");
-        final String label;
-        Space(String label) { this.label=label; }
+        FIELD, FOREST, CLIFF, ROOM, HALL, CAVE, TUNNEL, WATER;
+        final String key=name().toLowerCase(java.util.Locale.ROOT);
     }
     // For a common wall, mirroring the emitter adds 4*dSource*dListener
     // to the squared path length. Missing walls cannot create early echoes.
@@ -28,6 +26,19 @@ final class RoomReverb {
     record Room(Space space,float enclosure,float reflectivity,float width,float depth,
                 float height,float nearest,float walls,float floor,float ground,float foliage,Walls distances) {
         static final Room OPEN=new Room(Space.FIELD,0,0,64,64,32,32,0,1,0,0,Walls.NONE);
+        // Descriptive only. Changing the name of an open space must not
+        // reset a sweep or switch the listener to a different set of taps.
+        String environmentKey() {
+            if (space==Space.CLIFF) {
+                if (enclosure>0) return walls<.35f?"shelter":"gallery";
+                boolean acrossX=distances.east>0 && distances.west>0;
+                boolean acrossZ=distances.north>0 && distances.south>0;
+                if (acrossX && acrossZ) return "courtyard";
+                if (acrossX || acrossZ) return "alley";
+            }
+            if (space==Space.ROOM && height>=Math.max(8,width*1.6f)) return "shaft";
+            return space.key;
+        }
     }
 
     // Milliseconds of additional travel relative to the direct sound.

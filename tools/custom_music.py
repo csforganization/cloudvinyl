@@ -55,6 +55,9 @@ def private_sample(o,source):
         for text in report['checks']: print('PASS',text,flush=True)
 
 def run(o,sample=False):
+    if not sample:
+        # The private-sample harness deliberately copies only the audio test dependencies.
+        from settings_layout import bounds, wheel
     name=o.prefix+'music'
     root=fresh(name)
     shutil.copyfile(o.eula_file,root/'eula.txt')
@@ -106,6 +109,11 @@ def run(o,sample=False):
             c.check('notice','配置已保存')
         update('deny',[song],[])
         c.shot('custom-policy-'+source)
+        c.do('tap list.1','press 70 2')
+        c.check('fieldvalue 7',fr'field={song} focused=true')
+        c.do('press 257')
+        c.check('notice','已定位到黑名单')
+        assert 'id.'+str(song) in bounds(c,640,480)
         tap(c,'clear')
         c.check('fieldvalue 7','field= focused=')
         tap(c,'id.'+str(song))
@@ -151,6 +159,25 @@ def run(o,sample=False):
                 tap(p,'inspect')
             else:
                 source=p.d/'signal.mp3'
+                empty=bounds(p,640,480)
+                assert {'fileSource','directSource','chooseFile','cancel'}<=empty.keys()
+                assert not {'inspect','publish','preview'}&empty.keys()
+                p.do('field 0 draft.wav','tap directSource','field 0 https://fixture.invalid/draft.ogg',
+                     'field 1 直链草稿','field 2 草稿作者','tap fileSource','press 76 2')
+                p.check('fieldvalue 0','field=draft.wav focused=true')
+                p.check('fieldvalue 1','field= focused=')
+                p.do('tap directSource')
+                for index,value in enumerate(('https://fixture.invalid/draft.ogg','直链草稿','草稿作者')):
+                    p.check('fieldvalue '+str(index),'field='+re.escape(value)+' focused=')
+                assert {'pasteLink','inspect'}<=bounds(p,640,480).keys()
+                p.do('press 258','press 257')
+                p.check('fieldvalue 2','field=草稿作者 focused=true')
+                p.do('press 257 1')
+                p.check('fieldvalue 1','field=直链草稿 focused=true')
+                p.do('press 258 1','press 258 1','press 258')
+                p.check('fieldvalue 0',r'field=https://fixture\.invalid/draft\.ogg focused=true')
+                p.do('tap fileSource')
+                assert not report['requests']
                 p.do('dropSignal')
             p.check('customState','ready=true',timeout=90 if sample else 15)
             p.do('field 1 蓝铜测试信号','field 2 云胶实验室')
@@ -161,6 +188,30 @@ def run(o,sample=False):
             if sample:
                 p.check('levels',r'"preview":\[',timeout=10)
                 ok('OP imported and inspected the local file. The preview played on an OpenAL channel before upload.')
+            else:
+                p.do('press 76 2','press 256','press 32')
+                paused=p.check('preview','已暂停.*seek=true')
+                duration=int(re.search(r'duration=(\d+)',paused)[1])
+                p.do('scale 3','mouse 2 2')
+                controls=bounds(p,427,320)
+                assert {'bar.progress','bar.volume','stop','mute','preview','publish'}<=controls.keys()
+                assert controls['inspect'][0]==controls['chooseFile'][0]
+                assert controls['preview'][1]==controls['stop'][1]<controls['publish'][1]
+                wheel(p,controls['bar.volume'],-.25)
+                p.check('preview',r'已暂停.*volume=0\.65\b')
+                wheel(p,controls['bar.volume'],-.75)
+                assert abs(float(re.search(r'volume=([\d.]+)',p.do('preview'))[1])-.60)<.001
+                wheel(p,controls['bar.volume'],1)
+                p.do('scrub bar.progress 0.3','tap mute')
+                p.check('preview','已暂停.*volume=0.0')
+                position=int(re.search(r'elapsed=(\d+)',p.do('screen'))[1])
+                assert abs(position/duration-.3)<.02,(position,duration)
+                p.do('tap mute')
+                p.check('preview','已暂停.*volume=0.65')
+                p.shot('upload-player-3x')
+                p.do('scale 2','press 32')
+                p.check('screen','playing=true buffer=false')
+                report['localPlayer']={'sourceDrafts':True,'pausedSeekMs':position,'durationMs':duration}
             assert not list(storage.glob('*.audio')) and not listing()
             phase('chunked upload')
             tap(p,'publish')
@@ -216,6 +267,7 @@ def run(o,sample=False):
             p.shot('direct')
             p.do('scale 4','mouse 2 2')
             p.check('screen','size=320x240')
+            assert {'directSource','inspect','publish','preview'}<=bounds(p,320,240).keys()
             p.shot('direct-small')
             tap(p,'preview')
             p.check('screen','playing=true buffer=false',timeout=8)
@@ -307,7 +359,11 @@ def run(o,sample=False):
             tap(p,'more.0')
             tap(p,'menu.removeCustom')
             p.check('screen','RemoveCustomScreen')
+            assert {'cancel','confirm'}<=bounds(p,640,480).keys()
             p.shot('custom-remove')
+            p.do('scale 4','twice confirm')
+            assert {'cancel','confirm'}<=bounds(p,320,240).keys() and str(f) in listing()
+            p.do('scale 2')
             tap(p,'confirm')
             songs(p,1)
             assert str(f) not in listing() and dest.exists()

@@ -10,5 +10,6 @@
 docs/*.html linguist-generated=true -diff
 docs/evidence/** linguist-generated=true
 docs/screenshots/** linguist-generated=true
+docs/gui/** linguist-generated=true
 docs/badges/** linguist-generated=true
 gradle/wrapper/** linguist-vendored=true

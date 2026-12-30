@@ -2,6 +2,7 @@ package dev.limao.cloudvinyl.client;
 
 import static dev.limao.cloudvinyl.client.RoomReverb.*;
 import static dev.limao.cloudvinyl.client.RoomSampler.*;
+import static dev.limao.cloudvinyl.client.AcousticSettings.Parameter.*;
 
 /**
  * Connect a listener to one emitter. Specular returns use finite image
@@ -18,6 +19,15 @@ final class AcousticPaths {
     }
     private static final double MS=1000.0/343, EPS=.002;
     private final VoxelRay ray=new VoxelRay();
+    private final float wallLoss,edgeLevel,reflectionLevel,adaptation,decayScale;
+    AcousticPaths() {this(AcousticSettings.DEFAULT);}
+    AcousticPaths(AcousticSettings settings) {
+        wallLoss=settings.factor(OCCLUSION);
+        edgeLevel=settings.factor(DIFFRACTION);
+        reflectionLevel=settings.factor(REFLECTIONS);
+        adaptation=settings.factor(ADAPTATION);
+        decayScale=settings.factor(DECAY);
+    }
     // Four specular or diffuse returns, plus a separate ground / early tap.
     private final float[] delay=new float[4],gain=new float[4];
     private int count;
@@ -73,6 +83,9 @@ final class AcousticPaths {
         aperture=pass*ray.mediumHF();
         if (sketch!=null && span) sketch.point(bx,by,bz);
     }
+    private static boolean opening(int block) {
+        return block>=0 && (AcousticMaterial.permeable(block) || (block&(LEAVES|VoxelRay.OPEN))!=0);
+    }
     private void around(int x,int y,int z,int face,double hx,double hy,double hz) {
         // Orthogonal elbow candidates also catch a long L-shaped corridor
         // where the opening is entirely out of line of sight of the source.
@@ -92,7 +105,7 @@ final class AcousticPaths {
                 int cx=x+ax*i,cy=y+ay*i,cz=z+az*i;
                 int block=blocks.at(cx,cy,cz);
                 if (block<0) break;
-                if (!AcousticMaterial.permeable(block) && (block&(LEAVES|VoxelRay.OPEN))==0) continue;
+                if (!opening(block)) continue;
                 // The lateral candidate is centered inside the aperture. A
                 // vertical candidate must also clear the top of the barrier.
                 double mx=axis==1||ax!=0?cx+.5:Math.clamp(hx,cx+.1,cx+.9);
@@ -100,6 +113,20 @@ final class AcousticPaths {
                 double mz=axis==3||az!=0?cz+.5:Math.clamp(hz,cz+.1,cz+.9);
                 portal(mx,my,mz,axis==1?d:0,axis==2?d:0,axis==3?d:0);
                 break;
+            }
+        }
+        if (route==Route.EDGE) return;
+        // A raised side window or an offset stairwell misses both scan
+        // lines. Probe a small patch of the same face, with at most four
+        // extra connections. Never infer a path from an empty cell alone.
+        int remaining=4;
+        for (int u=1;u<=(axis==2?3:5);u++) for (int v=1;v<=(axis==2?3:2);v++) {
+            for (int side=0;side<4;side++) {
+                int du=(side&1)==0?u:-u,dv=side<2?v:-v;
+                int cx=x+(axis==1?0:du),cy=y+(axis==2?0:dv),cz=z+(axis==1?du:axis==2?dv:0);
+                if (!opening(blocks.at(cx,cy,cz))) continue;
+                portal(cx+.5,cy+.5,cz+.5,axis==1?d:0,axis==2?d:0,axis==3?d:0);
+                if (--remaining==0) return;
             }
         }
     }
@@ -167,13 +194,18 @@ final class AcousticPaths {
     }
     private void connect(AcousticField field) {
         if (field==null || !field.ready || field.moved(ex,ey,ez)) return;
+        // The image sources already cover first-order returns. Connecting
+        // arbitrary points on a flat floor adds spurious delayed copies.
+        // Keep the one-bounce search for obstructed sources.
+        if (field.order==1 && !redirect) return;
         int remaining=route==Route.TRANSMITTED?8:3;
         boolean moved=distance(ex-field.originX,ey-field.originY,ez-field.originZ)>.01;
         // The fixed stride distributes candidates over the sphere. Always
         // check the final segment, including the cell next to the reflector.
-        for (int i=0;i<AcousticField.PATHS && remaining>0;i++) {
-            int offset=(i*7%AcousticField.PATHS)*AcousticField.ORDER;
-            var node=field.nodes[offset+1+i%2];
+        for (int i=0;i<field.paths && remaining>0;i++) {
+            int offset=(i*7%field.paths)*field.order;
+            int depth=field.order==1?0:1+i%(field.order-1);
+            var node=field.nodes[offset+depth];
             if (node.energy<.09f) continue;
             var first=field.nodes[offset];
             double length=node.distance+distance(node.x-sx,node.y-sy,node.z-sz);
@@ -187,7 +219,7 @@ final class AcousticPaths {
             add(length,.27f*energy);
             if (redirect && (route==Route.TRANSMITTED || route==Route.REFLECTED)) {
                 if (choose(Route.REFLECTED,length,first.x,first.y,first.z) && sketch!=null) {
-                    for (int j=1;j<=1+i%2;j++) {
+                    for (int j=1;j<=depth;j++) {
                         var mid=field.nodes[offset+j];sketch.point(mid.x,mid.y,mid.z);
                     }
                 }
@@ -239,33 +271,33 @@ final class AcousticPaths {
             // Fade optical depth, not raw PCM, below the default strength.
             float effect=Math.min(1,strength/.65f);
             double baseDecay=submerged?.5:.25;
-            directGain=(float)Math.pow(.5*Math.pow(baseDecay,.1),wall*effect);
-            float pass=ray.high(submerged);
+            directGain=(float)Math.pow(.5*Math.pow(baseDecay,.1),wall*wallLoss*effect);
+            float pass=ray.high(submerged,wallLoss);
             directHF=(float)Math.pow(submerged?.15*pass:pass,effect);
-            directHz=1650/(float)Math.sqrt(Math.max(1,wall))*(1-.42f*damp*effect);
+            directHz=1650/(float)Math.sqrt(Math.max(1,wall*wallLoss))*(1-.42f*ray.damping(wallLoss)*effect);
             float loss=1-pass;
             if (!directOnly && hit>0) {
                 if (sketch!=null) sketch.obstruction(ray);
-                if (ray.face!=0) around(ray.x,ray.y,ray.z,ray.face,ray.hitX,ray.hitY,ray.hitZ);
+                if (ray.face!=0 && edgeLevel>0) around(ray.x,ray.y,ray.z,ray.face,ray.hitX,ray.hitY,ray.hitZ);
             }
-            if (!directOnly) {
+            if (!directOnly && reflectionLevel>0) {
                 specular(ear,ox,oy,oz);
                 connect(field);
             }
             float extra=Double.isFinite(via)?(float)((via-direct)*MS):0;
             float steer=0;
             double vx=px,vy=py,vz=pz;
-            double directWeight=10*Math.pow(submerged?.25:.1,wall);
+            double directWeight=10*Math.pow(submerged?.25:.1,wall*wallLoss);
             if (route==Route.EDGE) {
                 // A verified aperture is an additional arrival with its own
                 // delay. It must not unfilter the voice passing through stone.
                 aperture*=(float)((1+direct)/(1+via));
-                double edgeWeight=4*aperture;
+                double edgeWeight=4*aperture*edgeLevel;
                 steer=(float)(effect*edgeWeight/(directWeight+edgeWeight+1e-12));
                 arrival(px,py,pz,via,aperture);
             } else if (route==Route.REFLECTED && weight>0) {
                 vx=ex+wx/weight;vy=ey+wy/weight;vz=ez+wz/weight;
-                double indirect=weight/returns*Math.max(1,direct*direct);
+                double indirect=weight/returns*Math.max(1,direct*direct)*reflectionLevel;
                 steer=(float)(effect*indirect/(directWeight+indirect));
             }
             // Channel's mean reflected energy and speaker response. Bound the
@@ -278,7 +310,7 @@ final class AcousticPaths {
             // connect() still requires nearby, verified reflection points.
             var usable=field!=null && field.ready?field:null;
             returnHF=(usable==null?1:usable.hfGain)*(submerged?.15f:1);
-            Profile result=shape(base,loss,usable,extra,effect);
+            Profile result=shape(base,loss,usable,extra,effect,strength);
             if (sketch!=null) sketch.point(sx,sy,sz);
             return new Result(result,route,loss,count,extra,px,py,pz,steer,first,layers,liquid,damp,wall,
                 directHF,returnGain,returnHF,vx,vy,vz);
@@ -303,17 +335,18 @@ final class AcousticPaths {
         }
         return scattered>0 && tail>0?(float)Math.sqrt(tail*tail+scattered):tail;
     }
-    private Profile shape(Profile p,float loss,AcousticField field,float extra,float effect) {
+    private Profile shape(Profile p,float loss,AcousticField field,float extra,float effect,float strength) {
         var taps=p.pattern();
         float wet=p.wet();
-        if (wet==0 && loss<=0 && !redirect) return p;
+        float follow=field==null || submerged?0:adaptation*field.confidence;
+        if (wet==0 && loss<=0 && !redirect && (follow==0 || field.diffuse==0)) return p;
         float decay=p.decaySec(),cutoff=p.cutoffHz(),tone=p.toneHz(),tail=taps.tail();
         float closed=field==null?1:field.closure;
         float energy=field==null?.35f:field.returnEnergy;
         float low=1-directHF;
         // No reflected path crosses a closed partition. Feeding the listener's
         // late field from the clean input here would short-circuit the wall.
-        if (redirect && route==Route.TRANSMITTED) {
+        if (redirect && route==Route.TRANSMITTED || reflectionLevel==0 && route!=Route.EDGE) {
             return new Profile(p.space(),0,decay,cutoff,tone*directHF,low,p.warmth(),
                 Profile.DRY.pattern(),directGain,directHz);
         }
@@ -375,13 +408,35 @@ final class AcousticPaths {
                     level(offset+2,taps.g4()),axial?taps.g5():-level(offset+3,-taps.g5()),tail);
             }
         }
+        if (follow>0) {
+            // A closed hall already accounts for material losses and diffuses
+            // late wall hits above. Ease in the second, ray-based estimate
+            // there so it doesn't wash out that tail at the default setting.
+            // Open halls retain the linear response. Both endpoints are exact.
+            if (p.space()==Space.HALL) follow*=1-closed*(1-adaptation*adaptation);
+            // Blend the absolute diffuse send, so even spaces with the same
+            // coarse label respond to the measured gaps and repeated hits.
+            // Keep the verified early delays, including the floor and edges.
+            float size=Math.clamp((field.flight-3)/12,0,1);
+            float measuredWet=strength*(.22f+.22f*closed)*(float)Math.sqrt(energy);
+            float measuredTail=strength*(.32f+.90f*size)*(float)Math.sqrt(field.diffuse*closed);
+            float send=wet*taps.tail();
+            send+=follow*(measuredTail-send);
+            wet+=follow*(measuredWet-wet);
+            decay+=follow*(field.decaySec-decay);
+            float pre=taps.pre()+follow*(Math.clamp(field.flight*(float)MS,2,55)-taps.pre());
+            taps=new Pattern(taps.a(),taps.b(),taps.c(),taps.d(),taps.e(),pre,
+                taps.g1(),taps.g2(),taps.g3(),taps.g4(),taps.g5(),wet>0?send/wet:0);
+        }
+        decay=Math.clamp(decay*decayScale,.08f,4f);
+        wet*=reflectionLevel;
         if (redirect) {
             // Replace abstract room taps with connected arrivals. Set the
             // signal level of the aperture independently of the room send.
             float send=wet*returnGain;
             boolean edge=route==Route.EDGE;
-            float first=edge?.76f*aperture*effect:0;
-            float scale=returnGain*effect;
+            float first=edge?.76f*aperture*effect*edgeLevel:0;
+            float scale=returnGain*effect*reflectionLevel;
             float pre=Math.min(209,extra+taps.pre());
             taps=new Pattern(Math.max(.1f,extra),time(0,1),time(1,1),time(2,1),time(3,1),pre,
                 first,level(0,0)*scale,-level(1,0)*scale,level(2,0)*scale,-level(3,0)*scale,send*taps.tail());

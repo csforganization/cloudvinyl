@@ -1,6 +1,6 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
   "instance": "fcorematerials",
   "checks": [
     "F3+8 consumes held repeats once, no slot or debug overlay changes, published direct, blocked, corner and reflected gizmos",
@@ -14,10 +14,10 @@
       "absorption": 0.0,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 82272,
+      "bytes": 61704,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 1.0,
       "directHF": 1.0,
       "dsp": true,
@@ -58,7 +58,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 1015,
+      "position": 512,
       "processedSpace": "HALL",
       "radius": 7.089033766575834,
       "reason": "",
@@ -67,8 +67,8 @@
       "returnHF": 0.47593716,
       "room": {
         "space": "HALL",
-        "wet": 0.2753418,
-        "decaySec": 1.9063427,
+        "wet": 0.26438725,
+        "decaySec": 1.9187727,
         "cutoffHz": 3186.1543,
         "toneHz": 4532.184,
         "immersion": 0.0,
@@ -79,26 +79,26 @@
           "c": 26.09364,
           "d": 27.701921,
           "e": 49.107193,
-          "pre": 20.911884,
+          "pre": 21.297398,
           "g1": 0.43,
           "g2": 0.55257845,
           "g3": -0.53332436,
           "g4": 0.5296321,
           "g5": -0.24185126,
-          "tail": 2.7902837
+          "tail": 2.4696565
         },
         "directGain": 1.0,
         "directHz": 1650.0
       },
       "route": "DIRECT",
-      "session": 1630833226,
-      "sourceSample": 23357726,
+      "session": 1118187827,
+      "sourceSample": 4750467,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 0.0,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -107,10 +107,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 882760,
+      "bytes": 726736,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.24563053,
       "dsp": true,
@@ -151,7 +151,7 @@
         }
       },
       "physical": 10.790013809887974,
-      "position": 9223,
+      "position": 7448,
       "processedSpace": "ROOM",
       "radius": 10.790013809887974,
       "reason": "",
@@ -184,14 +184,14 @@
         "directHz": 1605.1741
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23366325,
+      "session": 1118187827,
+      "sourceSample": 4757342,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -200,10 +200,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 1244424,
+      "bytes": 1110672,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.24563053,
       "dsp": true,
@@ -219,9 +219,9 @@
         -8.17264199256897
       ],
       "located": [
-        3.112400791034908,
-        -59.29789310499408,
-        2.552109459736844
+        3.1158237109072218,
+        -59.297610711775185,
+        2.5517582240332093
       ],
       "loss": 0.7543695,
       "materialRoom": {
@@ -244,9 +244,9 @@
         }
       },
       "physical": 10.790013809887974,
-      "position": 13148,
+      "position": 11409,
       "processedSpace": "ROOM",
-      "radius": 10.790013809887972,
+      "radius": 10.790013809887974,
       "reason": "",
       "reflections": 0,
       "returnGain": 1.0,
@@ -254,7 +254,7 @@
       "room": {
         "space": "ROOM",
         "wet": 1.0,
-        "decaySec": 0.9798013,
+        "decaySec": 1.6881781,
         "cutoffHz": 4597.18,
         "toneHz": 8500.0,
         "immersion": 0.7543695,
@@ -265,26 +265,26 @@
           "c": 1.0,
           "d": 1.0,
           "e": 1.0,
-          "pre": 11.187704,
+          "pre": 21.690945,
           "g1": 0.5667837,
           "g2": 0.0,
           "g3": -0.0,
           "g4": 0.0,
           "g5": -0.0,
-          "tail": 0.29695028
+          "tail": 0.30999613
         },
         "directGain": 0.43069455,
         "directHz": 1605.1741
       },
       "route": "EDGE",
-      "session": 1630833226,
-      "sourceSample": 23370289,
+      "session": 1118187827,
+      "sourceSample": 4761199,
       "steer": 0.7544041,
       "virtualX": 3.5,
       "virtualY": -59.16,
       "virtualZ": -0.015000000000000013,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 3.5,
       "y": -59.16,
       "z": -0.015000000000000013
@@ -293,10 +293,10 @@
       "absorption": 0.05,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 1607792,
+      "bytes": 1467184,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.24563053,
       "dsp": true,
@@ -312,9 +312,9 @@
         -8.17264199256897
       ],
       "located": [
-        1.1961868646804155,
-        -58.40291595228867,
-        2.575338070360713
+        0.830729128690505,
+        -58.233462728503504,
+        2.532505831176101
       ],
       "loss": 0.7543695,
       "materialRoom": {
@@ -337,7 +337,7 @@
         }
       },
       "physical": 10.790013809887974,
-      "position": 16947,
+      "position": 15136,
       "processedSpace": "ROOM",
       "radius": 10.790013809887974,
       "reason": "",
@@ -370,14 +370,14 @@
         "directHz": 1605.1741
       },
       "route": "REFLECTED",
-      "session": 1630833226,
-      "sourceSample": 23374240,
+      "session": 1118187827,
+      "sourceSample": 4765197,
       "steer": 0.17491679,
       "virtualX": 0.5,
       "virtualY": -52.0,
       "virtualZ": -1.2824207505789618,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.5,
       "y": -52.002,
       "z": -1.2824207505789618
@@ -386,10 +386,10 @@
       "absorption": 0.2,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 2128848,
+      "bytes": 1899112,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.12173726,
       "dsp": true,
@@ -430,7 +430,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 22357,
+      "position": 19651,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
@@ -463,14 +463,14 @@
         "directHz": 1501.8789
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23379442,
+      "session": 1118187827,
+      "sourceSample": 4769475,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -479,10 +479,10 @@
       "absorption": 0.01,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 2442520,
+      "bytes": 2180208,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.30791083,
       "dsp": true,
@@ -523,7 +523,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 25372,
+      "position": 22544,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
@@ -556,14 +556,14 @@
         "directHz": 1632.7195
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23382404,
+      "session": 1118187827,
+      "sourceSample": 4772405,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -572,10 +572,10 @@
       "absorption": 0.9,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 2718520,
+      "bytes": 2420168,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.014819958,
       "dsp": true,
@@ -616,13 +616,13 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 28324,
+      "position": 25059,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
       "reflections": 0,
       "returnGain": 0.0,
-      "returnHF": 0.45543197,
+      "returnHF": 1.0,
       "room": {
         "space": "ROOM",
         "wet": 0.0,
@@ -649,14 +649,14 @@
         "directHz": 1019.8348
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23385448,
+      "session": 1118187827,
+      "sourceSample": 4775354,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -665,10 +665,10 @@
       "absorption": 0.02,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 2965376,
+      "bytes": 2694408,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.2923245,
       "dsp": true,
@@ -709,13 +709,13 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 30856,
+      "position": 27946,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
       "reflections": 0,
       "returnGain": 0.0,
-      "returnHF": 1.0,
+      "returnHF": 0.530594,
       "room": {
         "space": "ROOM",
         "wet": 0.0,
@@ -742,14 +742,14 @@
         "directHz": 1625.8331
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23388479,
+      "session": 1118187827,
+      "sourceSample": 4778143,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -758,10 +758,10 @@
       "absorption": 0.2,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 3263624,
+      "bytes": 2982360,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.12173726,
       "dsp": true,
@@ -802,7 +802,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 33913,
+      "position": 30900,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
@@ -835,14 +835,14 @@
         "directHz": 1501.8789
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23391257,
+      "session": 1118187827,
+      "sourceSample": 4780996,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -851,10 +851,10 @@
       "absorption": 0.5,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 3541312,
+      "bytes": 3215464,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.47851795,
       "directHF": 0.046370592,
       "dsp": true,
@@ -895,13 +895,13 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 36895,
+      "position": 33400,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
       "reflections": 0,
       "returnGain": 0.0,
-      "returnHF": 0.45464468,
+      "returnHF": 1.0,
       "room": {
         "space": "ROOM",
         "wet": 0.0,
@@ -928,14 +928,14 @@
         "directHz": 1303.5
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23394154,
+      "session": 1118187827,
+      "sourceSample": 4783796,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 0.8861292,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -944,10 +944,10 @@
       "absorption": 0.6,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 3793312,
+      "bytes": 3496560,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.029902384,
       "dsp": true,
@@ -988,13 +988,13 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 39449,
+      "position": 36308,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
       "reflections": 0,
       "returnGain": 0.0,
-      "returnHF": 1.0,
+      "returnHF": 0.4598475,
       "room": {
         "space": "ROOM",
         "wet": 0.0,
@@ -1021,14 +1021,14 @@
         "directHz": 1226.4252
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23397068,
+      "session": 1118187827,
+      "sourceSample": 4786597,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -1037,10 +1037,10 @@
       "absorption": 0.01,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 4052152,
+      "bytes": 3777656,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.43069455,
       "directHF": 0.30791083,
       "dsp": true,
@@ -1081,7 +1081,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 42408,
+      "position": 39248,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
@@ -1114,14 +1114,14 @@
         "directHz": 1632.7195
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23399926,
+      "session": 1118187827,
+      "sourceSample": 4789355,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 1.0127192,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -1130,10 +1130,10 @@
       "absorption": 0.45499995,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 4386416,
+      "bytes": 4086176,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.1854978,
       "directHF": 0.0045632254,
       "dsp": true,
@@ -1174,7 +1174,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 45622,
+      "position": 42397,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
@@ -1207,14 +1207,14 @@
         "directHz": 937.8195
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23402788,
+      "session": 1118187827,
+      "sourceSample": 4792683,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 2.0254383,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -1223,10 +1223,10 @@
       "absorption": 0.45499998,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 4681248,
+      "bytes": 4380984,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.1854978,
       "directHF": 0.0045632254,
       "dsp": true,
@@ -1267,7 +1267,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 48732,
+      "position": 45529,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
@@ -1300,14 +1300,14 @@
         "directHz": 937.8195
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23406261,
+      "session": 1118187827,
+      "sourceSample": 4795536,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 2.0254383,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -1316,10 +1316,10 @@
       "absorption": 0.16,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 4965792,
+      "bytes": 4648368,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.1854978,
       "directHF": 0.072659485,
       "dsp": true,
@@ -1360,7 +1360,7 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 51861,
+      "position": 48263,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
@@ -1393,14 +1393,14 @@
         "directHz": 1081.4662
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23409225,
+      "session": 1118187827,
+      "sourceSample": 4798330,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 2.0254383,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -1409,10 +1409,10 @@
       "absorption": 0.27,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 5548640,
+      "bytes": 5224272,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.1854978,
       "directHF": 0.04457437,
       "dsp": true,
@@ -1453,13 +1453,13 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 57808,
+      "position": 54299,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
       "reflections": 0,
       "returnGain": 0.0,
-      "returnHF": 1.0,
+      "returnHF": 0.56617767,
       "room": {
         "space": "ROOM",
         "wet": 0.0,
@@ -1486,14 +1486,14 @@
         "directHz": 1027.9031
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23415431,
+      "session": 1118187827,
+      "sourceSample": 4804437,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 2.0254383,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -1502,10 +1502,10 @@
       "absorption": 0.009999999,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 5848624,
+      "bytes": 5464232,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 0.1854978,
       "directHF": 0.09480907,
       "dsp": true,
@@ -1546,13 +1546,13 @@
         }
       },
       "physical": 7.089033766575834,
-      "position": 60853,
+      "position": 56796,
       "processedSpace": "ROOM",
       "radius": 7.089033766575834,
       "reason": "",
       "reflections": 0,
       "returnGain": 0.0,
-      "returnHF": 0.56617767,
+      "returnHF": 1.0,
       "room": {
         "space": "ROOM",
         "wet": 0.0,
@@ -1579,14 +1579,14 @@
         "directHz": 1154.507
       },
       "route": "TRANSMITTED",
-      "session": 1630833226,
-      "sourceSample": 23418325,
+      "session": 1118187827,
+      "sourceSample": 4806793,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 2.0254383,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -1595,10 +1595,10 @@
       "absorption": 0.0,
       "backend": "AVX2",
       "bitrate": 999000,
-      "bytes": 6193192,
+      "bytes": 5731616,
       "codec": "FLAC",
       "collector": true,
-      "cursor": 579743587,
+      "cursor": 886700886,
       "directGain": 1.0,
       "directHF": 1.0,
       "dsp": true,
@@ -1620,13 +1620,13 @@
       ],
       "loss": 0.0,
       "materialRoom": {
-        "space": "HALL",
+        "space": "TUNNEL",
         "enclosure": 1.0,
-        "reflectivity": 0.958,
-        "width": 15.0,
-        "depth": 16.0,
+        "reflectivity": 0.966,
+        "width": 5.0,
+        "depth": 15.0,
         "height": 8.0,
-        "nearest": 4.5,
+        "nearest": 0.5,
         "walls": 1.0,
         "floor": 0.5,
         "ground": 0.5,
@@ -1635,51 +1635,51 @@
           "east": 7.5,
           "west": 7.5,
           "south": 4.5,
-          "north": 11.5
+          "north": 0.5
         }
       },
       "physical": 7.089033766575834,
-      "position": 64459,
+      "position": 59555,
       "processedSpace": "HALL",
       "radius": 7.089033766575834,
       "reason": "",
-      "reflections": 4,
+      "reflections": 3,
       "returnGain": 1.0,
-      "returnHF": 0.47593716,
+      "returnHF": 1.0,
       "room": {
         "space": "HALL",
-        "wet": 0.2753418,
-        "decaySec": 1.9063427,
-        "cutoffHz": 3186.1543,
-        "toneHz": 4532.184,
+        "wet": 0.27540195,
+        "decaySec": 1.7887621,
+        "cutoffHz": 6063.158,
+        "toneHz": 9530.012,
         "immersion": 0.0,
         "warmth": 0.19,
         "pattern": {
-          "a": 17.099998,
+          "a": 12.0,
           "b": 24.653654,
           "c": 26.09364,
           "d": 27.701921,
-          "e": 49.107193,
-          "pre": 20.911884,
+          "e": 44.858463,
+          "pre": 15.811887,
           "g1": 0.43,
           "g2": 0.55257845,
           "g3": -0.53332436,
           "g4": 0.5296321,
-          "g5": -0.24185126,
-          "tail": 2.7902837
+          "g5": -0.19,
+          "tail": 2.54
         },
         "directGain": 1.0,
         "directHz": 1650.0
       },
       "route": "DIRECT",
-      "session": 1630833226,
-      "sourceSample": 23421223,
+      "session": 1118187827,
+      "sourceSample": 4809647,
       "steer": 0.0,
       "virtualX": 0.0,
       "virtualY": 0.0,
       "virtualZ": 0.0,
       "wallMetres": 0.0,
-      "window": 132611399,
+      "window": 1097418653,
       "x": 0.0,
       "y": 0.0,
       "z": 0.0
@@ -1688,201 +1688,201 @@
   "levels": {
     "air": {
       "frames": 57344,
-      "rms": 491.76,
+      "rms": 489.91,
       "stereo": [
-        653.43,
-        238.09
+        650.97,
+        237.19
       ],
       "panDb": -8.77,
-      "highLowDb": -1.08,
-      "minRms": 483.56
+      "highLowDb": -0.71,
+      "minRms": 484.94
     },
     "stone": {
       "frames": 57344,
-      "rms": 60.76,
+      "rms": 60.09,
       "stereo": [
-        75.89,
-        40.3
+        75.05,
+        39.86
       ],
       "panDb": -5.5,
-      "highLowDb": -10.68,
-      "minRms": 59.15
+      "highLowDb": -9.86,
+      "minRms": 58.76
     },
     "opening": {
-      "frames": 57344,
-      "rms": 200.27,
+      "frames": 55296,
+      "rms": 202.37,
       "stereo": [
-        274.09,
-        71.37
+        276.96,
+        72.12
       ],
       "panDb": -11.69,
-      "highLowDb": -4.31,
-      "minRms": 195.28
+      "highLowDb": -4.1,
+      "minRms": 198.86
     },
     "reflection": {
       "frames": 57344,
-      "rms": 156.72,
+      "rms": 158.8,
       "stereo": [
-        194.47,
-        106.32
+        197.05,
+        107.72
       ],
       "panDb": -5.25,
-      "highLowDb": -5.71,
-      "minRms": 152.42
+      "highLowDb": -6.28,
+      "minRms": 153.36
     },
     "oak_planks": {
-      "frames": 57344,
-      "rms": 50.69,
+      "frames": 55296,
+      "rms": 51.05,
       "stereo": [
-        67.35,
-        24.53
+        67.84,
+        24.71
       ],
       "panDb": -8.77,
-      "highLowDb": -16.28,
-      "minRms": 48.68
+      "highLowDb": -16.27,
+      "minRms": 48.58
     },
     "glass": {
-      "frames": 55296,
-      "rms": 76.94,
+      "frames": 57344,
+      "rms": 76.68,
       "stereo": [
-        102.24,
-        37.25
+        101.89,
+        37.13
       ],
       "panDb": -8.77,
-      "highLowDb": -8.55,
-      "minRms": 74.95
+      "highLowDb": -8.68,
+      "minRms": 74.68
     },
     "white_wool": {
-      "frames": 57344,
-      "rms": 37.63,
+      "frames": 55296,
+      "rms": 38.9,
       "stereo": [
-        50.01,
-        18.2
+        51.7,
+        18.82
       ],
       "panDb": -8.78,
-      "highLowDb": -30.94,
-      "minRms": 34.48
+      "highLowDb": -31.2,
+      "minRms": 35.36
     },
     "iron_block": {
-      "frames": 57344,
-      "rms": 74.11,
+      "frames": 55296,
+      "rms": 73.75,
       "stereo": [
-        98.47,
-        35.88
+        98.0,
+        35.7
       ],
       "panDb": -8.77,
-      "highLowDb": -8.94,
-      "minRms": 72.39
+      "highLowDb": -8.93,
+      "minRms": 71.36
     },
     "bookshelf": {
       "frames": 57344,
-      "rms": 50.6,
+      "rms": 50.69,
       "stereo": [
-        67.24,
-        24.49
+        67.36,
+        24.53
       ],
       "panDb": -8.77,
-      "highLowDb": -16.42,
-      "minRms": 48.21
+      "highLowDb": -16.21,
+      "minRms": 48.02
     },
     "honey_block": {
       "frames": 57344,
-      "rms": 46.94,
+      "rms": 47.67,
       "stereo": [
-        62.38,
-        22.71
+        63.34,
+        23.07
       ],
       "panDb": -8.77,
-      "highLowDb": -23.49,
-      "minRms": 43.01
+      "highLowDb": -24.21,
+      "minRms": 45.5
     },
     "sand": {
-      "frames": 57344,
-      "rms": 41.01,
+      "frames": 55296,
+      "rms": 41.12,
       "stereo": [
-        54.5,
-        19.84
+        54.64,
+        19.89
       ],
       "panDb": -8.78,
-      "highLowDb": -27.02,
-      "minRms": 38.44
+      "highLowDb": -26.73,
+      "minRms": 36.87
     },
     "packed_ice": {
       "frames": 57344,
-      "rms": 76.54,
+      "rms": 76.12,
       "stereo": [
-        101.7,
-        37.06
+        101.14,
+        36.85
       ],
       "panDb": -8.77,
-      "highLowDb": -8.36,
-      "minRms": 73.16
+      "highLowDb": -8.33,
+      "minRms": 74.1
     },
     "woolGlass": {
       "frames": 57344,
-      "rms": 15.4,
+      "rms": 15.79,
       "stereo": [
-        20.48,
-        7.42
+        20.99,
+        7.61
       ],
-      "panDb": -8.82,
-      "highLowDb": -33.7,
-      "minRms": 13.87
+      "panDb": -8.81,
+      "highLowDb": -33.52,
+      "minRms": 13.92
     },
     "glassWool": {
       "frames": 57344,
-      "rms": 15.91,
+      "rms": 15.45,
       "stereo": [
-        21.15,
-        7.67
+        20.55,
+        7.45
       ],
-      "panDb": -8.81,
-      "highLowDb": -34.08,
-      "minRms": 14.71
+      "panDb": -8.82,
+      "highLowDb": -33.44,
+      "minRms": 13.7
     },
     "water": {
       "frames": 57344,
-      "rms": 17.25,
+      "rms": 17.47,
       "stereo": [
-        22.93,
-        8.32
+        23.23,
+        8.43
       ],
       "panDb": -8.81,
-      "highLowDb": -19.41,
-      "minRms": 16.65
+      "highLowDb": -20.04,
+      "minRms": 16.5
     },
     "lava": {
-      "frames": 55296,
-      "rms": 16.69,
+      "frames": 57344,
+      "rms": 16.42,
       "stereo": [
-        22.19,
-        8.04
+        21.83,
+        7.92
       ],
       "panDb": -8.81,
-      "highLowDb": -23.62,
-      "minRms": 15.3
+      "highLowDb": -24.26,
+      "minRms": 14.87
     },
     "glassAir": {
       "frames": 57344,
-      "rms": 18.98,
+      "rms": 18.86,
       "stereo": [
-        25.23,
-        9.16
+        25.08,
+        9.1
       ],
       "panDb": -8.8,
-      "highLowDb": -18.21,
-      "minRms": 18.05
+      "highLowDb": -17.78,
+      "minRms": 17.79
     },
     "clearAgain": {
       "frames": 57344,
-      "rms": 491.99,
+      "rms": 490.14,
       "stereo": [
-        653.74,
-        238.2
+        651.28,
+        237.31
       ],
       "panDb": -8.77,
-      "highLowDb": -1.19,
-      "minRms": 487.07
+      "highLowDb": -0.49,
+      "minRms": 486.56
     }
   },
   "views": {

@@ -2,6 +2,7 @@ package dev.limao.cloudvinyl.client;
 
 import static dev.limao.cloudvinyl.client.RoomReverb.*;
 import static dev.limao.cloudvinyl.client.RoomSampler.*;
+import static dev.limao.cloudvinyl.client.AcousticSettings.Parameter.REFLECTIONS;
 
 /**
  * Scheduled on the client tick. At most two full source paths, one emitter
@@ -65,7 +66,8 @@ final class AcousticScene {
     }
     private final Source[] sources;
     private final Budget budget=new Budget();
-    private final AcousticPaths tracer=new AcousticPaths();
+    private AcousticSettings settings=AcousticSettings.DEFAULT;
+    private AcousticPaths tracer=new AcousticPaths(settings);
     private AcousticField field,working;
     private AcousticSketch drawing;
     boolean debug;
@@ -84,6 +86,17 @@ final class AcousticScene {
     Room ear=Room.OPEN;
 
     AcousticScene(int max) {sources=new Source[max];}
+    void configure(AcousticSettings next) {
+        if (settings==next) return;
+        // A new grid cannot reuse nodes from an older sweep. Mix changes
+        // only require retracing sources, still in oldest-first order.
+        if (!settings.sameSampling(next) || next.get(REFLECTIONS)==0) {
+            field=working=null;building=false;
+        }
+        settings=next;
+        tracer=new AcousticPaths(next);
+        fieldId++;
+    }
     void changed(int x,int y,int z) {
         if (active && Math.abs(x-earX)<=66 && Math.abs(z-earZ)<=66 && Math.abs(y-earY)<=66 && budget.visited(x,y,z)) revision++;
     }
@@ -171,9 +184,9 @@ final class AcousticScene {
                 }
             }
             if (!tracing) return;
-            if (working==null) working=new AcousticField();
-            if (!building && (field==null || now-lastField>=2200 ||
+            if (settings.get(REFLECTIONS)>0 && !building && (field==null || now-lastField>=2200 ||
                 now-lastField>=300 && (fieldRevision!=revision || fieldSpace!=ear.space() || field.moved(x,y,z)))) {
+                if (working==null) working=new AcousticField(settings);
                 working.start(x,y,z);building=true;fieldRevision=revision;workingSpace=ear.space();
             }
             // Up to 16 ticks between the last origin and consumption of the
@@ -205,7 +218,7 @@ final class AcousticScene {
                 s.result=path;s.profile=path.profile();rays++;
             }
             if (building) {
-                working.advance(budget,4);
+                working.advance(budget,Math.max(4,working.paths/6));
                 if (working.done()) {
                     var swap=field;field=working;working=swap;
                     building=false;lastField=now;publishedRevision=fieldRevision;fieldSpace=workingSpace;

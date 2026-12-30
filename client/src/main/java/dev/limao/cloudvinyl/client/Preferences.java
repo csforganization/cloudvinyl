@@ -19,11 +19,11 @@ public final class Preferences {
     public enum Motion {
         FOLLOW, SWAY, SPIN;
         public boolean spins(boolean serverSpin) {return this==SPIN || this==FOLLOW && serverSpin;}
-        Motion next() {return switch (this) {case FOLLOW->SWAY;case SWAY->SPIN;case SPIN->FOLLOW;};}
     }
     public Motion danceMotion=Motion.FOLLOW;
     public int stageOffsetMs;
     public boolean pathTracing = true;
+    AcousticSettings acoustics = AcousticSettings.AUTO;
     public float reverbStrength = 0.65f;
     SongFilter songFilter = SongFilter.OFF;
     boolean keepUnknown = true;
@@ -39,6 +39,7 @@ public final class Preferences {
                 ? Math.clamp(parsed.reverbStrength,0f,1f) : 0.65f;
             parsed.stageOffsetMs=Math.clamp(parsed.stageOffsetMs,-250,250);
             if (parsed.danceMotion==null) parsed.danceMotion=Motion.FOLLOW;
+            if (parsed.acoustics==null) parsed.acoustics=AcousticSettings.AUTO;
             if (parsed.songFilter==null) parsed.songFilter=SongFilter.OFF;
             data = parsed;
         } catch (Exception ex) { CloudVinyl.LOG.warn("个人设置读取失败，采用默认设置"); }

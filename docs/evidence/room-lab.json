@@ -1,12 +1,12 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
   "result": "pass",
   "sampleRate": 48000,
   "source": "fcorequality.json",
   "description": "3-second synthetic filtered noise burst, recorded room parameters, identical input, mono before spatialization",
   "estimate": "Reverse integrated energy 150-250 ms after onset, stopping above the 16-bit quantization floor. Extrapolated from -5 to -25 dB with at least 35 dB initial headroom. No external impulse responses.",
-  "inputSha256": "03c06ff72a05259f03d54072313ac80617fa4772badf8f57b670a2459774371a",
+  "inputSha256": "96fa7e5d7cec31e065f2863e6a32220d0e66510d34b04e48c6b6ddf3a0f8f014",
   "history": {
     "source": "1.0.3 replay",
     "referenceSha256": "91dc093d43242edcf6b8744423c751c047a0df297373c39b757571b5114a98a1",
@@ -95,9 +95,9 @@
     },
     "outside": {
       "space": "FIELD",
-      "sha256": "aa031dcd6b366f99a9739126bef2eb321df22a08960f1fbdce078074863e53cb",
+      "sha256": "29d97f949e964f5febcf0679c57015b19bf48648986a0512c9cfd2a67be92d4c",
       "firstReturnMs": 1.208,
-      "deltaDb": -39.813,
+      "deltaDb": -38.972,
       "lowSeconds": null,
       "midSeconds": null,
       "highSeconds": null,
@@ -105,9 +105,9 @@
     },
     "forest": {
       "space": "FOREST",
-      "sha256": "0ce28b7b86fbe8ffbc5e9c917a474374dc24b7d09d16d04e480ebb4fe2d11e09",
+      "sha256": "69d2a2a7251153b18b56d513841147b831f3b5d83a5440f75d2e378e42120666",
       "firstReturnMs": 1.208,
-      "deltaDb": -32.523,
+      "deltaDb": -29.875,
       "lowSeconds": null,
       "midSeconds": null,
       "highSeconds": null,
@@ -115,19 +115,19 @@
     },
     "cliff": {
       "space": "CLIFF",
-      "sha256": "b4064c6c25e659b275776fbb2bdf3a07a35609b2635ecb250c1b25f6ca2848b3",
+      "sha256": "a86b7211368ddfe3249b84b07b72ecfab5330c4bd3507921acfca792bd2da4a2",
       "firstReturnMs": 1.208,
-      "deltaDb": -28.353,
-      "lowSeconds": 0.413,
-      "midSeconds": null,
+      "deltaDb": -26.258,
+      "lowSeconds": 0.453,
+      "midSeconds": 0.517,
       "highSeconds": null,
       "peak": 14482
     },
     "wool": {
       "space": "ROOM",
-      "sha256": "941e64419b0931949a57cb2c76fbdcab136a89ecb14b11956c95d4ff1c2b8854",
+      "sha256": "9364ed189c3f7cfaf5b8794dcdad63b7176c8cbbd8613b27a41905d35787ed7f",
       "firstReturnMs": 13.646,
-      "deltaDb": -38.964,
+      "deltaDb": -38.161,
       "lowSeconds": null,
       "midSeconds": null,
       "highSeconds": null,
@@ -135,45 +135,45 @@
     },
     "wood": {
       "space": "ROOM",
-      "sha256": "9d084119123bb9d0755351939f7e9dbeb3f8d0a9aa40df477d9df906cf45cc71",
+      "sha256": "48afff2e42be849a7c189618fd64de0aa10ceffdb76124b77e0fc96f6a5ebaf1",
       "firstReturnMs": 13.646,
-      "deltaDb": -18.45,
-      "lowSeconds": 0.789,
-      "midSeconds": 0.778,
+      "deltaDb": -18.13,
+      "lowSeconds": 0.749,
+      "midSeconds": 0.73,
       "highSeconds": null,
       "peak": 14482
     },
     "stone": {
       "space": "ROOM",
-      "sha256": "38dee81e557029b6013b3a82c2a7a9fe10e40af1384c7321469d043d3b654a7e",
+      "sha256": "9fd8f2339145cbe397bd29151b87fa2e5e4f781076ae3b17322c19c495925b2e",
       "firstReturnMs": 13.646,
-      "deltaDb": -14.542,
-      "lowSeconds": 0.869,
-      "midSeconds": 0.882,
-      "highSeconds": 0.478,
+      "deltaDb": -14.201,
+      "lowSeconds": 0.981,
+      "midSeconds": 1.0,
+      "highSeconds": 0.527,
       "peak": 14482
     },
     "hall": {
       "space": "HALL",
-      "sha256": "7235f0e68e2769461de53647630dfa9ef40f232bb7404f926f0cde1e1b27b5b5",
+      "sha256": "1bee6ae3ef8624f9c70eb47a0357d799ad1b383b8b6b8df3e0f40be5f1155539",
       "firstReturnMs": 28.0,
-      "deltaDb": -11.121,
-      "lowSeconds": 2.333,
-      "midSeconds": 1.559,
-      "highSeconds": 0.256,
+      "deltaDb": -11.898,
+      "lowSeconds": 2.274,
+      "midSeconds": 1.517,
+      "highSeconds": 0.257,
       "peak": 14482,
-      "lateEnergy": 285637227
+      "lateEnergy": 230221189
     },
     "hallFull": {
       "space": "HALL",
-      "sha256": "a13997c0227759a44f119df42f54b116677fe1ccd874ce405e1710a591c016fd",
+      "sha256": "05391e73f9d8274c2a686cfeeb41ca4de96317003b95204968fff7180dea2db7",
       "firstReturnMs": 28.0,
-      "deltaDb": -7.38,
-      "lowSeconds": 2.333,
-      "midSeconds": 1.558,
-      "highSeconds": 0.261,
+      "deltaDb": -8.156,
+      "lowSeconds": 2.273,
+      "midSeconds": 1.515,
+      "highSeconds": 0.25,
       "peak": 14482,
-      "lateEnergy": 676069564
+      "lateEnergy": 544897481
     },
     "hallOld": {
       "space": "HALL",
@@ -199,22 +199,22 @@
     },
     "cave": {
       "space": "CAVE",
-      "sha256": "9af429159553562cfada717ef56d7c1fd45df5128e70323d19a7c33d668a93ba",
+      "sha256": "667470464a1a6f8e5092c1ade17d259a26437dd212695ad04cfdb834283fa208",
       "firstReturnMs": 48.0,
-      "deltaDb": -11.324,
-      "lowSeconds": 3.343,
-      "midSeconds": 2.076,
-      "highSeconds": 0.278,
+      "deltaDb": -10.662,
+      "lowSeconds": 3.38,
+      "midSeconds": 2.081,
+      "highSeconds": 0.291,
       "peak": 14482
     },
     "tunnel": {
       "space": "TUNNEL",
-      "sha256": "e2102b0cc4561b3d1482dc3b29ee093fda4cecb141b5b7b90d21379229ae852e",
+      "sha256": "59e0a1f780241630a422f32168c755b39f5191ed28f6e34bb83583811ee3155e",
       "firstReturnMs": 6.833,
-      "deltaDb": -14.21,
-      "lowSeconds": 1.623,
-      "midSeconds": 1.439,
-      "highSeconds": 0.623,
+      "deltaDb": -13.843,
+      "lowSeconds": 1.122,
+      "midSeconds": 1.125,
+      "highSeconds": 0.513,
       "peak": 14482
     },
     "dive": {
@@ -325,16 +325,16 @@
       580
     ],
     "synthetic65": {
-      "energyRatio": 9.3449,
-      "db": 9.706
+      "energyRatio": 7.5319,
+      "db": 8.769
     },
     "synthetic100": {
-      "energyRatio": 9.347,
-      "db": 9.707
+      "energyRatio": 7.5334,
+      "db": 8.77
     },
     "inGame65": {
-      "energyRatio": 6.6205,
-      "db": 8.209
+      "energyRatio": 5.3614,
+      "db": 7.293
     }
   }
 }

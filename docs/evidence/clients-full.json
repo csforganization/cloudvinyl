@@ -1,229 +1,229 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
   "runs": [
     {
       "loader": "0.19.3",
       "api": "0.154.0",
       "modmenu": null,
-      "instance": "fcoremenu0",
+      "instance": "fcorefullmenu0",
       "result": "pass"
     },
     {
       "loader": "0.19.3",
       "api": "0.154.0",
       "modmenu": "20.0.0",
-      "instance": "fcoremenu1",
+      "instance": "fcorefullmenu1",
       "result": "pass"
     },
     {
       "loader": "0.19.3",
       "api": "0.154.0",
       "modmenu": "20.0.4",
-      "instance": "fcoremenu2",
+      "instance": "fcorefullmenu2",
       "result": "pass"
     },
     {
       "loader": "0.19.3",
       "api": "0.154.0",
       "modmenu": "20.0.5",
-      "instance": "fcoremenu3",
+      "instance": "fcorefullmenu3",
       "result": "pass"
     },
     {
       "loader": "0.19.3",
       "api": "0.161.2",
       "modmenu": null,
-      "instance": "fcoremenu4",
+      "instance": "fcorefullmenu4",
       "result": "pass"
     },
     {
       "loader": "0.19.3",
       "api": "0.161.2",
       "modmenu": "20.0.0",
-      "instance": "fcoremenu5",
+      "instance": "fcorefullmenu5",
       "result": "pass"
     },
     {
       "loader": "0.19.3",
       "api": "0.161.2",
       "modmenu": "20.0.4",
-      "instance": "fcoremenu6",
+      "instance": "fcorefullmenu6",
       "result": "pass"
     },
     {
       "loader": "0.19.3",
       "api": "0.161.2",
       "modmenu": "20.0.5",
-      "instance": "fcoremenu7",
+      "instance": "fcorefullmenu7",
       "result": "pass"
     },
     {
       "loader": "0.19.4",
       "api": "0.154.0",
       "modmenu": null,
-      "instance": "fcoremenu8",
+      "instance": "fcorefullmenu8",
       "result": "pass"
     },
     {
       "loader": "0.19.4",
       "api": "0.154.0",
       "modmenu": "20.0.0",
-      "instance": "fcoremenu9",
+      "instance": "fcorefullmenu9",
       "result": "pass"
     },
     {
       "loader": "0.19.4",
       "api": "0.154.0",
       "modmenu": "20.0.4",
-      "instance": "fcoremenu10",
+      "instance": "fcorefullmenu10",
       "result": "pass"
     },
     {
       "loader": "0.19.4",
       "api": "0.154.0",
       "modmenu": "20.0.5",
-      "instance": "fcoremenu11",
+      "instance": "fcorefullmenu11",
       "result": "pass"
     },
     {
       "loader": "0.19.4",
       "api": "0.161.2",
       "modmenu": null,
-      "instance": "fcoremenu12",
+      "instance": "fcorefullmenu12",
       "result": "pass"
     },
     {
       "loader": "0.19.4",
       "api": "0.161.2",
       "modmenu": "20.0.0",
-      "instance": "fcoremenu13",
+      "instance": "fcorefullmenu13",
       "result": "pass"
     },
     {
       "loader": "0.19.4",
       "api": "0.161.2",
       "modmenu": "20.0.4",
-      "instance": "fcoremenu14",
+      "instance": "fcorefullmenu14",
       "result": "pass"
     },
     {
       "loader": "0.19.4",
       "api": "0.161.2",
       "modmenu": "20.0.5",
-      "instance": "fcoremenu15",
+      "instance": "fcorefullmenu15",
       "result": "pass"
     },
     {
       "loader": "0.19.5",
       "api": "0.154.0",
       "modmenu": null,
-      "instance": "fcoremenu16",
+      "instance": "fcorefullmenu16",
       "result": "pass"
     },
     {
       "loader": "0.19.5",
       "api": "0.154.0",
       "modmenu": "20.0.0",
-      "instance": "fcoremenu17",
+      "instance": "fcorefullmenu17",
       "result": "pass"
     },
     {
       "loader": "0.19.5",
       "api": "0.154.0",
       "modmenu": "20.0.4",
-      "instance": "fcoremenu18",
+      "instance": "fcorefullmenu18",
       "result": "pass"
     },
     {
       "loader": "0.19.5",
       "api": "0.154.0",
       "modmenu": "20.0.5",
-      "instance": "fcoremenu19",
+      "instance": "fcorefullmenu19",
       "result": "pass"
     },
     {
       "loader": "0.19.5",
       "api": "0.161.2",
       "modmenu": null,
-      "instance": "fcoremenu20",
+      "instance": "fcorefullmenu20",
       "result": "pass"
     },
     {
       "loader": "0.19.5",
       "api": "0.161.2",
       "modmenu": "20.0.0",
-      "instance": "fcoremenu21",
+      "instance": "fcorefullmenu21",
       "result": "pass"
     },
     {
       "loader": "0.19.5",
       "api": "0.161.2",
       "modmenu": "20.0.4",
-      "instance": "fcoremenu22",
+      "instance": "fcorefullmenu22",
       "result": "pass"
     },
     {
       "loader": "0.19.5",
       "api": "0.161.2",
       "modmenu": "20.0.5",
-      "instance": "fcoremenu23",
+      "instance": "fcorefullmenu23",
       "result": "pass"
     },
     {
       "loader": "0.20.1",
       "api": "0.154.0",
       "modmenu": null,
-      "instance": "fcoremenu24",
+      "instance": "fcorefullmenu24",
       "result": "pass"
     },
     {
       "loader": "0.20.1",
       "api": "0.154.0",
       "modmenu": "20.0.0",
-      "instance": "fcoremenu25",
+      "instance": "fcorefullmenu25",
       "result": "pass"
     },
     {
       "loader": "0.20.1",
       "api": "0.154.0",
       "modmenu": "20.0.4",
-      "instance": "fcoremenu26",
+      "instance": "fcorefullmenu26",
       "result": "pass"
     },
     {
       "loader": "0.20.1",
       "api": "0.154.0",
       "modmenu": "20.0.5",
-      "instance": "fcoremenu27",
+      "instance": "fcorefullmenu27",
       "result": "pass"
     },
     {
       "loader": "0.20.1",
       "api": "0.161.2",
       "modmenu": null,
-      "instance": "fcoremenu28",
+      "instance": "fcorefullmenu28",
       "result": "pass"
     },
     {
       "loader": "0.20.1",
       "api": "0.161.2",
       "modmenu": "20.0.0",
-      "instance": "fcoremenu29",
+      "instance": "fcorefullmenu29",
       "result": "pass"
     },
     {
       "loader": "0.20.1",
       "api": "0.161.2",
       "modmenu": "20.0.4",
-      "instance": "fcoremenu30",
+      "instance": "fcorefullmenu30",
       "result": "pass"
     },
     {
       "loader": "0.20.1",
       "api": "0.161.2",
       "modmenu": "20.0.5",
-      "instance": "fcoremenu31",
+      "instance": "fcorefullmenu31",
       "result": "pass"
     }
   ]

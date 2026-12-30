@@ -1,77 +1,78 @@
 {
   "result": "pass",
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
   "checks": {
     "linux-x86_64": {
       "method": "Linux",
       "librarySha256": "7f581fbd0d004a906d27e7d7668e473e181d774e1e6057a2045cd35dd744dc60",
       "matchingSamples": 65536,
+      "file": "linux-x86_64.so",
       "backend": "AVX2",
-      "scope": "Native Linux x86_64 on the host CPU.",
-      "file": "linux-x86_64.so"
+      "scope": "Native x86-64 host running Linux."
     },
     "linux-x86": {
       "method": "Linux",
       "librarySha256": "a35a253024e7a754bb79101e387eb38b09c2bba4622e6926fd50570635e88733",
       "matchingSamples": 65536,
+      "file": "linux-x86.so",
       "backend": "AVX2",
-      "scope": "Host Linux x86_64 with the 32-bit Linux loader. No separate 32-bit OS.",
-      "file": "linux-x86.so"
+      "scope": "32-bit Linux loader running on the same x86-64 host."
     },
     "linux-x86-sse2": {
       "method": "QEMU i386 SSE2 without AVX",
       "librarySha256": "a35a253024e7a754bb79101e387eb38b09c2bba4622e6926fd50570635e88733",
       "matchingSamples": 65536,
+      "file": "linux-x86.so",
       "backend": "SSE2",
-      "scope": "QEMU i386 core2duo CPU without AVX. Same x86 library as the AVX2 case.",
-      "file": "linux-x86.so"
+      "scope": "QEMU i386 core2duo profile without AVX, loading the same 32-bit library."
     },
     "linux-arm64": {
       "method": "QEMU AArch64 with Linux loader",
       "librarySha256": "67f45eac49812149417fc75047e8a913a30c831a74686b5cba814c22a5b7d808",
       "matchingSamples": 65536,
+      "file": "linux-arm64.so",
       "backend": "NEON",
-      "scope": "QEMU Cortex-A53 with a Linux AArch64 ELF loader. No physical ARM64 device.",
-      "file": "linux-arm64.so"
+      "scope": "QEMU Cortex-A53 running with the Linux AArch64 loader."
     },
     "android-arm64": {
       "method": "QEMU AArch64 with Linux loader",
       "librarySha256": "2ba7ade1ad89a5b6d8bcf2f3a589760b89de9cef0909f19f31423c374e1090f3",
       "matchingSamples": 65536,
+      "file": "android-arm64.so",
       "backend": "NEON",
-      "scope": "Actual Android ARM64 library under QEMU Cortex-A53 with a Linux ELF loader. No Android runtime, Bionic loader or physical device.",
-      "file": "android-arm64.so"
+      "scope": "Android build exercised under QEMU Cortex-A53 with the Linux AArch64 loader. Android runtime, Bionic and real devices remain untested."
     },
     "windows-x86_64": {
       "method": "Wine",
       "librarySha256": "c1adb9731cf1eef7c3964c56dbf077a2bf19d7b612bf8cb6f65357d22c15b725",
       "matchingSamples": 65536,
+      "file": "windows-x86_64.dll",
       "backend": "AVX2",
-      "scope": "64-bit Windows DLL exercised through Wine on Linux. No native Windows installation.",
-      "file": "windows-x86_64.dll"
+      "scope": "64-bit DLL under Wine on Linux."
     },
     "windows-x86": {
       "method": "Wine",
       "librarySha256": "99270cee55c56ec7f459a200e8b3d03d7ba485e54b141e21b24355b8abb1b0fd",
       "matchingSamples": 65536,
+      "file": "windows-x86.dll",
       "backend": "AVX2",
-      "scope": "32-bit Windows DLL exercised through Wine on Linux. No native Windows installation.",
-      "file": "windows-x86.dll"
+      "scope": "32-bit DLL under Wine on Linux."
     }
   },
   "method": "Real libraries extracted from client JAR. Local JNI table stub, direct PCM comparison with Java 25. No guest Minecraft or Android runtime.",
-  "jarSha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "artifact": "CloudVinyl-Client-1.0.4+mc26.2.jar",
-  "version": "1.0.4+mc26.2",
+  "executionScope": "All seven paths were executed again against the final JAR. The instruction traces in the separate ARM64 report were independently rechecked against the unchanged binaries.",
+  "jarSha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "version": "1.0.5+mc26.2",
+  "artifact": "CloudVinyl-Client-1.0.5+mc26.2.jar",
   "reference": {
-    "source": "RoomReverb implementation in the exact client JAR tested here",
+    "source": "Java RoomReverb from the same release JAR",
     "java": "openjdk 25.0.5.1.6 2026-11-17",
     "seed": "0x77665544",
     "sampleRateHz": 48000,
     "profiles": 4,
     "blocksPerProfile": 4,
     "samplesPerBlock": 4096,
-    "comparison": "Exact signed 16-bit PCM equality at every sample, including changes in filter coefficients and reverb profiles."
+    "comparison": "Compared each signed 16-bit PCM value over four test profiles, including changes in transmission filtering."
   },
   "inputsSha256": {
     "tools/dsp/cross.c": "373201c42073a88544fcd5bdbdfae6b61958f9faadbb625fdfa18cc3fd81aad3",
@@ -83,7 +84,7 @@
     "qemuAarch64": "qemu-aarch64 version 11.2.0",
     "qemuI386": "qemu-i386 version 11.2.0"
   },
-  "limits": "The harness calls probe and render through five stubbed JNI operations. It does not run Minecraft, load libraries through a guest JVM, benchmark performance, or test the audio output device. The seven paths cover six distinct libraries, with linux-x86 tested twice. Both macOS libraries have rebuild and static coverage only.",
+  "limits": "These runs exercise the two exported functions through a small JNI shim. Guest Minecraft, JVM, performance and output hardware remain outside the test. The macOS libraries have rebuild and static inspection coverage only.",
   "pathCount": 7,
   "executedLibraryCount": 6,
   "totalMatchingSamples": 458752,

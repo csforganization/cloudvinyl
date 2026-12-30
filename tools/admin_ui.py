@@ -2,6 +2,7 @@
 import json, re, shutil
 from multiplayer import options, profile
 from qa import SERVER_JAR, WORK, JAR, Instance, digest, fresh
+from settings_layout import bounds, wheel
 
 def run(opt):
     name=opt.prefix+'admin'
@@ -57,25 +58,61 @@ def run(opt):
             b.do('tap recipe')
             a.check('screen','RecipeScreen')
             b.check('screen','RecipeScreen')
-            a.do('press 70 2','type 钻石块','press 257','paint 0 2 8 6 0')
+            for c,w,h in [(a,320,240),(b,640,480)]:
+                rects=bounds(c,w,h)
+                assert {'eraser','item.0','more','find'}<=rects.keys() and 'prior' not in rects
+                assert sum(key.startswith('item.') for key in rects)>=(54 if w==320 else 153)
+                wheel(c,rects['item.0'],-.25)
+                assert 'prior' not in bounds(c,w,h)
+                wheel(c,rects['item.0'],-.75)
+                assert 'prior' in bounds(c,w,h)
+                wheel(c,rects['item.0'],1)
+                assert 'prior' not in bounds(c,w,h)
+            a.do('press 267')
+            assert 'prior' in bounds(a,320,240)
+            a.do('press 266')
+            assert 'prior' not in bounds(a,320,240)
+            a.do('field 0 missing:does_not_exist','tap clearSearch')
+            a.check('fieldvalue 0','field= focused=true')
+            a.do('type diamond','press 264','press 265','press 257','press 257')
+            grid(a,['']*4+['minecraft:diamond']+['']*4)
+            a.do('tap undo','press 70 2','type 钻石块','press 257','paint 0 2 8 6 0')
             diamond='minecraft:diamond_block'
             ring=[diamond]*9
             ring[4]=''
+            grid(a,ring)
+            a.do('tap sample.1','paint 4')
+            grid(a,ring[:4]+['minecraft:diamond']+ring[5:])
+            a.do('tap undo','tap sample.1')
             grid(a,ring)
             a.do('erase 0 2')
             grid(a,['','','']+ring[3:])
             a.do('press 90 2')
             grid(a,ring)
-            a.do('tap empty')
+            # Touch-friendly left-button eraser. Each drag remains a single undo transaction.
+            a.do('tap eraser','paint 0 2')
+            grid(a,['','','']+ring[3:])
+            for redo in ('tap redo','press 89 2','press 90 3'):
+                a.do('tap undo')
+                grid(a,ring)
+                a.do(redo)
+                grid(a,['','','']+ring[3:])
+            a.do('press 90 2','pickgrid 1','tap empty')
+            assert 'redo' not in bounds(a,320,240)
             grid(a,['']*9)
             a.do('tap undo','field 0 cloudvinyl:blank_record','tap item.0','paint 4')
             filled=ring.copy()
             filled[4]='cloudvinyl:blank_record'
             grid(a,filled)
-            a.do('tap close')
+            a.do('scale 3','mouse 4 4')
+            assert {'save','empty','undo','item.0'}<=bounds(a,427,320).keys()
+            a.check('fieldvalue 0','field=cloudvinyl:blank_record ')
+            grid(a,filled)
+            a.shot('recipe-three')
+            a.do('scale 4','tap close')
             a.check('notice','配方尚未保存')
             a.shot('recipe-compact')
-            ok('Chinese material search, paint with interpolation, right erase, undo, clear and unsaved prompt')
+            ok('Three scales, keyboard material search and paging, interpolated paint, right and touch erase, undo/redo, clear and unsaved prompt')
             cfg=commit(a,'press 83 2')
             assert cfg['recipes']['900001']==filled
             b.do('press 83 2')
@@ -89,6 +126,7 @@ def run(opt):
             grid(a,['']+filled[1:])
             a.do('tap disable')
             a.check('notice','再次确认')
+            a.do('twice disable')
             assert '900001' in state(b)['recipes']
             assert '900001' not in commit(a,'tap disable')['recipes']
             a.do('tap undo')
@@ -204,7 +242,34 @@ def run(opt):
                 c.do('tap close')
             saved=json.loads((path/'config/cloudvinyl/server.json').read_text())
             assert saved==cfg
-            ok('Each of the four physical items toggled separately, edited station patterns and restored both with two OPs')
+            # Concurrent radius edits can be reloaded and the local draft recovered without publishing it.
+            for c in (a,b):
+                c.do('tap equipment')
+                c.check('screen','EquipmentScreen')
+            radius=cfg['spotlightRange']
+            a.do('field 0 29')
+            b.do('field 0 30')
+            assert commit(a,'press 83 2')['spotlightRange']==29
+            b.check('buttons',r'\bload\b')
+            b.do('press 83 2')
+            b.check('notice','其他管理员已修改半径')
+            b.check('fieldvalue 0','field=30 ')
+            assert state(a)['spotlightRange']==29
+            b.do('tap load')
+            b.check('fieldvalue 0','field=29 ')
+            b.do('tap undoRange')
+            b.check('fieldvalue 0','field=30 ')
+            b.do('press 90 2')
+            b.check('fieldvalue 0','field=29 ')
+            assert state(a)['spotlightRange']==29
+            b.do('field 0 '+str(radius))
+            cfg=commit(b,'tap spotlightRange')
+            assert cfg['spotlightRange']==radius
+            a.check('fieldvalue 0',f'field={radius} ')
+            for c in (a,b):
+                c.do('tap return')
+                c.check('screen','PolicyScreen')
+            ok('Four independent recipe toggles, edited and restored station patterns, concurrent radius drafts and server reload')
             a.do('field 0 0.00001' ,'field 5 0','tap save')
             a.check('notice','交易价格需为 1 至 64')
             a.do('field 5 35')
@@ -215,7 +280,13 @@ def run(opt):
             b.check('notice','参数已被其他管理员更新')
             b.shot('policy-conflict')
             b.do('tap load')
-            b.check('fieldvalue 0','field=0.00001')
+            b.check('fieldvalue 0',r'field=0\.00001 ')
+            b.do('tap undo')
+            b.check('fieldvalue 0',r'field=3\.125 ')
+            b.check('fieldvalue 5','field=35 ')
+            b.do('tap undo')
+            b.check('fieldvalue 0',r'field=0\.00001 ')
+            b.check('fieldvalue 5','field=35 ')
             b.do('field 6 2')
             cfg=commit(b,'tap save')
             assert cfg['chances'][0]==.00001 and cfg['stock']==2

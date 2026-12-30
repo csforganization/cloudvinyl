@@ -40,6 +40,10 @@ abstract class PixelScreen extends Screen {
     private long until, timeout, hoverSince, pressTime;
     private int pressX,pressY;
     private String hoverId="", keyboard="";
+    private String wheelTarget="";
+    private double wheelRemainder;
+    private boolean modalOpen,hovering;
+    private final Map<String,IntConsumer> sliders=new HashMap<>();
     private BiConsumer<Integer,Integer> drag;
     private Runnable release;
     private final List<Hit> hits = new ArrayList<>();
@@ -52,7 +56,7 @@ abstract class PixelScreen extends Screen {
         w=Math.min(limitW,width-8); h=Math.min(limitH,height-8);
         x=(width-w)/2; y=(height-h)/2;
         resetDrag();
-        hits.clear(); keyboard="";
+        hits.clear(); sliders.clear(); keyboard="";hoverId="";wheelTarget="";
     }
     public void notice(String s) { status=s; until=now()+6000; }
     public void reply(String s) { pending=""; notice(s); }
@@ -75,12 +79,14 @@ abstract class PixelScreen extends Screen {
     protected void navigation() {if (w>=350) text("CLOUDVINYL",x+85,y+13,MINT);}
     protected void overlay() {}
     protected void modal(Runnable dismiss) {
-        hits.clear();
+        modalOpen=true;
+        hits.clear();sliders.clear();
         hits.add(new Hit("",0,0,width,height,(a,b)->dismiss.run()));
     }
     @Override public final void extractRenderState(GuiGraphicsExtractor graphics,int mouseX,int mouseY,float delta) {
         g=graphics; mx=mouseX; my=mouseY;
-        hits.clear();
+        hits.clear();sliders.clear();
+        modalOpen=hovering=false;
         box(x+2,y+4,w,h,0x71080e15);
         box(x,y,w,h,INK);
         bevel(x+1,y+1,w-2,h-2,WOOD,0xffd29457,0xff4e3430);
@@ -90,7 +96,19 @@ abstract class PixelScreen extends Screen {
         box(x+4,y+30,w-8,2,BRASS);
         image(LOGO,x+10,y+6,21,21);
         text("云胶唱片",x+36,y+13,WHITE);
-        int end=x+w-34;
+        header(x+w-34);
+        plain("close",x+w-29,y+7,20,20,Icon.CLEAR,WHITE,"关闭  Esc",this::onClose);
+        draw();
+        super.extractRenderState(graphics,mouseX,mouseY,delta);
+        overlay();
+        if (!hovering) hoverId="";
+        if (!keyboard.isEmpty()) {
+            var focus=hits.stream().filter(t->keyboard.equals(t.key)).findFirst().orElse(null);
+            if (focus==null) keyboard="";
+            else outline(focus.x-1,focus.y-1,focus.w+2,focus.h+2,0xff52b893);
+        }
+    }
+    protected void header(int end) {
         if (busy() || hasNotice()) {
             String message=busy()?"正在等待服务器…":status;
             int col=busy()?MINT:message.startsWith("已") || message.contains("成功")?MINT:GOLD;
@@ -101,15 +119,6 @@ abstract class PixelScreen extends Screen {
         } else {
             navigation();
             right(title.getString(),end,y+13,GOLD);
-        }
-        plain("close",x+w-29,y+7,20,20,Icon.CLEAR,WHITE,"关闭  Esc",this::onClose);
-        draw();
-        super.extractRenderState(graphics,mouseX,mouseY,delta);
-        overlay();
-        if (!keyboard.isEmpty()) {
-            var focus=hits.stream().filter(t->keyboard.equals(t.key)).findFirst().orElse(null);
-            if (focus==null) keyboard="";
-            else outline(focus.x-1,focus.y-1,focus.w+2,focus.h+2,0xff52b893);
         }
     }
     protected void box(int a,int b,int ww,int hh,int color) { if (ww>0 && hh>0) g.fill(a,b,a+ww,b+hh,color); }
@@ -131,7 +140,8 @@ abstract class PixelScreen extends Screen {
         if (!line.equals(value)) hint(a,b-2,ww,13,value);
     }
     protected void hint(int a,int b,int ww,int hh,String full) {
-        if (!over(a,b,ww,hh) || full.isBlank()) return;
+        if (drag!=null || !over(a,b,ww,hh) || full.isBlank()) return;
+        hovering=true;
         String id=a+"/"+b+"/"+full;
         if (!id.equals(hoverId)) {hoverId=id; hoverSince=now();}
         if (now()-hoverSince>=350) tooltip(full);
@@ -148,6 +158,7 @@ abstract class PixelScreen extends Screen {
     }
     protected boolean over(int a,int b,int ww,int hh) { return mx>=a && my>=b && mx<a+ww && my<b+hh; }
     protected void zone(String key,int a,int b,int ww,int hh,BiConsumer<Integer,Integer> click) {
+        if (ww<=0 || hh<=0) return;
         hits.add(new Hit(key,a,b,ww,hh,click));
         if (over(a,b,ww,hh)) g.requestCursor(CursorTypes.POINTING_HAND);
     }
@@ -155,6 +166,20 @@ abstract class PixelScreen extends Screen {
         zone(key,a,b,ww,hh,(u,v)->click.run());
     }
     protected void zone(int a,int b,int ww,int hh,Runnable click) { zone("",a,b,ww,hh,click); }
+    protected boolean containsControl(String key,double a,double b) {
+        for (var hit:hits) if (key.equals(hit.key) && hit.contains((int)a,(int)b)) return true;
+        return false;
+    }
+    // A touchpad gesture can arrive as many tiny events. Never carry its
+    // unfinished step into another control or a reversal of direction.
+    protected int wheelSteps(String key,double amount) {
+        if (!key.equals(wheelTarget) || wheelRemainder*amount<0) wheelRemainder=0;
+        wheelTarget=key;
+        wheelRemainder+=Math.clamp(amount,-64,64);
+        int steps=(int)wheelRemainder;
+        wheelRemainder-=steps;
+        return steps;
+    }
     protected void plain(String key,int a,int b,int ww,int hh,Icon icon,int color,String tip,Runnable click) {
         boolean hover=over(a,b,ww,hh);
         if (hover && click!=null) box(a,b,ww,hh,color==WHITE || color==MINT || color==GOLD?0x2fffffff:0x20246d60);
@@ -188,22 +213,37 @@ abstract class PixelScreen extends Screen {
     }
 
     protected void bar(String key,int a,int b,int ww,float value,int fill,Consumer<Float> change,boolean continuous) {
+        bar(key,a,b,ww,14,value,fill,change,continuous);
+    }
+    protected void bar(String key,int a,int b,int ww,int targetHeight,float value,int fill,Consumer<Float> change,boolean continuous) {
+        if (ww<6) return;
         boolean dragging=scrub>=0 && !continuous;
-        boolean hover=over(a,b-7,ww,14);
+        int top=b-targetHeight/2;
+        boolean hover=over(a,top,ww,targetHeight);
         int point=Math.round(Math.clamp(dragging?scrub:value,0f,1f)*(ww-5));
         box(a,b-2,ww,4,fill==TEAL?LINE:0xff496862);
         box(a,b-2,point+2,4,fill);
         if (change==null) return;
-        box(a+point-1,b-5,7,10,fill==TEAL?PAPER:INK);
-        box(a+point,b-4,5,8,hover || dragging?(fill==TEAL?PINE:WHITE):fill);
-        zone(key,a,b-7,ww,14,(u,v)->{
+        int thumb=targetHeight>=18?7:5;
+        box(a+point-1,b-thumb,7,thumb*2,fill==TEAL?PAPER:INK);
+        box(a+point,b-thumb+1,5,thumb*2-2,hover || dragging?(fill==TEAL?PINE:WHITE):fill);
+        zone(key,a,top,ww,targetHeight,(u,v)->{
+            // Grab the thumb where it was pressed. A click without movement must
+            // preserve the exact value, even on a short track with many steps.
+            boolean grabbed=continuous && u>=a+point && u<a+point+5;
             startDrag(u,v,(px,py)->{
-                float fraction=Math.clamp((px-a)/(float)(ww-1),0f,1f);
-                if (continuous) change.accept(fraction); else scrub=fraction;
+                if (!continuous) {
+                    scrub=Math.clamp((px-a)/(float)(ww-1),0f,1f);
+                    return;
+                }
+                float fraction=grabbed?value+(px-u)/(float)(ww-5):(px-a-2)/(float)(ww-5);
+                change.accept(Math.clamp(fraction,0f,1f));
             },continuous?null:()->change.accept(scrub));
         });
         if (hover) g.requestCursor(CursorTypes.RESIZE_EW);
     }
+    /** Opt-in so Tab never activates a seek or changes a slider to its midpoint. */
+    protected void keyboardSlider(String key,IntConsumer step) {sliders.put(key,step);}
     protected void startDrag(int u,int v,BiConsumer<Integer,Integer> move,Runnable finish) {
         drag=move;release=finish;drag.accept(u,v);
     }
@@ -213,20 +253,20 @@ abstract class PixelScreen extends Screen {
     }
     protected EditBox field(int a,int b,int ww,int hh,String hint,String value,int max,boolean clearable) {
         int py=b+(hh-8)/2;
-        int pad=clearable?14:0;
+        int pad=clearable?Math.clamp(hh-2,16,22):0;
         var input=new EditBox(font,a+5,py,ww-10-pad,10,Component.literal(hint)) {
             @Override public boolean isMouseOver(double px,double py) {
                 return active && visible && px>=a && px<a+ww-(getValue().isEmpty()?0:pad) && py>=b && py<b+hh;
             }
             @Override public void extractWidgetRenderState(GuiGraphicsExtractor graphics,int mouseX,int mouseY,float delta) {
-                int color=isFocused()?TEAL:isMouseOver(mouseX,mouseY)?BRASS:LINE;
+                int color=isFocused() && active?TEAL:isMouseOver(mouseX,mouseY)?BRASS:LINE;
                 box(a,b,ww,hh,color);
-                box(a+1,b+1,ww-2,hh-2,isFocused()?0xfffffdf3:PAPER);
+                box(a+1,b+1,ww-2,hh-2,!active?SAND:isFocused()?0xfffffdf3:PAPER);
                 box(a+1,b+1,ww-2,1,0x16000000);
                 if (getValue().isBlank() && !isFocused()) text(shorten(getMessage().getString(),ww-10),a+5,py,FAINT);
                 super.extractWidgetRenderState(graphics,mouseX,mouseY,delta);
-                if (clearable && !getValue().isEmpty())
-                    plain("clear",a+ww-17,b+1,16,hh-2,Icon.CLEAR,FAINT,"清空输入",()->clearField(this));
+                if (active && clearable && !getValue().isEmpty())
+                    plain("clear",a+ww-pad-1,b+1,pad,hh-2,Icon.CLEAR,FAINT,"清空输入",()->clearField(this));
             }
         };
         input.setBordered(false);
@@ -242,14 +282,18 @@ abstract class PixelScreen extends Screen {
         if (selectAll) {input.moveCursorToEnd(false); input.setHighlightPos(0);}
     }
     protected void toggleButton(String key,int a,int b,int ww,int hh,String label,boolean on,String hint,Runnable action) {
-        boolean hover=over(a,b,ww,hh);
-        box(a,b,ww,hh,hover?LIME:PAPER);
-        int sx=a+ww-(ww<55?21:23), sy=b+(hh-10)/2;
-        box(sx,sy,19,10,on?TEAL:0xffa4967b);
-        box(sx+(on?10:1),sy+1,8,8,on?MINT:WHITE);
-        text(shorten(label,ww-(ww<55?24:28)),a+(ww<55?2:4),b+(hh-8)/2,TEXT);
+        boolean hover=over(a,b,ww,hh),enabled=action!=null;
+        int pad=ww<55?2:Math.clamp((ww-64)/16,4,9);
+        int size=hh>=24 && ww>=118?12:10;
+        int sx=a+ww-pad-(size*2-1), sy=b+(hh-size)/2;
+        box(a,b,ww,hh,!enabled?0xffe5dcc7:hover?LIME:PAPER);
+        box(sx,sy,size*2-1,size,enabled?(on?TEAL:0xff948972):0xffb6ac94);
+        box(sx+(on?size:1),sy+1,size-2,size-2,on && enabled?MINT:WHITE);
+        String content=shorten(label,sx-a-pad-3);
+        text(content,a+pad,b+(hh-8)/2,enabled?TEXT:FAINT);
         if (action!=null) zone(key,a,b,ww,hh,()->{if (!doubleClick) action.run();});
-        hint(a,b,ww,hh,(on?"已开启 · ":"已关闭 · ")+hint);
+        else if (hover) g.requestCursor(CursorTypes.NOT_ALLOWED);
+        hint(a,b,ww,hh,(label.equals(content)?"":label+"\n")+(on?"已开启 · ":"已关闭 · ")+hint);
     }
     protected void clearField(EditBox input) {input.setValue("");focus(input,false);}
     @Override public boolean mouseReleased(MouseButtonEvent event) {
@@ -274,7 +318,7 @@ abstract class PixelScreen extends Screen {
         finally {doubleClick=false;}
     }
     @Override public boolean mouseClicked(MouseButtonEvent event,boolean dbl) {
-        resetDrag();keyboard="";hoverId="";
+        resetDrag();keyboard="";hoverId="";wheelTarget="";
         if (event.button()==0) {
             for (var hit:hits.reversed()) if (hit.contains((int)event.x(),(int)event.y())) {
                 click(hit,(int)event.x(),(int)event.y(),dbl);
@@ -285,23 +329,40 @@ abstract class PixelScreen extends Screen {
         clearFocus();return false;
     }
     protected boolean focusedButton() {return !keyboard.isEmpty();}
+    protected boolean keyboardFocused(String key) {return keyboard.equals(key);}
+    protected void clearKeyboardFocus() {keyboard="";}
+    protected void focusButton(String key) {clearFocus();keyboard=key;}
+    protected boolean tabStop(String key) {
+        return !key.isEmpty() && (!key.startsWith("bar.") || sliders.containsKey(key))
+            && !key.startsWith("item.") && !key.startsWith("row.");
+    }
     @Override public boolean keyPressed(KeyEvent e) {
         if (e.isEscape() && (getFocused() instanceof EditBox || focusedButton())) {
             clearFocus(); keyboard=""; return true;
         }
         if (e.key()==GLFW_KEY_TAB) {
             var targets=new ArrayList<Object>();
-            for (var child:children()) if (child instanceof EditBox input && input.isVisible()) targets.add(input);
-            for (var hit:hits) if (!hit.key.isEmpty() && !hit.key.startsWith("bar.")
-                && !hit.key.startsWith("item.") && !hit.key.startsWith("row.")) targets.add(hit.key);
+            if (!modalOpen) for (var child:children())
+                if (child instanceof EditBox input && input.active && input.isVisible()) targets.add(input);
+            for (var hit:hits) if (tabStop(hit.key)) targets.add(hit.key);
             if (!targets.isEmpty()) {
                 int pos=targets.indexOf(focusedButton()?keyboard:getFocused());
                 if (pos<0 && e.hasShiftDown()) pos=0;
                 var next=targets.get(Math.floorMod(pos+(e.hasShiftDown()?-1:1),targets.size()));
                 clearFocus();
-                if (next instanceof EditBox field) focus(field,true); else keyboard=next.toString();
+                if (next instanceof EditBox field) focus(field,true); else focusButton(next.toString());
                 return true;
             }
+        }
+        var slider=sliders.get(keyboard);
+        if (slider!=null) {
+            int direction=switch (e.key()) {
+                case GLFW_KEY_LEFT,GLFW_KEY_DOWN->-1;
+                case GLFW_KEY_RIGHT,GLFW_KEY_UP->1;
+                default->0;
+            };
+            if (direction!=0) {slider.accept(direction);return true;}
+            if (e.key()==GLFW_KEY_SPACE || e.isConfirmation()) return true;
         }
         if (focusedButton() && (e.key()==GLFW_KEY_SPACE || e.isConfirmation())) {
             for (var hit:hits) if (keyboard.equals(hit.key)) {

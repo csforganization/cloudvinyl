@@ -17,6 +17,7 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.network.chat.Component;
+import java.lang.ref.WeakReference;
 import java.util.UUID;
 
 public final class CloudClient implements ClientModInitializer {
@@ -35,6 +36,9 @@ public final class CloudClient implements ClientModInitializer {
     private static PersonalLibrary library;
     private static UUID profile;
     private static AbstractContainerScreen<?> inventoryRequest;
+    // A sound, Jade or CloudVinyl settings screen may cover the bench while
+    // another player changes its binding. Keep the live view's token current.
+    private static WeakReference<ShopScreen> benchView=new WeakReference<>(null);
     private static long inventoryDeadline;
 
     static PersonalLibrary library() {
@@ -164,6 +168,7 @@ public final class CloudClient implements ClientModInitializer {
     }
     private static void clearSession() {
         session = null;
+        benchView.clear();
         mixPackets=mixEvents=0;
         inventoryRequest=null;
         Listening.clear();
@@ -221,10 +226,14 @@ public final class CloudClient implements ClientModInitializer {
                 }
                 else if ("bench".equals(reply.action())) {
                     var shop=new ShopScreen(false,state.bench());
+                    benchView=new WeakReference<>(shop);
                     mc.gui.setScreen(shop);
                     shop.updated(state);
+                } else if ("machine".equals(reply.action())) {
+                    var bench=benchView.get();
+                    if (bench!=null) bench.updated(state);
                 } else if (mc.gui.screen() instanceof ShopScreen shop) shop.updated(state);
-                else if (mc.gui.screen() instanceof SettingsScreen settings) settings.machineUpdated(state);
+                else if (mc.gui.screen() instanceof PlaybackPage page) page.playback().machineUpdated(state);
                 else if (!operator && (mc.gui.screen() instanceof RecipeScreen || mc.gui.screen() instanceof PolicyScreen || mc.gui.screen() instanceof EquipmentScreen || mc.gui.screen() instanceof CustomMusicScreen || mc.gui.screen() instanceof RemoveCustomScreen))
                     mc.gui.setScreen(null);
                 if (state.message() != null && !state.message().isBlank()) reply(state.message());

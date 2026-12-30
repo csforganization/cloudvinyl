@@ -130,7 +130,8 @@ public final class Probe implements ClientModInitializer {
             if (args.length<=1 || !key.equals(args[1])) continue;
             int w=(int)read(hit,"w"),h=(int)read(hit,"h");
             int x=(int)read(hit,"x")+w/2, y=(int)read(hit,"y")+h/2;
-            var info=new MouseButtonInfo(args[0].equals("righttap")?1:0,0);
+            var info=new MouseButtonInfo(args[0].equals("righttap")?1:0,
+                args[0].equals("shifttap")?GLFW.GLFW_MOD_SHIFT:0);
             var start=new MouseButtonEvent(x,y,info);
             boolean dbl=args[0].equals("twice");
             check(screen.mouseClicked(start,dbl),"pointer "+key+" at "+x+","+y);
@@ -164,7 +165,14 @@ public final class Probe implements ClientModInitializer {
         var screen=mc.gui.screen();
         var args=line.split(" ");
         switch(args[0]) {
-            case "tap","twice","buttons","scrub","righttap" -> target(screen,args);
+            case "tap","twice","buttons","scrub","righttap","shifttap" -> target(screen,args);
+            case "acoustics" -> {
+                var settings=read(Preferences.data,"acoustics");
+                log("acoustics auto="+read(settings,"automatic")+" quality="+read(settings,"quality")
+                    +" values="+Arrays.toString((int[])read(settings,"values"))
+                    +" key="+(screen!=null && screen.getClass().getName().startsWith("dev.limao.cloudvinyl.client.")
+                        ?read(screen,"keyboard"):""));
+            }
             case "settingsBounds" -> {
                 var bounds=new LinkedHashMap<String,int[]>();
                 for (Object hit:(List<?>)read(screen,"hits")) {
@@ -491,9 +499,7 @@ public final class Probe implements ClientModInitializer {
                 var value=(net.minecraft.network.chat.Component)overlay.get(mc.gui.hud);
                 String text="";
                 if (screen!=null && screen.getClass().getName().startsWith("dev.limao.cloudvinyl.client.")) {
-                    var f=screen.getClass().getSuperclass().getDeclaredField("status");
-                    f.setAccessible(true);
-                    text=(String)f.get(screen);
+                    text=(String)read(screen,"status");
                 }
                 log("panel="+text+" hud="+(value==null?"":value.getString())+" failed="+Listening.failed()+" duration="+Listening.length());
             }

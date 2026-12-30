@@ -52,6 +52,23 @@ class Instance:
         for cmd in cmds:
             msg=request(self.name,cmd,seconds=15)
         return msg
+    def continue_pack_announcements(self):
+        """Read MossyLib notices before a pack's first world connection."""
+        for _ in range(3):
+            screen = self.do('screen').partition(' ')[0]
+            if screen.partition('@')[0] != 'state=net.lopymine.mossylib.announcement.AnnouncementScreen':
+                return
+            # MossyLib starts its timer on pointer movement between rendered
+            # frames. Inventory Particles requests up to ten seconds.
+            self.do('focus', 'mouse 8 8', 'wait .5', 'mouse 40 40', 'wait 12')
+            current = self.do('screen')
+            if current.partition(' ')[0] != screen:
+                continue
+            size = re.search(r'\bsize=(\d+)x(\d+)\b', current)
+            assert size, current
+            width, height = map(int, size.groups())
+            # Continue is centred 20 GUI pixels above the panel's lower edge.
+            self.do(f'click {width//2} {height-int(height/4.5)-20}', 'wait .5')
     def check(self,command,expected,timeout=5):
         end=time.monotonic()+timeout
         while True:

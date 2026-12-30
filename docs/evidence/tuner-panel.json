@@ -1,12 +1,12 @@
 {
   "instance": "fcorepanel",
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
-  "testSha256": "b033c0263c21e4fa9e5d71447a65b662ed4818bda220a3afe95a371f912427d2",
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
   "checks": [
     "Missing option defaults on. Non-OP changes refused, two-view race, replaced slot and stale click are safe",
-    "Batch of 18 previewed at both scales. Toggle invalidates start, preserves all 18 and survives reload",
-    "Disable during processing still completes the job. Existing receivers play after disabling the feature",
+    "Batch of 18 previewed at three scales with distinct slot sizes. Toggle invalidates start, preserves all 18 and survives reload",
+    "Shift-click fills a batch and disabling during processing still completes the job. Existing receivers play after disabling the feature",
     "Unlink requires confirmation and affects only two selected receivers. Thirteen stored and one installed retained the channel",
     "Out-of-range panel closed, stale withdrawal rejected. The owner could reclaim the tray after returning"
   ],
@@ -203,7 +203,7 @@
       "revision": 23,
       "pos": 274877919172,
       "phase": "WORKING",
-      "due": 2439,
+      "due": 1639,
       "total": 420,
       "detach": false,
       "detachable": false,
@@ -366,7 +366,7 @@
       "detach": false,
       "detachable": false,
       "reorder": false,
-      "code": "8B167DF5",
+      "code": "8EED6C25",
       "slots": [
         {
           "track": {
@@ -519,102 +519,119 @@
     "5": {
       "key": "load.0",
       "right": false,
+      "shift": false,
       "phase": "EMPTY",
       "count": 0
     },
     "6": {
       "key": "load.0",
       "right": false,
+      "shift": false,
       "phase": "EMPTY",
       "count": 0
     },
     "7": {
       "key": "load.0",
       "right": false,
+      "shift": false,
       "phase": "LOADED",
       "count": 1
     },
     "8": {
       "key": "load.1",
       "right": false,
+      "shift": false,
       "phase": "LOADED",
       "count": 2
     },
     "9": {
       "key": "tray.1",
       "right": true,
+      "shift": false,
       "phase": "LOADED",
       "count": 2
     },
     "10": {
       "key": "tray.0",
       "right": false,
+      "shift": false,
       "phase": "LOADED",
       "count": 1
     },
     "11": {
       "key": "load.2",
       "right": true,
+      "shift": false,
       "phase": "LOADED",
       "count": 17
     },
     "12": {
       "key": "load.3",
       "right": false,
+      "shift": false,
       "phase": "LOADED",
       "count": 18
     },
     "15": {
       "key": "take",
       "right": false,
+      "shift": false,
       "phase": "EMPTY",
       "count": 0
     },
     "18": {
       "key": "load.0",
       "right": false,
+      "shift": false,
       "phase": "LOADED",
       "count": 1
     },
     "19": {
       "key": "load.2",
-      "right": true,
+      "right": false,
+      "shift": true,
       "phase": "LOADED",
       "count": 17
     },
     "20": {
       "key": "start",
       "right": false,
+      "shift": false,
       "phase": "WORKING",
       "count": 17
     },
     "25": {
       "key": "finish",
       "right": false,
+      "shift": false,
       "phase": "EMPTY",
       "count": 0
     },
     "28": {
       "key": "load.2",
       "right": false,
+      "shift": false,
       "phase": "LOADED",
       "count": 1
     },
     "29": {
       "key": "load.2",
       "right": false,
+      "shift": false,
       "phase": "LOADED",
       "count": 2
     },
     "30": {
       "key": "unlink",
       "right": false,
+      "shift": false,
       "phase": "WORKING",
       "count": 2
     },
     "33": {
       "key": "load.1",
       "right": false,
+      "shift": false,
       "phase": "LOADED",
       "count": 1
     }
@@ -622,8 +639,13 @@
   "inventories": {
     "duplicate": "slot=1 id=900001 edition=true owner= loop=false code=\nblank slot=2 count=16 code= playable=false\nslot=3 id=900002 edition=true owner= loop=false code=\nslot=4 id=900001 edition=false owner= loop=false code=\ndiscs=3 hand=8",
     "cancelled": "slot=0 id=900001 edition=true owner= loop=false code=\nslot=1 id=900001 edition=true owner= loop=false code=\nblank slot=2 count=16 code= playable=false\nslot=3 id=900002 edition=true owner= loop=false code=\nslot=4 id=900001 edition=false owner= loop=false code=\ndiscs=4 hand=8",
-    "completed": "slot=0 id=900001 edition=true owner= loop=false code=8B167DF5 role=MASTER\nslot=1 id=900001 edition=true owner= loop=false code=\nblank slot=2 count=16 code=8B167DF5 playable=true\nslot=3 id=900002 edition=true owner= loop=false code=\nslot=4 id=900001 edition=false owner= loop=false code=\ndiscs=4 hand=8",
-    "unlinked": "blank slot=0 count=2 code= playable=false\nslot=1 id=900001 edition=true owner= loop=false code=\nblank slot=2 count=13 code=8B167DF5 playable=true\nslot=3 id=900002 edition=true owner= loop=false code=\nslot=4 id=900001 edition=false owner= loop=false code=\ndiscs=3 hand=8"
+    "completed": "slot=0 id=900001 edition=true owner= loop=false code=8EED6C25 role=MASTER\nslot=1 id=900001 edition=true owner= loop=false code=\nblank slot=2 count=16 code=8EED6C25 playable=true\nslot=3 id=900002 edition=true owner= loop=false code=\nslot=4 id=900001 edition=false owner= loop=false code=\ndiscs=4 hand=8",
+    "unlinked": "blank slot=0 count=2 code= playable=false\nslot=1 id=900001 edition=true owner= loop=false code=\nblank slot=2 count=13 code=8EED6C25 playable=true\nslot=3 id=900002 edition=true owner= loop=false code=\nslot=4 id=900001 edition=false owner= loop=false code=\ndiscs=3 hand=8"
   },
+  "trayCellWidths": [
+    24,
+    21,
+    16
+  ],
   "result": "pass"
 }

@@ -28,20 +28,38 @@ def run(prefix):
                 assert state['pathTracing']==(step!='reopen') and state['enabled']
                 assert state['strength']==(.65 if step=='fresh' else .49)
                 assert state['nativeAcceleration']==(step=='fresh')
+                recommendation='LOW' if phone else 'MEDIUM'
+                if step!='reopen':
+                    c.check('acoustics','auto=true quality='+recommendation)
+                else:
+                    c.check('acoustics',r'auto=false quality=null values=\[12, 1, 24, 65, 100, 100, 100, 95\]')
                 c.do('menu','wait .4')
                 if step=='fresh':
                     c.shot('default-path-tracing')
                     c.do('tap done')
+                    assert json.loads(cfg.read_text())['acoustics']==verify['acoustics']
                 elif step=='migrate':
-                    c.do('tap pathTracing','wait .35','tap done')
+                    c.do('tap pathTracing','wait .35','tap acousticSettings','tap quality.ECO',
+                         'tap decay.less','tap return','tap done')
                     saved=log['saved']=json.loads(cfg.read_text())
                     assert not saved['pathTracing'] and old.items()<=saved.items()
+                    assert saved['acoustics']==dict(preset='CUSTOM',rays=12,bounces=1,range=24,adaptation=65,
+                                                     occlusion=100,diffraction=100,reflections=100,decay=95)
                     assert saved['beamShader']==(not phone)
                 else:
+                    c.do('tap acousticSettings','tap return')
+                    assert json.loads(cfg.read_text())==log['saved']
+                    c.do('tap acousticSettings','tap quality.ULTRA','tap return','tap done')
+                    c.check('acoustics','auto=false quality=ULTRA')
+                    stored=json.loads(cfg.read_text())['acoustics']
+                    assert stored['preset']=='ULTRA' and stored['custom']['decay']==95
+                    c.do('menu','wait .3','tap acousticSettings','tap quality.CUSTOM','tap return')
+                    assert json.loads(cfg.read_text())==log['saved']
                     c.do('tap reset','wait .3','tap reset','wait .4','tap done')
                     defaults=log['reset']=json.loads(cfg.read_text())
                     assert defaults==dict(verify,beamShader=not phone)
                     assert read()['pathTracing']
+                    c.check('acoustics','auto=true quality='+recommendation)
                 assert 'CV_TEST HTTP ' not in c.read()
             print('PASS',name,step)
     result['result']='pass'

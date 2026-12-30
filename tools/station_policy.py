@@ -5,6 +5,7 @@ import shutil
 
 from multiplayer import options, profile
 from qa import Instance, JAR, SERVER_JAR, WORK, digest, fresh
+from settings_layout import bounds, wheel
 
 
 def run(o):
@@ -18,7 +19,8 @@ def run(o):
     cfg=folder/'config/cloudvinyl/server.json'
     cfg.parent.mkdir(parents=True)
     # Simulate a 1.0.2 server allowing all recipes but no player engraving.
-    old={'crafting':True,'binderCrafting':True,'channelCrafting':True,'engraving':False,'deny':[900009]}
+    old={'crafting':True,'binderCrafting':True,'channelCrafting':True,'engraving':False,
+         'deny':[900009,*range(910000,910013),9223372036854775807]}
     cfg.write_text(json.dumps(old)+'\n')
     binder,tuner='allowStandardBinder','allowStandardTuner'
     result=dict(sha256=digest(JAR),serverSha256=digest(SERVER_JAR),instance=name,states=[],messages={},checks=[])
@@ -88,13 +90,63 @@ def run(o):
         op.do('tap lists','mouse 5 5')
         op.check('screen','PolicyScreen')
         op.check('buttons',binder+'.*'+tuner)
+        desktop=bounds(op,640,480)
+        assert {binder,tuner,'bar.scroll','more','id.900009','locate','row.0.more','row.0.less'}<=desktop.keys()
+        assert sum(key.startswith('id.') for key in desktop)>=5
         op.shot('station-policy-default')
+        op.do('field 0 0.00001','tap row.0.more')
+        op.check('fieldvalue 0',r'field=0\.10001 ')
+        op.do('tap row.0.less')
+        op.check('fieldvalue 0',r'field=0\.00001 ')
+        op.do('tap undo','press 258','press 265')
+        op.check('fieldvalue 0',r'field=1\.1 focused=true')
+        op.do('press 264')
+        op.check('fieldvalue 0',r'field=1\.0 focused=true')
+        assert 'save' not in bounds(op,640,480)
+        op.do('scale 3','mouse 5 5','field 6 4')
+        scaled=bounds(op,427,320)
+        assert {'save','undo','bar.scroll','more'}<=scaled.keys()
+        op.do('tap undo')
+        op.check('fieldvalue 6','field=1 ')
+        op.do('press 90 2')
+        op.check('fieldvalue 6','field=4 ')
+        wheel(op,scaled['bar.scroll'],-.25)
+        assert 'prior' not in bounds(op,427,320)
+        wheel(op,scaled['bar.scroll'],-.75)
+        assert 'prior' in bounds(op,427,320)
+        wheel(op,scaled['bar.scroll'],1)
+        assert 'prior' not in bounds(op,427,320)
+        op.do('press 267')
+        op.check('buttons',r'\bprior\b')
+        op.do('scrub bar.scroll 1')
+        op.check('buttons',r'id\.9223372036854775807')
+        op.do('tap list.1','tap list.0')
+        op.check('buttons',r'id\.9223372036854775807')
+        op.do('field 7 900009','tap locate')
+        op.check('buttons',r'id\.900009')
+        op.do('press 70 2','field 7 900009','press 257')
+        op.check('notice','已定位到黑名单')
+        op.check('buttons',r'id\.900009')
+        op.shot('station-policy-3x')
+        assert json.loads(cfg.read_text())==old and state(op)['revision']==rev
+        op.do('field 7 900001')
         op.do('field 6 4')
         click(binder,True,False)
         op.check('fieldvalue 6','field=4 ')
         assert json.loads(cfg.read_text())['stock']==1
         op.do('field 6 1','scale 4','mouse 5 5')
         op.check('screen','PolicyScreen.*size=320x240')
+        compact=bounds(op,320,240)
+        assert {binder,tuner,'more','id.900009'}<=compact.keys()
+        assert sum(key.startswith('id.') for key in compact)>=3
+        op.do('tap more')
+        op.check('buttons',r'\bprior\b')
+        op.do('tap prior')
+        op.check('buttons',r'id\.900009')
+        heights=[v[binder][3] for v in (desktop,scaled,compact)]
+        assert heights[0]>heights[1]>heights[2]>=18,heights
+        result['panel']={'switchHeights':heights,'draftUndo':True,'pagedIDs':len(old['deny']),
+                         'visibleRows':[sum(key.startswith('id.') for key in view) for view in (desktop,scaled,compact)]}
         op.shot('station-policy-binder')
         guest.do('sneakuse 1')
         refused('bindOnly','调谐台仅允许典藏版唱片')

@@ -27,9 +27,7 @@ def run(o):
         c=stack.enter_context(Instance(label,'client',*base,*extra,'--minimal-particles','--connect','--user',user,port=o.port))
         if o.pack:
             c.ready()
-            for _ in range(3):
-                if 'net.lopymine.mossylib.announcement.AnnouncementScreen' not in c.do('screen'): break
-                c.do('wait 7','click 320 292','wait 0.5')
+            c.continue_pack_announcements()
         c.ready(True)
         if o.pack:
             # Even a failed assertion should disconnect and release the test

@@ -18,6 +18,7 @@ final class VoxelRay {
     double hitX,hitY,hitZ,thickness,liquidMetres;
     double knownFraction;
     float foliage,absorption,depth,colour,amount;
+    private float mediumAmount,mediumAbsorption;
     private int previousType;
     AcousticMaterial first;
     boolean boundaries;
@@ -30,17 +31,29 @@ final class VoxelRay {
     // Log-domain accumulation: retain real thickness even after HF reaches
     // the mixer noise floor. Air gaps never count towards the solid path.
     float mediumHF() {return depth==0?1-foliage:(1-foliage)*(float)Math.exp(-depth);}
-    float high(boolean submerged) {
+    float high(boolean submerged) {return high(submerged,1);}
+    float high(boolean submerged,float wallLoss) {
         double rate=submerged?Math.log(2):Math.log(4);
-        return mediumHF()*(float)Math.exp(-Math.max(0,rate*thickness+colour));
+        return mediumHF()*(float)Math.exp(-wallLoss*Math.max(0,rate*thickness+colour));
     }
     float loss() {return 1-high(false);}
     float damping() {return amount>0?absorption/amount:0;}
+    // When reducing wall loss, leave the contribution from water, lava
+    // and permeable grilles unchanged, including their filter frequency.
+    float damping(float wallLoss) {
+        if (wallLoss==1 || thickness==0) return damping();
+        float total=mediumAmount+wallLoss*(amount-mediumAmount);
+        return total>0?(mediumAbsorption+wallLoss*(absorption-mediumAbsorption))/total:0;
+    }
     private void record(int surface,double metres,boolean crosses) {
         if (layers==0) first=AcousticMaterial.of(surface);
         if (crosses) layers++;
         amount+=(float)metres;
-        absorption+=AcousticResponse.of(surface).absorption*(float)metres;
+        float loss=AcousticResponse.of(surface).absorption*(float)metres;
+        absorption+=loss;
+        if (AcousticMaterial.permeable(surface)) {
+            mediumAmount+=(float)metres;mediumAbsorption+=loss;
+        }
     }
     private void medium(AcousticMaterial value,double metres,double enter,double exit) {
         if (metres<=EPS) return;
@@ -89,6 +102,7 @@ final class VoxelRay {
         int nextFace=0;
         material=layers=0;previousType=-1;
         thickness=liquidMetres=solidEnd=fluidEnd=foliage=depth=absorption=amount=colour=0;
+        mediumAmount=mediumAbsorption=0;
         first=fluid=UNTAGGED;
         for (int step=0;step<232;step++) {
             double stop=Math.min(1,Math.min(tx,Math.min(ty,tz)));

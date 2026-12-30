@@ -95,7 +95,7 @@ def run(o):
             shutil.copyfile(file, a/'mods'/file.name)
     floors = [('bricks','stone_bricks')]
     if os.getenv('CV_COURT_BALLSPORTS')=='1':
-        ball, = (Path(os.environ['CV_INSTANCE'])/'mods').glob('Rhythm-of-the-Racket-*.jar')
+        ball, = (Path(os.environ['CV_INSTANCE'])/'mods').glob('*Rhythm-of-the-Racket-*.jar')
         for folder in (a,d):
             (folder/'mods').mkdir(exist_ok=True)
             shutil.copyfile(ball, folder/'mods'/ball.name)
@@ -116,6 +116,8 @@ def run(o):
             c.do('stageTransparency true','wait 1')
             c.check('stageTransparency','improved=true active=true')
         s.console('time set midnight\nweather clear\ngamerule advance_time false\ngamerule spawn_mobs false\ngamerule send_command_feedback false')
+        # Remove mobs already spawned before the fixture disabled spawning.
+        s.console('kill @e[type=!minecraft:player,x=0,y=-60,z=0,distance=..80]')
         s.do('display silent')
         s.console('gamemode spectator VinylTest\ntp VinylTest 0 -51 0 0 45\nfill -32 -60 -21 32 -55 32 air')
         # The test clock looks up the playback session at this position.

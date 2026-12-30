@@ -94,7 +94,7 @@ class MaterialResponseTest {
         var base=RoomReverb.Profile.between(ear,source,4.154,false,.65f);
         var f=new AcousticField();
         f.start(.5,1.62,-1.5);
-        f.advance(blocks,AcousticField.PATHS);
+        f.advance(blocks,f.paths);
         return new AcousticPaths().trace(blocks,f,ear,base,.65f,.5,1.62,-1.5,0,0,2).profile();
     }
     @Test void tracedAuditoriumPreservesTimberDecayWithoutMaskingMaterialAndOpenings() {

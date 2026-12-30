@@ -41,9 +41,7 @@ def observe(label,n,feeds=1):
     return {x:v['cursor'] for x,v in rows[-1].items()}
 with Instance(name,'server',*args,port=o.port).ready() as s,Instance(ear.name,'client',*args,'--connect','--directional',port=o.port) as c:
     c.ready()
-    for _ in range(3):
-        if 'AnnouncementScreen' not in c.do('screen'):break
-        c.do('wait 7','click 320 292','wait .5')
+    c.continue_pack_announcements()
     c.ready(True)
     out['packMods']=len(list((ear/'mods').glob('*.jar')))-2
     out['mods']=dict(re.findall(r'- (jade|dynamic_fps|zstdnet|sounds|meshelium|sodium|fabric-api|modmenu) (\S+)',c.read()))

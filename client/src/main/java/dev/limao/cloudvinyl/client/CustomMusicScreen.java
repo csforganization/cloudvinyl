@@ -11,13 +11,16 @@ import static org.lwjgl.glfw.GLFW.*;
 /** Separate source selection and local audition from explicit operator publication. */
 final class CustomMusicScreen extends PixelScreen {
     private static final String NAME_REQUIRED="请为这首歌曲命名";
+    private static final String FORMATS="MP3、M4A、FLAC、PCM WAV、Ogg Vorbis";
     private static final AtomicBoolean choosing=new AtomicBoolean();
+    private record Draft(String source,String name,String artist) {}
     private final ShopScreen parent;
     private EditBox source,name,artist;
-    private String file="",link="",guessed="",error="";
+    private Draft other=new Draft("","","");
+    private String guessed="",error="",lastInput="";
     private volatile String progress="";
     private boolean direct;
-    private int a,span,row,step,buttonH,chooser;
+    private ManagementLayout.Import p;
     private volatile int generation;
     private Thread worker;
     private CustomMedia.Tested audio;
@@ -31,23 +34,21 @@ final class CustomMusicScreen extends PixelScreen {
         Listening.clearPreview();
     }
     @Override protected void init() {
-        area(434,284);
-        int pad=w<350?10:15;
-        a=x+pad;span=w-pad*2;row=y+39;step=(h-72)/6;
-        buttonH=Math.min(21,step-4);
-        chooser=direct?0:w<350?55:78;
-        int half=(span-6)/2;
-        String input=source==null?(direct?link:file):source.getValue();
-        source=field(a,row+step,span-chooser,buttonH,direct?"https://…  公开音频直链":"拖入文件或粘贴本地路径",input,2048);
-        name=field(a,row+step*2+8,half,buttonH,"必填",name==null?"":name.getValue(),160);
-        artist=field(a+half+6,row+step*2+8,span-half-6,buttonH,"选填",artist==null?"":artist.getValue(),160);
-        name.setResponder(value->{if (error.equals(NAME_REQUIRED) && !value.isBlank()) error="";});
-        source.setResponder(value->{
-            if (direct) link=value;else file=value;
-            reset();
-        });
+        area(ManagementLayout.Import.MAX_WIDTH,ManagementLayout.Import.MAX_HEIGHT);
+        p=new ManagementLayout.Import(x,y,w,h);
+        Draft draft=source==null?other:draft();
+        // Retain the first excess character so an overlong paste fails validation.
+        source=field(p.left,p.sourceY,p.sourceWidth(),p.button,
+            direct?"粘贴公开音频直链":"拖入音频或粘贴本地路径",draft.source(),direct?AudioRef.MAX_URL+1:4096,true);
+        name=field(p.left,p.nameY,p.half,p.button,"必填",draft.name(),160);
+        artist=field(p.left+p.half+p.gap,p.nameY,p.span-p.half-p.gap,p.button,"选填",draft.artist(),160);
+        name.setResponder(value->{if (error.equals(NAME_REQUIRED) && !Track.clean(value).equals("—")) error="";});
+        // EditBox also notifies its responder after some cursor movements.
+        lastInput=source.getValue();
+        source.setResponder(value->{if (!value.equals(lastInput)) {lastInput=value;reset();}});
         lock(sender!=null);
     }
+    private Draft draft() {return new Draft(source.getValue(),name.getValue(),artist.getValue());}
     private void lock(boolean locked) {source.active=name.active=artist.active=!locked;}
     private void reset() {
         generation++;
@@ -56,18 +57,21 @@ final class CustomMusicScreen extends PixelScreen {
         if (audio!=null) {Listening.clearPreview();audio.close();audio=null;}
     }
     private void switchSource(boolean url) {
-        if (direct==url || sender!=null) return;
+        if (sender!=null) return;
+        if (direct==url) {focus(source,true);return;}
         reset();
+        Draft current=draft();
         direct=url;
         source=null;
         rebuildWidgets();
+        other=current;
         focus(source,false);
     }
     private void choose(Path path) {
         if (sender!=null || disposed) return;
         switchSource(false);
         source.setValue(path.toString());
-        String basename=path.getFileName().toString();
+        String basename=path.getFileName()==null?"":path.getFileName().toString();
         int dot=basename.lastIndexOf('.');
         if (name.getValue().isBlank() || name.getValue().equals(guessed)) {
             guessed=dot>0?basename.substring(0,dot):basename;
@@ -80,7 +84,7 @@ final class CustomMusicScreen extends PixelScreen {
         choose(paths.getFirst());
     }
     private void selectFile() {
-        if (ClientPlatform.ANDROID) {focus(source,true);notice("请粘贴启动器可读取的文件路径");return;}
+        if (ClientPlatform.ANDROID) {switchSource(false);focus(source,true);notice("请粘贴启动器可读取的文件路径");return;}
         if (!choosing.compareAndSet(false,true)) {notice("文件选择器已打开");return;}
         int request=generation;
         Thread.ofVirtual().name("cloudvinyl-file-dialog").start(()->{
@@ -94,6 +98,13 @@ final class CustomMusicScreen extends PixelScreen {
                 minecraft.execute(()->{if (!disposed) notice("无法启动选择器，请拖入文件或粘贴路径");});
             } finally {choosing.set(false);}
         });
+    }
+    private void pasteLink() {
+        String address=minecraft.keyboardHandler.getClipboard().strip();
+        if (address.isBlank() || address.lines().count()!=1) {notice("请复制单个音频直链");focus(source,true);return;}
+        // Pasting alone never contacts the remote site.
+        source.setValue(address);
+        focus(source,false);
     }
     private void inspect() {
         if (sender!=null) return;
@@ -109,7 +120,7 @@ final class CustomMusicScreen extends PixelScreen {
                 minecraft.execute(()->{
                     if (request!=generation || disposed) {checked.close();return;}
                     worker=null;progress="";audio=checked;
-                    if (name.getValue().isBlank()) focus(name,false);
+                    if (name.getValue().isBlank() && !artist.isFocused() && !focusedButton()) focus(name,false);
                 });
             } catch (Exception err) {
                 String why=Music.error(err);
@@ -119,6 +130,7 @@ final class CustomMusicScreen extends PixelScreen {
                 minecraft.execute(()->{
                     if (request!=generation || disposed) return;
                     worker=null;progress="";error=message;
+                    if (getFocused()==null && !focusedButton()) focus(source,false);
                 });
             }
         });
@@ -129,7 +141,9 @@ final class CustomMusicScreen extends PixelScreen {
         catch (IllegalArgumentException err) {focus(name,true);error=NAME_REQUIRED;return null;}
     }
     private void preview() {
-        var t=track();
+        if (doubleClick || sender!=null) return;
+        // A temporary blank title while editing must not block pausing an active audition.
+        var t=Listening.canSeek() || Listening.buffering()?Listening.current():track();
         if (t==null) return;
         error="";
         Listening.toggle(new Music.Entry(t,"",Music.Access.FULL));
@@ -151,15 +165,55 @@ final class CustomMusicScreen extends PixelScreen {
         },minecraft);
         sending.start(t);
     }
+    @Override public boolean mouseScrolled(double a,double b,double dx,double dy) {
+        if (sender==null && audio!=null && (containsControl("bar.volume",a,b) || containsControl("mute",a,b))) {
+            int steps=wheelSteps("bar.volume",dy);
+            if (steps!=0) parent.volume(Preferences.data.previewVolume+.05f*steps);
+            return true;
+        }
+        return super.mouseScrolled(a,b,dx,dy);
+    }
     @Override public boolean keyPressed(KeyEvent key) {
+        if (sender==null && key.hasControlDownWithQuirk()) {
+            if (key.key()==GLFW_KEY_L) {focus(source,true);return true;}
+            if (key.key()==GLFW_KEY_O) {selectFile();return true;}
+            if (key.key()==GLFW_KEY_V && getFocused()==null && !focusedButton()) focus(source,true);
+        }
+        if (sender==null && key.key()==GLFW_KEY_TAB && !source.getValue().isBlank()) {
+            // Put the next useful action after the metadata fields. Keep the source controls
+            // reachable at the end of the same cycle, including on reverse navigation.
+            String next=audio==null?"inspect":"preview",last=audio!=null?"inspect":direct?"pasteLink":"chooseFile";
+            if (key.hasShiftDown()) {
+                if (source.isFocused()) {focusButton(last);return true;}
+                if (keyboardFocused(next)) {focus(artist,true);return true;}
+                if (keyboardFocused("close")) {focusButton("clear");return true;}
+            } else {
+                if (artist.isFocused()) {focusButton(next);return true;}
+                if (keyboardFocused(last)) {focus(source,true);return true;}
+                if (keyboardFocused("clear")) {focusButton("close");return true;}
+            }
+        }
+        if (audio!=null && sender==null && key.key()==GLFW_KEY_SPACE && getFocused()==null && !focusedButton()) {
+            if (key.hasControlDownWithQuirk()) Listening.stopPreview();else preview();
+            return true;
+        }
         if ((key.key()==GLFW_KEY_ENTER || key.key()==GLFW_KEY_KP_ENTER) && getFocused() instanceof EditBox) {
-            if (audio==null && worker==null) inspect();
-            else if (audio!=null && sender==null) preview();
+            if (sender!=null) return true;
+            if (key.hasShiftDown()) focus(artist.isFocused()?name:source,true);
+            else if (source.isFocused() && audio==null && worker==null) inspect();
+            else if (source.isFocused()) focus(name,true);
+            else if (name.isFocused() && !name.getValue().isBlank()) focus(artist,true);
+            else if (audio==null && worker==null) inspect();
+            else if (audio!=null) preview();
             return true;
         }
         return super.keyPressed(key);
     }
-    @Override public void onClose() {minecraft.gui.setScreen(CloudClient.operator?parent:null);}
+    @Override public void onClose() {
+        // Explicit cancellation keeps the inspected file and form for a retry.
+        if (sender!=null) {sender.abort("上传已取消，可重新确认");return;}
+        minecraft.gui.setScreen(CloudClient.operator?parent:null);
+    }
     @Override public void removed() {
         super.removed();
         disposed=true;
@@ -167,43 +221,96 @@ final class CustomMusicScreen extends PixelScreen {
         reset();
     }
     @Override protected void draw() {
-        int half=(span-6)/2,bar=row+3*step+6,foot=y+h-30;
-        boolean sending=sender!=null;
-        button("fileSource",a,row,half,buttonH,Icon.DOWNLOAD,"上传文件",direct?SAND:TEAL,
-            "在本机完成检测后，上传到当前服务器",sending?null:()->switchSource(false));
-        button("directSource",a+half+6,row,span-half-6,buttonH,Icon.AUDIO,"添加直链",direct?TEAL:SAND,
+        boolean sending=sender!=null, ready=audio!=null, checking=worker!=null;
+        boolean updating=ready && CloudClient.catalog.custom.containsKey(audio.ref().id());
+        int actions=p.left+p.span-p.action;
+        button("fileSource",p.left,p.top,p.tab,p.button,Icon.DOWNLOAD,"本地文件",direct?SAND:TEAL,
+            "确认后上传到当前服务器，玩家按需读取",sending?null:()->switchSource(false));
+        button("directSource",p.left+p.tab+p.gap,p.top,actions-p.left-p.tab-2*p.gap,p.button,Icon.AUDIO,"音频直链",direct?TEAL:SAND,
             "听众直接从公开音频站点播放",sending?null:()->switchSource(true));
-        if (!direct) button("chooseFile",a+span-chooser+4,row+step,chooser-4,buttonH,Icon.LISTS,"选择文件",SAND,
-            "也可把本地文件拖到面板中",sending?null:this::selectFile);
-        text("歌曲名称 *",a+1,row+step*2-3,TEXT);
-        text("作者 / 艺术家",a+half+7,row+step*2-3,TEXT);
-        int infoH=step*2-9;
-        box(a,bar,span,infoH,audio==null?PAPER:PINE);
-        if (audio!=null) {
-            var ref=audio.ref();
-            String summary=Track.time(audio.duration())+" · "+CustomMedia.size(ref.bytes())+" · "+ref.description();
-            String line=sending?(direct?"正在保存直链…":"正在上传 · "+confirmed*100L/ref.bytes()+"%"):
-                !error.isEmpty()?error:Listening.current()!=null?Listening.status():
-                CloudClient.catalog.custom.containsKey(ref.id())?"已存在相同音频，确认后更新名称与作者":"检测通过 · 可以试听";
-            fitted(line,a+8,bar+(infoH-20)/2,span-16,error.isEmpty() && !Listening.failed()?MINT:CORAL);
-            fitted(summary,a+8,bar+(infoH-20)/2+12,span-16,WHITE);
-            if (sending) box(a,bar+infoH-2,(int)(span*(long)confirmed/ref.bytes()),2,GOLD);
-        } else {
-            String line=!error.isEmpty()?error:worker!=null?progress:"支持 MP3、M4A、FLAC、PCM WAV、Ogg Vorbis";
-            fitted(line,a+8,bar+(infoH-20)/2,span-16,error.isEmpty()?TEAL:RED);
-            fitted("文件上限 128 MiB · 时长上限 2 小时",a+8,bar+(infoH-20)/2+12,span-16,FAINT);
+        if (direct) button("pasteLink",actions,p.top,p.action,p.button,Icon.COPY,"粘贴地址",SAND,
+            "替换为剪贴板中的地址，点击检测后才会连接",sending?null:this::pasteLink);
+        else button("chooseFile",actions,p.top,p.action,p.button,Icon.LISTS,ClientPlatform.ANDROID?"输入路径":"选择文件",SAND,
+            ClientPlatform.ANDROID?"粘贴启动器可读取的文件路径":"选择文件并自动检测  Ctrl+O",sending?null:this::selectFile);
+        boolean blank=source.getValue().isBlank();
+        button("inspect",actions,p.sourceY,p.action,p.button,checking?Icon.STOP:Icon.CHECK,checking?"取消检测":ready?"重新检测":"检测",
+            checking?RED:ready?SAND:TEAL,checking?"取消检测，保留表单":blank?"先选择音频来源":"在本机检查整首歌  Enter",sending || blank?null:()->{
+                if (doubleClick) return;
+                if (checking) reset();else inspect();
+            });
+        text("歌曲名称 *",p.left+1,p.nameY-12,error.equals(NAME_REQUIRED)?RED:TEXT);
+        text("作者 / 艺术家",p.left+p.half+p.gap+1,p.nameY-12,TEXT);
+        if (!sending) {
+            zone(p.left,p.nameY-13,p.half,13,()->focus(name,true));
+            zone(p.left+p.half+p.gap,p.nameY-13,p.half,13,()->focus(artist,true));
         }
-        fitted(direct?"直链会分享给听众，请使用有授权、不含私密参数的长期链接。":
-            "确认后才会上传音频，所有玩家均可试听。请仅上传有权分享的文件。",a,bar+infoH+6,span,FAINT);
-        int back=span/5,mid=(span-back-12)/3,place=a+back+4;
-        button("cancel",a,foot,back,20,Icon.BACK,sending?"取消":"返回",SAND,"返回自定义音乐列表",this::onClose);
-        button("inspect",place,foot,mid,20,worker==null?Icon.CHECK:Icon.STOP,worker!=null?"取消检测":audio==null?"检测":"重新检测",
-            SAND,"在本机检查整首歌，无需上传",sending?null:worker!=null?this::reset:this::inspect);
-        button("preview",place+mid+4,foot,mid,20,Listening.playing()?Icon.PAUSE:Icon.PLAY,
-            Listening.current()!=null?Listening.control():"试听",TEAL,"仅在本机播放已检测的音频",audio==null || sending?null:this::preview);
-        int last=place+mid*2+8;
-        button("publish",last,foot,a+span-last,20,Icon.PLUS,sending?"处理中":audio!=null &&
-            CloudClient.catalog.custom.containsKey(audio.ref().id())?"确认更新":direct?"确认添加":"确认上传",GOLD,
-            "加入全服自定义音乐列表",audio==null || sending?null:this::publish);
+        drawInspection(updating);
+        button("cancel",p.left,p.footer,p.back,22,sending?Icon.STOP:Icon.BACK,sending?"取消上传":"返回",sending?RED:SAND,
+            sending?"取消本次上传，保留已检测的音频和表单":"返回自定义音乐列表",()->{if (!doubleClick) onClose();});
+        int cx=p.left+p.back+(p.span-p.back-p.confirm)/2;
+        center(direct?"地址会分享给听众":"确认后全服可试听",cx,p.footer+1,TEXT);
+        center(direct?"请使用无私密参数的授权链接":"请仅上传有权分享的音频",cx,p.footer+13,FAINT);
+        button("publish",p.left+p.span-p.confirm,p.footer,p.confirm,22,Icon.PLUS,sending?"处理中":
+            updating?"确认更新":direct?"确认添加":"确认上传",GOLD,
+            !ready?"请先完成检测":updating?"更新同一首歌的资料":"加入全服自定义音乐列表",!ready || sending?null:this::publish);
+    }
+    private void drawInspection(boolean updating) {
+        int height=p.cardHeight();
+        int pad=p.gap+4,tx=p.left+pad,tw=p.span-2*pad;
+        if (audio==null) {
+            boolean failed=!error.isEmpty();
+            String prompt=failed?error:worker!=null?progress:source.getValue().isBlank()?
+                (direct?"检测时会从该地址下载音频":"选取文件后自动检测，确认前不会上传"):"按 Enter 检测，完成后可在本机试听";
+            box(p.left,p.card,p.span,height,PAPER);
+            box(p.left,p.card,3,height,failed?RED:TEAL);
+            int step=Math.clamp((height-18)/3,13,18), first=p.card+height/2-step-4;
+            glyph(failed?Icon.ALERT:worker!=null?Icon.CLOCK:Icon.AUDIO,tx,first-2,failed?RED:TEAL);
+            fitted(prompt,tx+17,first,tw-17,failed?RED:TEAL);
+            fitted("支持 "+FORMATS,tx,first+step,tw,TEXT);
+            fitted("上限 128 MiB · 最长 2 小时",tx,first+2*step,tw,FAINT);
+            return;
+        }
+        var ref=audio.ref();
+        boolean sending=sender!=null;
+        String message=sending?(direct?"正在保存直链…":"正在上传 · "+confirmed*100L/ref.bytes()+"%"):
+            !error.isEmpty()?error:Listening.current()!=null?Listening.status():
+            updating?"已存在相同音频，确认后更新资料":"检测通过 · 可以试听";
+        int color=error.isEmpty() && !Listening.failed()?MINT:CORAL;
+        int first=p.statusY();
+        box(p.left,p.card,p.span,height,PINE);
+        glyph(color==CORAL?Icon.ALERT:sending?Icon.CLOCK:Icon.CHECK,tx,first-2,color);
+        fitted(message,tx+17,first,tw-17,color);
+        String summary=CustomMedia.size(ref.bytes())+" · "+ref.description();
+        fitted(summary,tx,p.formatY(),tw,WHITE);
+        int cy=p.playerY();
+        if (sending) {
+            if (!direct) bar("bar.upload",tx,cy,tw,confirmed/(float)ref.bytes(),GOLD,null,true);
+            else fitted("仅保存地址与音频信息",tx,cy-4,tw,SOFT);
+        } else drawPlayer(tx,cy,tw);
+    }
+    private void drawPlayer(int start,int cy,int width) {
+        int length=audio.duration();
+        long position=scrub<0?Listening.position():(long)(scrub*length);
+        String time=Track.time(position)+(width<320?"/":" / ")+Track.time(length);
+        int volumeWidth=Math.clamp(width/6,42,86),volumeX=start+width-volumeWidth;
+        var icon=Listening.buffering()?Icon.STOP:Listening.playing()?Icon.PAUSE:Listening.failed()?Icon.REPEAT:Icon.PLAY;
+        int playW=width<300?22:48,stopX=start+playW+2;
+        button("preview",start,cy-10,playW,20,icon,playW<40?"":Listening.control(),TEAL,
+            Listening.control()+" · 仅在本机试听  空格",this::preview);
+        int progressX=stopX+24,progressWidth=volumeX-30-font.width(time)-p.gap-progressX;
+        plain("stop",stopX,cy-10,20,20,Icon.STOP,CORAL,"停止试听  Ctrl+空格",Listening.canStop()?Listening::stopPreview:null);
+        boolean seek=Listening.canSeek();
+        bar("bar.progress",progressX,cy,progressWidth,18,position/(float)length,MINT,seek?Listening::seek:null,false);
+        if (seek) keyboardSlider("bar.progress",d->Listening.seek((Listening.position()+d*5000)/(float)length));
+        if (seek && (scrub>=0 || over(progressX,cy-9,progressWidth,18))) {
+            float at=scrub>=0?scrub:Math.clamp((mx-progressX)/(float)(progressWidth-1),0f,1f);
+            tooltip(Track.time((long)(at*length))+" / "+Track.time(length));
+        } else if (!seek) hint(progressX,cy-9,progressWidth,18,"开始试听后可拖动进度");
+        right(time,volumeX-30,cy-4,WHITE);
+        float volume=Preferences.data.previewVolume;
+        plain("mute",volumeX-23,cy-10,20,20,volume==0?Icon.MUTE:Icon.AUDIO,GOLD,volume==0?"恢复试听音量":"静音",parent::mute);
+        bar("bar.volume",volumeX,cy,volumeWidth,18,volume,GOLD,parent::volume,true);
+        keyboardSlider("bar.volume",d->parent.volume(Preferences.data.previewVolume+d*.05f));
+        hint(volumeX,cy-9,volumeWidth,18,"本地试听音量 "+Math.round(100*volume)+"% · 滚轮微调");
     }
 }

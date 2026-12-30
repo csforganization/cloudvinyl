@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.music.NetEaseTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-29T15:46:09.139Z" time="0.016">
+<testsuite name="dev.limao.cloudvinyl.music.NetEaseTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:27:03.754Z" time="0.026">
   <properties />
-  <testcase name="oldAndNewMetadata()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.001" />
-  <testcase name="songIdsAndShares()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.001" />
+  <testcase name="oldAndNewMetadata()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.002" />
+  <testcase name="songIdsAndShares()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.002" />
   <testcase name="workerFailuresAreReadable()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.001" />
-  <testcase name="playlistAndRankingShares()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.0" />
+  <testcase name="playlistAndRankingShares()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.001" />
   <testcase name="clipCanOnlyBePreviewedAndIsBounded()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.002" />
   <testcase name="onlyProviderMediaHosts()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.001" />
-  <testcase name="completeGrantRequiredForWorldPlayback()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.001" />
-  <testcase name="durableMetadataBoundaries()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.008" />
-  <testcase name="transientProviderCodesAreDifferentFromAnExplicitRefusal()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.001" />
+  <testcase name="completeGrantRequiredForWorldPlayback()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.002" />
+  <testcase name="durableMetadataBoundaries()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.009" />
+  <testcase name="transientProviderCodesAreDifferentFromAnExplicitRefusal()" classname="dev.limao.cloudvinyl.music.NetEaseTest" time="0.002" />
   <system-out />
   <system-err />
 </testsuite>

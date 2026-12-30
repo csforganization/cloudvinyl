@@ -5,7 +5,8 @@ import json,re,shutil,textwrap
 from xml.etree import ElementTree as ET
 from PIL import Image
 from qa import ROOT,JAR,SERVER_JAR,WORK,digest
-from artifacts import PROBE, OPTIONAL_PROBES, probe_entries
+from artifacts import PROBE, OPTIONAL_PROBES, PREVIOUS_RELEASE, probe_entries
+from matrix import COMPACT, selected_rows
 
 DOCS=ROOT/'docs'
 LEGACY_JAR='CloudVinyl-1.0.1+mc26.2.jar'
@@ -51,7 +52,7 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--work',type=Path,default=WORK)
     ap.add_argument('--prefix',default='fin')
-    ap.add_argument('--client-prefix',help='independent four-client build matrix prefix')
+    ap.add_argument('--client-prefix',help='separate four-client run, otherwise select the same rows from the full matrix')
     ap.add_argument('--full-prefix',help='independent full client matrix prefix')
     ap.add_argument('--ui',default='slowui')
     ap.add_argument('--older-jei',default='check223')
@@ -87,7 +88,7 @@ def main():
         reports[name]=data
         transfer(src,evidence/(name+'.json'))
     for name,suffix in {
-        'servers':'-servers','clients':'-clients','clients-full':'full-clients','pack':'pack',
+        'servers':'-servers','clients-full':'full-clients','pack':'pack',
         'metadata':'metadata','live-server':'netds','minimal-server':'bareds','grant':'grant',
         'http-multiplayer':'ds','restart':'restore','local-multiplayer':'localds','upgrade':'legacyrestore',
         'items':'jei','admin':'admin','direction':'devicedirection','many-boxes':'bank',
@@ -99,6 +100,8 @@ def main():
         'song-filter':'filter','preview-focus':'solo','engraver':'press','quality':'quality',
         'reverb-benchmark':'bench','room-lab':'lab','geometry':'geometry','paths':'paths','paths-hrtf':'hrtfpaths',
         'platforms':'platforms','path-benchmark':'pathbench','pulse':'pulse',
+        'acoustics':'acoustics','library-layout':'librarylayout','preset-benchmark':'preset',
+        'pcm-sweep':'pcm','rolling':'rolling',
         'listeners':'listeners','trial':'trial','sound-cost':'soundcost','workers':'workers','path-examples':'examples',
         'room-footprint':'footprint','alignment':'alignment','ceiling':'ceiling','hall-loops':'hallloops',
         'stations':'stations','station-restart':'jobrestore','materials':'materials','bass':'bass',
@@ -111,9 +114,18 @@ def main():
         'native-health':'health','native-benchmark':'native','native-cross':'cross'
     }.items():
         key=p+suffix
-        if name=='clients' and options.client_prefix: key=options.client_prefix+'-clients'
         if name=='clients-full' and options.full_prefix: key=options.full_prefix+'-clients'
         read(work,key,name)
+    if options.client_prefix:
+        read(work,options.client_prefix+'-clients','clients')
+    else:
+        full=reports['clients-full']
+        rows=selected_rows(full)
+        for row in rows:
+            mods=work/row['instance']/'mods'
+            assert digest(mods/JAR.name)==sha and digest(mods/PROBE.name)==digest(PROBE),mods
+        reports['clients']=dict(full,runs=rows,method='Four matching rows of the full 32-combination matrix.')
+        (evidence/'clients.json').write_text(json.dumps(reports['clients'],indent=2)+'\n')
     read(work,options.ui,'interactions')
     read(work,pack_jei,'items-pack')
     read(work,options.older_jei,'items-older')
@@ -135,13 +147,22 @@ def main():
     assert digest(work/hall/'mods'/PROBE.name)==digest(work/(hall+'ear')/'mods'/PROBE.name)==digest(PROBE)
     assert 'CV_TEST HTTP' not in (work/(hall+'.log')).read_text(errors='replace')
     # Check both ends of each rolling-upgrade pair against the actual files in their test worlds.
-    trial=reports['trial']
-    for old,record in trial['pairs'].items():
-        for side,suffix,jar in [('client','ear',JAR),('server','',SERVER_JAR)]:
-            folder=work/(record['instance']+suffix)/'mods'
-            actual=sorted(f for f in folder.glob('CloudVinyl-*.jar') if '-gametest' not in f.name)
-            expected=LEGACY_JAR if side==old else jar.name
-            assert actual==[folder/expected] and digest(actual[0])==(trial['previous'] if side==old else digest(jar)),folder
+    for name in ('trial','rolling'):
+        trial=reports[name]
+        assert trial['testSha256']==digest(PROBE)
+        for old,record in trial['pairs'].items():
+            for side,suffix,jar in [('client','ear',JAR),('server','',SERVER_JAR)]:
+                folder=work/(record['instance']+suffix)/'mods'
+                actual=sorted(f for f in folder.glob('CloudVinyl-*.jar') if '-gametest' not in f.name)
+                expected,checksum=jar.name,digest(jar)
+                if side==old:
+                    if name=='trial':
+                        expected,checksum=LEGACY_JAR,trial['previous']
+                    else:
+                        expected=f'CloudVinyl-{side.capitalize()}-1.0.4+mc26.2.jar'
+                        checksum=PREVIOUS_RELEASE[side]
+                assert digest(folder/PROBE.name)==digest(PROBE)
+                assert actual==[folder/expected] and digest(actual[0])==checksum,folder
     if options.verify:
         for name in ('verify-servers','verify-clients'):
             read(options.verify,options.verify_prefix+name[len('verify'):],name)
@@ -318,6 +339,15 @@ def main():
             transfer(folder/'b100client/screenshots/three.png',baseline/'items-1.0.0.png')
 
     # A screenshot must be from an instance which had exactly this production jar.
+    gui=DOCS/'gui'
+    gui.mkdir(exist_ok=True)
+    for key,instance,source in [('library','librarylayout1080','library-640x360'),
+                                ('settings','settings1080','online-640x360'),
+                                ('acoustics','settings1080','online-640x360-acoustics'),
+                                ('stage','settings1080','online-640x360-stage')]:
+        folder=work/(p+instance)
+        assert digest(folder/'mods'/JAR.name)==sha and digest(folder/'mods'/PROBE.name)==digest(PROBE)
+        transfer(folder/'screenshots'/(source+'.png'),gui/(key+'.png'))
     manifest={}
     def capture(instance,labels):
         folder=work/instance
@@ -357,7 +387,6 @@ def main():
         'listenersa':'listener-desktop','listenersb':'listener-pojav',
         'metadata':'hot new rising lists detail query id link',
         'netclient':'live-collection live-press',
-        'menu2':'keys compact',
         'pack':'pack-preview pack-settings',
         'VinylTest':'collector creative-hover ftb-hover ftb-category',
         'GuestTest':'ordinary guest-collector',
@@ -374,7 +403,12 @@ def main():
         'cabinetguest':'cabinet-limited',
         'packcabinetop':'collector-cabinet=cabinet-pack cabinet-disabled=cabinet-pack-disabled'
     }.items():
-        capture(((options.client_prefix or p) if suffix=='menu2' else p)+suffix,labels)
+        capture(p+suffix,labels)
+    # The compact case can come from either the four-row run or the full matrix.
+    compact, = (row for row in reports['clients']['runs']
+                if (row['loader'],row['api'],row['modmenu']) == COMPACT)
+    assert compact['result']=='pass'
+    capture(compact['instance'],'keys compact')
     capture(pack_jei+'client','three=jei-three first=jei-first title=creative-search jei-title jei-recipe blank-recipe '
             'creative-jei jei-custom-blank jei-custom-engraver jei-binderRecipe=jei-binder jei-channelRecipe=jei-channel '
             'jei-spotlightRecipe jei-unsealerRecipe')
@@ -383,6 +417,7 @@ def main():
     machine=engraver_detail(shots,evidence/'engraver-detail.png')
     overlays=jade_detail(shots,evidence/'jade-detail.png')
     (evidence/'screenshots.json').write_text(json.dumps(dict(sha256=sha,serverSha256=digest(SERVER_JAR),result='pass',images=manifest,
+                                                           gui={f.name:digest(f) for f in sorted(gui.glob('*.png'))},
                                                            cabinetDetail=detail,engraverDetail=machine,jadeDetail=overlays),indent=2)+'\n')
 
     def extract(filename,instances,pattern):
