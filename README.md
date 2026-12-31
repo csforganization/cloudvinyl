@@ -118,4 +118,8 @@
 
 使用 JDK 25 在项目根目录运行 `./gradlew build`，Windows 使用 `gradlew.bat build`。正式 JAR 分别生成在 `client/build/libs/` 和 `server/build/libs/`。完整运行音频测试还需要 FFmpeg。
 
+## 许可证
+
+本项目的原创代码采用 [MIT 许可证](LICENSE)。第三方依赖和素材沿用各自的许可条款。
+
 客户端使用 JLayer、JAAD 和 jFLAC 解码。声学材质表改编自 USS_Shenzhou 的 Channel，保留原数值，原作者对修改版不提供保证。来源、许可与附加条款见客户端 JAR 内的 `META-INF/licenses/cloudvinyl/`。
