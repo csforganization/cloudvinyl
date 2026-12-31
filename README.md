@@ -1,7 +1,7 @@
 # CloudVinyl · 云胶唱片
 
 <!-- github:start -->
-[![CloudVinyl 1.0.5](docs/badges/release.svg)](https://github.com/csforganization/cloudvinyl/releases/tag/v1.0.5%2Bmc26.2) ![Minecraft Java 26.2](docs/badges/minecraft.svg) ![Fabric Loader 0.19.3+](docs/badges/loader.svg) ![Java 25+](docs/badges/java.svg)
+[![CloudVinyl 1.0.5](docs/badges/release.svg)](https://github.com/csforganization/cloudvinyl/releases/tag/v1.0.5%2Bmc26.2) ![Minecraft Java 26.2](docs/badges/minecraft.svg) ![Fabric Loader 0.19.3+](docs/badges/loader.svg) ![Java 25+](docs/badges/java.svg) [![License MIT](docs/badges/license.svg)](LICENSE)
 <!-- github:end -->
 
 把喜欢的音乐刻成唱片，放进 Minecraft 的原版唱片机。朋友走进店里，能从当前进度加入收听。想把大厅变成舞池，可以用一张主控唱片带动多台唱片机、射灯和角色动作。

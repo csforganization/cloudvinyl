@@ -15,6 +15,7 @@ def badges():
         ('minecraft', 'Minecraft', depends['minecraft'], '#a8dfb6', 79),
         ('loader', 'Fabric Loader', depends['fabricloader'].removeprefix('>=') + '+', '#9fe3d2', 102),
         ('java', 'Java', depends['java'].removeprefix('>=') + '+', '#afd5ff', 47),
+        ('license', 'License', 'MIT', '#d4bfff', 64),
     ]:
         value = escape(value)
         width = left + len(value) * 8 + 14
