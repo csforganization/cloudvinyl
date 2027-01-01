@@ -1,19 +1,19 @@
 {
-  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
-  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
   "previous": {
-    "client": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-    "server": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0"
+    "client": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+    "server": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787"
   },
   "method": "Independent old client and old server trials. Two loopback signals, normal and collector editions.",
-  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
+  "testSha256": "c51bd3a7365e736e06cb841ad06e6253b9f95b4b1d713325e76275083bd3541b",
   "checks": [
-    "1.0.4 client: join, OP status, two positioned sounds, heartbeat, two independent stops",
-    "1.0.4 server: join, OP status, two positioned sounds, heartbeat, two independent stops"
+    "1.0.5 client: join, OP status, two positioned sounds, heartbeat, two independent stops",
+    "1.0.5 server: join, OP status, two positioned sounds, heartbeat, two independent stops"
   ],
   "pairs": {
     "client": {
-      "instance": "fcorerollingclient",
+      "instance": "r106rollingclient",
       "compatibility": "joined",
       "requests": {
         "/api/v3/song/detail": 2,
@@ -23,39 +23,39 @@
       },
       "start": {
         "-1": {
-          "pos": 732,
-          "sync": 441341,
-          "cursor": 1205739861,
-          "bytes": 69300,
+          "bytes": 63000,
+          "cursor": 363415600,
+          "sync": 9797425,
+          "pos": 760,
           "offset": 0
         },
         "0": {
-          "pos": 733,
-          "sync": 441341,
-          "cursor": 296266073,
-          "bytes": 69300,
+          "bytes": 63000,
+          "cursor": 894446156,
+          "sync": 9797425,
+          "pos": 766,
           "offset": 0
         }
       },
       "end": {
         "-1": {
-          "pos": 6834,
-          "sync": 445745,
-          "cursor": 1205739861,
-          "bytes": 604800,
-          "offset": 4400
+          "bytes": 598500,
+          "cursor": 363415600,
+          "sync": 9803243,
+          "pos": 6875,
+          "offset": 5850
         },
         "0": {
-          "pos": 6835,
-          "sync": 445745,
-          "cursor": 296266073,
-          "bytes": 604800,
-          "offset": 4400
+          "bytes": 598500,
+          "cursor": 894446156,
+          "sync": 9803243,
+          "pos": 6881,
+          "offset": 5850
         }
       }
     },
     "server": {
-      "instance": "fcorerollingserver",
+      "instance": "r106rollingserver",
       "compatibility": "joined",
       "requests": {
         "/api/v3/song/detail": 2,
@@ -65,34 +65,34 @@
       },
       "start": {
         "-1": {
-          "sync": 478810,
-          "pos": 590,
+          "cursor": 2013716988,
+          "sync": 9860865,
+          "pos": 754,
           "offset": 0,
-          "bytes": 56700,
-          "cursor": 1405122794
+          "bytes": 37800
         },
         "0": {
-          "sync": 478810,
-          "pos": 592,
+          "cursor": 1122524668,
+          "sync": 9860865,
+          "pos": 753,
           "offset": 0,
-          "bytes": 56700,
-          "cursor": 1270529327
+          "bytes": 44100
         }
       },
       "end": {
         "-1": {
-          "sync": 485407,
-          "pos": 6709,
-          "offset": 6600,
-          "bytes": 598500,
-          "cursor": 1405122794
+          "cursor": 2013716988,
+          "sync": 9863859,
+          "pos": 6870,
+          "offset": 3000,
+          "bytes": 577988
         },
         "0": {
-          "sync": 485407,
-          "pos": 6711,
-          "offset": 6600,
-          "bytes": 598500,
-          "cursor": 1270529327
+          "cursor": 1122524668,
+          "sync": 9863859,
+          "pos": 6869,
+          "offset": 3000,
+          "bytes": 584288
         }
       }
     }

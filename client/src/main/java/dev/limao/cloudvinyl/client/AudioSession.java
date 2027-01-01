@@ -286,9 +286,14 @@ final class AudioSession implements AutoCloseable {
         // A tuned join is strictly an in-memory operation. A slow second
         // rendition must not hold up the first player's device or open a URL.
         boolean align(AudioPipe pipe,long sample) {
+            return align(pipe,sample,rate/4);
+        }
+        // A first upload needs the same full second of decoded audio as
+        // update(). Existing tuned streams only need the next page.
+        boolean align(AudioPipe pipe,long sample,int reserve) {
             synchronized (AudioSession.this) {
                 if (cancelled || pipe.closed() || pipe.window!=this || sample<oldest() ||
-                        sample>=written || !ended && written-sample<rate/4) return false;
+                        sample>=written || !ended && written-sample<reserve) return false;
                 pipe.cursor=sample;
                 return true;
             }

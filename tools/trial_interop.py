@@ -5,15 +5,18 @@ import shutil
 import time
 from pathlib import Path
 from multiplayer import profile
-from artifacts import PROBE, PREVIOUS_RELEASE
+from artifacts import PROBE, ROLLING_RELEASES
 from qa import Instance, JAR, SERVER_JAR, WORK, ROOT, digest, fresh
 from renditions import http
 
 def run(o):
     if o.previous:
-        jars={s:o.previous/f'CloudVinyl-{s.capitalize()}-1.0.4+mc26.2.jar' for s in ('client','server')}
+        version=o.previous.name.removesuffix('+mc26.2')
+        if version not in ROLLING_RELEASES:
+            raise ValueError('Pass an archived dist/<version>+mc26.2 directory')
+        jars={s:o.previous/f'CloudVinyl-{s.capitalize()}-{version}+mc26.2.jar' for s in ('client','server')}
         previous={s:digest(f) for s,f in jars.items()}
-        assert previous==PREVIOUS_RELEASE
+        assert previous==ROLLING_RELEASES[version]
     else:
         previous=json.loads((ROOT/'tools/dsp/hall-reference.json').read_text())['jarSha256']
         assert digest(o.trial_jar)==previous and digest(JAR)!=previous
@@ -38,7 +41,7 @@ def run(o):
                 Instance(client,'client',*flags,*(trial if old=='client' else []),'--connect',port=o.port) as c:
             c.wait(r'CV_TEST screen (?:DisconnectedScreen world=false|none world=true) loaded=true',timeout=120)
             if 'DisconnectedScreen world=false' in c.read():
-                assert not o.previous,'Expected 1.0.4 to join in both directions'
+                assert not o.previous,f'Expected {version} to join in both directions'
                 absent=sorted(re.findall(r'Registry entry \((cloudvinyl:\w+)\) is missing from local registry \((minecraft:\w+)\)',c.read()))
                 required=sorted([('cloudvinyl:'+block,'minecraft:'+registry)
                     for block in ['binder','channel_station','unsealer','spotlight'] for registry in ['item','block']]+[('cloudvinyl:station','minecraft:block_entity_type'),
@@ -75,7 +78,7 @@ def run(o):
             c.check('mix','tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0')
             assert 'CV_TEST HTTP' not in s.read()
             data['pairs'][old]=dict(instance=server,compatibility='joined',requests=requests,start=start,end=end)
-            label='1.0.4' if o.previous else 'universal'
+            label=version if o.previous else 'universal'
             data['checks'].append(label+' '+old+': join, OP status, two positioned sounds, heartbeat, two independent stops')
     data['result']='pass'
     (WORK/(name+'.json')).write_text(json.dumps(data,indent=2)+'\n')
@@ -87,7 +90,7 @@ if __name__=='__main__':
     p.add_argument('--eula-file',type=Path,required=True)
     previous=p.add_mutually_exclusive_group(required=True)
     previous.add_argument('--trial-jar',type=Path,help='Archived universal playtest JAR')
-    previous.add_argument('--previous',type=Path,help='Directory with the 1.0.4 client and server release JARs')
+    previous.add_argument('--previous',type=Path,help='Archived 1.0.4 or 1.0.5 client and server release directory')
     p.add_argument('--port',type=int,default=25862)
     p.add_argument('--owner')
     run(p.parse_args())

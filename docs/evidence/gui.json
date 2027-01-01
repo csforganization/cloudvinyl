@@ -1,12 +1,25 @@
 {
-  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
-  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
-  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
+  "testSha256": "c51bd3a7365e736e06cb841ad06e6253b9f95b4b1d713325e76275083bd3541b",
   "result": "pass",
   "gui": {
-    "acoustics.png": "cf0ced4563fe8767780618633f783b989f14e28d5572bcf61f62cfd075a4eae5",
-    "library.png": "49eda67e7822cbdf4e9c7ea94661d2385c8b21967c23320fd9ee5079aeb98e2a",
-    "settings.png": "81798d358854e1e963b437ebdf86e8b88411916e935896a78b8ba82a3e5ba991",
-    "stage.png": "2af34b9e7d12ddcfaefda75357cfc726563574282e84cfc43ca2cdf091740d6a"
+    "acoustics.png": "a8c28cd2dc8e09aee91646a703623ebf55cf8b217df3d155008876345e7a9620",
+    "compact-edges.png": "59af90b6e45862089c01ec230b932f10e7a3d49f56e8e83c8f6dde80f8181f81",
+    "edges.png": "934eb9ab6938fc9103bbcd5e2cfc6203bc0863071098483622deba5cfb505928",
+    "eight-turns.png": "4e2e41d52517b6b4b73ec3e0cf6a27badd19c3582a38dd169b5b5f143222ebee",
+    "library.png": "689cbc2a559913578315e8ba5096d88b154cafa5356f72f2827630b5c3b56587",
+    "overhang.png": "0bef83147905ec13fcd1b974e27bf499e75cbed69986b13422003650970b65be",
+    "returns.png": "c1d307ed4a9dc573c45cd5f15b82bd565aa2a85f529716c176c0cb09afd2c875",
+    "reverb.png": "45f877d7a92747cede73c04dcb9ba13b49ea1dadec275851809fb9003dd2fc1b",
+    "settings.png": "d1979266d8fb6f7ba92ae329cce0462f28dac2d4f246a9b6ba8a8fdfc6a90126",
+    "stage.png": "0fa3377950ec15c1f864090efdae47128a811b5dd8f30373414aad20bfe5beb3",
+    "tuned-hall.png": "3ffd1d9b3c289d9397b010bdcfe7db8e45e57252372ae6946f13a908f8d08a50"
+  },
+  "images": {
+    "tuned-hall.png": {
+      "instance": "r106hallloopsear",
+      "sha256": "3ffd1d9b3c289d9397b010bdcfe7db8e45e57252372ae6946f13a908f8d08a50"
+    }
   }
 }

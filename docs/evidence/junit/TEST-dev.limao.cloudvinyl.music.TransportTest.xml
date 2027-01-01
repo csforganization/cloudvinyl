@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.music.TransportTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:27:03.812Z" time="0.035">
+<testsuite name="dev.limao.cloudvinyl.music.TransportTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2027-01-01T05:30:15.700Z" time="0.023">
   <properties />
-  <testcase name="actualFileDeduplicatesBothVersionsAndPreviewStaysIndependent()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.006" />
-  <testcase name="rangeRequestsOnlyTheMissingTailAndHandlesFullResponsesWithOneGet()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.003" />
-  <testcase name="noCompatibleFormatsTerminatesOnceAndDeniedGrantStopsImmediately()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.004" />
-  <testcase name="allowedLosslessAndOneTierUseTheExactPermissionCeiling()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.002" />
-  <testcase name="trialGrantIsScopedToPreview()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.002" />
+  <testcase name="actualFileDeduplicatesBothVersionsAndPreviewStaysIndependent()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.004" />
+  <testcase name="rangeRequestsOnlyTheMissingTailAndHandlesFullResponsesWithOneGet()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.001" />
+  <testcase name="noCompatibleFormatsTerminatesOnceAndDeniedGrantStopsImmediately()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.002" />
+  <testcase name="allowedLosslessAndOneTierUseTheExactPermissionCeiling()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.001" />
+  <testcase name="trialGrantIsScopedToPreview()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.001" />
   <testcase name="resumedRangePinsTheOriginalQualityAndRejectsChangedFiles()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.001" />
   <testcase name="metadataOnlyPathStopsBeforeAnyGrantOrAudio()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.0" />
   <testcase name="grantFetchedPerPlaybackAndClosedInOrder()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.001" />
   <testcase name="noRedirectOrExcessiveSizeAndAlwaysCloses()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.002" />
   <testcase name="incompatibleGrantSkipsMediaAndSharesNextCompatibleTier()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.001" />
-  <testcase name="reportsPermissionExpiryAndHttpFailuresWithoutEndpointDetails()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.002" />
-  <testcase name="malformedOrUnsolicitedPartialResponsesFailClosed()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.003" />
+  <testcase name="reportsPermissionExpiryAndHttpFailuresWithoutEndpointDetails()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.001" />
+  <testcase name="malformedOrUnsolicitedPartialResponsesFailClosed()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.002" />
   <testcase name="twoVersionsUseAvailableExtremesAndNeverAssumeVipRights()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.0" />
-  <testcase name="emptyAndOversizedAudioHaveDistinctFeedback()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.002" />
-  <testcase name="deniedMetadataOrGrantNeverReachesMediaEndpoint()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.002" />
+  <testcase name="emptyAndOversizedAudioHaveDistinctFeedback()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.001" />
+  <testcase name="deniedMetadataOrGrantNeverReachesMediaEndpoint()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.001" />
   <testcase name="nestedTimeoutOrConnectionFailureNeverPrintsPrivateUrl()" classname="dev.limao.cloudvinyl.music.TransportTest" time="0.0" />
   <system-out />
   <system-err />

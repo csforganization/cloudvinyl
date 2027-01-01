@@ -1,0 +1,921 @@
+{
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
+  "signal": "anoisesrc=d=96:sample_rate=48000:amplitude=0.33:seed=865:color=pink",
+  "directional": true,
+  "clock": {
+    "pulse": {
+      "elapsedMs": 2055,
+      "mixerAdvanceMs": {
+        "-2": 1984,
+        "-1": 1984,
+        "1": 1984,
+        "2": 1984
+      },
+      "clockErrorsMs": {
+        "-2": 0,
+        "-1": 0,
+        "1": 0,
+        "2": 7
+      }
+    },
+    "slowReentry": {
+      "elapsedMs": 2509,
+      "mixerAdvanceMs": {
+        "-2": 2602,
+        "-1": 2588,
+        "1": 2588,
+        "2": 2588
+      },
+      "clockErrorsMs": {
+        "-2": -1,
+        "-1": -1,
+        "1": -1,
+        "2": 0
+      }
+    },
+    "voice": {
+      "elapsedMs": 1768,
+      "mixerAdvanceMs": {
+        "-2": 1679,
+        "-1": 1685,
+        "1": 1685,
+        "2": 1685
+      },
+      "clockErrorsMs": {
+        "-2": -1,
+        "-1": 0,
+        "1": 0,
+        "2": 0
+      }
+    },
+    "reload": {
+      "elapsedMs": 1897,
+      "mixerAdvanceMs": {
+        "-2": 1912,
+        "-1": 1914,
+        "1": 1916,
+        "2": 1916
+      },
+      "clockErrorsMs": {
+        "-2": -1,
+        "-1": -1,
+        "1": 4,
+        "2": -1
+      }
+    },
+    "reentry1": {
+      "elapsedMs": 2006,
+      "mixerAdvanceMs": {
+        "-2": 2024,
+        "-1": 2030,
+        "1": 2021,
+        "2": 2021
+      },
+      "clockErrorsMs": {
+        "-2": -1,
+        "-1": -1,
+        "1": -1,
+        "2": -6
+      }
+    },
+    "reentry2": {
+      "elapsedMs": 1926,
+      "mixerAdvanceMs": {
+        "-2": 1935,
+        "-1": 1928,
+        "1": 1937,
+        "2": 1937
+      },
+      "clockErrorsMs": {
+        "-2": 0,
+        "-1": 0,
+        "1": -1,
+        "2": 0
+      }
+    },
+    "reentry3": {
+      "elapsedMs": 2802,
+      "mixerAdvanceMs": {
+        "-2": 2812,
+        "-1": 2809,
+        "1": 2810,
+        "2": 2810
+      },
+      "clockErrorsMs": {
+        "-2": -1,
+        "-1": -1,
+        "1": -1,
+        "2": -1
+      }
+    },
+    "reentry4": {
+      "elapsedMs": 1959,
+      "mixerAdvanceMs": {
+        "-2": 1941,
+        "-1": 1955,
+        "1": 1954,
+        "2": 1954
+      },
+      "clockErrorsMs": {
+        "-2": -1,
+        "-1": -1,
+        "1": -1,
+        "2": 7
+      }
+    },
+    "reentry5": {
+      "elapsedMs": 1607,
+      "mixerAdvanceMs": {
+        "-2": 1640,
+        "-1": 1628,
+        "1": 1629,
+        "2": 1629
+      },
+      "clockErrorsMs": {
+        "-2": -1,
+        "-1": 0,
+        "1": -1,
+        "2": -7
+      }
+    },
+    "reentry6": {
+      "elapsedMs": 2053,
+      "mixerAdvanceMs": {
+        "-2": 2004,
+        "-1": 2005,
+        "1": 2003,
+        "2": 2003
+      },
+      "clockErrorsMs": {
+        "-2": -1,
+        "-1": -1,
+        "1": -1,
+        "2": -1
+      }
+    },
+    "reentry7": {
+      "elapsedMs": 2065,
+      "mixerAdvanceMs": {
+        "-2": 2116,
+        "-1": 2114,
+        "1": 2115,
+        "2": 2115
+      },
+      "clockErrorsMs": {
+        "-2": -1,
+        "-1": -1,
+        "1": 0,
+        "2": 4
+      }
+    },
+    "reentry": {
+      "elapsedMs": 14418,
+      "mixerAdvanceMs": {
+        "-2": 14473,
+        "-1": 14469,
+        "1": 14470,
+        "2": 14470
+      },
+      "clockErrorsMs": {
+        "-2": -6,
+        "-1": -5,
+        "1": -6,
+        "2": -4
+      }
+    }
+  },
+  "samples": {
+    "air": {
+      "cursor": 208434899,
+      "route": "DIRECT",
+      "wallMetres": 0.0,
+      "layers": 0,
+      "directGain": 1.0,
+      "directHF": 1.0,
+      "backend": "AVX2",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "room": {
+        "space": "FIELD",
+        "wet": 0.048953578,
+        "decaySec": 0.176549,
+        "cutoffHz": 1677.3912,
+        "toneHz": 2159.26,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 9.446064,
+          "b": 133.0,
+          "c": 160.93999,
+          "d": 179.91,
+          "e": 198.54,
+          "pre": 39.2599,
+          "g1": 0.25126207,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.0
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rms": 644.0039960154579,
+      "levels": {
+        "bass": 97.748,
+        "middle": 87.625,
+        "treble": 74.749
+      },
+      "sha256": "23f7c5584a72919451d10ff4d68225ea5b8e30f941d147a78932d16d0e0458e9",
+      "dB": 0.0,
+      "bandDb": {
+        "bass": 0.0,
+        "middle": 0.0,
+        "treble": 0.0
+      }
+    },
+    "floors": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 6.0,
+      "layers": 6,
+      "directGain": 0.0068011764,
+      "directHF": 0.00024414062,
+      "backend": "AVX2",
+      "extraMs": 48.875225,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 0.3818804,
+        "cutoffHz": 2617.774,
+        "toneHz": 855.3609,
+        "immersion": 0.99975586,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 48.875225,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 86.78766,
+          "g1": 0.16771257,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.005728981
+        },
+        "directGain": 0.0068011764,
+        "directHz": 659.46387
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 11.002,
+      "y": -55.002,
+      "z": 0.5,
+      "rms": 97.67139624966896,
+      "levels": {
+        "bass": 81.835,
+        "middle": 67.819,
+        "treble": 38.731
+      },
+      "sha256": "a9639041ae0cd77c010abe9213229275ecd0b164d2f05eff083b48974e2993ad",
+      "dB": -16.38,
+      "bandDb": {
+        "bass": -15.91,
+        "middle": -19.81,
+        "treble": -36.02
+      }
+    },
+    "canopy": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 5.5,
+      "layers": 1,
+      "directGain": 0.010308656,
+      "directHF": 0.00048828125,
+      "backend": "AVX2",
+      "extraMs": 1.5158484,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 0.18345705,
+        "cutoffHz": 1677.3912,
+        "toneHz": 4233.2607,
+        "immersion": 0.9995117,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.5158484,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 40.77575,
+          "g1": 0.67086214,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.0
+        },
+        "directGain": 0.010308656,
+        "directHz": 688.78754
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 3.002,
+      "y": -42.502,
+      "z": 0.5,
+      "rms": 383.56926804989735,
+      "levels": {
+        "bass": 94.691,
+        "middle": 83.786,
+        "treble": 64.075
+      },
+      "sha256": "6505fda1106f3659b8d9915d513f19cc54c747aea0c2d6f3fb0b6a0d42fdc675",
+      "dB": -4.5,
+      "bandDb": {
+        "bass": -3.06,
+        "middle": -3.84,
+        "treble": -10.67
+      }
+    },
+    "wide": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 5.5,
+      "layers": 1,
+      "directGain": 0.010308656,
+      "directHF": 0.00048828125,
+      "backend": "AVX2",
+      "extraMs": 22.801243,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 0.44538766,
+        "cutoffHz": 1642.8801,
+        "toneHz": 1245.1292,
+        "immersion": 0.9995117,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 22.801243,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 72.849106,
+          "g1": 0.2830675,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.010731502
+        },
+        "directGain": 0.010308656,
+        "directHz": 688.78754
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 11.002,
+      "y": -42.502,
+      "z": 0.5,
+      "rms": 169.74909338566636,
+      "levels": {
+        "bass": 86.274,
+        "middle": 73.602,
+        "treble": 46.723
+      },
+      "sha256": "cd19380e0cf0f4d662f97f0c8a9790603ce3b4d6bfd9309eb9536ba629727d78",
+      "dB": -11.58,
+      "bandDb": {
+        "bass": -11.47,
+        "middle": -14.02,
+        "treble": -28.03
+      }
+    },
+    "shaft": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 5.5,
+      "layers": 1,
+      "directGain": 0.010308656,
+      "directHF": 0.00048828125,
+      "backend": "AVX2",
+      "extraMs": 1.2138233,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 0.44538766,
+        "cutoffHz": 1642.8801,
+        "toneHz": 4591.144,
+        "immersion": 0.9995117,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 1.2138233,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 51.26169,
+          "g1": 0.68649584,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.04504206
+        },
+        "directGain": 0.010308656,
+        "directHz": 688.78754
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 2.5,
+      "y": -42.502,
+      "z": 1.5,
+      "rms": 397.9570370397636,
+      "levels": {
+        "bass": 94.289,
+        "middle": 83.907,
+        "treble": 64.918
+      },
+      "sha256": "8e3f4bf4c01f2ded61d003fe63dfa4b48d9db553ca1a6510ed8197f7ade71987",
+      "dB": -4.18,
+      "bandDb": {
+        "bass": -3.46,
+        "middle": -3.72,
+        "treble": -9.83
+      }
+    },
+    "blocked": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 5.5,
+      "layers": 1,
+      "directGain": 0.010308656,
+      "directHF": 0.00048828125,
+      "backend": "AVX2",
+      "extraMs": 22.801243,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 0.44538766,
+        "cutoffHz": 1642.8801,
+        "toneHz": 1245.1292,
+        "immersion": 0.9995117,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 22.801243,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 72.849106,
+          "g1": 0.2830675,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.010731502
+        },
+        "directGain": 0.010308656,
+        "directHz": 688.78754
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 11.002,
+      "y": -42.502,
+      "z": 0.5,
+      "rms": 167.67912844285792,
+      "levels": {
+        "bass": 87.17,
+        "middle": 73.943,
+        "treble": 46.645
+      },
+      "sha256": "292718e6e26c1fe33af70a78fab56eecd7254eeae1a86d9ef8321a995fee26ed",
+      "dB": -11.69,
+      "bandDb": {
+        "bass": -10.58,
+        "middle": -13.68,
+        "treble": -28.1
+      }
+    },
+    "sealed": {
+      "cursor": 208434899,
+      "route": "TRANSMITTED",
+      "wallMetres": 5.5,
+      "layers": 1,
+      "directGain": 0.010308656,
+      "directHF": 0.00048828125,
+      "backend": "AVX2",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "room": {
+        "space": "HALL",
+        "wet": 0.0,
+        "decaySec": 1.9867378,
+        "cutoffHz": 5586.0,
+        "toneHz": 4.1972656,
+        "immersion": 0.9995117,
+        "warmth": 0.19,
+        "pattern": {
+          "a": 1.0,
+          "b": 2.0,
+          "c": 3.0,
+          "d": 4.0,
+          "e": 5.0,
+          "pre": 1.0,
+          "g1": 0.0,
+          "g2": 0.0,
+          "g3": 0.0,
+          "g4": 0.0,
+          "g5": 0.0,
+          "tail": 0.0
+        },
+        "directGain": 0.010308656,
+        "directHz": 688.78754
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rms": 5.3290670266054105,
+      "levels": {
+        "bass": 57.196,
+        "middle": 37.716,
+        "treble": 19.289
+      },
+      "sha256": "61cb283cb84b8d473b015df9d8a00fa08f6c9f278298a7e1acbde6f44f29112c",
+      "dB": -41.64,
+      "bandDb": {
+        "bass": -40.55,
+        "middle": -49.91,
+        "treble": -55.46
+      }
+    },
+    "reopened": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 5.5,
+      "layers": 1,
+      "directGain": 0.010308656,
+      "directHF": 0.00048828125,
+      "backend": "Java",
+      "extraMs": 22.801243,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 0.44538766,
+        "cutoffHz": 1642.8801,
+        "toneHz": 1245.1292,
+        "immersion": 0.9995117,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 22.801243,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 72.849106,
+          "g1": 0.2830675,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.010731502
+        },
+        "directGain": 0.010308656,
+        "directHz": 688.78754
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 11.002,
+      "y": -42.502,
+      "z": 0.5,
+      "rms": 167.9108106995703,
+      "levels": {
+        "bass": 86.839,
+        "middle": 74.176,
+        "treble": 46.578
+      },
+      "sha256": "fdc3dca8d4f8ef42f1ff734e55a35a18b83985189ce04acd0b9b8d6b12347802",
+      "dB": -11.68,
+      "bandDb": {
+        "bass": -10.91,
+        "middle": -13.45,
+        "treble": -28.17
+      }
+    },
+    "plinth": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 14.5,
+      "layers": 1,
+      "directGain": 5.782e-06,
+      "directHF": 1.8626451e-09,
+      "backend": "Java",
+      "extraMs": 23.23968,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 0.44538766,
+        "cutoffHz": 1642.8801,
+        "toneHz": 1233.5776,
+        "immersion": 1.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 23.23968,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 73.287544,
+          "g1": 0.27989516,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.01053119
+        },
+        "directGain": 5.782e-06,
+        "directHz": 424.21167
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 11.002,
+      "y": -42.502,
+      "z": 0.5,
+      "rms": 151.09810849492249,
+      "levels": {
+        "bass": 86.498,
+        "middle": 73.854,
+        "treble": 46.532
+      },
+      "sha256": "1764e0cf5f00c57875d2bb5801a438b071f3be2504ababf08296ec0211d6e74f",
+      "dB": -12.59,
+      "bandDb": {
+        "bass": -11.25,
+        "middle": -13.77,
+        "treble": -28.22
+      }
+    },
+    "extension": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 14.5,
+      "layers": 1,
+      "directGain": 5.782e-06,
+      "directHF": 1.8626451e-09,
+      "backend": "Java",
+      "extraMs": 38.410156,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 0.44538766,
+        "cutoffHz": 1642.8801,
+        "toneHz": 963.54596,
+        "immersion": 1.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 38.410156,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 88.45802,
+          "g1": 0.201174,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.0060265474
+        },
+        "directGain": 5.782e-06,
+        "directHz": 424.21167
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 11.002,
+      "y": -42.502,
+      "z": 0.5,
+      "rms": 109.61396237484622,
+      "levels": {
+        "bass": 83.658,
+        "middle": 69.748,
+        "treble": 41.309
+      },
+      "sha256": "9ce11152d5dde7b36c36f34d1fee9333fbee2f59a9f1b37c22a2de902827e13d",
+      "dB": -15.38,
+      "bandDb": {
+        "bass": -14.09,
+        "middle": -17.88,
+        "treble": -33.44
+      }
+    },
+    "rooftop": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 5.5,
+      "layers": 1,
+      "directGain": 0.010308656,
+      "directHF": 0.00048828125,
+      "backend": "Java",
+      "extraMs": 35.398342,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 0.329737,
+        "cutoffHz": 1617.4109,
+        "toneHz": 1003.152,
+        "immersion": 0.9995117,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 35.398342,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 83.90466,
+          "g1": 0.21320966,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.0030628133
+        },
+        "directGain": 0.010308656,
+        "directHz": 688.78754
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 11.002,
+      "y": -33.502,
+      "z": 0.5,
+      "rms": 104.98926099765767,
+      "levels": {
+        "bass": 84.706,
+        "middle": 70.725,
+        "treble": 42.299
+      },
+      "sha256": "4c5ff771b6e66790c321610ff372a57705a1213d291cbe285f1ecca540f0153b",
+      "dB": -15.75,
+      "bandDb": {
+        "bass": -13.04,
+        "middle": -16.9,
+        "treble": -32.45
+      }
+    },
+    "broad": {
+      "cursor": 208434899,
+      "route": "EDGE",
+      "wallMetres": 5.5,
+      "layers": 1,
+      "directGain": 0.010308656,
+      "directHF": 0.00048828125,
+      "backend": "Java",
+      "extraMs": 99.268234,
+      "reflections": 0,
+      "room": {
+        "space": "CLIFF",
+        "wet": 1.0,
+        "decaySec": 1.0036263,
+        "cutoffHz": 1497.9534,
+        "toneHz": 601.73846,
+        "immersion": 0.9995117,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 99.268234,
+          "b": 1.0,
+          "c": 1.0,
+          "d": 1.0,
+          "e": 1.0,
+          "pre": 160.62073,
+          "g1": 0.089439966,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.0025338898
+        },
+        "directGain": 0.010308656,
+        "directHz": 688.78754
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 25.002,
+      "y": -33.502,
+      "z": 0.5,
+      "rms": 50.622626236201825,
+      "levels": {
+        "bass": 77.327,
+        "middle": 60.351,
+        "treble": 30.585
+      },
+      "sha256": "70316da6795aed2cff202c15c18219855b71e2fc2332e5206a32a96c54b521d1",
+      "dB": -22.09,
+      "bandDb": {
+        "bass": -20.42,
+        "middle": -27.27,
+        "treble": -44.16
+      }
+    },
+    "clear": {
+      "cursor": 208434899,
+      "route": "DIRECT",
+      "wallMetres": 0.0,
+      "layers": 0,
+      "directGain": 1.0,
+      "directHF": 1.0,
+      "backend": "Java",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "room": {
+        "space": "FIELD",
+        "wet": 0.048953578,
+        "decaySec": 0.176549,
+        "cutoffHz": 1677.3912,
+        "toneHz": 2159.26,
+        "immersion": 0.0,
+        "warmth": 0.0,
+        "pattern": {
+          "a": 9.446064,
+          "b": 133.0,
+          "c": 160.93999,
+          "d": 179.91,
+          "e": 198.54,
+          "pre": 39.2599,
+          "g1": 0.25126207,
+          "g2": 0.0,
+          "g3": -0.0,
+          "g4": 0.0,
+          "g5": -0.0,
+          "tail": 0.0
+        },
+        "directGain": 1.0,
+        "directHz": 1650.0
+      },
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rms": 682.3367161170063,
+      "levels": {
+        "bass": 97.707,
+        "middle": 87.653,
+        "treble": 74.738
+      },
+      "sha256": "ff9b1ea2aad1441afd556926be695ef9acd6637083154665fc1e4ea3e7807e4a",
+      "dB": 0.5,
+      "bandDb": {
+        "bass": -0.04,
+        "middle": 0.03,
+        "treble": -0.01
+      }
+    }
+  },
+  "timing": {
+    "ticks": 595,
+    "meanUs": 59.473,
+    "p95Us": 299.644,
+    "p99Us": 527.157,
+    "maxUs": 1667.109,
+    "idle": 390,
+    "maxReads": 1619,
+    "sumReads": 100320,
+    "deferred": 26,
+    "sources": 74,
+    "fields": 21,
+    "maxTickGapMs": 271
+  },
+  "roofTiming": {
+    "ticks": 357,
+    "meanUs": 40.99,
+    "p95Us": 206.327,
+    "p99Us": 335.889,
+    "maxUs": 2546.205,
+    "idle": 250,
+    "maxReads": 1724,
+    "sumReads": 55089,
+    "deferred": 3,
+    "sources": 40,
+    "fields": 12,
+    "maxTickGapMs": 126
+  },
+  "result": "pass"
+}

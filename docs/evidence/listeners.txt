@@ -1,31 +1,22 @@
-[fcorelistenersa]
-[00:34:04] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
-	- cloudvinyl 1.0.5+mc26.2
-	- cloudvinyl_test 1.0.2
-	- fabric-api 0.161.2+26.2
-	- modmenu 20.0.5
-[00:34:26] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=619614
-[00:34:26] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=619636
-[00:34:26] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=619657
-[00:34:26] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1]
-[00:34:26] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[1]
-[00:34:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5340722, -59.45372, 1.8163226] relative=0 directional=true hrtf=true hrtfStatus=1
-[00:34:52] [Render thread/INFO]: CV_TEST PASS pointer bassCompensation at 424,266
-[00:35:00] [Render thread/INFO]: CV_TEST PASS pointer bassCompensation at 424,266
-[00:35:02] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 424,216
-[00:35:06] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[r106listenersa]
+[13:49:44] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1]
+[13:49:44] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=10846906
+[13:49:44] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=10846981
+[13:49:44] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=10847109
+[13:49:45] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1]
+[13:49:45] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[1]
+[13:49:45] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[3.5297418, -59.451912, 1.8187081] relative=0 directional=true hrtf=true hrtfStatus=1
+[13:50:14] [Render thread/INFO]: CV_TEST PASS pointer bassCompensation at 424,266
+[13:50:24] [Render thread/INFO]: CV_TEST PASS pointer bassCompensation at 424,266
+[13:50:25] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 424,216
+[13:50:30] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
 
-[fcorelistenersb]
-[00:34:04] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.19.3
-	- cloudvinyl 1.0.5+mc26.2
-	- cloudvinyl_test 1.0.2
-	- fabric-api 0.154.0+26.2
-	- modmenu 20.0.5
-[00:34:26] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=619648
-[00:34:26] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=619674
-[00:34:26] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=619696
-[00:34:27] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[1]
-[00:34:27] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[4.1550455, -59.223534, 3.4847283] relative=0 directional=false hrtf=false hrtfStatus=0
-[00:34:35] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 424,216
-[00:34:39] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 424,216
-[00:35:06] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[r106listenersb]
+[13:49:44] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=10846914
+[13:49:44] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=10847031
+[13:49:44] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=10847121
+[13:49:45] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[1]
+[13:49:46] [Sound engine/INFO]: CV_TEST openal playing=true distance=64.0 rolloff=1.0 gain=1.0 location=[4.1471004, -59.222065, 3.4797025] relative=0 directional=false hrtf=false hrtfStatus=0
+[13:49:56] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 424,216
+[13:50:01] [Render thread/INFO]: CV_TEST PASS pointer pathTracing at 424,216
+[13:50:30] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]

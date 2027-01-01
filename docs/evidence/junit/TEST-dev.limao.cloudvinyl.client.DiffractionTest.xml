@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="dev.limao.cloudvinyl.client.DiffractionTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2027-01-01T05:30:12.022Z" time="0.03">
+  <properties />
+  <testcase name="aNearbyStairwellBeatsTheOuterRimUntilBlocked()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="aWiderStoreyInTheMiddleRequiresARealDetour()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="obliqueRaysFollowTheUnfoldedPathInBothDirections()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="changingTheTurnLimitDoesNotAffectAnEightBounceReflection()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="aVerifiedDistantBounceArrivesLaterAndExcitesLessReverb()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.0" />
+  <testcase name="actualPcmFollowsTheDetourAndLongerRoutesLoseMoreTreble()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.002" />
+  <testcase name="oneToEightTurnsAreRealVerifiedContactsAndRespectTheChosenLimit()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.002" />
+  <testcase name="aShortFramedDoorwayPreservesMoreTrebleThanAnExposedEdge()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="theLastSolidExitIsSeparateFromTheSumOfCompoundVolumes()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.0" />
+  <testcase name="sparseDiagonalObstructionsLeaveRoomToFinishTheCurrentReflection()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="aNarrowPlinthAboveAnOverhangDoesNotExtendTheWholeRoofUpward()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.0" />
+  <testcase name="searchCapsControlWhichRimsAreConsideredEvenWithBothDepthsMaxed()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="sevenHighSourcesKeepUpdatingWhenThePlatformClosesAndReopens()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.005" />
+  <testcase name="spacedFloorsDoNotCountTheAirAsStoneOrSkipASealedMiddleFloor()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="anOffsetShaftMustBeClearAllTheWayToTheFinalFloor()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="shaftSearchHasSeparateReachAndQuotaAndChecksTheFullColumn()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="changingOnlyTheCeilingColoursTheConnectedBounceAndItsTail()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="aShortListenerSweepStillWatchesTheFarSideOfAnEmitter()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="aSlabAndFiveFullBlocksHaveTwoExposedRimsAndAnIndependentArrival()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <testcase name="aDiffractionOnlyEntranceAttenuatesTheRoomTailToo()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.0" />
+  <testcase name="aBroadRoofDoesNotCutOutAtTheOldShortDoorwayLimit()" classname="dev.limao.cloudvinyl.client.DiffractionTest" time="0.001" />
+  <system-out />
+  <system-err />
+</testsuite>

@@ -1,6 +1,6 @@
 package dev.limao.cloudvinyl.client;
 
-/** The preset strip and eight parameters fit without scrolling at 320×240. */
+/** Both strips and eight controls per section fit without scrolling at 320×240. */
 record AcousticLayout(PlaybackLayout page,int x,int width) {
     int left() {return x+page.gutter(width);}
     int span() {return width-page.gutter(width)*2;}
@@ -13,8 +13,11 @@ record AcousticLayout(PlaybackLayout page,int x,int width) {
         return left()+index*(unit-2*extra)/7+(index>0?extra:0)+(index==7?extra:0);
     }
     int presetWidth(int index) {return presetLeft(index+1)-presetLeft(index)-presetGap();}
-    boolean headings() {return page.height()>=254;}
-    int firstRow() {return presetY()+presetHeight()+(headings()?18:4);}
+    int sectionY() {return presetY()+presetHeight()+gap();}
+    int sectionHeight() {return page.scale(16,18);}
+    int sectionLeft(int i) {return left()+i*(span()+gap())/4;}
+    int sectionWidth(int i) {return sectionLeft(i+1)-sectionLeft(i)-gap();}
+    int firstRow() {return sectionY()+sectionHeight()+gap();}
     int gap() {return page.scale(2,3);}
     int rowHeight() {return (page.infoY()-3-firstRow()-3*gap())/4;}
     int row(int i) {return firstRow()+i*(rowHeight()+gap());}

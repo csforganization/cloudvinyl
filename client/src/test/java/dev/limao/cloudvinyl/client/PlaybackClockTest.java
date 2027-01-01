@@ -6,6 +6,57 @@ import static org.junit.jupiter.api.Assertions.*;
 class PlaybackClockTest {
     private static long ms(long n) { return n*1_000_000L; }
 
+    @Test void aSlowPulseOrLostChannelNeverReplaysTheLastFewSeconds() {
+        // A 100-tick pulse took ten seconds while the mixer continued at 1x.
+        assertEquals(19_000,PlaybackClock.catchUp(19_000,14_000));
+        assertEquals(19_000,PlaybackClock.catchUp(19_000,20_500));
+        assertEquals(20_501,PlaybackClock.catchUp(19_000,20_501));
+    }
+
+    @Test void fullLegacyPulsesCompareReportedTicksInsteadOfTheLocalPlayhead() {
+        assertFalse(PlaybackClock.newRound(9_000,0,14_000,0));
+        assertFalse(PlaybackClock.newRound(14_000,0,14_000,0));
+        assertTrue(PlaybackClock.newRound(14_000,0,50,0));
+        assertTrue(PlaybackClock.newRound(0,0,0,0));
+        assertTrue(PlaybackClock.newRound(0,18,50,19));
+    }
+
+    @Test void quickReentryKeepsHeardSamplesOnlyForTheSameSlowRound() {
+        var exit=new PlaybackClock.Departure(123,18,5800,10_000,17_000,13_500);
+        assertEquals(15_500,exit.resume(123,18,165_000,19_000,9100));
+        long held=exit.resume(123,18,165_000,16_900,8500);
+        assertEquals(13_500,held+(17_000-16_900)); // exit and reentry handled at 17 s
+        assertEquals(15_500,exit.resume(123,18,165_000,19_000,14_000)); // only passed the exit mark
+        assertEquals(15_700,exit.resume(123,18,165_000,19_000,15_700)); // server caught up
+        assertEquals(9100,exit.resume(124,18,165_000,19_000,9100));
+        assertEquals(9100,exit.resume(123,19,165_000,19_000,9100));
+        assertEquals(9100,exit.resume(123,18,165_000,17_000+RecordPool.GRACE_MS,9100));
+    }
+
+    @Test void localMutePrecedesRangeRemovalAndTheDelayMustNotAccumulate() {
+        long now=30_000,local=20_000,server=15_000;
+        for (int i=0;i<20;i++) {
+            var exit=new PlaybackClock.Departure(123,0,server,now,now,local);
+            long notice=now+250;
+            long back=notice+1250;
+            server+=1500;
+            local=exit.resume(123,0,165_000,back,server);
+            now=back;
+            assertEquals(5000,local-server);
+        }
+        var exit=new PlaybackClock.Departure(123,0,server,now,now,local);
+        assertEquals(local+6500,exit.resume(123,0,165_000,now+6500,server+6500));
+        assertEquals(server+8000,exit.resume(123,0,165_000,now+8000,server+8000));
+    }
+
+    @Test void aShortSoloDiscCanLoopWhileOutsideTheRadius() {
+        var exit=new PlaybackClock.Departure(123,0,1200,10_000,11_000,2200);
+        assertEquals(0,exit.resume(123,0,3000,11_800,0));
+        assertEquals(400,exit.resume(123,0,3000,12_200,400));
+        assertEquals(1600,exit.resume(123,0,3000,13_400,1600));
+        assertEquals(2600,exit.resume(123,0,3000,11_400,1600));
+    }
+
     @Test void delayedPulsePreservesTimeAlreadyRenderedByTheMixer() {
         var clock=new PlaybackClock();
         long arrival=clock.arrival(ms(1000),ms(3250));

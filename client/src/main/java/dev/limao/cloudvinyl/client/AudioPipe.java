@@ -81,6 +81,16 @@ public final class AudioPipe implements AudioStream {
         startMs=sample*1000L/(long)format.getSampleRate();
         ready.complete(this);
     }
+    // The decoder can finish while the game thread is still rendering a
+    // long frame. Refresh the cursor before handing it to the sound engine.
+    // Never move an audible voice, a preview or a cursor waiting for data.
+    long startAt(long atNanos) {
+        if (session.preview || closed || bytesRead!=0 || silenceBytes!=0) return startMs;
+        int rate=(int)format.getSampleRate();
+        long desired=requestedMs(false,atNanos)*rate/1000;
+        if (desired>cursor && window.align(this,desired,rate)) startMs=desired*1000/rate;
+        return startMs;
+    }
     void fail(Throwable cause) {
         if (!closed) { error=cause;ready.completeExceptionally(cause); }
     }

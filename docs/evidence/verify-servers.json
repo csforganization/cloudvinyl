@@ -1,11 +1,11 @@
 {
-  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
-  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
   "runs": [
     {
       "loader": "0.19.3",
       "api": "0.154.0",
-      "instance": "fcoreg0193a01540",
+      "instance": "v106g0193a01540",
       "result": "pass",
       "cloudvinyl": 37,
       "total": 38
@@ -13,7 +13,7 @@
     {
       "loader": "0.19.3",
       "api": "0.161.2",
-      "instance": "fcoreg0193a01612",
+      "instance": "v106g0193a01612",
       "result": "pass",
       "cloudvinyl": 37,
       "total": 38
@@ -21,7 +21,7 @@
     {
       "loader": "0.19.4",
       "api": "0.154.0",
-      "instance": "fcoreg0194a01540",
+      "instance": "v106g0194a01540",
       "result": "pass",
       "cloudvinyl": 37,
       "total": 38
@@ -29,7 +29,7 @@
     {
       "loader": "0.19.4",
       "api": "0.161.2",
-      "instance": "fcoreg0194a01612",
+      "instance": "v106g0194a01612",
       "result": "pass",
       "cloudvinyl": 37,
       "total": 38
@@ -37,7 +37,7 @@
     {
       "loader": "0.19.5",
       "api": "0.154.0",
-      "instance": "fcoreg0195a01540",
+      "instance": "v106g0195a01540",
       "result": "pass",
       "cloudvinyl": 37,
       "total": 38
@@ -45,7 +45,7 @@
     {
       "loader": "0.19.5",
       "api": "0.161.2",
-      "instance": "fcoreg0195a01612",
+      "instance": "v106g0195a01612",
       "result": "pass",
       "cloudvinyl": 37,
       "total": 38
@@ -53,7 +53,7 @@
     {
       "loader": "0.20.1",
       "api": "0.154.0",
-      "instance": "fcoreg0201a01540",
+      "instance": "v106g0201a01540",
       "result": "pass",
       "cloudvinyl": 37,
       "total": 38
@@ -61,7 +61,7 @@
     {
       "loader": "0.20.1",
       "api": "0.161.2",
-      "instance": "fcoreg0201a01612",
+      "instance": "v106g0201a01612",
       "result": "pass",
       "cloudvinyl": 37,
       "total": 38
@@ -69,11 +69,8 @@
     {
       "loader": "0.19.2",
       "api": "0.154.0",
-      "instance": "fcoreg0192a01540",
+      "instance": "v106g0192a01540",
       "result": "expected rejection"
     }
-  ],
-  "testSha256": "53dcd2dd317687d8ba687a672a4ee63e39956740c1477de48240ac481ee5508b",
-  "clientLoaded": false,
-  "method": "Dedicated GameTest did not load a client JAR. Reused original XML and logs after byte comparison of both actual inputs, server and probe. The client SHA-256 identifies the paired release only."
+  ]
 }

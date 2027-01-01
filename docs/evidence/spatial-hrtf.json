@@ -1,7 +1,7 @@
 {
-  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
-  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
-  "instance": "fcorehrtfacoustics",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
+  "instance": "r106hrtfacoustics",
   "source": "local synthetic pink noise via loopback HTTP",
   "device": "OpenAL Soft Wave File Writer",
   "sampleRate": 48000,
@@ -16,8 +16,8 @@
   "windows": {
     "outside": {
       "reference": [
-        20.272,
-        20.272
+        20.302,
+        20.302
       ],
       "moving": [
         0.0,
@@ -26,77 +26,77 @@
     },
     "near": {
       "reference": [
-        20.865,
-        20.865
+        20.83,
+        20.83
       ],
       "moving": [
-        20.899,
-        20.899
+        20.783,
+        20.783
       ],
-      "relativeRms": 1.002,
-      "signalLagMs": 8.4,
-      "correlation": 0.9715
+      "relativeRms": 0.998,
+      "signalLagMs": 56.0,
+      "correlation": 0.9754
     },
     "middle": {
       "reference": [
-        20.583,
-        20.583
+        20.748,
+        20.748
       ],
       "moving": [
-        12.25,
-        12.25
+        12.248,
+        12.248
       ],
-      "relativeRms": 0.595,
-      "signalLagMs": 8.3,
-      "correlation": 0.9487
+      "relativeRms": 0.59,
+      "signalLagMs": 13.4,
+      "correlation": 0.929
     },
     "far": {
       "reference": [
-        20.533,
-        20.533
+        20.138,
+        20.138
       ],
       "moving": [
-        3.084,
-        3.084
+        2.985,
+        2.985
       ],
-      "relativeRms": 0.15,
-      "signalLagMs": 8.3,
-      "correlation": 0.9371
+      "relativeRms": 0.148,
+      "signalLagMs": 56.0,
+      "correlation": 0.926
     },
     "left": {
       "reference": [
-        20.503,
-        20.503
+        20.168,
+        20.168
       ],
       "moving": [
-        27.195,
-        16.343
+        26.901,
+        15.783
       ]
     },
     "turned": {
       "reference": [
-        20.449,
-        20.449
+        20.545,
+        20.545
       ],
       "moving": [
-        16.237,
-        27.07
+        16.298,
+        27.249
       ]
     },
     "right": {
       "reference": [
-        20.972,
-        20.972
+        20.897,
+        20.897
       ],
       "moving": [
-        17.138,
-        27.302
+        17.295,
+        27.581
       ]
     },
     "muted": {
       "reference": [
-        20.087,
-        20.087
+        19.898,
+        19.898
       ],
       "moving": [
         0.0,
@@ -105,12 +105,12 @@
     },
     "unmuted": {
       "reference": [
-        20.078,
-        20.078
+        20.295,
+        20.295
       ],
       "moving": [
-        15.611,
-        26.884
+        16.032,
+        27.127
       ]
     },
     "ejected": {

@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.QualityAudioTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:27:01.556Z" time="1.74">
+<testsuite name="dev.limao.cloudvinyl.client.QualityAudioTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2027-01-01T05:30:13.815Z" time="1.495">
   <properties />
-  <testcase name="twentyFourBitFlacRetainsItsSourceSampleRate()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.117" />
-  <testcase name="losslessFlacUsesStreamInfoAndSharesTheRollingResponse()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.111" />
-  <testcase name="tailIndexReadsOnlyTheMissingMetadataOnce()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.394" />
-  <testcase name="twoEditionsShareOneReturnedRenditionAndReleaseTheLastReader()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.197" />
-  <testcase name="taggedMp3AndFlacAgreeAtTheStartAndAfterSparseSeeks()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.358" />
-  <testcase name="unsupportedProfileDoesNotPoisonAnotherEditionOrRetryItsBytes()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.217" />
-  <testcase name="fastStartAacUsesOneResponseForForwardAndBackwardSeeks()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.341" />
+  <testcase name="twentyFourBitFlacRetainsItsSourceSampleRate()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.104" />
+  <testcase name="losslessFlacUsesStreamInfoAndSharesTheRollingResponse()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.097" />
+  <testcase name="tailIndexReadsOnlyTheMissingMetadataOnce()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.279" />
+  <testcase name="twoEditionsShareOneReturnedRenditionAndReleaseTheLastReader()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.195" />
+  <testcase name="taggedMp3AndFlacAgreeAtTheStartAndAfterSparseSeeks()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.336" />
+  <testcase name="unsupportedProfileDoesNotPoisonAnotherEditionOrRetryItsBytes()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.204" />
+  <testcase name="fastStartAacUsesOneResponseForForwardAndBackwardSeeks()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.278" />
   <testcase name="mp3LeadRequiresAnActualFirstFrameAndAKnownEncoder()" classname="dev.limao.cloudvinyl.client.QualityAudioTest" time="0.001" />
   <system-out />
   <system-err />

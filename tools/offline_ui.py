@@ -1,6 +1,7 @@
 """Local only headless Chromium smoke tests for the packaged offline HTML."""
 import json,pathlib,socket,base64,tempfile,subprocess,time,urllib.request,urllib.error
 import argparse,shutil,os
+from acoustic_profiles import SECTIONS, PROFILES, expected
 base=pathlib.Path(__file__).resolve().parents[1]
 root=base/'.work/offline-ui'
 browser=os.environ.get('CV_CHROMIUM') or shutil.which('chromium') or shutil.which('google-chrome')
@@ -151,10 +152,18 @@ def test(mode,profile,local_page=None):
         elif mode=='demo':
             assert run("""return document.querySelector('a[href="隔墙试听.html"]')!==null""")
             assert run('return rows.length===55 && choices.children.length===10 && paths.children.length===8 && rows[selected].key==="hallFull"')
+            def playing(key,timeout=2):
+                # Starting a fresh browser's first output device and loading
+                # the next WAV are asynchronous. Observe actual playhead progress.
+                deadline=time.monotonic()+timeout
+                while True:
+                    state=run('return [rows[selected].key,audio.paused,audio.duration,audio.currentTime,audio.error?.code||0]')
+                    if state[:3]==[key,False,3] and state[3]>0 and not state[4]:return
+                    assert not state[4] and time.monotonic()<deadline,(key,state)
+                    time.sleep(.04)
             click('#compare')
-            assert run('return !audio.paused && rows[selected].key==="hallOldFull" && audio.currentTime>0')
-            time.sleep(3.12)
-            assert run('return !audio.paused && rows[selected].key==="hallFull" && audio.currentTime>0')
+            playing('hallOldFull')
+            playing('hallFull',5)
             click('#stop');assert run('return audio.paused && next===null')
             click('#normal');click('#old')
             assert run('return rows[selected].key==="hallOld"&&!audio.paused')
@@ -168,8 +177,6 @@ def test(mode,profile,local_page=None):
             def fastend():
                 run('audio.currentTime=2.84')
                 time.sleep(.45)
-            def playing(key):
-                assert run('return !audio.paused && rows[selected].key===arguments[0] && audio.duration===3 && audio.currentTime>0',key),key
             click('.options button:first-child')
             click('#compare');playing('outsideOld');fastend();playing('outside')
             assert run('return el("strength").hidden')
@@ -234,7 +241,8 @@ def test(mode,profile,local_page=None):
                 !!document.querySelector('#tests a[href="#release"]')''')
             photos=['screenshots/'+name+'.png' for name in
                     ('retry-jade','workbench-spotlight','workbench-unsealer','jei-spotlightRecipe','jei-unsealerRecipe')]
-            photos+=['gui/'+name+'.png' for name in ('library','settings','acoustics','stage')]
+            photos+=['gui/'+name+'.png' for name in ('library','settings','acoustics','stage',
+                    'edges','returns','reverb','compact-edges','overhang','eight-turns','tuned-hall')]
             for path in photos:
                 click(f'main a[href="{path}"]')
                 assert run('''const frame=document.querySelector("dialog img");
@@ -264,9 +272,15 @@ def test(mode,profile,local_page=None):
             assert run('return [...document.links].filter(a=>a.hash && a.href.split("#")[0]===location.href.split("#")[0]).every(a=>document.getElementById(a.hash.slice(1)))')
             assert run('''const section=document.querySelector('#acoustics-help');
                 const tables=[...section.parentNode.querySelectorAll('table')].filter(t=>section.compareDocumentPosition(t)&4);
-                return tables[0].tBodies[0].rows.length===5 && tables[1].tBodies[0].rows.length===8 &&
-                       [...tables[0].querySelectorAll('code')].map(c=>c.textContent).join(' ')==='ECO LOW MEDIUM HIGH ULTRA' &&
-                       !!document.querySelector('#start a[href="#acoustics-help"]')''')
+                const profiles=[...tables[0].tBodies[0].rows].map(r=>[r.querySelector('code').textContent,
+                    ...[...r.cells].slice(2).map(c=>parseInt(c.textContent))]);
+                const groups=tables.slice(1,5).map(t=>[...t.tBodies[0].rows].map(r=>
+                    [r.cells[1].querySelector('code').textContent,parseInt(r.cells[2].textContent)]));
+                return JSON.stringify(profiles)===JSON.stringify(arguments[0]) &&
+                       JSON.stringify(groups)===JSON.stringify(arguments[1]) &&
+                       !!document.querySelector('#start a[href="#acoustics-help"]')''',
+                       [[name,*values] for name,values in PROFILES.items()],
+                       [[[name,expected('MEDIUM')[name]] for name in section] for section in SECTIONS.values()])
             click('figure a')
             assert run('return document.querySelector("dialog").open')
             click('dialog [data-next]')

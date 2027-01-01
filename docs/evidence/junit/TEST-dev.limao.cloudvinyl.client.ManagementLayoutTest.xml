@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.ManagementLayoutTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:26:59.410Z" time="0.021">
+<testsuite name="dev.limao.cloudvinyl.client.ManagementLayoutTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2027-01-01T05:30:12.110Z" time="0.019">
   <properties />
   <testcase name="fullHdAtThreeTimesScaleLeavesRoomAroundBothFormsAndFitsFiveSongs()" classname="dev.limao.cloudvinyl.client.ManagementLayoutTest" time="0.001" />
-  <testcase name="localPlayerStaysBetweenMetadataAndPublication()" classname="dev.limao.cloudvinyl.client.ManagementLayoutTest" time="0.001" />
-  <testcase name="serverFormFitsAllSevenFieldsAndFullLengthIds()" classname="dev.limao.cloudvinyl.client.ManagementLayoutTest" time="0.019" />
+  <testcase name="localPlayerStaysBetweenMetadataAndPublication()" classname="dev.limao.cloudvinyl.client.ManagementLayoutTest" time="0.0" />
+  <testcase name="serverFormFitsAllSevenFieldsAndFullLengthIds()" classname="dev.limao.cloudvinyl.client.ManagementLayoutTest" time="0.018" />
   <system-out />
   <system-err />
 </testsuite>

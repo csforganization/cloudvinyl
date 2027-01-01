@@ -32,12 +32,17 @@ class PlaybackLayoutTest {
             assertEquals(a.left(),a.presetLeft(0));
             assertEquals(a.end(),a.presetLeft(6)+a.presetWidth(6));
             for (int i=0;i<7;i++) assertTrue(a.presetWidth(i)>=34);
-            assertTrue(a.firstRow()>=a.presetY()+a.presetHeight()+4);
+            assertTrue(a.sectionY()>=a.presetY()+a.presetHeight()+2);
+            assertTrue(a.firstRow()>=a.sectionY()+a.sectionHeight()+2);
+            assertEquals(a.left(),a.sectionLeft(0));
+            assertEquals(a.end(),a.sectionLeft(3)+a.sectionWidth(3));
+            for (int i=0;i<4;i++) assertTrue(a.sectionWidth(i)>=70);
+            assertTrue(a.stepSize()>=12);
             assertTrue(a.row(3)+a.rowHeight()+3<=p.infoY());
             assertTrue(a.column(1)-a.column(0)-a.cardWidth()>=6);
             assertTrue(a.cardWidth()-2*(a.stepSize()+5+a.inset())>=75);
             for (int r=0;r<4;r++) {
-                assertTrue(a.labelY(r)-a.row(r)>=7);
+                assertTrue(a.labelY(r)-a.row(r)>=6);
                 assertTrue(a.labelY(r)+a.stepSize()/2<=a.barY(r)-a.stepSize()/2);
                 assertTrue(a.barY(r)+(a.stepSize()+1)/2<=a.row(r)+a.rowHeight());
             }

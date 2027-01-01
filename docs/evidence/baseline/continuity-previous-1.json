@@ -1,0 +1,490 @@
+{
+  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
+  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
+  "method": "A mono 48 kHz FLAC of seeded white noise through one collector jukebox, 32 blocks above the player and separated by a 21-block wide 5.5-block roof. Two 100-tick pulses at 10 TPS. Independent FFT cross-correlation searches the entire original mono signal for each 200 ms window in stereo OpenAL output (channel average). Each source offset subtracts the number of frames elapsed in the captured output. Constant offsets indicate uninterrupted output. A negative change indicates a replay. No mixer cursor is used in this calculation.",
+  "rateHz": 48000,
+  "seed": 180072,
+  "directional": false,
+  "signalSha256": "6ffe695559866ff01db8a22701f95c7305d7fe252a7e88edc5fea88b4b121de7",
+  "settings": {
+    "wallMetres": 5.5,
+    "route": "TRANSMITTED",
+    "physical": 30.880000114440918,
+    "extraMs": 0.0,
+    "directGain": 0.010308656,
+    "backend": "AVX2"
+  },
+  "serverOffsetsMs": [
+    2800,
+    7800,
+    12800
+  ],
+  "cursorSwitches": 2,
+  "stereoCaptureSha256": "22114279194dea4fad6a2f4f78ff1466a9781302b04cd7958b09a9928b79011e",
+  "waveform": {
+    "framesPerWindow": 9600,
+    "windows": 101,
+    "durationMs": 20200,
+    "minCorrelation": 0.12152,
+    "sourceOffsetsFrames": [
+      205847,
+      205845,
+      205846,
+      205845,
+      205846,
+      205847,
+      205845,
+      205846,
+      205846,
+      205845,
+      205846,
+      205846,
+      205846,
+      205846,
+      205846,
+      205846,
+      205845,
+      205846,
+      205845,
+      205845,
+      205846,
+      205846,
+      205845,
+      205846,
+      205846,
+      205846,
+      205846,
+      205846,
+      205847,
+      205846,
+      205846,
+      205846,
+      205846,
+      205846,
+      205846,
+      205846,
+      205846,
+      15159,
+      15157,
+      15157,
+      15158,
+      15158,
+      15157,
+      15158,
+      15158,
+      15158,
+      15158,
+      15158,
+      15158,
+      15158,
+      15158,
+      15159,
+      15158,
+      15158,
+      15158,
+      15158,
+      15158,
+      15159,
+      15158,
+      15158,
+      15158,
+      15158,
+      15157,
+      15157,
+      15158,
+      15158,
+      15157,
+      15158,
+      15158,
+      15157,
+      15158,
+      15158,
+      15157,
+      15158,
+      15157,
+      15158,
+      15157,
+      15158,
+      15158,
+      15158,
+      15158,
+      15158,
+      15158,
+      15158,
+      15158,
+      15157,
+      15158,
+      15158,
+      -225179,
+      -225178,
+      -225178,
+      -225179,
+      -225178,
+      -225178,
+      -225179,
+      -225178,
+      -225178,
+      -225179,
+      -225178,
+      -225179,
+      -225178
+    ],
+    "scores": [
+      0.22448,
+      0.21765,
+      0.22624,
+      0.22022,
+      0.21119,
+      0.2154,
+      0.2084,
+      0.22861,
+      0.22113,
+      0.22679,
+      0.22128,
+      0.21968,
+      0.21546,
+      0.22236,
+      0.22294,
+      0.21369,
+      0.22452,
+      0.22484,
+      0.21979,
+      0.22738,
+      0.21601,
+      0.22321,
+      0.21966,
+      0.22306,
+      0.21229,
+      0.22386,
+      0.21838,
+      0.2166,
+      0.21642,
+      0.21376,
+      0.22035,
+      0.21543,
+      0.22803,
+      0.21761,
+      0.22171,
+      0.21402,
+      0.21793,
+      0.1352,
+      0.2189,
+      0.22979,
+      0.21396,
+      0.225,
+      0.22142,
+      0.21671,
+      0.21363,
+      0.22608,
+      0.21803,
+      0.21646,
+      0.21629,
+      0.21078,
+      0.21914,
+      0.21787,
+      0.22713,
+      0.21919,
+      0.22274,
+      0.21452,
+      0.2148,
+      0.21815,
+      0.22623,
+      0.22764,
+      0.22713,
+      0.22034,
+      0.2186,
+      0.22027,
+      0.21774,
+      0.21019,
+      0.23132,
+      0.22599,
+      0.21834,
+      0.21739,
+      0.22206,
+      0.22506,
+      0.22073,
+      0.2257,
+      0.23134,
+      0.22443,
+      0.2217,
+      0.22123,
+      0.2249,
+      0.22187,
+      0.21786,
+      0.22651,
+      0.22159,
+      0.22489,
+      0.21742,
+      0.23217,
+      0.22773,
+      0.12152,
+      0.2211,
+      0.21656,
+      0.21173,
+      0.232,
+      0.22426,
+      0.21877,
+      0.21642,
+      0.22124,
+      0.22607,
+      0.21912,
+      0.22629,
+      0.23155,
+      0.22547
+    ],
+    "changes": [
+      {
+        "atMs": 200,
+        "deltaFrames": -2,
+        "deltaMs": -0.042
+      },
+      {
+        "atMs": 400,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 600,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 800,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 1000,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 1200,
+        "deltaFrames": -2,
+        "deltaMs": -0.042
+      },
+      {
+        "atMs": 1400,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 1800,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 2000,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 3200,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 3400,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 3600,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 4000,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 4400,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 4600,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 5600,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 5800,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 7400,
+        "deltaFrames": -190687,
+        "deltaMs": -3972.646
+      },
+      {
+        "atMs": 7600,
+        "deltaFrames": -2,
+        "deltaMs": -0.042
+      },
+      {
+        "atMs": 8000,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 8400,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 8600,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 10200,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 10400,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 11400,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 11600,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 12400,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 12800,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 13200,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 13400,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 13800,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 14000,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 14400,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 14600,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 14800,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 15000,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 15200,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 15400,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 17000,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 17200,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 17600,
+        "deltaFrames": -240337,
+        "deltaMs": -5007.021
+      },
+      {
+        "atMs": 17800,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 18200,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 18400,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 18800,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 19000,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 19400,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 19600,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      },
+      {
+        "atMs": 19800,
+        "deltaFrames": -1,
+        "deltaMs": -0.021
+      },
+      {
+        "atMs": 20000,
+        "deltaFrames": 1,
+        "deltaMs": 0.021
+      }
+    ]
+  },
+  "result": "baseline"
+}

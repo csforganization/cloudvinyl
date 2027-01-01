@@ -1,209 +1,207 @@
-[fcoreretryear]
-[23:58:06] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=22560992
-[23:58:06] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=22561017
-[23:58:06] [/INFO]: CV_TEST HTTP /signal/900001 503 id=900001 at=22561079
-[23:58:06] [Render thread/WARN]: 唱片 #900001 · MP3 · 64 kbps · 音源暂不可用 (503) · 31 台 · 第 1 次失败 · 1 秒后重试
-[23:58:06] [Render thread/INFO]: CV_TEST mix tracked=31 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=31 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
-[23:58:07] [Render thread/INFO]: CV_TEST mix tracked=32 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=32 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
-[23:58:07] [Render thread/INFO]: CV_TEST mix tracked=32 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=32 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
-[23:58:07] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=22562124
-[23:58:07] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=22562173
-[23:58:07] [Render thread/INFO]: CV_TEST mix tracked=32 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
-[23:58:08] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
-[23:58:11] [Sound engine/INFO]: CV_TEST empty native voice 170802601
-[23:58:12] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
-[23:58:14] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[23:58:14] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=22568654
-[23:58:14] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 503 id=900002 at=22568656
-[23:58:14] [Render thread/WARN]: 唱片 #900002 · 获取音源 · IllegalStateException · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:58:14] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]
-[23:58:14] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]
-[23:58:15] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]
-[23:58:15] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=22569768
-[23:58:15] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=22569831
-[23:58:15] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900002=7} device=Sounds: 0/247 + 7/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]
-[23:58:16] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[23:58:17] [/INFO]: CV_TEST HTTP /api/v3/song/detail 503 id=900003 at=22571424
-[23:58:17] [Render thread/WARN]: 唱片 #900003 · 获取音源 · IllegalStateException · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:58:17] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]
-[23:58:17] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]
-[23:58:17] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]
-[23:58:18] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=22572490
-[23:58:18] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=22572491
-[23:58:18] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=22572538
-[23:58:18] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900003=7} device=Sounds: 0/247 + 7/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]
-[23:58:19] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[23:58:19] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[47, 48, 49, 50, 51, 52, 53]
-[23:58:19] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900004 at=22574258
-[23:58:19] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900004 at=22574260
-[23:58:19] [/INFO]: CV_TEST HTTP /signal/900004 200 id=900004 at=22574320
-[23:58:20] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900004=7} device=Sounds: 0/247 + 7/8 other=[] serials=[47, 48, 49, 50, 51, 52, 53]
-[23:58:23] [Render thread/WARN]: 唱片 #900004 · MP3 · 64 kbps · 音源提前中断 · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:58:24] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900004 at=22579342
-[23:58:24] [/INFO]: CV_TEST HTTP /signal/900004 200 id=900004 at=22579347
-[23:58:24] [/INFO]: CV_TEST resume id=900004 start=32768
-[23:58:25] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900004=7} device=Sounds: 0/247 + 7/8 other=[] serials=[47, 48, 49, 50, 51, 52, 53]
-[23:58:26] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[23:58:26] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900008 at=22580910
-[23:58:26] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900008 at=22580912
-[23:58:26] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[54, 55, 56, 57, 58, 59, 60]
-[23:58:26] [/INFO]: CV_TEST HTTP /signal/900008 200 id=900008 at=22580962
-[23:58:27] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900008=7} device=Sounds: 0/247 + 7/8 other=[] serials=[54, 55, 56, 57, 58, 59, 60]
-[23:58:33] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900008 at=22588302
-[23:58:33] [/INFO]: CV_TEST HTTP /signal/900008 200 id=900008 at=22588307
-[23:58:33] [/INFO]: CV_TEST resume id=900008 start=114688
-[23:58:39] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900008=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[54, 55, 56, 57, 58, 59, 60]
-[23:58:41] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:58:41] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900026 at=22595836
-[23:58:41] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900026 at=22595841
-[23:58:41] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 503 id=900026 at=22595846
-[23:58:41] [Render thread/WARN]: 唱片 #900026 · 获取音源 · IllegalStateException · 3 台 · 第 1 次失败 · 1 秒后重试
-[23:58:41] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=3 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[61, 62, 63, 64, 65, 66, 67]
-[23:58:41] [/INFO]: CV_TEST HTTP /signal/900026/low.m4a 200 id=900026 at=22595942
-[23:58:41] [Render thread/INFO]: CV_TEST mix tracked=7 ready=4 channels=4 feeds=1 windows=1 pool=1 failed=3 counts={900026=4} device=Sounds: 0/247 + 5/8 other=[minecraft:music.game] serials=[61, 62, 63, 64, 65, 66, 67]
-[23:58:42] [Render thread/INFO]: CV_TEST mix tracked=7 ready=4 channels=4 feeds=1 windows=1 pool=1 failed=3 counts={900026=4} device=Sounds: 0/247 + 5/8 other=[minecraft:music.game] serials=[61, 62, 63, 64, 65, 66, 67]
-[23:58:42] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900026 at=22596961
-[23:58:42] [/INFO]: CV_TEST HTTP /signal/900026/high.mp3 200 id=900026 at=22597046
-[23:58:42] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=2 windows=2 pool=1 failed=0 counts={900026=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[61, 62, 63, 64, 65, 66, 67]
-[23:58:44] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:58:44] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]
-[23:58:44] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900027 at=22599047
-[23:58:44] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900027 at=22599054
-[23:58:44] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900027 at=22599059
-[23:58:44] [/INFO]: CV_TEST HTTP /signal/900027/middle.mp3 503 id=900027 at=22599143
-[23:58:44] [Render thread/WARN]: 唱片 #900027 · MP3 · 128 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:58:45] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]
-[23:58:45] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]
-[23:58:45] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]
-[23:58:45] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900027 at=22600291
-[23:58:45] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900027 at=22600293
-[23:58:46] [/INFO]: CV_TEST HTTP /signal/900027/middle.mp3 200 id=900027 at=22600408
-[23:58:46] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900027=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]
-[23:58:47] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:58:48] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900011 at=22602543
-[23:58:48] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900011 at=22602545
-[23:58:48] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 11 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@566fa7d2
-[23:58:48] [/INFO]: CV_TEST HTTP /signal/900011 503 id=900011 at=22602629
-[23:58:48] [Render thread/WARN]: 唱片 #900011 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:58:48] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 11 · 云胶唱片.  音源暂不可用 (503) · 1 秒后自动重试.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@5f5ecc06
-[23:58:49] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900011 at=22603772
-[23:58:49] [/INFO]: CV_TEST HTTP /signal/900011 503 id=900011 at=22603831
-[23:58:49] [Render thread/WARN]: 唱片 #900011 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 2 次失败 · 2 秒后重试
-[23:58:50] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:01 / 02:00.  听音测试 11 · 云胶唱片.  音源暂不可用 (503) · 2 秒后自动重试.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@70c04ba3
-[23:58:50] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:58:53] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:58:53] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:53] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900012 at=22608083
-[23:58:53] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900012 at=22608088
-[23:58:53] [/INFO]: CV_TEST HTTP /signal/900012 503 id=900012 at=22608200
-[23:58:53] [Render thread/WARN]: 唱片 #900012 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:58:54] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:54] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:54] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:55] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900012 at=22609367
-[23:58:55] [/INFO]: CV_TEST HTTP /signal/900012 503 id=900012 at=22609440
-[23:58:55] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:55] [Render thread/WARN]: 唱片 #900012 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 2 次失败 · 2 秒后重试
-[23:58:55] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:55] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:56] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:56] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:57] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:58:57] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900012 at=22611626
-[23:58:57] [/INFO]: CV_TEST HTTP /signal/900012 200 id=900012 at=22611706
-[23:58:57] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900012=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:59:00] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900012=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
-[23:59:01] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:01] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:01] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900023 at=22616189
-[23:59:01] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900023 at=22616195
-[23:59:01] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@795dfc40
-[23:59:01] [/INFO]: CV_TEST HTTP /signal/900023 200 id=900023 at=22616324
-[23:59:02] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@3a1d407
-[23:59:02] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@104f8a2e
-[23:59:03] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:01 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@1d1f5ba2
-[23:59:03] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:01 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@4cf88d
-[23:59:04] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:02 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@739157a5
-[23:59:04] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:02 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@2bee0998
-[23:59:04] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:02 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@5f343b99
-[23:59:05] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:03 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@72d07121
-[23:59:05] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:03 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@5d3ccbc3
-[23:59:06] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:04 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@5875a91f
-[23:59:06] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:04 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@4efeb5a
-[23:59:07] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:05 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@66947db6
-[23:59:07] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:05 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@1e8510f5
-[23:59:07] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:05 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@4e176cf1
-[23:59:08] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:06 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@187d1087
-[23:59:08] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:06 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@52d0de0d
-[23:59:09] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:07 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@794f5158
-[23:59:09] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:07 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@6adf33f3
-[23:59:10] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:08 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@29be9874
-[23:59:10] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:08 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@278c9411
-[23:59:10] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:08 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@7d47e85d
-[23:59:11] [Render thread/WARN]: 唱片 #900023 · MP3 · 64 kbps · SocketTimeoutException · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:59:11] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:09 / 02:00.  听音测试 23 · 云胶唱片.  连接超时 · 1 秒后自动重试.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@277ce75e
-[23:59:11] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
-[23:59:12] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
-[23:59:12] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900023 at=22626478
-[23:59:12] [/INFO]: CV_TEST HTTP /signal/900023 200 id=900023 at=22626607
-[23:59:12] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
-[23:59:12] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
-[23:59:13] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
-[23:59:13] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
-[23:59:14] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
-[23:59:14] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900023=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
-[23:59:15] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:16] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[96]
-[23:59:16] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900005 at=22630636
-[23:59:16] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=22630640
-[23:59:16] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005 at=22630731
-[23:59:16] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900005=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[96]
-[23:59:16] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:17] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=22631576
-[23:59:17] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[97]
-[23:59:17] [/INFO]: CV_TEST HTTP /signal/900005 503 id=900005 at=22631710
-[23:59:17] [Render thread/WARN]: 唱片 #900005 · MP3 · 64 kbps · 音源暂不可用 (503) · 1 台 · 第 1 次失败 · 1 秒后重试
-[23:59:17] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=1 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[97]
-[23:59:19] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=22634059
-[23:59:19] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005 at=22634225
-[23:59:19] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[97]
-[23:59:20] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900005=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[97]
-[23:59:21] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:21] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=22636246
-[23:59:22] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[98, 99, 100, 101, 102, 103, 104]
-[23:59:22] [/INFO]: CV_TEST HTTP /signal/900005 503 id=900005 at=22636398
-[23:59:22] [Render thread/WARN]: 唱片 #900005 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:59:22] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[98, 99, 100, 101, 102, 103, 104]
-[23:59:22] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:24] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[98, 102, 103, 104, 105, 106, 107]
-[23:59:24] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=22638979
-[23:59:24] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005 at=22639111
-[23:59:25] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900005=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[98, 102, 103, 104, 105, 106, 107]
-[23:59:26] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:26] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[108, 109, 110, 111, 112, 113, 114]
-[23:59:26] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900009 at=22641223
-[23:59:26] [Render thread/WARN]: 唱片 #900009 · 获取音源 · Denied · 7 台 · 第 1 次失败 · 停止重试
-[23:59:27] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[108, 109, 110, 111, 112, 113, 114]
-[23:59:29] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:29] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900030 at=22643798
-[23:59:29] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[115, 116, 117, 118, 119, 120, 121]
-[23:59:29] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900030 at=22643802
-[23:59:29] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900030 at=22643804
-[23:59:29] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900030 at=22643810
-[23:59:29] [Render thread/WARN]: 唱片 #900030 · 获取音源 · Incompatible · 7 台 · 第 1 次失败 · 停止重试
-[23:59:29] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[115, 116, 117, 118, 119, 120, 121]
-[23:59:31] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:32] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[122, 123, 124, 125, 126, 127, 128]
-[23:59:32] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900006 at=22646474
-[23:59:32] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900006 at=22646477
-[23:59:32] [/INFO]: CV_TEST HTTP /signal/900006 503 id=900006 at=22646625
-[23:59:32] [Render thread/WARN]: 唱片 #900006 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:59:32] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[122, 123, 124, 125, 126, 127, 128]
-[23:59:33] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:34] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
-[23:59:35] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[129, 130, 131, 132, 133, 134, 135]
-[23:59:35] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900007 at=22649630
-[23:59:35] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900007 at=22649641
-[23:59:35] [/INFO]: CV_TEST HTTP /signal/900007 503 id=900007 at=22649796
-[23:59:35] [Render thread/WARN]: 唱片 #900007 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
-[23:59:35] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[129, 130, 131, 132, 133, 134, 135]
+[r106retryear]
+[13:55:23] [Render thread/INFO]: CV_TEST mix tracked=31 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+[13:55:23] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=11186127
+[13:55:24] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=11186203
+[13:55:24] [/INFO]: CV_TEST HTTP /signal/900001 503 id=900001 at=11186522
+[13:55:24] [Render thread/INFO]: CV_TEST mix tracked=31 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+[13:55:24] [Render thread/WARN]: 唱片 #900001 · MP3 · 64 kbps · 音源暂不可用 (503) · 31 台 · 第 1 次失败 · 1 秒后重试
+[13:55:24] [Render thread/INFO]: CV_TEST mix tracked=31 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=31 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+[13:55:25] [Render thread/INFO]: CV_TEST mix tracked=32 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=32 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+[13:55:25] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=11187746
+[13:55:25] [Render thread/INFO]: CV_TEST mix tracked=32 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+[13:55:25] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=11187908
+[13:55:25] [Render thread/INFO]: CV_TEST mix tracked=32 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+[13:55:26] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+[13:55:30] [Sound engine/INFO]: CV_TEST empty native voice 587141075
+[13:55:31] [Render thread/INFO]: CV_TEST mix tracked=32 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900001=7} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+[13:55:32] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[13:55:33] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[13:55:33] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=11195823
+[13:55:33] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 503 id=900002 at=11195842
+[13:55:33] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]
+[13:55:34] [Render thread/WARN]: 唱片 #900002 · 获取音源 · IllegalStateException · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:55:34] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]
+[13:55:34] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]
+[13:55:35] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=11197422
+[13:55:35] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]
+[13:55:35] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=11197597
+[13:55:35] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900002=7} device=Sounds: 0/247 + 7/8 other=[] serials=[33, 34, 35, 36, 37, 38, 39]
+[13:55:37] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[13:55:37] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]
+[13:55:37] [/INFO]: CV_TEST HTTP /api/v3/song/detail 503 id=900003 at=11199878
+[13:55:37] [Render thread/WARN]: 唱片 #900003 · 获取音源 · IllegalStateException · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:55:38] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]
+[13:55:38] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]
+[13:55:38] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=11201024
+[13:55:38] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=11201032
+[13:55:39] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]
+[13:55:39] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=11201224
+[13:55:39] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900003=7} device=Sounds: 0/247 + 7/8 other=[] serials=[40, 41, 42, 43, 44, 45, 46]
+[13:55:40] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[13:55:41] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900004 at=11203280
+[13:55:41] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900004 at=11203299
+[13:55:41] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[47, 48, 49, 50, 51, 52, 53]
+[13:55:41] [/INFO]: CV_TEST HTTP /signal/900004 200 id=900004 at=11203399
+[13:55:41] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900004=7} device=Sounds: 0/247 + 7/8 other=[] serials=[47, 48, 49, 50, 51, 52, 53]
+[13:55:44] [Render thread/WARN]: 唱片 #900004 · MP3 · 64 kbps · 音源提前中断 · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:55:45] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900004 at=11208148
+[13:55:45] [/INFO]: CV_TEST HTTP /signal/900004 200 id=900004 at=11208154
+[13:55:45] [/INFO]: CV_TEST resume id=900004 start=32768
+[13:55:46] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900004=7} device=Sounds: 0/247 + 7/8 other=[] serials=[47, 48, 49, 50, 51, 52, 53]
+[13:55:47] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[13:55:47] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[54, 55, 56, 57, 58, 59, 60]
+[13:55:47] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900008 at=11209921
+[13:55:47] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900008 at=11209923
+[13:55:47] [/INFO]: CV_TEST HTTP /signal/900008 200 id=900008 at=11210046
+[13:55:48] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900008=7} device=Sounds: 0/247 + 7/8 other=[] serials=[54, 55, 56, 57, 58, 59, 60]
+[13:55:54] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900008 at=11217015
+[13:55:54] [/INFO]: CV_TEST HTTP /signal/900008 200 id=900008 at=11217031
+[13:55:54] [/INFO]: CV_TEST resume id=900008 start=114688
+[13:56:00] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900008=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[54, 55, 56, 57, 58, 59, 60]
+[13:56:02] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:02] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900026 at=11224568
+[13:56:02] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 503 id=900026 at=11224573
+[13:56:02] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900026 at=11224574
+[13:56:02] [Render thread/WARN]: 唱片 #900026 · 获取音源 · IllegalStateException · 3 台 · 第 1 次失败 · 1 秒后重试
+[13:56:02] [/INFO]: CV_TEST HTTP /signal/900026/low.m4a 200 id=900026 at=11224661
+[13:56:02] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=3 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[61, 62, 63, 64, 65, 66, 67]
+[13:56:02] [Render thread/INFO]: CV_TEST mix tracked=7 ready=4 channels=4 feeds=1 windows=1 pool=1 failed=3 counts={900026=4} device=Sounds: 0/247 + 5/8 other=[minecraft:music.game] serials=[61, 62, 63, 64, 65, 66, 67]
+[13:56:03] [Render thread/INFO]: CV_TEST mix tracked=7 ready=4 channels=4 feeds=1 windows=1 pool=1 failed=3 counts={900026=4} device=Sounds: 0/247 + 5/8 other=[minecraft:music.game] serials=[61, 62, 63, 64, 65, 66, 67]
+[13:56:03] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900026 at=11225701
+[13:56:03] [/INFO]: CV_TEST HTTP /signal/900026/high.mp3 200 id=900026 at=11225789
+[13:56:03] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=2 windows=2 pool=1 failed=0 counts={900026=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[61, 62, 63, 64, 65, 66, 67]
+[13:56:05] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:05] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900027 at=11227591
+[13:56:05] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900027 at=11227594
+[13:56:05] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900027 at=11227594
+[13:56:05] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]
+[13:56:05] [/INFO]: CV_TEST HTTP /signal/900027/middle.mp3 503 id=900027 at=11227668
+[13:56:05] [Render thread/WARN]: 唱片 #900027 · MP3 · 128 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:56:05] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]
+[13:56:06] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]
+[13:56:06] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900027 at=11228785
+[13:56:06] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900027 at=11228784
+[13:56:06] [/INFO]: CV_TEST HTTP /signal/900027/middle.mp3 200 id=900027 at=11228851
+[13:56:06] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900027=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[68, 69, 70, 71, 72, 73, 74]
+[13:56:08] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:08] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900011 at=11230716
+[13:56:08] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900011 at=11230718
+[13:56:08] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 11 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@3418b8
+[13:56:08] [/INFO]: CV_TEST HTTP /signal/900011 503 id=900011 at=11230790
+[13:56:08] [Render thread/WARN]: 唱片 #900011 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:56:09] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 11 · 云胶唱片.  音源暂不可用 (503) · 1 秒后自动重试.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@1ae478f8
+[13:56:09] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900011 at=11231976
+[13:56:09] [/INFO]: CV_TEST HTTP /signal/900011 503 id=900011 at=11232054
+[13:56:09] [Render thread/WARN]: 唱片 #900011 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 2 次失败 · 2 秒后重试
+[13:56:10] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:01 / 02:00.  听音测试 11 · 云胶唱片.  音源暂不可用 (503) · 2 秒后自动重试.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@2c54e462
+[13:56:11] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:14] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:14] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:14] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900012 at=11236539
+[13:56:14] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900012 at=11236541
+[13:56:14] [/INFO]: CV_TEST HTTP /signal/900012 503 id=900012 at=11236616
+[13:56:14] [Render thread/WARN]: 唱片 #900012 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:56:14] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:14] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:15] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:15] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900012 at=11237777
+[13:56:15] [/INFO]: CV_TEST HTTP /signal/900012 503 id=900012 at=11237862
+[13:56:15] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:15] [Render thread/WARN]: 唱片 #900012 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 2 次失败 · 2 秒后重试
+[13:56:16] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:16] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:17] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:17] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:17] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:17] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900012 at=11240020
+[13:56:17] [/INFO]: CV_TEST HTTP /signal/900012 200 id=900012 at=11240085
+[13:56:18] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900012=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:21] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900012=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[82, 83, 84, 85, 86, 87, 88]
+[13:56:22] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:22] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:22] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900023 at=11244842
+[13:56:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900023 at=11244849
+[13:56:22] [/INFO]: CV_TEST HTTP /signal/900023 200 id=900023 at=11244937
+[13:56:23] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@1993375d
+[13:56:23] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:00 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@35b95b08
+[13:56:23] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:01 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@6666ddac
+[13:56:24] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:01 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@54a0bfaa
+[13:56:24] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:02 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@6d5ac5fa
+[13:56:25] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:02 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@1b110eff
+[13:56:25] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:02 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@53b9966d
+[13:56:25] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:03 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@21f7c010
+[13:56:26] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:03 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@67d84435
+[13:56:26] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:04 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@271b41ce
+[13:56:27] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:04 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@44d6fe67
+[13:56:27] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:05 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@66cf4507
+[13:56:28] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:05 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@196f5dbd
+[13:56:28] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:05 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@32460e56
+[13:56:29] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:06 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@4ed7584d
+[13:56:29] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:06 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@3cc50e88
+[13:56:30] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:07 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@332454b6
+[13:56:30] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:07 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@299e8d9d
+[13:56:30] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:08 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@28790b7a
+[13:56:31] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:08 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@2f8ed037
+[13:56:31] [Render thread/WARN]: 唱片 #900023 · MP3 · 64 kbps · SocketTimeoutException · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:56:31] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:09 / 02:00.  听音测试 23 · 云胶唱片.  正在缓冲.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@4c69695b
+[13:56:32] [Render thread/INFO]: CV_TEST jade box=0 text=唱片机.  同步频道 · 00000000 · 主控.  典藏版   00:09 / 02:00.  听音测试 23 · 云胶唱片.  连接超时 · 1 秒后自动重试.   Minecraft.  hit=net.minecraft.world.phys.BlockHitResult@68b34dc0
+[13:56:32] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
+[13:56:32] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
+[13:56:32] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900023 at=11255100
+[13:56:33] [/INFO]: CV_TEST HTTP /signal/900023 200 id=900023 at=11255211
+[13:56:33] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
+[13:56:33] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
+[13:56:34] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
+[13:56:34] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
+[13:56:35] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900023=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[89, 90, 91, 92, 93, 94, 95]
+[13:56:36] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:36] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[96]
+[13:56:36] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900005 at=11259002
+[13:56:36] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=11259013
+[13:56:37] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[96]
+[13:56:37] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005 at=11259430
+[13:56:37] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900005=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[96]
+[13:56:38] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:38] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=11260454
+[13:56:38] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[97]
+[13:56:38] [/INFO]: CV_TEST HTTP /signal/900005 503 id=900005 at=11260522
+[13:56:38] [Render thread/WARN]: 唱片 #900005 · MP3 · 64 kbps · 音源暂不可用 (503) · 1 台 · 第 1 次失败 · 1 秒后重试
+[13:56:38] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=1 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[97]
+[13:56:40] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=11262695
+[13:56:40] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005 at=11262767
+[13:56:40] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900005=1} device=Sounds: 0/247 + 2/8 other=[minecraft:music.game] serials=[97]
+[13:56:41] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:42] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=11264435
+[13:56:42] [/INFO]: CV_TEST HTTP /signal/900005 503 id=900005 at=11264516
+[13:56:42] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[98, 99, 100, 101, 102, 103, 104]
+[13:56:42] [Render thread/WARN]: 唱片 #900005 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:56:42] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[98, 99, 100, 101, 102, 103, 104]
+[13:56:43] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:44] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900005 at=11266887
+[13:56:44] [/INFO]: CV_TEST HTTP /signal/900005 200 id=900005 at=11266974
+[13:56:44] [Render thread/INFO]: CV_TEST mix tracked=7 ready=7 channels=7 feeds=1 windows=1 pool=1 failed=0 counts={900005=7} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[98, 102, 103, 104, 105, 106, 107]
+[13:56:46] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:46] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900009 at=11268561
+[13:56:46] [Render thread/WARN]: 唱片 #900009 · 获取音源 · Denied · 7 台 · 第 1 次失败 · 停止重试
+[13:56:46] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[108, 109, 110, 111, 112, 113, 114]
+[13:56:48] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:48] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900030 at=11270728
+[13:56:48] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900030 at=11270729
+[13:56:48] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900030 at=11270731
+[13:56:48] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900030 at=11270732
+[13:56:48] [Render thread/WARN]: 唱片 #900030 · 获取音源 · Incompatible · 7 台 · 第 1 次失败 · 停止重试
+[13:56:48] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[115, 116, 117, 118, 119, 120, 121]
+[13:56:50] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:50] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900006 at=11272845
+[13:56:50] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900006 at=11272847
+[13:56:50] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[122, 123, 124, 125, 126, 127, 128]
+[13:56:50] [/INFO]: CV_TEST HTTP /signal/900006 503 id=900006 at=11272920
+[13:56:50] [Render thread/WARN]: 唱片 #900006 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:56:51] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[122, 123, 124, 125, 126, 127, 128]
+[13:56:51] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:53] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]
+[13:56:53] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900007 at=11275843
+[13:56:53] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900007 at=11275845
+[13:56:53] [/INFO]: CV_TEST HTTP /signal/900007 503 id=900007 at=11275928
+[13:56:53] [Render thread/WARN]: 唱片 #900007 · MP3 · 64 kbps · 音源暂不可用 (503) · 7 台 · 第 1 次失败 · 1 秒后重试
+[13:56:53] [Render thread/INFO]: CV_TEST mix tracked=7 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=7 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[129, 130, 131, 132, 133, 134, 135]

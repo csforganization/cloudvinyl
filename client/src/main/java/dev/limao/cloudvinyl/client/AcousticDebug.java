@@ -1,5 +1,6 @@
 package dev.limao.cloudvinyl.client;
 
+import net.minecraft.client.Minecraft;
 import net.minecraft.gizmos.Gizmos;
 import net.minecraft.gizmos.TextGizmo;
 import net.minecraft.network.chat.Component;
@@ -47,11 +48,26 @@ final class AcousticDebug {
             last=p;
         }
         String route=Component.translatable("cloudvinyl.route."+path.route().name().toLowerCase(Locale.ROOT)).getString();
-        String label=route+(path.wallMetres()>0?
-            String.format(Locale.ROOT," · %.2f m · %.1f dB",path.wallMetres(),20*Math.log10(Math.max(1e-30,path.directGain()))):"")+
-            " · HF −"+Math.round((1-path.directHF())*100)+"%"+
-            (path.extraMs()>.1f?" · +"+Math.round(path.extraMs())+" ms":"");
-        Gizmos.billboardText(label,box.add(0,.84,0),TextGizmo.Style.forColorAndCentered(color)).setAlwaysOnTop();
+        // The obstruction is measured along the red line. Keep its loss
+        // separate from the gain and travel time of the yellow arrival.
+        String label=route;
+        if (path.route()==AcousticPaths.Route.EDGE || path.route()==AcousticPaths.Route.REFLECTED)
+            label+=" ×"+(trace.points-2);
+        if (path.route()==AcousticPaths.Route.EDGE)
+            label+=String.format(Locale.ROOT," %.1f dB",20*Math.log10(Math.max(1e-30,path.profile().pattern().g1())));
+        if (path.extraMs()>.1f) label+=" · +"+Math.round(path.extraMs())+" ms";
+        if (path.wallMetres()>0) {
+            if (path.route()!=AcousticPaths.Route.TRANSMITTED)
+                label+=" | "+Component.translatable("cloudvinyl.route.transmitted").getString();
+            label+=String.format(Locale.ROOT," %.2f m · %.1f dB",path.wallMetres(),20*Math.log10(Math.max(1e-30,path.directGain())));
+        }
+        label+=" · HF −"+Math.round((1-path.directHF())*100)+"%";
+        // World-up lies along the view ray when looking straight at a roof.
+        // Offset in screen-up instead, and keep distant losses legible.
+        var listener=Minecraft.getInstance().getSoundManager().getListenerTransform();
+        float size=Math.max(TextGizmo.Style.DEFAULT_SCALE,.045f*(float)box.distanceTo(listener.position()));
+        Vec3 anchor=box.add(listener.up().scale(.55+size));
+        Gizmos.billboardText(label,anchor,TextGizmo.Style.forColorAndCentered(color).withScale(size)).setAlwaysOnTop();
     }
 
     static void field(AcousticField field) {

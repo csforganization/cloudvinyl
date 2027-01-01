@@ -1,17 +1,17 @@
 {
-  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
-  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
   "result": "pass",
   "sampleRate": 48000,
-  "source": "fcorequality.json",
+  "source": "r106quality.json",
   "description": "3-second synthetic filtered noise burst, recorded room parameters, identical input, mono before spatialization",
   "estimate": "Reverse integrated energy 150-250 ms after onset, stopping above the 16-bit quantization floor. Extrapolated from -5 to -25 dB with at least 35 dB initial headroom. No external impulse responses.",
-  "inputSha256": "96fa7e5d7cec31e065f2863e6a32220d0e66510d34b04e48c6b6ddf3a0f8f014",
+  "inputSha256": "64d1a7614c2dae5dc815b95e5ed3c13958e0f61fa9a488567970503f76bc321e",
   "history": {
-    "source": "1.0.3 replay",
+    "source": "archived WAVs in docs/\u73af\u5883\u8bd5\u542c.html",
     "referenceSha256": "91dc093d43242edcf6b8744423c751c047a0df297373c39b757571b5114a98a1",
     "dryPcmSha256": "00b76541130a596eb6943109e4aceb3828aa322b7f30cceefc32e3ecde9726ec",
-    "referenceClientSha256": "50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa",
+    "referenceClientSha256": null,
     "method": "Historical WAVs verified against hall-reference.json. Current client also replays the same profiles. First return must match the historical impulse, sample error at most 1 LSB, relative energy error at most 1/32768.",
     "replay": {
       "hallOld": {
@@ -115,11 +115,11 @@
     },
     "cliff": {
       "space": "CLIFF",
-      "sha256": "a86b7211368ddfe3249b84b07b72ecfab5330c4bd3507921acfca792bd2da4a2",
+      "sha256": "6adf3e6a9c3b1d3e595d9d5c6e9eb144d5eaca58d1800198038415d40899ba58",
       "firstReturnMs": 1.208,
-      "deltaDb": -26.258,
-      "lowSeconds": 0.453,
-      "midSeconds": 0.517,
+      "deltaDb": -30.829,
+      "lowSeconds": null,
+      "midSeconds": null,
       "highSeconds": null,
       "peak": 14482
     },
@@ -333,8 +333,8 @@
       "db": 8.77
     },
     "inGame65": {
-      "energyRatio": 5.3614,
-      "db": 7.293
+      "energyRatio": 5.3624,
+      "db": 7.294
     }
   }
 }

@@ -1,86 +1,61 @@
-[fshortmenu0]
-[00:08:36] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.19.3
-	- cloudvinyl 1.0.4+mc26.2
+[r106menu0]
+[13:33:06] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.19.3
+	- cloudvinyl 1.0.6+mc26.2
 	- cloudvinyl_test 1.0.2
 	- fabric-api 0.154.0+26.2
-[00:08:56] [Render thread/INFO]: CV_TEST PASS unbound default
-[00:08:56] [Render thread/INFO]: CV_TEST PASS bind V
-[00:08:56] [Render thread/INFO]: CV_TEST PASS unbind
-[00:08:56] [Render thread/INFO]: CV_TEST key=云胶唱片 / 打开 OP 管理面板
-[00:08:56] [Render thread/INFO]: CV_TEST PASS CloudVinyl visible in key list
-[00:09:02] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,357
-[00:09:02] [Render thread/INFO]: CV_TEST PASS scrub bar.progress to 0.48
-[00:09:03] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,357
+[13:33:26] [Render thread/INFO]: CV_TEST PASS unbound default
+[13:33:26] [Render thread/INFO]: CV_TEST PASS bind V
+[13:33:26] [Render thread/INFO]: CV_TEST PASS unbind
+[13:33:26] [Render thread/INFO]: CV_TEST key=云胶唱片 / 打开 OP 管理面板
+[13:33:27] [Render thread/INFO]: CV_TEST PASS CloudVinyl visible in key list
+[13:33:32] [Render thread/INFO]: CV_TEST PASS pointer preview at 95,346
+[13:33:33] [Render thread/INFO]: CV_TEST PASS scrub bar.progress to 0.48
+[13:33:33] [Render thread/INFO]: CV_TEST PASS pointer preview at 95,346
 
-[fshortmenu1]
-[00:08:36] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.19.4
-	- cloudvinyl 1.0.4+mc26.2
+[r106menu9]
+[13:34:59] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.19.4
+	- cloudvinyl 1.0.6+mc26.2
 	- cloudvinyl_test 1.0.2
 	- fabric-api 0.154.0+26.2
 	- modmenu 20.0.0
-[00:08:56] [Render thread/INFO]: CV_TEST PASS unbound default
-[00:08:56] [Render thread/INFO]: CV_TEST PASS bind V
-[00:08:56] [Render thread/INFO]: CV_TEST PASS unbind
-[00:08:56] [Render thread/INFO]: CV_TEST key=云胶唱片 / 打开 OP 管理面板
-[00:08:56] [Render thread/INFO]: CV_TEST PASS CloudVinyl visible in key list
-[00:08:58] [Render thread/INFO]: CV_TEST PASS Mod Menu entry point
-[00:09:02] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,357
-[00:09:03] [Render thread/INFO]: CV_TEST PASS scrub bar.progress to 0.48
-[00:09:03] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,357
+[13:35:16] [Render thread/INFO]: CV_TEST PASS unbound default
+[13:35:16] [Render thread/INFO]: CV_TEST PASS bind V
+[13:35:16] [Render thread/INFO]: CV_TEST PASS unbind
+[13:35:16] [Render thread/INFO]: CV_TEST key=云胶唱片 / 打开 OP 管理面板
+[13:35:16] [Render thread/INFO]: CV_TEST PASS CloudVinyl visible in key list
+[13:35:17] [Render thread/INFO]: CV_TEST PASS Mod Menu entry point
+[13:35:20] [Render thread/INFO]: CV_TEST PASS pointer preview at 95,346
+[13:35:21] [Render thread/INFO]: CV_TEST PASS scrub bar.progress to 0.48
+[13:35:21] [Render thread/INFO]: CV_TEST PASS pointer preview at 95,346
 
-[fshortmenu2]
-[00:09:05] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.19.5
-	- cloudvinyl 1.0.4+mc26.2
+[r106menu22]
+[13:37:54] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.19.5
+	- cloudvinyl 1.0.6+mc26.2
 	- cloudvinyl_test 1.0.2
 	- fabric-api 0.161.2+26.2
 	- modmenu 20.0.4
-[00:09:23] [Render thread/INFO]: CV_TEST PASS unbound default
-[00:09:23] [Render thread/INFO]: CV_TEST PASS bind V
-[00:09:23] [Render thread/INFO]: CV_TEST PASS unbind
-[00:09:23] [Render thread/INFO]: CV_TEST key=云胶唱片 / 打开 OP 管理面板
-[00:09:23] [Render thread/INFO]: CV_TEST PASS CloudVinyl visible in key list
-[00:09:25] [Render thread/INFO]: CV_TEST PASS Mod Menu entry point
-[00:09:32] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,397
-[00:09:33] [Render thread/INFO]: CV_TEST PASS scrub bar.progress to 0.48
-[00:09:33] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,397
+[13:38:11] [Render thread/INFO]: CV_TEST PASS unbound default
+[13:38:11] [Render thread/INFO]: CV_TEST PASS bind V
+[13:38:11] [Render thread/INFO]: CV_TEST PASS unbind
+[13:38:11] [Render thread/INFO]: CV_TEST key=云胶唱片 / 打开 OP 管理面板
+[13:38:11] [Render thread/INFO]: CV_TEST PASS CloudVinyl visible in key list
+[13:38:13] [Render thread/INFO]: CV_TEST PASS Mod Menu entry point
+[13:38:19] [Render thread/INFO]: CV_TEST PASS pointer preview at 95,386
+[13:38:20] [Render thread/INFO]: CV_TEST PASS scrub bar.progress to 0.48
+[13:38:21] [Render thread/INFO]: CV_TEST PASS pointer preview at 95,386
 
-[fshortmenu3]
-[00:09:06] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
-	- cloudvinyl 1.0.4+mc26.2
+[r106menu31]
+[13:39:51] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
+	- cloudvinyl 1.0.6+mc26.2
 	- cloudvinyl_test 1.0.2
 	- fabric-api 0.161.2+26.2
 	- modmenu 20.0.5
-[00:09:24] [Render thread/INFO]: CV_TEST PASS unbound default
-[00:09:24] [Render thread/INFO]: CV_TEST PASS bind V
-[00:09:24] [Render thread/INFO]: CV_TEST PASS unbind
-[00:09:24] [Render thread/INFO]: CV_TEST key=云胶唱片 / 打开 OP 管理面板
-[00:09:24] [Render thread/INFO]: CV_TEST PASS CloudVinyl visible in key list
-[00:09:26] [Render thread/INFO]: CV_TEST PASS Mod Menu entry point
-[00:09:29] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,357
-[00:09:30] [Render thread/INFO]: CV_TEST PASS scrub bar.progress to 0.48
-[00:09:30] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,357
-
-[fcorepack]
-[00:32:51] [main/INFO]: Loading Minecraft 26.2 with Fabric Loader 0.20.1
-	- architectury 21.2.15
-	- baritone 1.19.0
-	- cloudvinyl 1.0.4+mc26.2
-	- cloudvinyl_test 1.0.2
-	- fabric-api 0.161.2+26.2
-	- ftblibrary 26.2.0.12
-	- ftbquests 26.2.0.10
-	- ftbteams 26.2.0.5
-	- jade 26.2.11+fabric
-	- jei 30.48.0.244
-	- modernfix 5.27.21-build.1
-	- modmenu 20.0.5
-	- quest_enhance 26.2-fabric-3.21
-	- zstdnet 1.4.2-m2.6
-[00:33:46] [Render thread/INFO]: CV_TEST PASS unbound default
-[00:33:46] [Render thread/INFO]: CV_TEST PASS bind V
-[00:33:46] [Render thread/INFO]: CV_TEST PASS unbind
-[00:33:46] [Render thread/INFO]: CV_TEST key=云胶唱片 / 打开 OP 管理面板
-[00:33:46] [Render thread/INFO]: CV_TEST PASS Mod Menu entry point
-[00:33:52] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,357
-[00:33:52] [Render thread/INFO]: CV_TEST PASS scrub bar.progress to 0.42
-[00:33:54] [Render thread/INFO]: CV_TEST PASS pointer preview at 77,357
+[13:40:19] [Render thread/INFO]: CV_TEST PASS unbound default
+[13:40:19] [Render thread/INFO]: CV_TEST PASS bind V
+[13:40:19] [Render thread/INFO]: CV_TEST PASS unbind
+[13:40:19] [Render thread/INFO]: CV_TEST key=云胶唱片 / 打开 OP 管理面板
+[13:40:19] [Render thread/INFO]: CV_TEST PASS CloudVinyl visible in key list
+[13:40:21] [Render thread/INFO]: CV_TEST PASS Mod Menu entry point
+[13:40:25] [Render thread/INFO]: CV_TEST PASS pointer preview at 95,346
+[13:40:26] [Render thread/INFO]: CV_TEST PASS scrub bar.progress to 0.48
+[13:40:26] [Render thread/INFO]: CV_TEST PASS pointer preview at 95,346

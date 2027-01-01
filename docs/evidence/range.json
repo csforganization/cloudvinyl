@@ -1,0 +1,317 @@
+{
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
+  "signal": "anoisesrc=d=105:sample_rate=48000:amplitude=0.33:seed=865:color=pink",
+  "samples": {
+    "56.5clear": {
+      "cursor": 308972743,
+      "route": "DIRECT",
+      "wallMetres": 0.0,
+      "layers": 0,
+      "directGain": 1.0,
+      "directHF": 1.0,
+      "backend": "AVX2",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "physical": 54.88000011444092,
+      "radius": 54.88000011444092,
+      "collector": true,
+      "dsp": true,
+      "position": 2624,
+      "rms": 178.90039071275245,
+      "levels": {
+        "bass": 85.506,
+        "middle": 77.856,
+        "treble": 69.31
+      },
+      "dB": 0.0,
+      "bandDb": {
+        "bass": 0.0,
+        "middle": 0.0,
+        "treble": 0.0
+      }
+    },
+    "56.5thick": {
+      "cursor": 308972743,
+      "route": "EDGE",
+      "wallMetres": 35.0,
+      "layers": 1,
+      "directGain": 2.2737368e-13,
+      "directHF": 8.4703295e-22,
+      "backend": "AVX2",
+      "extraMs": 31.232937,
+      "reflections": 0,
+      "physical": 54.88000011444092,
+      "radius": 54.88000011444092,
+      "collector": true,
+      "dsp": true,
+      "position": 6417,
+      "rms": 39.07227137401305,
+      "levels": {
+        "bass": 74.128,
+        "middle": 63.113,
+        "treble": 39.841
+      },
+      "dB": -13.21,
+      "bandDb": {
+        "bass": -11.38,
+        "middle": -14.74,
+        "treble": -29.47
+      }
+    },
+    "56.5sealed": {
+      "cursor": 308972743,
+      "route": "TRANSMITTED",
+      "wallMetres": 35.0,
+      "layers": 1,
+      "directGain": 2.2737368e-13,
+      "directHF": 8.4703295e-22,
+      "backend": "AVX2",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "physical": 54.88000011444092,
+      "radius": 54.88000011444092,
+      "collector": true,
+      "dsp": true,
+      "position": 10636,
+      "rms": 0.0,
+      "levels": {
+        "bass": -120.0,
+        "middle": -120.0,
+        "treble": -120.0
+      },
+      "dB": -85.05,
+      "bandDb": {
+        "bass": -205.51,
+        "middle": -197.86,
+        "treble": -189.31
+      }
+    },
+    "56.5restore": {
+      "cursor": 308972743,
+      "route": "DIRECT",
+      "wallMetres": 0.0,
+      "layers": 0,
+      "directGain": 1.0,
+      "directHF": 1.0,
+      "backend": "AVX2",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "physical": 54.88000011444092,
+      "radius": 54.88000011444092,
+      "collector": true,
+      "dsp": true,
+      "position": 14452,
+      "rms": 180.48923026620548,
+      "levels": {
+        "bass": 85.142,
+        "middle": 78.084,
+        "treble": 69.275
+      },
+      "dB": 0.08,
+      "bandDb": {
+        "bass": -0.36,
+        "middle": 0.23,
+        "treble": -0.03
+      }
+    },
+    "63.5clear": {
+      "cursor": 290261341,
+      "route": "DIRECT",
+      "wallMetres": 0.0,
+      "layers": 0,
+      "directGain": 1.0,
+      "directHF": 1.0,
+      "backend": "AVX2",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "physical": 61.88000011444092,
+      "radius": 61.88000011444092,
+      "collector": true,
+      "dsp": true,
+      "position": 2432,
+      "rms": 41.11725269721673,
+      "levels": {
+        "bass": 73.122,
+        "middle": 65.555,
+        "treble": 56.402
+      },
+      "dB": 0.0,
+      "bandDb": {
+        "bass": 0.0,
+        "middle": 0.0,
+        "treble": 0.0
+      }
+    },
+    "63.5thick": {
+      "cursor": 290261341,
+      "route": "EDGE",
+      "wallMetres": 35.0,
+      "layers": 1,
+      "directGain": 2.2737368e-13,
+      "directHF": 8.4703295e-22,
+      "backend": "AVX2",
+      "extraMs": 28.845388,
+      "reflections": 0,
+      "physical": 61.88000011444092,
+      "radius": 61.88000011444092,
+      "collector": true,
+      "dsp": true,
+      "position": 6261,
+      "rms": 9.480601821479262,
+      "levels": {
+        "bass": 62.095,
+        "middle": 51.181,
+        "treble": 28.54
+      },
+      "dB": -12.74,
+      "bandDb": {
+        "bass": -11.03,
+        "middle": -14.37,
+        "treble": -27.86
+      }
+    },
+    "63.5sealed": {
+      "cursor": 290261341,
+      "route": "TRANSMITTED",
+      "wallMetres": 35.0,
+      "layers": 1,
+      "directGain": 2.2737368e-13,
+      "directHF": 8.4703295e-22,
+      "backend": "AVX2",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "physical": 61.88000011444092,
+      "radius": 61.88000011444092,
+      "collector": true,
+      "dsp": true,
+      "position": 10469,
+      "rms": 0.0,
+      "levels": {
+        "bass": -120.0,
+        "middle": -120.0,
+        "treble": -120.0
+      },
+      "dB": -72.28,
+      "bandDb": {
+        "bass": -193.12,
+        "middle": -185.56,
+        "treble": -176.4
+      }
+    },
+    "63.5restore": {
+      "cursor": 290261341,
+      "route": "DIRECT",
+      "wallMetres": 0.0,
+      "layers": 0,
+      "directGain": 1.0,
+      "directHF": 1.0,
+      "backend": "AVX2",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "physical": 61.88000011444092,
+      "radius": 61.88000011444092,
+      "collector": true,
+      "dsp": true,
+      "position": 14277,
+      "rms": 42.547162510867295,
+      "levels": {
+        "bass": 73.04,
+        "middle": 65.121,
+        "treble": 56.607
+      },
+      "dB": 0.3,
+      "bandDb": {
+        "bass": -0.08,
+        "middle": -0.43,
+        "treble": 0.2
+      }
+    },
+    "backInside": {
+      "cursor": 1025585402,
+      "route": "DIRECT",
+      "wallMetres": 0.0,
+      "layers": 0,
+      "directGain": 1.0,
+      "directHF": 1.0,
+      "backend": "AVX2",
+      "extraMs": 0.0,
+      "reflections": 0,
+      "physical": 61.88000011444092,
+      "radius": 61.88000011444092,
+      "collector": true,
+      "dsp": true,
+      "position": 18644,
+      "rms": 41.6804354754395,
+      "levels": {
+        "bass": 73.058,
+        "middle": 65.328,
+        "treble": 56.504
+      },
+      "dB": 0.12,
+      "bandDb": {
+        "bass": -0.06,
+        "middle": -0.23,
+        "treble": 0.1
+      }
+    },
+    "standardClear": {
+      "cursor": 12536567,
+      "route": null,
+      "wallMetres": null,
+      "layers": null,
+      "directGain": null,
+      "directHF": null,
+      "backend": "",
+      "extraMs": null,
+      "reflections": null,
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "collector": false,
+      "dsp": false,
+      "position": 2457,
+      "rms": 12.531207038419867,
+      "levels": {
+        "bass": 62.984,
+        "middle": 55.071,
+        "treble": 46.392
+      },
+      "dB": 0.0,
+      "bandDb": {
+        "bass": 0.0,
+        "middle": 0.0,
+        "treble": 0.0
+      }
+    },
+    "standardWall": {
+      "cursor": 12536567,
+      "route": null,
+      "wallMetres": null,
+      "layers": null,
+      "directGain": null,
+      "directHF": null,
+      "backend": "",
+      "extraMs": null,
+      "reflections": null,
+      "physical": 30.880000114440918,
+      "radius": 30.880000114440918,
+      "collector": false,
+      "dsp": false,
+      "position": 6235,
+      "rms": 12.989729681553635,
+      "levels": {
+        "bass": 63.027,
+        "middle": 55.329,
+        "treble": 46.282
+      },
+      "dB": 0.31,
+      "bandDb": {
+        "bass": 0.04,
+        "middle": 0.26,
+        "treble": -0.11
+      }
+    }
+  },
+  "rangeExitAndReentry": true,
+  "result": "pass"
+}

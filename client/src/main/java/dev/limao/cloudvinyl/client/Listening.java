@@ -14,9 +14,10 @@ import java.util.*;
 public final class Listening {
     private static final PlaybackClock clock=new PlaybackClock();
     private static final Map<Long,Play> world = new HashMap<>();
+    // Serials are unique across dimensions for the lifetime of a connection.
+    private static final LinkedHashMap<Long,PlaybackClock.Departure> departures=new LinkedHashMap<>();
     private static final int WORLD_LIMIT=7; // 26.2 has at most eight streams. Leave room for music or preview.
     private static final long PREVIEW_REUSE_MS=20_000;
-    private static final long SYNC_TOLERANCE_MS=1500;
     private static final RecordPool pool=new RecordPool(WORLD_LIMIT+3); // small handoff reserve
     private static Play preview;
     private static final AcousticScene scene=new AcousticScene(WORLD_LIMIT);
@@ -214,6 +215,7 @@ public final class Listening {
         if (playing()) stopPreview();
         for (var p:world.values()) p.stop(false);
         world.clear();
+        departures.clear();
         scene.clear();
         pool.clear();
         lastBudget=0;
@@ -237,7 +239,7 @@ public final class Listening {
         private final AcousticScene.Source spatial;
         private float appliedStrength;
         java.util.concurrent.CompletableFuture<AudioSession> loading;
-        long lastSync=now(), serverOffset, base, origin, elapsed, wakeAfter;
+        long lastSync, serverOffset, timelineStart, base, baseAt, origin, elapsed, wakeAfter;
         int duration;
         boolean paused, failed, finished, cancelled, announced, listed, waitingForResume;
         PlaybackRetry recovery;
@@ -253,7 +255,20 @@ public final class Listening {
             this.track=track;this.pos=pos;this.serial=serial;this.duration=track.durationMs();
             this.caption=new RecordCaptions.Cue(track,pos);
         }
-        long timeline() { return serverOffset+Math.max(0,now()-lastSync); }
+        // Keep the raw heartbeat for timeout and loop detection. Within a run
+        // a delayed pulse must not push the estimated start later, including
+        // for Jade, muted voices and subsequent mixer assignments.
+        void sync(long received,long offset,boolean start) {
+            if (start) timelineStart=received-offset;
+            else if (stale(received) && sound==null) {
+                // The timeout retired this voice. Discard the extrapolation
+                // over the gap, but never replay samples already heard.
+                timelineStart=received-Math.max(offset,base);
+            } else timelineStart=Math.min(timelineStart,received-offset);
+            lastSync=received;
+            serverOffset=offset;
+        }
+        long timeline() { return Math.max(0,now()-timelineStart); }
         boolean stale(long time) { return time-lastSync>15_000; }
         void acquire(long time) {
             if (loading!=null || audio!=null) return;
@@ -273,6 +288,7 @@ public final class Listening {
             reason="";
             requested=now();
             base=offset;
+            baseAt=requestedNanos/1_000_000L;
             if (pos==null) { lastBudget=0;changed=true; }
             if (audio==null) {
                 if (pos!=null) { acquire(requested);return; }
@@ -288,6 +304,7 @@ public final class Listening {
                         sourceFailed(err);return;
                     }
                     base=loaded.startMs();
+                    baseAt=now();
                     duration=loaded.lengthMs();
                     tryChannel();
                 }));
@@ -327,11 +344,11 @@ public final class Listening {
         // mixer cursors. Preserve their relative timing on a local voice loss,
         // unless the drift warrants the same correction as a real sync pulse.
         long restartOffset(long time) {
-            long server=serverOffset+Math.max(0,time-lastSync);
-            if (lostAt<0) return server;
+            long target=Math.max(base,time-timelineStart);
+            if (lostAt<0) return target;
             long local=base+Math.max(0,time-lostAt);
             lostAt=-1;
-            return Math.abs(local-server)<=SYNC_TOLERANCE_MS?local:server;
+            return PlaybackClock.catchUp(local,target);
         }
         private void tune() {
             if (pos==null || pipe.tuning!=null) return;
@@ -370,7 +387,10 @@ public final class Listening {
                 stop(true);changed=true;return;
             }
             try {
-                origin=now();elapsed=0;
+                long at=System.nanoTime();
+                origin=clock.at(at)/1_000_000L;
+                if (pos!=null) base=pipe.startAt(at);
+                elapsed=0;
                 generation=deviceGeneration;
                 tune();
                 var candidate=new StreamSound(pipe,caption);
@@ -399,9 +419,10 @@ public final class Listening {
                 } else outputFailed("音频通道不可用，请稍后重试");
             } catch (RuntimeException e) { outputFailed("无法启动声音，请检查音频设备"); }
         }
-        long position() {
+        long position() { return position(now()); }
+        private long position(long time) {
             if (sound==null) return base;
-            elapsed=Math.max(elapsed,now()-origin-pipe.underrunMs()+pipe.adjustmentMs());
+            elapsed=Math.max(elapsed,time-origin-pipe.underrunMs()+pipe.adjustmentMs());
             return Math.min(duration,base+elapsed);
         }
         private void sourceFailed(Throwable error) {
@@ -488,7 +509,13 @@ public final class Listening {
         void silence() {
             waitingForResume=false;
             queuedAt=retryAt=0;
-            if (sound!=null) base=position();
+            if (sound!=null) {
+                // Local distance checks can stop the mixer several ticks
+                // before the server removes this descriptor. Keep the time
+                // and position from the same instant, even across two stops.
+                baseAt=now();
+                base=position(baseAt);
+            }
             var previous=pipe;
             pipe=null;
             if (sound!=null) {
@@ -511,6 +538,13 @@ public final class Listening {
             if (pos!=null) pool.release(track.id(),serial,temporary,now());
             else if (audio!=null) audio.close();
             audio=null;
+        }
+        void leave(boolean temporary) {
+            stop(temporary);
+            if (temporary && base>0) {
+                departures.put(serial,new PlaybackClock.Departure(track.id(),band,serverOffset,lastSync,baseAt,base));
+                if (departures.size()>2*Jukeboxes.NEARBY) departures.pollFirstEntry();
+            }
         }
         boolean ended() {
             if (sound==null) {
@@ -557,11 +591,11 @@ public final class Listening {
     }
     static void enterLevel(String current) {
         if (Objects.equals(current,dimension) && current!=null) return;
-        world.values().forEach(p->p.stop(current!=null));
+        world.values().forEach(p->p.leave(current!=null));
         world.clear();
         // Same connection, same serial: a rapid return can share the existing
         // response for the usual short grace period. Disconnect always purges it.
-        if (current==null) pool.clear();
+        if (current==null) {pool.clear();departures.clear();}
         lastBudget=0;dimension=current;changed=false;nextAssignment=0;
         scene.debug=false;drawnFrame=null;blocks.reset();scene.clear();
         RecordCaptions.changed();
@@ -581,8 +615,9 @@ public final class Listening {
     private static void receive(Wire.Playback event,String current,long received) {
         var old=world.get(event.pos());
         if (event.ticks()<0) {
+            if (event.ticks()!=-2) departures.remove(event.serial());
             if (old!=null && old.serial==event.serial()) {
-                old.stop(event.ticks()==-2);
+                old.leave(event.ticks()==-2);
                 world.remove(event.pos());
                 changed=true;
             }
@@ -591,9 +626,9 @@ public final class Listening {
         if (event.track()!=null && !current.equals(event.dimension())) return;
         long offset=event.ticks()*50L;
         if (old!=null && old.serial==event.serial()) {
-            if (event.track()!=null) old.band=event.band();
-            if (event.track()!=null && old.track.id()==event.track().id() &&
-                    (old.finished || old.timeline()>offset+20)) {
+            boolean repeat=event.track()!=null && old.track.id()==event.track().id() &&
+                PlaybackClock.newRound(old.serverOffset,old.band,offset,event.band());
+            if (repeat) {
                 // Full start on the same serial is a server loop boundary. Keep
                 // the grant and compressed data, replace only the playback cursor.
                 old.silence();
@@ -601,13 +636,16 @@ public final class Listening {
                 old.lostAt=-1;
                 old.wakeAfter=0;
                 old.base=offset;
+                old.baseAt=received;
+                old.band=event.band();
                 changed=true;
             }
             if (old.stale(received)) changed=true;
-            old.lastSync=received;old.serverOffset=offset;
+            old.sync(received,offset,repeat);
             if (!clock.paused() && old.sound!=null && !old.pipe.stalled()) {
-                long target=old.timeline();
-                if (Math.abs(target-old.position())>SYNC_TOLERANCE_MS && target<old.duration) old.start(target);
+                long local=old.position();
+                long target=PlaybackClock.catchUp(local,old.timeline());
+                if (target>local && target<old.duration) old.start(target);
             }
             return;
         }
@@ -621,7 +659,13 @@ public final class Listening {
         }
         var play=new Play(event.track(),BlockPos.of(event.pos()),event.serial(),event.collector());
         play.band=event.band();
-        play.lastSync=received;play.serverOffset=offset;
+        play.sync(received,offset,true);
+        var prior=departures.remove(play.serial);
+        if (prior!=null) {
+            play.base=prior.resume(play.track.id(),play.band,play.duration,received,offset);
+            play.baseAt=received;
+            play.timelineStart=received-play.base;
+        }
         // A late follower must join the current backoff instead of bypassing it.
         for (var other:world.values()) {
             if (other!=old && other.failed && other.recovery!=null && other.collector==play.collector
@@ -702,6 +746,7 @@ public final class Listening {
         if (changed || time>=nextAssignment) {
             changed=false;nextAssignment=time+200;
             pool.expire(time);
+            if (!departures.isEmpty()) departures.values().removeIf(d->d.expired(time));
             if (enabled && !world.isEmpty()) selected=assignChannels(time);
         }
         if (!world.isEmpty()) updateAcoustics(time);

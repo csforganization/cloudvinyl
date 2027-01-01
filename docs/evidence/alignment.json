@@ -1,7 +1,7 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
-  "instance": "fcorealignment",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
+  "instance": "r106alignment",
   "order": [
     false,
     true,
@@ -12,276 +12,276 @@
   "samples": [
     {
       "frames": 102400,
-      "observations": 234,
-      "correlation": 0.97055,
-      "rawLagMs": -7.979,
-      "writerOffsetMs": -1.459,
-      "writerStdMs": 8.699,
-      "differenceMs": 6.52,
+      "observations": 233,
+      "correlation": 0.98614,
+      "rawLagMs": 19.333,
+      "writerOffsetMs": 17.213,
+      "writerStdMs": 20.932,
+      "differenceMs": 2.12,
       "directional": false,
       "late": 0,
-      "clockDifferenceMs": 3,
+      "clockDifferenceMs": 5,
       "sessions": [
-        1829438596,
-        118865901
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 102400,
+      "observations": 232,
+      "correlation": 0.97928,
+      "rawLagMs": -15.333,
+      "writerOffsetMs": -24.828,
+      "writerStdMs": 21.045,
+      "differenceMs": 9.494,
+      "directional": false,
+      "late": 1,
+      "clockDifferenceMs": 6,
+      "sessions": [
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 102400,
+      "observations": 232,
+      "correlation": 0.97504,
+      "rawLagMs": 19.688,
+      "writerOffsetMs": 17.562,
+      "writerStdMs": 20.951,
+      "differenceMs": 2.126,
+      "directional": false,
+      "late": 0,
+      "clockDifferenceMs": 6,
+      "sessions": [
+        1354473987,
+        699186096
       ]
     },
     {
       "frames": 102400,
       "observations": 231,
-      "correlation": 0.9955,
-      "rawLagMs": -11.667,
-      "writerOffsetMs": -1.478,
-      "writerStdMs": 8.753,
-      "differenceMs": 10.189,
+      "correlation": 0.97764,
+      "rawLagMs": 24.0,
+      "writerOffsetMs": 17.547,
+      "writerStdMs": 20.995,
+      "differenceMs": 6.453,
       "directional": false,
       "late": 1,
-      "clockDifferenceMs": 7,
+      "clockDifferenceMs": 1,
       "sessions": [
-        1829438596,
-        118865901
+        1354473987,
+        699186096
       ]
     },
     {
-      "frames": 104448,
-      "observations": 230,
-      "correlation": 0.98195,
-      "rawLagMs": 14.646,
-      "writerOffsetMs": -1.299,
-      "writerStdMs": 9.023,
-      "differenceMs": 15.944,
-      "directional": false,
-      "late": 0,
-      "clockDifferenceMs": 14,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 104448,
-      "observations": 231,
-      "correlation": 0.95969,
-      "rawLagMs": -59.688,
-      "writerOffsetMs": -1.293,
-      "writerStdMs": 8.322,
-      "differenceMs": 58.395,
-      "directional": false,
-      "late": 1,
-      "clockDifferenceMs": 57,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 104448,
+      "frames": 102400,
       "observations": 232,
-      "correlation": 0.99347,
-      "rawLagMs": -9.667,
-      "writerOffsetMs": -8.828,
-      "writerStdMs": 17.283,
-      "differenceMs": 0.839,
+      "correlation": 0.99062,
+      "rawLagMs": -7.0,
+      "writerOffsetMs": -4.688,
+      "writerStdMs": 13.27,
+      "differenceMs": 2.312,
       "directional": true,
       "late": 1,
       "clockDifferenceMs": 1,
       "sessions": [
-        1829438596,
-        118865901
+        1354473987,
+        699186096
       ]
     },
     {
       "frames": 102400,
       "observations": 232,
-      "correlation": 0.96819,
-      "rawLagMs": 15.667,
-      "writerOffsetMs": -9.565,
-      "writerStdMs": 17.792,
-      "differenceMs": 25.231,
+      "correlation": 0.97804,
+      "rawLagMs": 37.667,
+      "writerOffsetMs": 37.885,
+      "writerStdMs": 13.459,
+      "differenceMs": 0.218,
       "directional": true,
       "late": 0,
-      "clockDifferenceMs": 19,
+      "clockDifferenceMs": 9,
       "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 104448,
-      "observations": 231,
-      "correlation": 0.94506,
-      "rawLagMs": -50.667,
-      "writerOffsetMs": -9.889,
-      "writerStdMs": 17.728,
-      "differenceMs": 40.777,
-      "directional": true,
-      "late": 1,
-      "clockDifferenceMs": 34,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 102400,
-      "observations": 231,
-      "correlation": 0.95317,
-      "rawLagMs": 70.333,
-      "writerOffsetMs": 33.431,
-      "writerStdMs": 17.571,
-      "differenceMs": 36.902,
-      "directional": true,
-      "late": 0,
-      "clockDifferenceMs": 36,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 102400,
-      "observations": 233,
-      "correlation": 0.99955,
-      "rawLagMs": -0.688,
-      "writerOffsetMs": -8.973,
-      "writerStdMs": 17.388,
-      "differenceMs": 8.285,
-      "directional": true,
-      "late": 0,
-      "clockDifferenceMs": 6,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 104448,
-      "observations": 232,
-      "correlation": 0.99173,
-      "rawLagMs": -6.667,
-      "writerOffsetMs": -9.195,
-      "writerStdMs": 17.544,
-      "differenceMs": 2.529,
-      "directional": true,
-      "late": 1,
-      "clockDifferenceMs": 4,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 104448,
-      "observations": 233,
-      "correlation": 0.97337,
-      "rawLagMs": -25.667,
-      "writerOffsetMs": -9.705,
-      "writerStdMs": 17.886,
-      "differenceMs": 15.961,
-      "directional": true,
-      "late": 0,
-      "clockDifferenceMs": 15,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 102400,
-      "observations": 232,
-      "correlation": 0.95839,
-      "rawLagMs": -17.667,
-      "writerOffsetMs": -8.371,
-      "writerStdMs": 16.884,
-      "differenceMs": 9.296,
-      "directional": true,
-      "late": 1,
-      "clockDifferenceMs": 16,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 104448,
-      "observations": 232,
-      "correlation": 0.98612,
-      "rawLagMs": -10.333,
-      "writerOffsetMs": -8.645,
-      "writerStdMs": 17.148,
-      "differenceMs": 1.688,
-      "directional": false,
-      "late": 1,
-      "clockDifferenceMs": 4,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 102400,
-      "observations": 232,
-      "correlation": 0.99822,
-      "rawLagMs": 2.646,
-      "writerOffsetMs": -10.299,
-      "writerStdMs": 18.258,
-      "differenceMs": 12.945,
-      "directional": false,
-      "late": 0,
-      "clockDifferenceMs": 8,
-      "sessions": [
-        1829438596,
-        118865901
-      ]
-    },
-    {
-      "frames": 102400,
-      "observations": 233,
-      "correlation": 0.9731,
-      "rawLagMs": -17.333,
-      "writerOffsetMs": -8.79,
-      "writerStdMs": 17.256,
-      "differenceMs": 8.544,
-      "directional": false,
-      "late": 1,
-      "clockDifferenceMs": 3,
-      "sessions": [
-        1829438596,
-        118865901
+        1354473987,
+        699186096
       ]
     },
     {
       "frames": 104448,
       "observations": 229,
-      "correlation": 0.9981,
-      "rawLagMs": -5.0,
-      "writerOffsetMs": -8.571,
-      "writerStdMs": 17.095,
-      "differenceMs": 3.571,
-      "directional": false,
+      "correlation": 0.98189,
+      "rawLagMs": -12.667,
+      "writerOffsetMs": -4.658,
+      "writerStdMs": 13.306,
+      "differenceMs": 8.009,
+      "directional": true,
+      "late": 1,
+      "clockDifferenceMs": 8,
+      "sessions": [
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 102400,
+      "observations": 231,
+      "correlation": 0.98488,
+      "rawLagMs": -8.667,
+      "writerOffsetMs": -5.45,
+      "writerStdMs": 14.173,
+      "differenceMs": 3.216,
+      "directional": true,
       "late": 0,
       "clockDifferenceMs": 9,
       "sessions": [
-        1829438596,
-        118865901
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 104448,
+      "observations": 233,
+      "correlation": 0.9694,
+      "rawLagMs": -9.646,
+      "writerOffsetMs": -4.944,
+      "writerStdMs": 13.657,
+      "differenceMs": 4.702,
+      "directional": true,
+      "late": 0,
+      "clockDifferenceMs": 4,
+      "sessions": [
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 104448,
+      "observations": 232,
+      "correlation": 0.98884,
+      "rawLagMs": -9.0,
+      "writerOffsetMs": -4.414,
+      "writerStdMs": 12.994,
+      "differenceMs": 4.586,
+      "directional": true,
+      "late": 1,
+      "clockDifferenceMs": 4,
+      "sessions": [
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 102400,
+      "observations": 231,
+      "correlation": 0.98675,
+      "rawLagMs": -5.688,
+      "writerOffsetMs": -4.618,
+      "writerStdMs": 13.255,
+      "differenceMs": 1.07,
+      "directional": true,
+      "late": 0,
+      "clockDifferenceMs": 5,
+      "sessions": [
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 104448,
+      "observations": 230,
+      "correlation": 0.99269,
+      "rawLagMs": -7.667,
+      "writerOffsetMs": -5.1,
+      "writerStdMs": 13.77,
+      "differenceMs": 2.567,
+      "directional": true,
+      "late": 1,
+      "clockDifferenceMs": 4,
+      "sessions": [
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 104448,
+      "observations": 232,
+      "correlation": 0.98975,
+      "rawLagMs": 22.0,
+      "writerOffsetMs": 19.126,
+      "writerStdMs": 21.219,
+      "differenceMs": 2.874,
+      "directional": false,
+      "late": 1,
+      "clockDifferenceMs": 0,
+      "sessions": [
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 102400,
+      "observations": 228,
+      "correlation": 0.98015,
+      "rawLagMs": 28.667,
+      "writerOffsetMs": 19.743,
+      "writerStdMs": 21.225,
+      "differenceMs": 8.924,
+      "directional": false,
+      "late": 0,
+      "clockDifferenceMs": 0,
+      "sessions": [
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 102400,
+      "observations": 230,
+      "correlation": 0.99338,
+      "rawLagMs": 15.354,
+      "writerOffsetMs": 19.849,
+      "writerStdMs": 21.282,
+      "differenceMs": 4.495,
+      "directional": false,
+      "late": 1,
+      "clockDifferenceMs": 2,
+      "sessions": [
+        1354473987,
+        699186096
+      ]
+    },
+    {
+      "frames": 102400,
+      "observations": 229,
+      "correlation": 0.96497,
+      "rawLagMs": 26.0,
+      "writerOffsetMs": 20.124,
+      "writerStdMs": 21.297,
+      "differenceMs": 5.876,
+      "directional": false,
+      "late": 0,
+      "clockDifferenceMs": 6,
+      "sessions": [
+        1354473987,
+        699186096
       ]
     }
   ],
   "method": "One collector, identical listener positions, synthetic pink noise, two OpenAL Soft wave writers, one uninterrupted server-side play. Compare left-channel cross-correlation and local progress timestamps. Estimate wave writer phase from the mean difference in file growth, not a hardware latency measurement.",
   "first": {
-    "frames": 104448,
-    "observations": 232,
-    "correlation": 0.89534,
-    "rawLagMs": -203.667,
-    "writerOffsetMs": -0.92,
-    "writerStdMs": 9.245,
-    "differenceMs": 202.747,
+    "frames": 102400,
+    "observations": 234,
+    "correlation": 0.97328,
+    "rawLagMs": -46.0,
+    "writerOffsetMs": -24.068,
+    "writerStdMs": 21.157,
+    "differenceMs": 21.932,
     "directional": false,
     "late": 1,
-    "clockDifferenceMs": 198,
+    "clockDifferenceMs": 15,
     "sessions": [
-      1829438596,
-      118865901
+      1354473987,
+      699186096
     ]
   },
   "requests": [
@@ -298,18 +298,18 @@
   ],
   "summary": {
     "plain": {
-      "medianMs": 9.3665,
-      "minMs": 1.688,
-      "maxMs": 58.395,
-      "medianClockMs": 7.5,
-      "medianRawMs": 11.0
+      "medianMs": 5.1855,
+      "minMs": 2.12,
+      "maxMs": 9.494,
+      "medianClockMs": 3.5,
+      "medianRawMs": 20.844
     },
     "hrtf": {
-      "medianMs": 12.628499999999999,
-      "minMs": 0.839,
-      "maxMs": 40.777,
-      "medianClockMs": 15.5,
-      "medianRawMs": 16.667
+      "medianMs": 2.8915,
+      "minMs": 0.218,
+      "maxMs": 8.009,
+      "medianClockMs": 4.5,
+      "medianRawMs": 8.8335
     }
   },
   "result": "pass"

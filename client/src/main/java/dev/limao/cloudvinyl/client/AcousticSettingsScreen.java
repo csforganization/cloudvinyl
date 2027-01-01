@@ -2,6 +2,7 @@ package dev.limao.cloudvinyl.client;
 
 import dev.limao.cloudvinyl.client.AcousticSettings.Parameter;
 import dev.limao.cloudvinyl.client.AcousticSettings.Quality;
+import dev.limao.cloudvinyl.client.AcousticSettings.Section;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
 import java.util.ArrayDeque;
@@ -9,8 +10,9 @@ import static org.lwjgl.glfw.GLFW.*;
 
 /** Local tuning is available even when the server disables collector effects. */
 final class AcousticSettingsScreen extends PlaybackPage {
-    private static final Parameter[] ROWS=Parameter.values();
+    private static final Section[] SECTIONS=Section.values();
     private static final Quality[] PRESETS=Quality.values();
+    private Section section=Section.BASIC;
     private final ArrayDeque<AcousticSettings> undo=new ArrayDeque<>(),redo=new ArrayDeque<>();
     private AcousticLayout grid;
     private boolean draggingBar;
@@ -53,7 +55,7 @@ final class AcousticSettingsScreen extends PlaybackPage {
             return true;
         }
         if (!draggingBar && (e.key()==GLFW_KEY_HOME || e.key()==GLFW_KEY_END || e.key()==GLFW_KEY_BACKSPACE)) {
-            for (var p:ROWS) if (keyboardFocused("bar."+p.key)) {
+            for (var p:section.rows) if (keyboardFocused("bar."+p.key)) {
                 set(p,e.key()==GLFW_KEY_HOME?p.min:e.key()==GLFW_KEY_END?p.max:AcousticSettings.AUTO.get(p));
                 return true;
             }
@@ -82,8 +84,9 @@ final class AcousticSettingsScreen extends PlaybackPage {
         set(p,Preferences.data.acoustics.get(p)+dir*p.step);
     }
     @Override public boolean mouseScrolled(double a,double b,double dx,double dy) {
-        if (dy!=0) for (var p:ROWS) {
-            int left=grid.column(p.ordinal()/4),top=grid.row(p.ordinal()%4);
+        if (dy!=0) for (int i=0;i<section.rows.length;i++) {
+            var p=section.rows[i];
+            int left=grid.column(i/4),top=grid.row(i%4);
             if (a>=left && a<left+grid.cardWidth() && b>=top && b<top+grid.rowHeight()) {
                 int steps=wheelSteps(p.key,dy);
                 if (steps!=0) adjust(p,steps);
@@ -101,25 +104,42 @@ final class AcousticSettingsScreen extends PlaybackPage {
         var recommended=AcousticSettings.RECOMMENDED;
         String auto=(grid.presetWidth(0)>=58?"自动 · ":"自动·")+recommended.label;
         preset(0,"AUTO",auto,current.automatic,"本机推荐 · "+recommended.label+
+            "\n"+summary(recommended)+
             "\n"+Runtime.getRuntime().availableProcessors()+" 个可用线程，游戏内存上限 "+
             (Runtime.getRuntime().maxMemory()>>20)+" MiB"+(ClientPlatform.ANDROID?"，移动端":"")+
             "\n每次启动时重新选择，手动预设不会被覆盖",()->choose(current.followDevice()));
         for (var q:PRESETS) {
             preset(q.ordinal()+1,q.name(),q.label,!current.automatic && current.quality==q,
-                q.rays+" 条射线 · "+q.bounces+" 次反射 · "+q.range+" 格\n切换预设会保留最近一次自定义参数",
+                summary(q)+"\n单段 "+q.range+" 格 · 总声程 "+
+                q.pathLength+" 格\n切换预设会保留最近一次自定义参数",
                 ()->choose(current.with(q)));
         }
         preset(6,"CUSTOM","自定义",current.quality==null,
-            current.hasCustom()?"找回最近一次手调的八项参数":"修改任一参数后会自动记在这里",
+            current.hasCustom()?"找回最近一次手调的四组参数":"修改任一参数后会自动记在这里",
             current.hasCustom()?()->choose(current.recall()):null);
     }
-    private void card(AcousticSettings settings,Parameter p) {
-        int col=p.ordinal()/4,row=p.ordinal()%4;
+    private static String summary(Quality q) {
+        return q.rays+" 条射线 · "+q.bounces+" 次反射 · "+q.bends+" 次转折";
+    }
+    private void sections() {
+        for (var group:SECTIONS) {
+            int i=group.ordinal(),a=grid.sectionLeft(i),b=grid.sectionY();
+            int width=grid.sectionWidth(i),height=grid.sectionHeight();
+            boolean active=group==section;
+            if (active || over(a,b,width,height)) box(a,b,width,height,active?PINE:LIME);
+            if (active) box(a,b+height-2,width,2,BRASS);
+            center(group.label,a+width/2,b+(height-8)/2,active?WHITE:PINE);
+            zone("section."+group.name(),a,b,width,height,()->{section=group;resetUntil=0;});
+        }
+    }
+    private void card(AcousticSettings settings,int i) {
+        var p=section.rows[i];
+        int col=i/4,row=i%4;
         int x=grid.column(col),y=grid.row(row),width=grid.cardWidth(),height=grid.rowHeight();
         int inset=grid.inset(),a=x+inset,end=x+width-inset,button=grid.stepSize();
         int cy=grid.barY(row),labelY=grid.labelY(row);
         int value=settings.get(p),normal=AcousticSettings.AUTO.get(p);
-        String unit=switch (p) {case RAYS->" 条";case BOUNCES->" 次";case RANGE->" 格";default->"%";};
+        String unit=p.unit;
         int labelWidth=width>=205?55:42;
         int valueHeight=Math.min(button,2*(labelY-y));
         box(x,y,width,height,over(x,y,width,height)?0xfffffbed:PAPER);
@@ -146,30 +166,23 @@ final class AcousticSettingsScreen extends PlaybackPage {
     @Override protected void draw() {
         var s=Preferences.data.acoustics;
         presets(s);
-        if (grid.headings()) {
-            int b=grid.presetY()+grid.presetHeight();
-            int cy=(b+grid.firstRow())/2;
-            glyph(Icon.GRID,grid.left()+2,cy-6,TEAL);
-            text("空间采样",grid.left()+19,cy-4,PINE);
-            glyph(Icon.AUDIO,grid.column(1)+2,cy-6,TEAL);
-            text("声音表现",grid.column(1)+19,cy-4,PINE);
-        }
-        for (var p:ROWS) card(s,p);
+        sections();
+        for (int i=0;i<section.rows.length;i++) card(s,i);
         var p=Preferences.data;
         String line=!CloudClient.catalog.collectorReverb?"服务器已关闭混响，本机保留参数":
             !p.listen?"已关闭附近的唱片机，本机保留参数":
             !reverbAudible()?"请在播放设置中开启典藏环境混响":
             !p.pathTracing?"追踪已关闭，保留当前参数":Listening.acousticInfo();
         boolean live=p.listen && reverbAudible() && p.pathTracing;
-        if (live) for (var param:ROWS) if (keyboardFocused("bar."+param.key)) {
+        if (live) for (var param:section.rows) if (keyboardFocused("bar."+param.key)) {
             line=param.label+" · 方向键微调   Backspace 复位   Home / End 取最小或最大值";
             break;
         }
         info(line,live?TEAL:FAINT);
         int foot=layout.footerY(),bh=layout.footerHeight(),size=w<355?65:74;
         boolean confirm=resetUntil>now();
-        button("acousticReset",left,foot,size,bh,Icon.REPEAT,confirm?"再次确认":"恢复本页",confirm?GOLD:SAND,
-            "清除自定义参数并恢复设备自动选择，保留混响强度和追踪开关",()->{
+        button("acousticReset",left,foot,size,bh,Icon.REPEAT,confirm?"再次确认":"重置四组",confirm?GOLD:SAND,
+            "清除四组自定义参数并恢复设备自动选择，保留混响强度和追踪开关",()->{
                 if (resetUntil>now()) {
                     choose(AcousticSettings.AUTO);
                     resetUntil=0;

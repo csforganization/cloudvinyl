@@ -275,7 +275,7 @@ def article(code,label,path):
     if code=='start':
         # GitHub offers downloads here. Readers of the extracted manual already have the files.
         md=re.sub(r'<!-- github:start -->.*?<!-- github:end -->', '', md, flags=re.S)
-        md=md.replace('](docs/','](')
+        md=md.replace('](docs/','](').replace('](LICENSE)','](../LICENSE)')
     html=markdown(md,extensions=['fenced_code','tables','sane_lists'])
     if code=='guide':
         for anchor,heading,_ in shortcuts:

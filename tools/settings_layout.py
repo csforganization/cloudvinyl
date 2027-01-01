@@ -10,6 +10,7 @@ from pathlib import Path
 import shutil
 
 from PIL import Image, ImageChops
+from acoustic_profiles import SECTIONS, expected
 from artifacts import PROBE
 from multiplayer import options, profile
 from qa import Instance, JAR, SERVER_JAR, WORK, digest, fresh
@@ -94,14 +95,22 @@ def run(o):
                         case['acoustics']=acoustic
                         assert {'quality.AUTO','quality.ECO','quality.LOW','quality.MEDIUM','quality.HIGH',
                                 'quality.ULTRA','return','acousticReset'}<=acoustic.keys()
-                        assert all('bar.'+k in acoustic for k in ('rays','bounces','range','adaptation',
-                                   'occlusion','diffraction','reflections','decay'))
+                        assert all('bar.'+k in acoustic for k in SECTIONS['BASIC'])
                         assert acoustic['done']==rects['done'] and acoustic['return']==stage['return']
                         assert acoustic['stageSettings']==rects['stageSettings']
                         if w>=640 and h>=360:
                             assert rects['reset'][0]>=100 and rects['close'][1]>=48,key
                         c.shot(key+'-acoustics')
-                        c.do('tap return')
+                        case['sections']={}
+                        for section, keys in SECTIONS.items():
+                            if section=='BASIC':continue
+                            c.do('tap section.'+section)
+                            group=bounds(c,w,h)
+                            assert {k[4:] for k in group if k.startswith('bar.')}==set(keys)
+                            assert all(group[k]==acoustic[k] for k in ('done','return','acousticReset','pathTracing'))
+                            case['sections'][section]=group
+                            if state=='online' and w in (320,640):c.shot(key+'-'+section)
+                        c.do('tap section.BASIC','tap return')
                         c.check('screen','SettingsScreen')
                 if full:passed(f'{pixels}px window, navigation pixels identical offline and online, all three pages have disjoint controls')
                 else:print('PASS',pixels,'3x navigation and acoustic controls online and offline',flush=True)
@@ -109,18 +118,21 @@ def run(o):
                 initial=json.loads(cfg_path.read_text())
                 assert initial['acoustics']=={'preset':'AUTO'}
                 c.do('tap acousticSettings','tap quality.ULTRA')
-                c.check('acoustics',r'auto=false quality=ULTRA values=\[48, 4, 64, 65, 100, 100, 100, 100\]')
+                c.check('acoustics',r'auto=false quality=ULTRA values=\[48, 8, 64, 65, 100, 100, 100, 100, 8,')
                 # Pressing the inner edge of the thumb must not flip a preset to custom.
                 x,y,w,h=acoustic['bar.range']
                 c.do(f'click {x+w-5} {y+h//2}')
-                c.check('acoustics',r'auto=false quality=ULTRA values=\[48, 4, 64, 65')
+                c.check('acoustics',r'auto=false quality=ULTRA values=\[48, 8, 64, 65')
                 c.do('scrub bar.occlusion 0','tap stageSettings','tap acousticSettings','tap undo')
                 # A drag is one undo entry, even across tabs. Redo must survive the same trip.
-                c.check('acoustics',r'auto=false quality=ULTRA values=\[48, 4, 64, 65, 100, 100, 100, 100\]')
-                c.do('tap return','tap acousticSettings','press 89 2','tap decay.more','tap return')
+                c.check('acoustics',r'auto=false quality=ULTRA values=\[48, 8, 64, 65, 100, 100, 100, 100, 8,')
+                c.do('tap return','tap acousticSettings','press 89 2','tap decay.more',
+                     'scrub bar.bounces 0','scrub bar.bounces 1','tap section.EDGES',
+                     'scrub bar.bends 0','scrub bar.bends 1','tap openingRange.more',
+                     'tap section.RETURNS','tap minEnergy.less','tap section.REVERB','tap tailGain.less',
+                     'tap section.BASIC','tap return')
                 saved=json.loads(cfg_path.read_text())
-                custom=dict(rays=48,bounces=4,range=64,adaptation=65,occlusion=0,
-                            diffraction=100,reflections=100,decay=105)
+                custom=expected('ULTRA',occlusion=0,decay=101,openingRange=7,minEnergy=8,tailGain=99)
                 assert saved==dict(initial,acoustics=dict(preset='CUSTOM',**custom))
                 c.do('tap acousticSettings','tap quality.ECO','tap return')
                 assert json.loads(cfg_path.read_text())==dict(initial,acoustics=dict(preset='ECO',custom=custom))
@@ -129,22 +141,26 @@ def run(o):
                 c.do('tap quality.CUSTOM','tap return')
                 assert json.loads(cfg_path.read_text())==saved
                 c.do('tap acousticSettings','tap occlusion.default')
-                c.check('acoustics',r'auto=false quality=null values=\[48, 4, 64, 65, 100, 100, 100, 105\]')
+                c.check('acoustics',r'auto=false quality=null values=\[48, 8, 64, 65, 100, 100, 100, 101, 8,')
                 wheel(c,acoustic['bar.adaptation'],-.75)
                 wheel(c,acoustic['bar.decay'],-.25)
-                c.check('acoustics',r'quality=null values=\[48, 4, 64, 65, 100, 100, 100, 105\]')
+                c.check('acoustics',r'quality=null values=\[48, 8, 64, 65, 100, 100, 100, 101, 8,')
                 wheel(c,acoustic['bar.decay'],-.75)
-                c.check('acoustics',r'quality=null values=\[48, 4, 64, 65, 100, 100, 100, 100\]')
-                for _ in range(14):
+                c.check('acoustics',r'quality=null values=\[48, 8, 64, 65, 100, 100, 100, 100, 8,')
+                for _ in range(18):
                     c.do('press 258')
                     if 'key=bar.rays' in c.do('acoustics'):break
                 else:raise AssertionError('Tab cannot reach the first acoustic slider')
                 c.do('press 263')
-                c.check('acoustics',r'auto=false quality=null values=\[36, 4, 64, 65, 100, 100, 100, 100\]')
+                c.check('acoustics',r'auto=false quality=null values=\[46, 8, 64, 65, 100, 100, 100, 100, 8,')
                 c.do('press 268')
-                c.check('acoustics',r'values=\[12, 4, 64, 65')
+                c.check('acoustics',r'values=\[12, 8, 64, 65')
                 c.do('press 269','press 258')
-                c.check('acoustics',r'values=\[48, 4, 64, 65.*key=bar.bounces')
+                c.check('acoustics',r'values=\[48, 8, 64, 65.*key=bar.bounces')
+                c.do('press 268')
+                c.check('acoustics',r'values=\[48, 1, 64, 65')
+                c.do('press 269','press 262')
+                c.check('acoustics',r'values=\[48, 8, 64, 65')
                 c.do('press 259')
                 c.check('acoustics',r'values=\[48, 3, 64, 65')
                 c.do('tap acousticReset','wait .3','tap acousticReset','press 90 2')

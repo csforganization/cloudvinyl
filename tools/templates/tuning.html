@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>典藏声学调参 · 云胶唱片</title>
+<style>
+:root{color-scheme:light;--ink:#133533;--dim:#506560;--line:#c6cfc0;--sea:#146456;--base:#f3f0e5;--card:#fffcf3;--gold:#ffce76;--mint:#caebd9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--ink);color:var(--card);border-bottom:4px solid #b98941}
+header div,main{width:min(1024px,92%);margin:auto}
+header div{display:flex;align-items:center;gap:12px;font-weight:690;padding:15px 0}
+header span{font-size:13px;margin-left:auto;color:var(--mint)}
+i{height:28px;width:28px;border-radius:100%;border:2px solid var(--gold);background:radial-gradient(circle,var(--ink) 8%,var(--gold) 9% 29%,var(--ink) 31% 45%,#60a093 46% 53%,var(--ink) 54%)}
+main{padding:28px 0 52px}
+h1,h2,h3,p{margin:0} h1{font-size:clamp(28px,4vw,38px);line-height:1.4}h2{font-size:22px;letter-spacing:.02em}
+p{margin-top:6px;color:var(--dim)}a{color:var(--sea);text-underline-offset:4px}
+button,input,select{font:inherit;color:inherit;accent-color:var(--sea)}
+button,select,input[type=number]{background:var(--card);border:1px solid var(--line);border-radius:7px;min-height:42px;padding:8px 12px}
+button,select,summary,input[type=range]{cursor:pointer}button:hover:enabled,select:hover{border-color:var(--sea)}
+button{font-size:15px;font-weight:620}button:disabled{color:#81908b;cursor:default}
+button[aria-pressed=true],.primary{color:#fff;background:var(--sea);border-color:var(--sea)}
+:focus-visible{outline:3px solid #b86820;outline-offset:3px}
+section,details{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.pad,details{padding:20px 24px}
+.auto{display:grid;grid-template-columns:1fr 1fr}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:14px;font-weight:600}
+.inputs input,select{display:block;margin-top:5px;width:100%;min-width:0;font-size:16px}
+.inputs label:first-child,.inputs p{grid-column:1/-1}
+.inputs p{font-size:13px;margin:0}
+.result{background:#18463f;color:#fff9e8;display:flex;flex-direction:column;justify-content:center}
+.result small{color:var(--mint);font-size:14px}
+.result strong{color:var(--gold);font-size:clamp(31px,4vw,45px);line-height:1.45}
+.result p{color:#cee4d7;font-size:14px}
+#autoValues{font-weight:660;font-size:17px;margin:3px 0}
+.flex{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+#preset{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:18px 0}
+#preset small{display:block;font-size:12px;font-weight:480}
+#preset button{padding:9px 1px}
+#groups{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;border-bottom:1px solid var(--line)}
+#groups button{border:0;border-radius:0;background:transparent;color:var(--dim);padding:9px 2px;border-bottom:3px solid transparent}
+#groups [aria-pressed=true]{color:var(--sea);border-color:var(--sea);background:#e8f1e8}
+#knobs{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+.control{min-width:0;padding:16px 0 12px;border-bottom:1px solid #dce1d3}
+.control label{font-size:16px}.control output,#current{color:var(--sea);font-weight:700}
+input[type=range]{display:block;margin:3px 0;width:100%;height:26px}
+.control p,.note{font-size:14px}.control p{margin:1px 0}
+#copyrow{margin-top:18px}
+details,footer{font-size:15px}summary{font-weight:650}
+table{font-size:14px;border-collapse:collapse;width:100%;text-align:right;margin:12px 0}th,td{padding:8px;border-bottom:1px solid var(--line)}th:first-child{text-align:left}tbody tr.active{background:#e5f0e5}
+pre{padding:16px;font:14px/1.6 ui-monospace,monospace;border-radius:8px;max-height:270px;overflow:auto;background:#e8eee6;margin:14px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+code{overflow-wrap:anywhere}
+.fig{display:grid;grid-template-columns:minmax(230px,35%) 1fr;align-items:center}
+svg{width:100%;height:324px;background:#153c39;display:block}
+#pathControl{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+#measurement{font-size:19px;color:var(--sea);font-weight:680}
+footer{display:flex;gap:18px;flex-wrap:wrap;margin:22px 0 0}
+@media(max-width:710px){.auto,.fig{grid-template-columns:1fr}.pad,details{padding:16px}#preset{grid-template-columns:repeat(4,1fr)}.result strong{font-size:30px}#knobs{grid-template-columns:1fr}#groups button{font-size:13px}th,td{padding:6px 3px}table{font-size:13px}svg{height:270px}#autoValues{font-size:16px}}
+@media(max-width:430px){main{padding-top:20px}header span{font-size:11px}#groups{grid-template-columns:1fr 1fr}.inputs{gap:8px}.pad,details{padding:14px}#preset button{font-size:14px}.result p{font-size:13px}th,td{font-size:12px} .inputs label{min-width:0;font-size:13px}}
+.related{font-size:14px;padding:16px 0}.related a{color:#18594c}
+</style>
+<header><div><i aria-hidden="true"></i>云胶唱片<span>__VERSION__ · 离线工具</span></div></header>
+<main>
+<h1>典藏声学调参</h1>
+<p>填入启动器给 Java 的资源上限，预览自动档位。打开游戏里的「播放设置 → 声学追踪」也能直接调节。</p>
+<section class="auto">
+<div class="pad inputs">
+<label>运行环境<select id="device"><option value="desktop">桌面端</option><option value="android">Android 启动器</option></select></label>
+<label>可用线程数<input type="number" id="cpu" value="4" min="1" step="1" inputmode="numeric"></label>
+<label>最大堆内存 · MiB<input type="number" id="heap" value="2304" min="1" step="1" inputmode="numeric"></label>
+<p>初始值来自测试环境。把鼠标放在游戏内的「自动」上，可以查看本机数据。1 GiB 相当于 1024 MiB。</p>
+</div>
+<div class="pad result" aria-live="polite">
+<small>启动时推荐</small><strong id="rec"></strong><div id="autoValues"></div><p id="why"></p>
+</div>
+</section>
+<details id="thresholds"><summary>五档参数与当前平台的自动选择条件</summary>
+<table><thead><tr><th>档位</th><th>射线</th><th>反射</th><th>转折</th><th>线程</th><th>堆上限<br>MiB</th></tr></thead><tbody id="table"></tbody></table>
+<p class="note">同时达到两项下限才会入选。每次启动重新判断，游戏中保持稳定。Android 自动最高到中档，仍可手动选择高或极致。收听范围始终是 64 格。</p></details>
+<section class="pad">
+<div class="flex"><h2>预设与微调</h2><button id="both">用中档开启 8 次反射和 8 次转折</button></div>
+<p class="note">每档下方依次标出反射与转折上限。调整任一滑杆后可随时切换预设，再用「自定义」找回手调值。</p>
+<div id="preset"></div><div id="groups"></div><div id="knobs"></div>
+<div id="copyrow" class="flex"><div id="current" aria-live="polite"></div><button class="primary" id="copy">复制配置</button></div>
+<p class="note" id="msg" role="status"></p>
+<pre id="json" tabindex="0" aria-label="acoustics 配置内容"></pre>
+<p class="note">只替换 <code>config/cloudvinyl/client.json</code> 中的 <code>acoustics</code> 对象。手改前请退出游戏，保留原文件副本和其他设置。此页不会读取或写入游戏文件，刷新后会恢复示例。</p>
+</section>
+<section class="fig">
+<svg viewBox="0 0 270 324" role="img" aria-label="七层错台剖面，金线显示从唱片机到听者的实测声路" id="diagram"></svg>
+<div class="pad">
+<h2>七层楼板，拐几次才够？</h2>
+<p>下面是两次游戏实测。固定 48 条射线、8 次反射，只改转折上限。金线连接调试面板记录的拐点。切换图示不会改动上面的配置。</p>
+<div id="pathControl"><button id="seven">上限 7 次</button><button id="eight">上限 8 次</button></div>
+<div id="measurement" aria-live="polite"></div><p id="route"></p>
+<p class="note">在世界里按 F3 + 8 查看实际声路。图中楼板向左延伸，剖面只显示靠近外沿的一侧。</p>
+</div>
+</section>
+<nav class="related" aria-label="手册与工具"><a href="index.html#acoustics-help">声学参数</a> · <a href="楼下声路对比试听.html">楼下声路试听</a> · <a href="声学对比试听.html">环境混响</a></nav>
+</main>
+<script>
+'use strict';
+const D=__DATA__,ids=Object.keys(D.profiles),el=id=>document.getElementById(id);
+const minima={desktop:[[1,1],[3,1024],[4,2048],[10,4096],[16,8192]],android:[[1,1],[3,1536],[8,3072]]};
+let recommended='MEDIUM',choice='AUTO',custom=null,section=Object.keys(D.groups)[0];
+const active=()=>choice==='AUTO'?recommended:choice, vals=()=>choice==='CUSTOM'?custom:D.profiles[active()];
+function button(parent,id,html,action){
+ const b=document.createElement('button');b.id=id;b.innerHTML=html;b.onclick=action;el(parent).append(b);
+}
+function showPreset(){
+ for(const q of ['AUTO',...ids,'CUSTOM']){
+   const b=el(q),v=q==='CUSTOM'?custom:D.profiles[q==='AUTO'?recommended:q];
+   b.innerHTML=(q==='AUTO'?'自动':q==='CUSTOM'?'自定义':D.labels[q])+'<small>'+(v?v.bounces+' / '+v.bends:q==='AUTO'?'待输入':'未调整')+'</small>';
+   b.disabled=!v;b.setAttribute('aria-pressed',q===choice);
+ }
+ const v=vals();
+ if(v){
+  el('current').textContent=(choice==='CUSTOM'?'自定义':(choice==='AUTO'?'自动 · ':'')+D.labels[active()])+'　'+v.rays+' 条射线 · '+v.bounces+' 次反射 · '+v.bends+' 次转折';
+  const config={preset:choice};
+  if(choice==='CUSTOM')Object.assign(config,custom);
+  else if(custom)config.custom=custom;
+  el('json').textContent=JSON.stringify(config,null,2);
+ }else{el('json').textContent='';el('current').textContent='请先补全两项资源上限'}
+ el('copy').disabled=!v;el('msg').textContent='';
+}
+function draw(){
+ showPreset();
+ for(const k of Object.keys(D.groups))el(k).setAttribute('aria-pressed',section===k);
+ const grid=el('knobs');grid.replaceChildren();if(!vals())return;
+ for(const key of D.groups[section]){
+  const [title,lo,hi,step,unit,note]=D.params[key],item=document.createElement('div');
+  item.className='control';
+  item.innerHTML='<div class="flex"><label for="'+key+'">'+title+'</label><output for="'+key+'">'+vals()[key]+unit+'</output></div><input id="'+key+'" type="range" min="'+lo+'" max="'+hi+'" step="'+step+'" value="'+vals()[key]+'"><p>'+lo+'–'+hi+unit+'，'+note+'</p>';
+  grid.append(item);
+  el(key).oninput=e=>{
+   const n=Number(e.target.value);
+   if(n!==vals()[key]){custom={...vals(),[key]:n};choice='CUSTOM';item.querySelector('output').textContent=n+unit;showPreset()}
+  };
+ }
+}
+function recommend(){
+ const m=minima[el('device').value],c=el('cpu').valueAsNumber,h=el('heap').valueAsNumber;
+ let idx=-1;
+ if(Number.isSafeInteger(c)&&Number.isSafeInteger(h))m.forEach(([n,b],i)=>{if(c>=n&&h>=b)idx=i});
+ recommended=ids[idx];
+ el('table').innerHTML=ids.map((q,i)=>{
+  const v=D.profiles[q],r=m[i];
+  return '<tr class="'+(i===idx?'active':'')+'"><th>'+D.labels[q]+'</th><td>'+v.rays+'</td><td>'+v.bounces+'</td><td>'+v.bends+'</td>'+(i===0?'<td colspan="2">基础档</td>':r?'<td>'+r[0]+'</td><td>'+r[1]+'</td>':'<td colspan="2">手动可选</td>')+'</tr>';
+ }).join('');
+ if(idx<0){el('rec').textContent='请填正整数';el('autoValues').textContent='';el('why').textContent='线程数和堆上限都需要大于零。'}
+ else{
+  const v=D.profiles[recommended],next=m[idx+1];
+  el('rec').textContent=D.labels[recommended]+'档';
+  el('autoValues').textContent=v.rays+' 条射线 · '+v.bounces+' 次反射 · '+v.bends+' 次转折';
+  el('why').textContent='单段 '+v.range+' 格，反射总声程 '+v.pathLength+' 格。'+(next?'自动选择'+D.labels[ids[idx+1]]+'档至少需要 '+next[0]+' 线程和 '+next[1]+' MiB。':m.length===3?'已达 Android 自动上限，可手动调高。':'已达桌面端最高档。');
+ }
+ draw();
+}
+for(const q of ['AUTO',...ids,'CUSTOM'])button('preset',q,'',()=>{choice=q;draw()});
+for(const group of Object.keys(D.groups))button('groups',group,group,()=>{section=group;draw()});
+for(const k of ['device','cpu','heap'])el(k).oninput=recommend;
+el('both').onclick=()=>{custom={...D.profiles.MEDIUM,bounces:8,bends:8,rimAttempts:8,openingChecks:8};choice='CUSTOM';section='绕行与转折';draw()};
+el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(el('json').textContent);el('msg').textContent='已复制 acoustics 对象。'}
+ catch{const range=document.createRange();range.selectNodeContents(el('json'));const s=getSelection();s.removeAllRanges();s.addRange(range);el('msg').textContent='已选中配置，请用系统复制命令。'}
+};
+function route(i){
+ const r=D.paths[i],p=r.pathPoints,x=u=>86+(u-.5)*8.6,y=v=>28+(-27.5-v)*8.6;
+ const points=[];for(let n=0;n<p.length;n+=3)points.push(x(p[n])+','+y(p[n+1]));
+ let g='<g fill="#45766c" stroke="#77a596" stroke-width=".8">';
+ [4,7,9,10,9,7,4].forEach((u,k)=>g+='<rect x="0" y="'+y(-55+4*k)+'" width="'+x(u+1)+'" height="8.6"/>');
+ g+='</g><polyline fill="none" stroke="#ffce76" stroke-width="2.6" stroke-linejoin="round" points="'+points.join(' ')+'"/>';
+ for(let n=0;n<p.length;n+=3)g+='<circle r="3.8" fill="#ffce76" stroke="#784b16" cx="'+x(p[n])+'" cy="'+y(p[n+1])+'"/>';
+ el('diagram').innerHTML=g+'<g fill="#fff6df" font-size="14"><text x="14" y="33">唱片机</text><text x="30" y="299">听者</text></g>';
+ el('measurement').textContent='实际 '+r.contacts+' 折 · 额外延迟 '+r.measuredMs.toFixed(2)+' 毫秒';
+ el('route').textContent=(i?'贴着错台外沿传播，比外侧远路早到 22.92 毫秒。':'转折次数不够，声音绕到整座建筑外侧。')+'按路径长度推算为 '+r.analyticMs.toFixed(2)+' 毫秒。';
+ el('seven').setAttribute('aria-pressed',i===0);el('eight').setAttribute('aria-pressed',i===1);
+}
+el('seven').onclick=()=>route(0);el('eight').onclick=()=>route(1);
+recommend();route(1);
+</script>
+</html>

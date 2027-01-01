@@ -64,6 +64,33 @@ class AudioSessionTest {
     private static AudioPipe attach(AudioSession session,long offset) throws Exception {
         return new AudioPipe().prepare(session,offset,System.nanoTime()).get(6,TimeUnit.SECONDS);
     }
+    @Test void delayedFirstUploadUsesBufferedSamplesAndExcludesPausedTime() throws Exception {
+        var clock=new PlaybackClock();
+        long request=System.nanoTime();
+        try (var box=new AudioSession(42,false);var pipe=new AudioPipe(clock)) {
+            pipe.prepare(box,0,request).get(6,TimeUnit.SECONDS);
+            long target=(pipe.startMs()/10+35)*10;
+            long ready=request+target*1_000_000L;
+            clock.change(true,ready);
+            clock.change(false,ready+8_000_000_000L);
+            long submit=ready+8_000_000_000L;
+            until(()->pipe.startAt(submit)==target);
+            assertEquals(target*44100/1000,pipe.cursor);
+            assertEquals(target,pipe.startAt(submit-100_000_000L));
+            assertEquals(target,pipe.startAt(submit+30_000_000_000L)); // beyond decoded data
+            assertNotNull(pipe.read(88200));
+            long playing=pipe.cursor;
+            assertEquals(target,pipe.startAt(submit+1_000_000_000L));
+            assertEquals(playing,pipe.cursor);
+            assertEquals(Map.of("42/false",1),opens);
+        }
+    }
+    @Test void delayedPreviewStartsAtTheChosenOffset() throws Exception {
+        try (var trial=new AudioSession(2,true);var pipe=attach(trial,1250)) {
+            assertEquals(1250,pipe.startAt(System.nanoTime()+900_000_000L));
+            assertEquals(1250*44100/1000,pipe.cursor);
+        }
+    }
     @Test void outputOnlyRetryRetainsSamplesAndTheOriginalTrialLimit() throws Exception {
         try (var trial=new AudioSession(2,true)) {
             assertFalse(trial.canReplay());

@@ -143,6 +143,11 @@ final class AudioProbe {
         out.put("ear",read(scene,"ear"));
         out.put("submerged",read(scene,"submerged"));
         out.put("pathTracing",Preferences.data.pathTracing);
+        var shared=read(scene,"field");
+        if (shared!=null) {
+            out.put("fieldRays",read(shared,"paths"));
+            out.put("fieldOrder",read(shared,"order"));
+        }
         for (String field:new String[]{"building","scans","rays","completed","exhaustions","reads","revision","lastNanos"})
             out.put(field,read(scene,field));
         var channels=new java.util.TreeMap<String,Object>();
@@ -163,6 +168,11 @@ final class AudioProbe {
             row.put("dsp",read(pipe,"reverb")!=null);
             row.put("backend",pipe.reverbBackend());
             var spatial=read(play,"spatial");
+            var sketch=spatial==null?null:read(spatial,"sketch");
+            if (sketch!=null) {
+                int points=(Integer)read(sketch,"points");
+                row.put("pathPoints",java.util.Arrays.copyOf((double[])read(sketch,"path"),3*points));
+            }
             row.put("materialRoom",spatial==null?null:read(spatial,"room"));
             row.put("processedSpace",read(pipe,"processedSpace"));
             row.put("sourceSample",spatial==null?0:read(spatial,"nextSource"));

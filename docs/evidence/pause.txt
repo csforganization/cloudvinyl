@@ -1,102 +1,94 @@
-[fcorepause]
-[00:07:06] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900022 at=23100675
-[00:07:06] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900022 at=23100711
-[00:07:06] [/INFO]: CV_TEST HTTP /signal/900022 200 id=900022 at=23100878
-[00:07:06] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
-[00:07:07] [Server thread/INFO]: Saving and pausing game...
-[00:07:07] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=1 voices=0
-[00:07:07] [Render thread/INFO]: CV_TEST clock id=900022 pos=272 epoch=1798560427574 bytes=0 pipe=934825315 start=0 state=none sample=0
-[00:07:10] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=1 voices=0
-[00:07:10] [Render thread/INFO]: CV_TEST clock id=900022 pos=877 epoch=1798560430959 bytes=0 pipe=934825315 start=877 state=none sample=0
-[00:07:11] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=1 voices=1
-[00:07:11] [Render thread/INFO]: CV_TEST clock id=900022 pos=1192 epoch=1798560431579 bytes=110250 pipe=934825315 start=877 state=playing sample=2616
-[00:07:14] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23108985
-[00:07:14] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23108991
-[00:07:14] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23109068
-[00:07:14] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=23109180
-[00:07:14] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23109186
-[00:07:14] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23109280
-[00:07:17] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
-[00:07:17] [Render thread/INFO]: CV_TEST clock id=900001 pos=3325 epoch=1798560437980 bytes=352800 pipe=1217348168 start=154 state=playing sample=7408
-[00:07:17] [Render thread/INFO]: CV_TEST clock id=900002 pos=3172 epoch=1798560437981 bytes=283500 pipe=976914178 start=198 state=playing sample=1620
-[00:07:18] [Render thread/INFO]: CV_TEST refillThreads=1
-[00:07:18] [Server thread/INFO]: Saving and pausing game...
-[00:07:18] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
-[00:07:19] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:19] [Render thread/INFO]: CV_TEST clock id=900001 pos=3967 epoch=1798560439144 bytes=418950 pipe=1217348168 start=154 state=paused sample=2557
-[00:07:19] [Render thread/INFO]: CV_TEST clock id=900002 pos=3813 epoch=1798560439144 bytes=354372 pipe=976914178 start=198 state=paused sample=1494
-[00:07:23] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:23] [Render thread/INFO]: CV_TEST clock id=900001 pos=3967 epoch=1798560443162 bytes=418950 pipe=1217348168 start=154 state=paused sample=2557
-[00:07:23] [Render thread/INFO]: CV_TEST clock id=900002 pos=3813 epoch=1798560443162 bytes=354372 pipe=976914178 start=198 state=paused sample=1494
-[00:07:36] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:36] [Render thread/INFO]: CV_TEST clock id=900001 pos=3967 epoch=1798560456597 bytes=418950 pipe=1217348168 start=154 state=paused sample=2557
-[00:07:36] [Render thread/INFO]: CV_TEST clock id=900002 pos=3813 epoch=1798560456597 bytes=354372 pipe=976914178 start=198 state=paused sample=1494
-[00:07:36] [Render thread/INFO]: CV_TEST refillThreads=0
-[00:07:37] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
-[00:07:37] [Render thread/INFO]: CV_TEST clock id=900001 pos=4245 epoch=1798560457500 bytes=441000 pipe=1217348168 start=154 state=playing sample=3762
-[00:07:37] [Render thread/INFO]: CV_TEST clock id=900002 pos=4091 epoch=1798560457500 bytes=376420 pipe=976914178 start=198 state=playing sample=5063
-[00:07:43] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
-[00:07:43] [Render thread/INFO]: CV_TEST clock id=900001 pos=9994 epoch=1798560463250 bytes=948150 pipe=1217348168 start=154 state=playing sample=3732
-[00:07:43] [Render thread/INFO]: CV_TEST clock id=900002 pos=9841 epoch=1798560463250 bytes=870960 pipe=976914178 start=198 state=playing sample=1889
-[00:07:43] [Render thread/INFO]: CV_TEST refillThreads=1
-[00:07:43] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
-[00:07:43] [Server thread/INFO]: Saving and pausing game...
-[00:07:44] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:44] [Render thread/INFO]: CV_TEST clock id=900001 pos=10574 epoch=1798560464383 bytes=992250 pipe=1217348168 start=154 state=paused sample=7554
-[00:07:44] [Render thread/INFO]: CV_TEST clock id=900002 pos=10420 epoch=1798560464383 bytes=930808 pipe=976914178 start=198 state=paused sample=2561
-[00:07:45] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:45] [Render thread/INFO]: CV_TEST clock id=900001 pos=10574 epoch=1798560465255 bytes=992250 pipe=1217348168 start=154 state=paused sample=7554
-[00:07:45] [Render thread/INFO]: CV_TEST clock id=900002 pos=10420 epoch=1798560465256 bytes=930808 pipe=976914178 start=198 state=paused sample=2561
-[00:07:45] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
-[00:07:45] [Render thread/INFO]: CV_TEST clock id=900001 pos=10810 epoch=1798560465823 bytes=1014300 pipe=1217348168 start=154 state=playing sample=6878
-[00:07:45] [Render thread/INFO]: CV_TEST clock id=900002 pos=10656 epoch=1798560465823 bytes=963880 pipe=976914178 start=198 state=playing sample=1098
-[00:07:46] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
-[00:07:46] [Server thread/INFO]: Saving and pausing game...
-[00:07:46] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:46] [Render thread/INFO]: CV_TEST clock id=900001 pos=11343 epoch=1798560466956 bytes=1058400 pipe=1217348168 start=154 state=paused sample=8347
-[00:07:46] [Render thread/INFO]: CV_TEST clock id=900002 pos=11189 epoch=1798560466956 bytes=1007976 pipe=976914178 start=198 state=paused sample=2570
-[00:07:47] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:47] [Render thread/INFO]: CV_TEST clock id=900001 pos=11343 epoch=1798560467822 bytes=1058400 pipe=1217348168 start=154 state=paused sample=8347
-[00:07:47] [Render thread/INFO]: CV_TEST clock id=900002 pos=11189 epoch=1798560467823 bytes=1007976 pipe=976914178 start=198 state=paused sample=2570
-[00:07:48] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
-[00:07:48] [Render thread/INFO]: CV_TEST clock id=900001 pos=11586 epoch=1798560468439 bytes=1080450 pipe=1217348168 start=154 state=playing sample=8142
-[00:07:48] [Render thread/INFO]: CV_TEST clock id=900002 pos=11433 epoch=1798560468439 bytes=1030024 pipe=976914178 start=198 state=playing sample=2365
-[00:07:48] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
-[00:07:48] [Server thread/INFO]: Saving and pausing game...
-[00:07:49] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:49] [Render thread/INFO]: CV_TEST clock id=900001 pos=12094 epoch=1798560469489 bytes=1124550 pipe=1217348168 start=154 state=paused sample=8200
-[00:07:49] [Render thread/INFO]: CV_TEST clock id=900002 pos=11940 epoch=1798560469490 bytes=1074120 pipe=976914178 start=198 state=paused sample=2426
-[00:07:50] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:50] [Render thread/INFO]: CV_TEST clock id=900001 pos=12094 epoch=1798560470407 bytes=1124550 pipe=1217348168 start=154 state=paused sample=8200
-[00:07:50] [Render thread/INFO]: CV_TEST clock id=900002 pos=11940 epoch=1798560470407 bytes=1074120 pipe=976914178 start=198 state=paused sample=2426
-[00:07:51] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
-[00:07:51] [Render thread/INFO]: CV_TEST clock id=900001 pos=12447 epoch=1798560471075 bytes=1168650 pipe=1217348168 start=154 state=playing sample=1674
-[00:07:51] [Render thread/INFO]: CV_TEST clock id=900002 pos=12294 epoch=1798560471077 bytes=1107192 pipe=976914178 start=198 state=playing sample=1413
-[00:07:51] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
-[00:07:51] [Server thread/INFO]: Saving and pausing game...
-[00:07:52] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:52] [Render thread/INFO]: CV_TEST clock id=900001 pos=12886 epoch=1798560472084 bytes=1190700 pipe=1217348168 start=154 state=paused sample=9935
-[00:07:52] [Render thread/INFO]: CV_TEST clock id=900002 pos=12732 epoch=1798560472085 bytes=1140264 pipe=976914178 start=198 state=paused sample=4163
-[00:07:52] [Render thread/INFO]: CV_TEST DO reloadsound
-[00:07:53] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
-[00:07:53] [Render thread/INFO]: CV_TEST clock id=900001 pos=12886 epoch=1798560473665 bytes=1190700 pipe=1217348168 start=154 state=none sample=0
-[00:07:53] [Render thread/INFO]: CV_TEST clock id=900002 pos=12732 epoch=1798560473666 bytes=1140264 pipe=976914178 start=198 state=none sample=0
-[00:07:57] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
-[00:07:57] [Render thread/INFO]: CV_TEST clock id=900001 pos=13435 epoch=1798560477006 bytes=132300 pipe=1525696408 start=12892 state=playing sample=1940
-[00:07:57] [Render thread/INFO]: CV_TEST clock id=900002 pos=13282 epoch=1798560477006 bytes=69300 pipe=1699446860 start=12740 state=playing sample=1940
-[00:07:57] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=23152198
-[00:07:57] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=23152204
-[00:07:57] [/INFO]: CV_TEST HTTP /signal/900003 503 id=900003 at=23152260
-[00:07:58] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
-[00:07:58] [Server thread/INFO]: Saving and pausing game...
-[00:07:59] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=0
-[00:07:59] [Render thread/INFO]: CV_TEST clock id=900003 pos=109 epoch=1798560479396 bytes=0 pipe=0 start=0 state=none sample=0
-[00:07:59] [Render thread/INFO]: CV_TEST clock id=900003 pos=109 epoch=1798560479396 bytes=0 pipe=0 start=0 state=none sample=0
-[00:08:02] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=23156628
-[00:08:02] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=23156681
-[00:08:02] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
-[00:08:02] [Render thread/INFO]: CV_TEST clock id=900003 pos=1738 epoch=1798560482845 bytes=63000 pipe=221539182 start=1278 state=playing sample=1327
-[00:08:02] [Render thread/INFO]: CV_TEST clock id=900003 pos=1742 epoch=1798560482846 bytes=63000 pipe=1043354331 start=1278 state=playing sample=1327
-[00:08:03] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
-[00:08:03] [Server thread/INFO]: Saving and pausing game...
-[00:08:04] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=0 voices=0
+[r106pause]
+[13:44:43] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900022 at=10545526
+[13:44:43] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900022 at=10545558
+[13:44:43] [/INFO]: CV_TEST HTTP /signal/900022 200 id=900022 at=10545643
+[13:44:43] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
+[13:44:44] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=1 voices=0
+[13:44:44] [Render thread/INFO]: CV_TEST clock id=900022 pos=164 epoch=1798782284575 bytes=0 pipe=760746799 start=0 state=none sample=0
+[13:44:48] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=1 voices=0
+[13:44:48] [Render thread/INFO]: CV_TEST clock id=900022 pos=622 epoch=1798782288150 bytes=0 pipe=760746799 start=622 state=none sample=0
+[13:44:48] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=1 voices=1
+[13:44:48] [Render thread/INFO]: CV_TEST clock id=900022 pos=907 epoch=1798782288717 bytes=110250 pipe=760746799 start=626 state=playing sample=1205
+[13:44:51] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=10553864
+[13:44:51] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=10553866
+[13:44:51] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=10553959
+[13:44:51] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=10554055
+[13:44:51] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=10554060
+[13:44:51] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=10554152
+[13:44:54] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[13:44:54] [Render thread/INFO]: CV_TEST clock id=900001 pos=3333 epoch=1798782294993 bytes=352800 pipe=2093936743 start=210 state=playing sample=5526
+[13:44:54] [Render thread/INFO]: CV_TEST clock id=900002 pos=3189 epoch=1798782294996 bytes=277200 pipe=1015553407 start=265 state=playing sample=2889
+[13:44:55] [Render thread/INFO]: CV_TEST refillThreads=1
+[13:44:55] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
+[13:44:56] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:44:56] [Render thread/INFO]: CV_TEST clock id=900001 pos=4027 epoch=1798782296056 bytes=418950 pipe=2093936743 start=210 state=paused sample=3027
+[13:44:56] [Render thread/INFO]: CV_TEST clock id=900002 pos=3880 epoch=1798782296056 bytes=354372 pipe=1015553407 start=265 state=paused sample=1965
+[13:45:00] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:00] [Render thread/INFO]: CV_TEST clock id=900001 pos=4027 epoch=1798782300018 bytes=418950 pipe=2093936743 start=210 state=paused sample=3027
+[13:45:00] [Render thread/INFO]: CV_TEST clock id=900002 pos=3880 epoch=1798782300018 bytes=354372 pipe=1015553407 start=265 state=paused sample=1965
+[13:45:13] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:13] [Render thread/INFO]: CV_TEST clock id=900001 pos=4027 epoch=1798782313543 bytes=418950 pipe=2093936743 start=210 state=paused sample=3027
+[13:45:13] [Render thread/INFO]: CV_TEST clock id=900002 pos=3880 epoch=1798782313546 bytes=354372 pipe=1015553407 start=265 state=paused sample=1965
+[13:45:14] [Render thread/INFO]: CV_TEST refillThreads=0
+[13:45:15] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[13:45:15] [Render thread/INFO]: CV_TEST clock id=900001 pos=4291 epoch=1798782315388 bytes=441000 pipe=2093936743 start=210 state=playing sample=3292
+[13:45:15] [Render thread/INFO]: CV_TEST clock id=900002 pos=4145 epoch=1798782315389 bytes=376420 pipe=1015553407 start=265 state=playing sample=5063
+[13:45:21] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[13:45:21] [Render thread/INFO]: CV_TEST clock id=900001 pos=10046 epoch=1798782321142 bytes=948150 pipe=2093936743 start=210 state=playing sample=3732
+[13:45:21] [Render thread/INFO]: CV_TEST clock id=900002 pos=9900 epoch=1798782321143 bytes=869364 pipe=1015553407 start=265 state=playing sample=2687
+[13:45:21] [Render thread/INFO]: CV_TEST refillThreads=1
+[13:45:21] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
+[13:45:22] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:22] [Render thread/INFO]: CV_TEST clock id=900001 pos=10903 epoch=1798782322634 bytes=1014300 pipe=2093936743 start=210 state=paused sample=8759
+[13:45:22] [Render thread/INFO]: CV_TEST clock id=900002 pos=10756 epoch=1798782322635 bytes=963860 pipe=1015553407 start=265 state=paused sample=2990
+[13:45:23] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:23] [Render thread/INFO]: CV_TEST clock id=900001 pos=10903 epoch=1798782323372 bytes=1014300 pipe=2093936743 start=210 state=paused sample=8759
+[13:45:23] [Render thread/INFO]: CV_TEST clock id=900002 pos=10756 epoch=1798782323373 bytes=963860 pipe=1015553407 start=265 state=paused sample=2990
+[13:45:24] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[13:45:24] [Render thread/INFO]: CV_TEST clock id=900001 pos=11248 epoch=1798782324265 bytes=1058400 pipe=2093936743 start=210 state=playing sample=1762
+[13:45:24] [Render thread/INFO]: CV_TEST clock id=900002 pos=11102 epoch=1798782324266 bytes=996932 pipe=1015553407 start=265 state=playing sample=1506
+[13:45:24] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
+[13:45:25] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:25] [Render thread/INFO]: CV_TEST clock id=900001 pos=11948 epoch=1798782325645 bytes=1102500 pipe=2093936743 start=210 state=paused sample=10288
+[13:45:25] [Render thread/INFO]: CV_TEST clock id=900002 pos=11801 epoch=1798782325646 bytes=1052052 pipe=1015553407 start=265 state=paused sample=4522
+[13:45:26] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:26] [Render thread/INFO]: CV_TEST clock id=900001 pos=11948 epoch=1798782326343 bytes=1102500 pipe=2093936743 start=210 state=paused sample=10288
+[13:45:26] [Render thread/INFO]: CV_TEST clock id=900002 pos=11801 epoch=1798782326345 bytes=1052052 pipe=1015553407 start=265 state=paused sample=4522
+[13:45:27] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[13:45:27] [Render thread/INFO]: CV_TEST clock id=900001 pos=12098 epoch=1798782327133 bytes=1124550 pipe=2093936743 start=210 state=playing sample=5848
+[13:45:27] [Render thread/INFO]: CV_TEST clock id=900002 pos=11951 epoch=1798782327134 bytes=1063076 pipe=1015553407 start=265 state=playing sample=5596
+[13:45:27] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
+[13:45:28] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:28] [Render thread/INFO]: CV_TEST clock id=900001 pos=12753 epoch=1798782328200 bytes=1190700 pipe=2093936743 start=210 state=paused sample=1468
+[13:45:28] [Render thread/INFO]: CV_TEST clock id=900002 pos=12606 epoch=1798782328204 bytes=1129220 pipe=1015553407 start=265 state=paused sample=1218
+[13:45:29] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:29] [Render thread/INFO]: CV_TEST clock id=900001 pos=12753 epoch=1798782329109 bytes=1190700 pipe=2093936743 start=210 state=paused sample=1468
+[13:45:29] [Render thread/INFO]: CV_TEST clock id=900002 pos=12606 epoch=1798782329109 bytes=1129220 pipe=1015553407 start=265 state=paused sample=1218
+[13:45:29] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[13:45:29] [Render thread/INFO]: CV_TEST clock id=900001 pos=13005 epoch=1798782329894 bytes=1212750 pipe=2093936743 start=210 state=playing sample=1732
+[13:45:29] [Render thread/INFO]: CV_TEST clock id=900002 pos=12861 epoch=1798782329897 bytes=1151268 pipe=1015553407 start=265 state=playing sample=1484
+[13:45:30] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
+[13:45:31] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:31] [Render thread/INFO]: CV_TEST clock id=900001 pos=13635 epoch=1798782331154 bytes=1256850 pipe=2093936743 start=210 state=paused sample=7436
+[13:45:31] [Render thread/INFO]: CV_TEST clock id=900002 pos=13488 epoch=1798782331155 bytes=1206388 pipe=1015553407 start=265 state=paused sample=1677
+[13:45:31] [Render thread/INFO]: CV_TEST DO reloadsound
+[13:45:32] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=2
+[13:45:32] [Render thread/INFO]: CV_TEST clock id=900001 pos=13635 epoch=1798782332885 bytes=1256850 pipe=2093936743 start=210 state=none sample=0
+[13:45:32] [Render thread/INFO]: CV_TEST clock id=900002 pos=13488 epoch=1798782332886 bytes=1206388 pipe=1015553407 start=265 state=none sample=0
+[13:45:36] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[13:45:36] [Render thread/INFO]: CV_TEST clock id=900001 pos=14217 epoch=1798782336467 bytes=132300 pipe=2119709124 start=13641 state=playing sample=3351
+[13:45:36] [Render thread/INFO]: CV_TEST clock id=900002 pos=14074 epoch=1798782336470 bytes=83472 pipe=1976990159 start=13495 state=playing sample=3351
+[13:45:37] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900003 at=10599464
+[13:45:37] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=10599473
+[13:45:37] [/INFO]: CV_TEST HTTP /signal/900003 503 id=900003 at=10599610
+[13:45:37] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
+[13:45:39] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=2 voices=0
+[13:45:39] [Render thread/INFO]: CV_TEST clock id=900003 pos=208 epoch=1798782339161 bytes=0 pipe=0 start=0 state=none sample=0
+[13:45:39] [Render thread/INFO]: CV_TEST clock id=900003 pos=208 epoch=1798782339161 bytes=0 pipe=0 start=0 state=none sample=0
+[13:45:42] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900003 at=10604372
+[13:45:42] [/INFO]: CV_TEST HTTP /signal/900003 200 id=900003 at=10604447
+[13:45:42] [Render thread/INFO]: CV_TEST paused=false integrated=true frozen=false tracked=2 voices=2
+[13:45:42] [Render thread/INFO]: CV_TEST clock id=900003 pos=1887 epoch=1798782342723 bytes=56700 pipe=1864438473 start=1512 state=playing sample=243
+[13:45:42] [Render thread/INFO]: CV_TEST clock id=900003 pos=1882 epoch=1798782342724 bytes=56700 pipe=1711981760 start=1510 state=playing sample=713
+[13:45:43] [Render thread/INFO]: CV_TEST screen PauseScreen world=true loaded=true
+[13:45:44] [Render thread/INFO]: CV_TEST paused=true integrated=true frozen=true tracked=0 voices=0

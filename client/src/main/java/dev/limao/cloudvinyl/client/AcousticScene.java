@@ -98,7 +98,12 @@ final class AcousticScene {
         fieldId++;
     }
     void changed(int x,int y,int z) {
-        if (active && Math.abs(x-earX)<=66 && Math.abs(z-earZ)<=66 && Math.abs(y-earY)<=66 && budget.visited(x,y,z)) revision++;
+        if (!active) return;
+        // The listener's reflection limit is independent of detours and
+        // surveys around a source up to 64 blocks away. Both can extend
+        // up to 48 blocks past the source. Still filter by actual visits.
+        int reach=Math.max(64+48,settings.get(AcousticSettings.Parameter.PATH_LENGTH))+2;
+        if (Math.abs(x-earX)<=reach && Math.abs(z-earZ)<=reach && Math.abs(y-earY)<=reach && budget.visited(x,y,z)) revision++;
     }
     void clear() {
         active=building=enabled=false;
@@ -218,7 +223,7 @@ final class AcousticScene {
                 s.result=path;s.profile=path.profile();rays++;
             }
             if (building) {
-                working.advance(budget,Math.max(4,working.paths/6));
+                working.advance(budget,Math.max(4,Math.ceilDiv(working.paths,6)));
                 if (working.done()) {
                     var swap=field;field=working;working=swap;
                     building=false;lastField=now;publishedRevision=fieldRevision;fieldSpace=workingSpace;

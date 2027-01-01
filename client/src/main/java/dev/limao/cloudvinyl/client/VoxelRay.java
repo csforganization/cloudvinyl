@@ -22,7 +22,10 @@ final class VoxelRay {
     private int previousType;
     AcousticMaterial first;
     boolean boundaries;
-    private double entry,occupied,fluidEnd,solidEnd;
+    private double entry,occupied,fluidEnd,compoundEnd;
+    // End of the last solid interval along the finite segment, in [0,1].
+    // Gaps between slabs or floors count towards the span, never thickness.
+    double solidEnd;
     private int normal;
     private AcousticMaterial fluid;
 
@@ -64,7 +67,7 @@ final class VoxelRay {
     }
     private void compound(double[] boxes,double start,double stop,int n,
                           double ox,double oy,double oz,double dx,double dy,double dz) {
-        entry=stop;occupied=0;
+        entry=stop;occupied=0;compoundEnd=start;
         outer: for (int i=0;i<boxes.length;i+=6) {
             double near=start,far=stop;
             int face=n;
@@ -81,6 +84,7 @@ final class VoxelRay {
                 }
             }
             if (near<entry) {entry=near;normal=face;}
+            compoundEnd=Math.max(compoundEnd,far);
             occupied+=far-near;
         }
     }
@@ -136,7 +140,10 @@ final class VoxelRay {
                     occupied=Math.max(0,exit-entry);
                     if (axis==0 && (surface&0xffc000)!=0) {
                         double[] boxes=world.boxes(surface);
-                        if (boxes!=null) compound(boxes,start,stop,nextFace,ax-ix,ay-iy,az-iz,dx,dy,dz);
+                        if (boxes!=null) {
+                            compound(boxes,start,stop,nextFace,ax-ix,ay-iy,az-iz,dx,dy,dz);
+                            exit=compoundEnd;
+                        }
                     }
                     boolean leaf=(surface&LEAVES)!=0;
                     if ((surface&WET)!=0) medium(WATER,length*(stop-start-(leaf?0:occupied)),start,stop);
@@ -174,7 +181,7 @@ final class VoxelRay {
                             int type=surface&0x3f0000ff;
                             record(surface,metres,previousType!=type || entry>solidEnd+EPS);
                             colour+=AcousticResponse.of(surface).colour*(float)metres;
-                            previousType=type;solidEnd=entry+occupied;
+                            previousType=type;solidEnd=exit;
                         }
                     }
                 }

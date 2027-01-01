@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.DirectionalBassTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:26:59.354Z" time="0.055">
+<testsuite name="dev.limao.cloudvinyl.client.DirectionalBassTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2027-01-01T05:30:12.052Z" time="0.058">
   <properties />
-  <testcase name="splitBuffersMatchWholeFramesAndLeaveGuardBytesIntact()" classname="dev.limao.cloudvinyl.client.DirectionalBassTest" time="0.018" />
-  <testcase name="shelfCorrectsBassAndRetainsTrebleOnBothByteOrders()" classname="dev.limao.cloudvinyl.client.DirectionalBassTest" time="0.027" />
-  <testcase name="peaksDoNotWrapAndTurningOffEndsInExactBypass()" classname="dev.limao.cloudvinyl.client.DirectionalBassTest" time="0.008" />
-  <testcase name="onlySigned16BitMonoAndRealDeviceActivation()" classname="dev.limao.cloudvinyl.client.DirectionalBassTest" time="0.0" />
+  <testcase name="splitBuffersMatchWholeFramesAndLeaveGuardBytesIntact()" classname="dev.limao.cloudvinyl.client.DirectionalBassTest" time="0.017" />
+  <testcase name="shelfCorrectsBassAndRetainsTrebleOnBothByteOrders()" classname="dev.limao.cloudvinyl.client.DirectionalBassTest" time="0.022" />
+  <testcase name="peaksDoNotWrapAndTurningOffEndsInExactBypass()" classname="dev.limao.cloudvinyl.client.DirectionalBassTest" time="0.016" />
+  <testcase name="onlySigned16BitMonoAndRealDeviceActivation()" classname="dev.limao.cloudvinyl.client.DirectionalBassTest" time="0.001" />
   <system-out />
   <system-err />
 </testsuite>

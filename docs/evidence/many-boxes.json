@@ -1,7 +1,7 @@
 {
-  "instance": "fcorebank",
-  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
-  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
+  "instance": "r106bank",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
   "checks": [
     "repeat charts, recommendations, keyword, ID and share links: four distinct metadata requests, no grant",
     "four simultaneous ordinary and collector copies: one grant, one response, one decoder, four positions, vanilla per-source volume",
@@ -27,7 +27,7 @@
       }
     },
     "fourDuplicates": {
-      "state": "tracked=4 ready=4 channels=4 feeds=1 windows=1 pool=1 failed=0 counts={900001=4} device=Sounds: 0/247 + 4/8 other=[] serials=[1, 2, 3, 4]",
+      "state": "tracked=4 ready=4 channels=4 feeds=1 windows=1 pool=1 failed=0 counts={900001=4} device=Sounds: 1/247 + 4/8 other=[] serials=[1, 2, 3, 4]",
       "requests": {
         "/api/v6/playlist/detail": 1,
         "/api/v3/song/detail": 1,
@@ -52,15 +52,15 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       },
       "sameSongPlayheadsMs": [
-        10120,
-        619,
-        10118,
-        10118,
-        10118
+        10192,
+        658,
+        10193,
+        10193,
+        10193
       ]
     },
     "hrtf": {
@@ -72,8 +72,8 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 3,
         "/signal/900001": 1,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "pausedWorld": {
@@ -85,8 +85,8 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 4,
         "/signal/900001": 2,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "plusPreview": {
@@ -98,8 +98,8 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 4,
         "/signal/900001": 2,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       },
       "heldByProbe": true
     },
@@ -112,8 +112,8 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 4,
         "/signal/900001": 2,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "unmuted": {
@@ -125,8 +125,8 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 4,
         "/signal/900001": 2,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "outside": {
@@ -138,12 +138,12 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 4,
         "/signal/900001": 2,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "reentered": {
-      "state": "tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[1, 2, 3, 4, 5, 6, 7]",
+      "state": "tracked=7 ready=7 channels=7 feeds=3 windows=4 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[1, 2, 3, 4, 5, 6, 7]",
       "requests": {
         "/api/v6/playlist/detail": 1,
         "/api/v3/song/detail": 3,
@@ -151,12 +151,12 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 4,
         "/signal/900001": 2,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "ejected": {
-      "state": "tracked=5 ready=5 channels=5 feeds=3 windows=4 pool=3 failed=0 counts={900001=3, 900002=1, 900003=1} device=Sounds: 0/247 + 5/8 other=[] serials=[3, 4, 5, 6, 7]",
+      "state": "tracked=5 ready=5 channels=5 feeds=3 windows=4 pool=3 failed=0 counts={900001=3, 900002=1, 900003=1} device=Sounds: 0/247 + 6/8 other=[minecraft:music.game] serials=[3, 4, 5, 6, 7]",
       "requests": {
         "/api/v6/playlist/detail": 1,
         "/api/v3/song/detail": 3,
@@ -164,12 +164,12 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 4,
         "/signal/900001": 2,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "lastCopyRemoved": {
-      "state": "tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900002=1, 900003=1} device=Sounds: 0/247 + 2/8 other=[] serials=[6, 7]",
+      "state": "tracked=2 ready=2 channels=2 feeds=2 windows=2 pool=2 failed=0 counts={900002=1, 900003=1} device=Sounds: 0/247 + 3/8 other=[minecraft:music.game] serials=[6, 7]",
       "requests": {
         "/api/v6/playlist/detail": 1,
         "/api/v3/song/detail": 3,
@@ -177,81 +177,81 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 4,
         "/signal/900001": 2,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "dense": {
-      "state": "tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]",
+      "state": "tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]",
       "requests": {
         "/api/v6/playlist/detail": 1,
-        "/api/v3/song/detail": 3,
+        "/api/v3/song/detail": 4,
         "/api/personalized/playlist": 1,
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 5,
         "/signal/900001": 3,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "denseMoved": {
-      "state": "tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 7/8 other=[] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]",
+      "state": "tracked=14 ready=7 channels=7 feeds=3 windows=3 pool=3 failed=0 counts={900001=5, 900002=1, 900003=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]",
       "requests": {
         "/api/v6/playlist/detail": 1,
-        "/api/v3/song/detail": 3,
+        "/api/v3/song/detail": 4,
         "/api/personalized/playlist": 1,
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 5,
         "/signal/900001": 3,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "empty": {
-      "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]",
+      "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]",
       "requests": {
         "/api/v6/playlist/detail": 1,
-        "/api/v3/song/detail": 3,
+        "/api/v3/song/detail": 4,
         "/api/personalized/playlist": 1,
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 5,
         "/signal/900001": 3,
-        "/signal/900002": 1,
-        "/signal/900003": 1
+        "/signal/900003": 1,
+        "/signal/900002": 1
       }
     },
     "forty": {
       "state": "tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=7 failed=0 counts={900001=1, 900002=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]",
       "requests": {
         "/api/v6/playlist/detail": 1,
-        "/api/v3/song/detail": 7,
+        "/api/v3/song/detail": 8,
         "/api/personalized/playlist": 1,
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 12,
         "/signal/900001": 4,
-        "/signal/900002": 2,
         "/signal/900003": 2,
+        "/signal/900002": 2,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
-        "/signal/900007": 1
+        "/signal/900007": 1,
+        "/signal/900006": 1
       }
     },
     "fortyMoved": {
       "state": "tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=8 failed=0 counts={900001=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1, 900008=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 46, 47, 48, 49, 50, 51, 58, 59]",
       "requests": {
         "/api/v6/playlist/detail": 1,
-        "/api/v3/song/detail": 8,
+        "/api/v3/song/detail": 9,
         "/api/personalized/playlist": 1,
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 13,
         "/signal/900001": 4,
-        "/signal/900002": 2,
         "/signal/900003": 2,
+        "/signal/900002": 2,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1
       }
     },
@@ -259,17 +259,17 @@
       "state": "tracked=32 ready=7 channels=7 feeds=7 windows=7 pool=8 failed=0 counts={900001=1, 900002=1, 900003=1, 900004=1, 900005=1, 900006=1, 900007=1} device=Sounds: 0/247 + 8/8 other=[minecraft:music.game] serials=[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53]",
       "requests": {
         "/api/v6/playlist/detail": 1,
-        "/api/v3/song/detail": 8,
+        "/api/v3/song/detail": 9,
         "/api/personalized/playlist": 1,
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 13,
         "/signal/900001": 4,
-        "/signal/900002": 2,
         "/signal/900003": 2,
+        "/signal/900002": 2,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1
       }
     },
@@ -277,17 +277,17 @@
       "state": "tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 1/8 other=[minecraft:music.game] serials=[]",
       "requests": {
         "/api/v6/playlist/detail": 1,
-        "/api/v3/song/detail": 8,
+        "/api/v3/song/detail": 9,
         "/api/personalized/playlist": 1,
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 13,
         "/signal/900001": 4,
-        "/signal/900002": 2,
         "/signal/900003": 2,
+        "/signal/900002": 2,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1
       }
     },
@@ -300,12 +300,12 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 14,
         "/signal/900001": 5,
-        "/signal/900002": 2,
         "/signal/900003": 2,
+        "/signal/900002": 2,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1
       },
       "stableListener": true
@@ -319,22 +319,22 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 14,
         "/signal/900001": 5,
-        "/signal/900002": 2,
         "/signal/900003": 2,
+        "/signal/900002": 2,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1
       },
       "playheadsMs": [
-        2412,
-        2413,
-        2413,
-        2413,
-        2413,
-        2413,
-        2413
+        2966,
+        2967,
+        2967,
+        2967,
+        2967,
+        2967,
+        2967
       ]
     },
     "afterClock": {
@@ -346,12 +346,12 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 14,
         "/signal/900001": 5,
-        "/signal/900002": 2,
         "/signal/900003": 2,
+        "/signal/900002": 2,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1
       }
     },
@@ -364,12 +364,12 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 14,
         "/signal/900001": 5,
-        "/signal/900002": 2,
         "/signal/900003": 2,
+        "/signal/900002": 2,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1
       }
     },
@@ -382,12 +382,12 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 16,
         "/signal/900001": 5,
-        "/signal/900002": 3,
         "/signal/900003": 2,
+        "/signal/900002": 3,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1,
         "/signal/900011": 1
       }
@@ -401,19 +401,19 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 18,
         "/signal/900001": 5,
-        "/signal/900002": 3,
         "/signal/900003": 2,
+        "/signal/900002": 3,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1,
         "/signal/900011": 3
       },
       "attemptsMs": [
-        705790,
-        706889,
-        708990
+        11140823,
+        11141979,
+        11144153
       ]
     },
     "stopped": {
@@ -425,12 +425,12 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 18,
         "/signal/900001": 5,
-        "/signal/900002": 3,
         "/signal/900003": 2,
+        "/signal/900002": 3,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1,
         "/signal/900011": 3
       }
@@ -444,12 +444,12 @@
         "/api/search/get/web": 1,
         "/api/song/enhance/player/url": 18,
         "/signal/900001": 5,
-        "/signal/900002": 3,
         "/signal/900003": 2,
+        "/signal/900002": 3,
         "/signal/900005": 1,
         "/signal/900004": 1,
-        "/signal/900006": 1,
         "/signal/900007": 1,
+        "/signal/900006": 1,
         "/signal/900008": 1,
         "/signal/900011": 3
       }

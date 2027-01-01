@@ -74,8 +74,8 @@ if o.trial_jar:
     expected=json.loads((ROOT/'tools/dsp/hall-reference.json').read_text())['jarSha256']
     last_split={'client':'50999402052579a61c0072bf7504a2685ba06556ed97525fc704aea70b331aaa',
                 'server':'f970bd0cd7841d40e138324f0ee128e197b7dda5d48e463790b34a6a2acc3b44'}
-    from artifacts import PREVIOUS_RELEASE
-    if hashlib.sha256(o.trial_jar.read_bytes()).hexdigest() not in (expected,last_split[side],PREVIOUS_RELEASE[side]):
+    from artifacts import ROLLING_RELEASES
+    if hashlib.sha256(o.trial_jar.read_bytes()).hexdigest() not in (expected,last_split[side],*(r[side] for r in ROLLING_RELEASES.values())):
         args.error('Trial build mismatch')
     cp(o.trial_jar)
 else:

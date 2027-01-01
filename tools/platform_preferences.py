@@ -1,5 +1,6 @@
 """Exercise old configs, overrides, resets and relaunches with two launcher environments."""
 import argparse, json, os, platform
+from acoustic_profiles import expected
 from qa import JAR, ROOT, WORK, Instance, digest, fresh
 
 def run(prefix):
@@ -32,7 +33,7 @@ def run(prefix):
                 if step!='reopen':
                     c.check('acoustics','auto=true quality='+recommendation)
                 else:
-                    c.check('acoustics',r'auto=false quality=null values=\[12, 1, 24, 65, 100, 100, 100, 95\]')
+                    c.check('acoustics',r'auto=false quality=null values=\[12, 8, 24, 65, 100, 100, 100, 99, 8,')
                 c.do('menu','wait .4')
                 if step=='fresh':
                     c.shot('default-path-tracing')
@@ -40,11 +41,13 @@ def run(prefix):
                     assert json.loads(cfg.read_text())['acoustics']==verify['acoustics']
                 elif step=='migrate':
                     c.do('tap pathTracing','wait .35','tap acousticSettings','tap quality.ECO',
-                         'tap decay.less','tap return','tap done')
+                         'tap decay.less','scrub bar.bounces 1','tap section.EDGES','scrub bar.bends 1',
+                         'tap section.RETURNS','tap pathLength.more','tap section.REVERB','tap tailTone.less',
+                         'tap return','tap done')
                     saved=log['saved']=json.loads(cfg.read_text())
                     assert not saved['pathTracing'] and old.items()<=saved.items()
-                    assert saved['acoustics']==dict(preset='CUSTOM',rays=12,bounces=1,range=24,adaptation=65,
-                                                     occlusion=100,diffraction=100,reflections=100,decay=95)
+                    assert saved['acoustics']==dict(preset='CUSTOM',**expected('ECO',bounces=8,decay=99,
+                                                     bends=8,pathLength=49,tailTone=99))
                     assert saved['beamShader']==(not phone)
                 else:
                     c.do('tap acousticSettings','tap return')
@@ -52,7 +55,7 @@ def run(prefix):
                     c.do('tap acousticSettings','tap quality.ULTRA','tap return','tap done')
                     c.check('acoustics','auto=false quality=ULTRA')
                     stored=json.loads(cfg.read_text())['acoustics']
-                    assert stored['preset']=='ULTRA' and stored['custom']['decay']==95
+                    assert stored['preset']=='ULTRA' and stored['custom']['decay']==99
                     c.do('menu','wait .3','tap acousticSettings','tap quality.CUSTOM','tap return')
                     assert json.loads(cfg.read_text())==log['saved']
                     c.do('tap reset','wait .3','tap reset','wait .4','tap done')

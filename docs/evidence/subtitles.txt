@@ -1,82 +1,85 @@
-[fcoresubsclient]
-[00:24:14] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=24129307
-[00:24:14] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=24129346
-[00:24:15] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=24129415
-[00:24:15] [Render thread/INFO]: CV_TEST captions enabled=false listening=false rows=0 visible=0 other=0 lifetime=1.0
-[00:24:16] [Render thread/INFO]: CV_TEST PASS vanilla togglecaptions setting changed
-[00:24:26] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=> width=136 age=1183
-[00:24:26] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=1.0
-[00:24:30] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=> width=136 age=389
-[00:24:30] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5
-[00:24:31] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=< width=136 age=592
-[00:24:31] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5
-[00:24:32] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=3.5 arrow=< width=136 age=1
-[00:24:32] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5
-[00:24:33] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=-2.5 arrow=> width=136 age=277
-[00:24:33] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5
-[00:24:33] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=24147876
-[00:24:33] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=24147883
-[00:24:33] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=24147952
-[00:24:34] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=515
-[00:24:34] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=-2.5 arrow=> width=136 age=516
-[00:24:34] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=0 lifetime=10.0
-[00:24:38] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:38] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=190
-[00:24:38] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
-[00:24:39] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:39] [Render thread/INFO]: CV_TEST captions enabled=false listening=false rows=0 visible=0 other=1 lifetime=10.0
-[00:24:40] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:40] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=107
-[00:24:40] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
-[00:24:40] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=1 voices=1
-[00:24:40] [Render thread/INFO]: CV_TEST clock id=900002 pos=7432 epoch=1798561480933 bytes=677244 pipe=1536338574 start=164 state=playing sample=3767
-[00:24:42] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=1 voices=1
-[00:24:42] [Render thread/INFO]: CV_TEST clock id=900002 pos=8755 epoch=1798561482256 bytes=798508 pipe=1536338574 start=164 state=playing sample=1464
-[00:24:43] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=24158002
-[00:24:43] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=24158006
-[00:24:44] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:44] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=502
-[00:24:44] [Render thread/INFO]: CV_TEST caption=正在试听：松林夜航 · 青苔电台 instances=1 range=Infinity closest=1.5 arrow=- width=127 age=502
-[00:24:44] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=1 lifetime=10.0
-[00:24:45] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:45] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=463
-[00:24:45] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
-[00:24:46] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:46] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=335
-[00:24:46] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
-[00:24:46] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:46] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=1 lifetime=10.0
-[00:24:47] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:47] [Render thread/INFO]: CV_TEST caption=唱片机播放：雾岛来信雾… · 松鼠邮… instances=1 range=64.0 closest=0.5 arrow=- width=152 age=106
-[00:24:47] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
-[00:24:51] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:51] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=1 lifetime=10.0
-[00:24:52] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:52] [Render thread/INFO]: CV_TEST caption=唱片机播放：雾岛来信雾… · 松鼠邮… instances=1 range=64.0 closest=0.5 arrow=- width=152 age=225
-[00:24:52] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
-[00:24:52] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
-[00:24:52] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=1 lifetime=10.0
-[00:24:54] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=24169217
-[00:24:54] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=24169211
-[00:24:54] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=24169223
-[00:24:54] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=24169349
-[00:24:54] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=24169348
-[00:24:55] [Render thread/INFO]: CV_TEST vanilla=物品：被拾起
-[00:24:55] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=455
-[00:24:55] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=455
-[00:24:55] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=1 lifetime=1.0
-[00:25:00] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=0 lifetime=1.0
-[00:25:01] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=564
-[00:25:01] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=565
-[00:25:01] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=0 lifetime=1.0
-[00:25:02] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=0 lifetime=1.0
-[00:25:08] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=260
-[00:25:08] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=261
-[00:25:08] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=0 lifetime=1.0
-[00:25:11] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=1
-[00:25:11] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=1
-[00:25:11] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=0 lifetime=1.0
-[00:25:12] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=0 lifetime=1.0
+[r106subsclient]
+[13:58:42] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=11384942
+[13:58:42] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=11385005
+[13:58:42] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=11385063
+[13:58:43] [Render thread/INFO]: CV_TEST captions enabled=false listening=false rows=0 visible=0 other=0 lifetime=1.0
+[13:58:43] [Render thread/INFO]: CV_TEST PASS vanilla togglecaptions setting changed
+[13:58:54] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=> width=136 age=139
+[13:58:54] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=1.0
+[13:58:58] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=> width=136 age=95
+[13:58:58] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5
+[13:58:59] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=-2.5 arrow=< width=136 age=260
+[13:58:59] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5
+[13:59:00] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=2 range=64.0 closest=3.5 arrow=< width=136 age=389
+[13:59:00] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5
+[13:59:00] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=-2.5 arrow=> width=136 age=374
+[13:59:00] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=0 lifetime=0.5
+[13:59:01] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=11403511
+[13:59:01] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=11403521
+[13:59:01] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=11403653
+[13:59:01] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=286
+[13:59:01] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=-2.5 arrow=> width=136 age=287
+[13:59:01] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=0 lifetime=10.0
+[13:59:06] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:06] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=172
+[13:59:06] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
+[13:59:07] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:07] [Render thread/INFO]: CV_TEST captions enabled=false listening=false rows=0 visible=0 other=1 lifetime=10.0
+[13:59:07] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:07] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=170
+[13:59:07] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
+[13:59:08] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=1 voices=1
+[13:59:08] [Render thread/INFO]: CV_TEST clock id=900002 pos=7542 epoch=1798783148764 bytes=667780 pipe=692231443 start=402 state=playing sample=2854
+[13:59:10] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=1 voices=1
+[13:59:10] [Render thread/INFO]: CV_TEST clock id=900002 pos=9162 epoch=1798783150384 bytes=811092 pipe=692231443 start=402 state=playing sample=2699
+[13:59:11] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=11413800
+[13:59:11] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=11413804
+[13:59:12] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:12] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=397
+[13:59:12] [Render thread/INFO]: CV_TEST caption=正在试听：松林夜航 · 青苔电台 instances=1 range=Infinity closest=1.5 arrow=- width=127 age=398
+[13:59:12] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=1 lifetime=10.0
+[13:59:13] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:13] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=411
+[13:59:13] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
+[13:59:14] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:14] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=3.5 arrow=< width=153 age=430
+[13:59:14] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
+[13:59:14] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:14] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=1 lifetime=10.0
+[13:59:15] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:15] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=0 other=1 lifetime=10.0
+[13:59:15] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:15] [Render thread/INFO]: CV_TEST caption=唱片机播放：雾岛来信雾… · 松鼠邮… instances=1 range=64.0 closest=0.5 arrow=- width=152 age=470
+[13:59:15] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
+[13:59:19] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:19] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=1 lifetime=10.0
+[13:59:20] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:20] [Render thread/INFO]: CV_TEST caption=唱片机播放：雾岛来信雾… · 松鼠邮… instances=1 range=64.0 closest=0.5 arrow=- width=152 age=210
+[13:59:20] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=1 visible=1 other=1 lifetime=10.0
+[13:59:20] [Render thread/INFO]: CV_TEST vanilla=铁砧：着陆
+[13:59:20] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=1 lifetime=10.0
+[13:59:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=11424548
+[13:59:22] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=11424548
+[13:59:22] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=11424552
+[13:59:22] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=11424666
+[13:59:22] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=11424665
+[13:59:23] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=325
+[13:59:23] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=325
+[13:59:23] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=0 lifetime=1.0
+[13:59:28] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=0 lifetime=1.0
+[13:59:29] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=619
+[13:59:29] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=619
+[13:59:29] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=0 lifetime=1.0
+[13:59:29] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=0 lifetime=1.0
+[13:59:31] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=0 other=0 lifetime=1.0
+[13:59:32] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=0 other=0 lifetime=1.0
+[13:59:32] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=1038
+[13:59:32] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=1038
+[13:59:32] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=0 lifetime=1.0
+[13:59:35] [Render thread/INFO]: CV_TEST caption=唱片机播放：松林夜航 · 青苔电台 instances=1 range=64.0 closest=0.5 arrow=- width=136 age=782
+[13:59:35] [Render thread/INFO]: CV_TEST caption=唱片机播放：琥珀色车站 · WINDMILL instances=1 range=64.0 closest=2.5 arrow=- width=153 age=782
+[13:59:35] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=2 visible=2 other=0 lifetime=1.0
+[13:59:36] [Render thread/INFO]: CV_TEST captions enabled=true listening=true rows=0 visible=0 other=0 lifetime=1.0
 
-[fcoresubs]
-[00:25:08] [Server thread/INFO]: CV_TEST PASS returned in a single tick
+[r106subs]
+[13:59:32] [Server thread/INFO]: CV_TEST PASS returned in a single tick

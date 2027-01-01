@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.PlaybackQueueTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:27:01.499Z" time="0.001">
+<testsuite name="dev.limao.cloudvinyl.client.PlaybackQueueTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2027-01-01T05:30:13.760Z" time="0.001">
   <properties />
-  <testcase name="freshGameTickDoesNotHideAnOverdueAudioWrite()" classname="dev.limao.cloudvinyl.client.PlaybackQueueTest" time="0.0" />
-  <testcase name="lagAddsHeadroomAndRecoveryReturnsToLowLatency()" classname="dev.limao.cloudvinyl.client.PlaybackQueueTest" time="0.001" />
+  <testcase name="freshGameTickDoesNotHideAnOverdueAudioWrite()" classname="dev.limao.cloudvinyl.client.PlaybackQueueTest" time="0.001" />
+  <testcase name="lagAddsHeadroomAndRecoveryReturnsToLowLatency()" classname="dev.limao.cloudvinyl.client.PlaybackQueueTest" time="0.0" />
   <testcase name="disablingTheEffectProtectsPreviouslyQueuedShortPages()" classname="dev.limao.cloudvinyl.client.PlaybackQueueTest" time="0.0" />
   <system-out />
   <system-err />

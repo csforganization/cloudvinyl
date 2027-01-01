@@ -2,6 +2,7 @@
 import json
 import re
 from xml.etree import ElementTree as ET
+from acoustic_profiles import FROZEN_105
 from artifacts import ROOT, JAR, SERVER_JAR, VERSION
 from qa import digest
 
@@ -61,7 +62,10 @@ def table(headers, rows):
 def link(report,label):
     return f'[{label}](evidence/{report}.json)'
 
-def unit_results():
+def unit_results(client_sha=None):
+    suites=SUITES.copy()
+    if (client_sha or digest(JAR))!=FROZEN_105:
+        suites['DiffractionTest']='连续楼板、八次转折与反射、偏移开口、绕行延迟与频响'
     units=[]
     names=set()
     for path in sorted((E/'junit').glob('TEST-*.xml')):
@@ -71,8 +75,8 @@ def unit_results():
         tested=int(suite.get('tests'))
         assert tested==len(suite.findall('testcase'))>0 and name not in names,path
         names.add(name)
-        units.append((f'[{name}](evidence/junit/{path.name})',tested,SUITES[name]))
-    assert names==SUITES.keys(),f'Missing test suites: {sorted(SUITES.keys()-names)}'
+        units.append((f'[{name}](evidence/junit/{path.name})',tested,suites[name]))
+    assert names==suites.keys(),f'Missing test suites: {sorted(suites.keys()-names)}'
     return units
 
 def matrix_results(results):
@@ -118,7 +122,7 @@ def build():
     for name,data in results.items():
         assert data['sha256']==main and data.get('serverSha256',host)==host,name
         assert data.get('result','pass')=='pass',name
-    units=unit_results()
+    units=unit_results(main)
     count=sum(r[1] for r in units)
     matrix,server_count,client_count,game_count=matrix_results(results)
     verify_servers=results['verify-servers']['runs']
@@ -370,7 +374,7 @@ def build():
 
 ## 曲库与声学追踪
 
-**升级**　1.0.4 客户端加入本版专服、本版客户端加入 1.0.4 专服均通过。两组都能同步播放标准版和典藏版，跨过一次进度校时，逐张取盘后没有残留声道。[双向联机记录](evidence/rolling.json)
+**升级**　1.0.5 客户端加入本版专服、本版客户端加入 1.0.5 专服均通过。两组都能同步播放标准版和典藏版，跨过一次进度校时，逐张取盘后没有残留声道。[双向联机记录](evidence/rolling.json)
 
 **界面**　[曲库](evidence/library-layout.json)覆盖七种缩放后尺寸。3× 缩放下，1366 × 768、1920 × 1080 和 2560 × 1440 分别可见 5、7、8 首歌。检查右键菜单、搜索光标、浏览位置、键盘进度和音量控制。另有[个人设置](evidence/release/settings.json)进服前后十二组布局，检查三个标签页的鼠标点击、键盘切换、撤销、重做、预设与自定义恢复。
 

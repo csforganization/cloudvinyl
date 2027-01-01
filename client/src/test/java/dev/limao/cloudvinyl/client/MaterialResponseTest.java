@@ -150,7 +150,10 @@ class MaterialResponseTest {
     @Test void fieldUsesAbsorptionOnceAtEachBounceAndWeightsTheHighBand() {
         var quartz=field(CRYSTAL);var wood=field(TIMBER);var wool=field(FABRIC);
         assertTrue(quartz.hfGain>1);assertTrue(wood.hfGain>wool.hfGain);
-        for (int n=0;n<3;n++) assertEquals(Math.pow(.8,n+1),wood.nodes[n].energy,.00001);
+        for (int n=0;n<3;n++) {
+            assertEquals(Math.pow(.8,n+1),wood.nodes[n].energy,.00001);
+            assertEquals(Math.pow(.4,n+1),wood.nodes[n].high,.00001);
+        }
         assertEquals(.2f,wood.absorption,.0001);assertEquals(.5f,wood.roughness,.0001);
     }
 }

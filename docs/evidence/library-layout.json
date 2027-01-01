@@ -1,6 +1,6 @@
 {
-  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
-  "testSha256": "f7d74ed129722537a35c30099b53c31e1d86c4d9763803aac1177072e6de82e2",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "testSha256": "c51bd3a7365e736e06cb841ad06e6253b9f95b4b1d713325e76275083bd3541b",
   "cases": [
     {
       "screen": "640x360",
@@ -335,8 +335,8 @@
         ]
       },
       "images": {
-        "library": "49eda67e7822cbdf4e9c7ea94661d2385c8b21967c23320fd9ee5079aeb98e2a",
-        "filter": "6498b9cf16074a0ea752da69bba9a880446a6fbc43996e64eaa183174038838d"
+        "library": "689cbc2a559913578315e8ba5096d88b154cafa5356f72f2827630b5c3b56587",
+        "filter": "c4372cb642a083d411b73352cb323c792eb46c8e12895bce909812f25b948048"
       },
       "menu": {
         "menu.play": [
@@ -656,8 +656,8 @@
         ]
       },
       "images": {
-        "library": "30bbccbd8e70cce3c2440012d747901a384ce74c89e29c066b2269a0cfb5bbde",
-        "filter": "8e1c025f8099c9dac30df7b1f40e04af296d0c37993a7f80bbe1acc04c92a55b"
+        "library": "05839ff1686f06ee14c6f9087e0852d8552eb440495f77e79887cb3ed6740ccd",
+        "filter": "75cbc388a55b1c83be8293f87db45b18b92ff701260b0bd443ae23a07e42225f"
       },
       "menu": {
         "menu.play": [
@@ -1013,8 +1013,8 @@
         ]
       },
       "images": {
-        "library": "9c85466233cc7a9f8ee0058d6853dc7b85edf0f2d18722544bf4b0544a42d30c",
-        "filter": "ce8fb56d18a849e59279e4e32be5854b7cf891c39d73b21acc1d8956877cde9e"
+        "library": "3191fe51dd2948a130106c4f36d367504164cb0d644fb5f23d2ad89b8714d876",
+        "filter": "3ee393fb2d81db62ec891644dfab7a5aa1d8098309edc089a0990c00f4cb2e1d"
       },
       "menu": {
         "menu.play": [
@@ -1352,8 +1352,8 @@
         ]
       },
       "images": {
-        "library": "f53b530b0030ca7631ac048d1438fe5783b22c0ffe4111a4ba308fd6dc301654",
-        "filter": "9da100c10f635bb39ee6180eef708ad94d14d50c0ed17c5e56964b06397d17a2"
+        "library": "e07a968f629fd3c6bf2ae48c81ed6e35d08c8a15f44b6bcc404d89314609b0ed",
+        "filter": "e29562e294c5214d233e8b987278b87ba9b586c11db10f2295ef80fbbb60e57a"
       },
       "menu": {
         "menu.play": [
@@ -1655,8 +1655,8 @@
         ]
       },
       "images": {
-        "library": "63a9df99b518de56863a9487b258fa2bd2fa743b88430338673a72d53633c712",
-        "filter": "e6dc88196c32ca4ef72cd24d5fb18c9725c5e51adcaf5555d47c22e9fc40e59a"
+        "library": "bb5a8902b7fe0a2dcb395b41151b4a159abe01a27082e0eb78110f5474f9037c",
+        "filter": "de42ecd2678800d0b6aa25f69691b2bf9c9f6f9afd58adf1e18aa1c5a609b963"
       },
       "menu": {
         "menu.play": [
@@ -1994,8 +1994,8 @@
         ]
       },
       "images": {
-        "library": "0ad30337ee86028f5f204a9af70822a71cd997d683c90f22eb49db7775db74e0",
-        "filter": "ecc613d49e342b664171ffcb6dd1678009c435875bb1a3ee8c261542b8d321a1"
+        "library": "0798e65b555e65dc25cc86a12643962a8f603e86f1b59a2d1d89fe4f81756685",
+        "filter": "1a72ad815aa3ee7977939796c43e336885c6d32963a949dc2589c5639d97a879"
       },
       "menu": {
         "menu.play": [
@@ -2369,8 +2369,8 @@
         ]
       },
       "images": {
-        "library": "50f17dce001f94d382e2a6ebacade389c22783ea832b2ef4f734bef781266cc2",
-        "filter": "02bbcbabdd8b68e243a7c00aba02e7b5e22980966217f91b65dee6cfff220327"
+        "library": "66d877cb11d27cdc2a0a4bd873d7d4e3bd2f55692cb8f072d3deb61eae7582b6",
+        "filter": "ba7bcd1e040e60436bae96afb4eef459e729b39dad3e148cabed2ff88b4edaaf"
       },
       "menu": {
         "menu.play": [
@@ -2770,6 +2770,5 @@
     "volume": 0.59999996,
     "delta": 5000
   },
-  "result": "pass",
-  "captures": "1080p screenshots recaptured with identical release, probe and bounding boxes. Remaining sizes from the original run."
+  "result": "pass"
 }

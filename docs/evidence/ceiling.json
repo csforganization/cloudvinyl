@@ -1,7 +1,7 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
-  "instance": "fcoreceiling",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
+  "instance": "r106ceiling",
   "fixture": "local mono 48 kHz white noise, one 43 by 31 by 14 hall, actual AL mixer and stereo output",
   "scenes": {
     "face": {
@@ -26,13 +26,15 @@
           "north": 13.5
         }
       },
-      "earSample": 23677287,
+      "earSample": 10984533,
       "enabled": true,
-      "exhaustions": 3,
-      "lastNanos": 8756,
+      "exhaustions": 6,
+      "fieldOrder": 3,
+      "fieldRays": 24,
+      "lastNanos": 9146,
       "nativeAcceleration": true,
       "pathTracing": true,
-      "rays": 4,
+      "rays": 3,
       "reads": 0,
       "revision": 0,
       "scans": 2,
@@ -44,10 +46,10 @@
           "absorption": 0.0,
           "backend": "AVX2",
           "bitrate": 999000,
-          "bytes": 217696,
+          "bytes": 178256,
           "codec": "FLAC",
           "collector": true,
-          "cursor": 96166452,
+          "cursor": 774056994,
           "directGain": 1.0,
           "directHF": 1.0,
           "dsp": true,
@@ -88,7 +90,7 @@
             }
           },
           "physical": 2.0035967589647856,
-          "position": 2670,
+          "position": 2228,
           "processedSpace": "HALL",
           "radius": 2.0035967589647856,
           "reason": "",
@@ -97,8 +99,8 @@
           "returnHF": 0.55750644,
           "room": {
             "space": "HALL",
-            "wet": 0.25231415,
-            "decaySec": 2.2914844,
+            "wet": 0.24637802,
+            "decaySec": 2.3749208,
             "cutoffHz": 3484.5312,
             "toneHz": 4894.9067,
             "immersion": 0.0,
@@ -109,26 +111,26 @@
               "c": 90.54569,
               "d": 93.69938,
               "e": 148.78793,
-              "pre": 33.0,
+              "pre": 34.561874,
               "g1": 0.43,
               "g2": 0.14395976,
               "g3": -0.119843416,
               "g4": 0.058528807,
-              "g5": -0.027436344,
-              "tail": 2.9791791
+              "g5": -0.027436348,
+              "tail": 2.8125777
             },
             "directGain": 1.0,
             "directHz": 1650.0
           },
           "route": "DIRECT",
-          "session": 915757860,
-          "sourceSample": 23679416,
+          "session": 1158547576,
+          "sourceSample": 10984272,
           "steer": 0.0,
           "virtualX": 0.0,
           "virtualY": 0.0,
           "virtualZ": 0.0,
           "wallMetres": 0.0,
-          "window": 1482701677,
+          "window": 827665250,
           "x": 0.0,
           "y": 0.0,
           "z": 0.0
@@ -157,16 +159,18 @@
           "north": 15.5
         }
       },
-      "earSample": 23680098,
+      "earSample": 10986854,
       "enabled": true,
-      "exhaustions": 5,
-      "lastNanos": 7666,
+      "exhaustions": 8,
+      "fieldOrder": 3,
+      "fieldRays": 24,
+      "lastNanos": 11009,
       "nativeAcceleration": true,
       "pathTracing": true,
-      "rays": 8,
+      "rays": 6,
       "reads": 0,
       "revision": 0,
-      "scans": 5,
+      "scans": 4,
       "server": true,
       "strength": 0.65,
       "submerged": false,
@@ -175,10 +179,10 @@
           "absorption": 0.0,
           "backend": "AVX2",
           "bitrate": 999000,
-          "bytes": 380536,
+          "bytes": 382248,
           "codec": "FLAC",
           "collector": true,
-          "cursor": 96166452,
+          "cursor": 774056994,
           "directGain": 1.0,
           "directHF": 1.0,
           "dsp": true,
@@ -219,7 +223,7 @@
             }
           },
           "physical": 12.889313508450178,
-          "position": 4521,
+          "position": 4150,
           "processedSpace": "HALL",
           "radius": 12.889313508450178,
           "reason": "",
@@ -228,8 +232,8 @@
           "returnHF": 0.5412673,
           "room": {
             "space": "HALL",
-            "wet": 0.2828872,
-            "decaySec": 2.3124835,
+            "wet": 0.26855496,
+            "decaySec": 2.58599,
             "cutoffHz": 3383.0332,
             "toneHz": 4752.3267,
             "immersion": 0.0,
@@ -240,26 +244,26 @@
               "c": 78.49689,
               "d": 106.58597,
               "e": 71.1,
-              "pre": 33.0,
+              "pre": 36.93662,
               "g1": 0.35376275,
               "g2": 0.26851314,
-              "g3": -0.13877879,
+              "g3": -0.13877878,
               "g4": 0.0642035,
               "g5": -0.16888343,
-              "tail": 3.0047886
+              "tail": 2.9113674
             },
             "directGain": 1.0,
             "directHz": 1650.0
           },
           "route": "DIRECT",
-          "session": 915757860,
-          "sourceSample": 23679416,
+          "session": 1158547576,
+          "sourceSample": 10986596,
           "steer": 0.0,
           "virtualX": 0.0,
           "virtualY": 0.0,
           "virtualZ": 0.0,
           "wallMetres": 0.0,
-          "window": 1482701677,
+          "window": 827665250,
           "x": 0.0,
           "y": 0.0,
           "z": 0.0
@@ -288,16 +292,18 @@
           "north": 15.5
         }
       },
-      "earSample": 23681890,
+      "earSample": 10988841,
       "enabled": true,
-      "exhaustions": 7,
-      "lastNanos": 8528,
+      "exhaustions": 9,
+      "fieldOrder": 3,
+      "fieldRays": 24,
+      "lastNanos": 10599,
       "nativeAcceleration": true,
       "pathTracing": true,
-      "rays": 12,
+      "rays": 10,
       "reads": 0,
       "revision": 0,
-      "scans": 7,
+      "scans": 6,
       "server": true,
       "strength": 0.65,
       "submerged": false,
@@ -306,10 +312,10 @@
           "absorption": 0.0,
           "backend": "AVX2",
           "bitrate": 999000,
-          "bytes": 582816,
+          "bytes": 553648,
           "codec": "FLAC",
           "collector": true,
-          "cursor": 96166452,
+          "cursor": 774056994,
           "directGain": 1.0,
           "directHF": 1.0,
           "dsp": true,
@@ -350,7 +356,7 @@
             }
           },
           "physical": 5.001439789953908,
-          "position": 6418,
+          "position": 6100,
           "processedSpace": "HALL",
           "radius": 5.001439789953908,
           "reason": "",
@@ -359,8 +365,8 @@
           "returnHF": 0.55753875,
           "room": {
             "space": "HALL",
-            "wet": 0.2638159,
-            "decaySec": 2.2889485,
+            "wet": 0.2547211,
+            "decaySec": 2.3394084,
             "cutoffHz": 3484.7332,
             "toneHz": 4895.1904,
             "immersion": 0.0,
@@ -371,26 +377,26 @@
               "c": 84.28501,
               "d": 96.20627,
               "e": 125.36067,
-              "pre": 33.0,
+              "pre": 34.2751,
               "g1": 0.43,
               "g2": 0.18163742,
               "g3": -0.0749324,
               "g4": 0.089815445,
               "g5": -0.044398874,
-              "tail": 2.9765623
+              "tail": 2.8017812
             },
             "directGain": 1.0,
             "directHz": 1650.0
           },
           "route": "DIRECT",
-          "session": 915757860,
-          "sourceSample": 23681812,
+          "session": 1158547576,
+          "sourceSample": 10988974,
           "steer": 0.0,
           "virtualX": 0.0,
           "virtualY": 0.0,
           "virtualZ": 0.0,
           "wallMetres": 0.0,
-          "window": 1482701677,
+          "window": 827665250,
           "x": 0.0,
           "y": 0.0,
           "z": 0.0
@@ -399,7 +405,7 @@
     },
     "embedded": {
       "building": false,
-      "completed": 29,
+      "completed": 30,
       "ear": {
         "space": "HALL",
         "enclosure": 1.0,
@@ -419,16 +425,18 @@
           "north": 13.5
         }
       },
-      "earSample": 23732167,
+      "earSample": 11039179,
       "enabled": true,
-      "exhaustions": 44,
-      "lastNanos": 4539,
+      "exhaustions": 55,
+      "fieldOrder": 3,
+      "fieldRays": 24,
+      "lastNanos": 4070,
       "nativeAcceleration": true,
       "pathTracing": true,
-      "rays": 294,
+      "rays": 308,
       "reads": 0,
       "revision": 20,
-      "scans": 52,
+      "scans": 51,
       "server": true,
       "strength": 0.65,
       "submerged": false,
@@ -437,10 +445,10 @@
           "absorption": 0.20000002,
           "backend": "AVX2",
           "bitrate": 999000,
-          "bytes": 198824,
+          "bytes": 191968,
           "codec": "FLAC",
           "collector": true,
-          "cursor": 471554979,
+          "cursor": 771725761,
           "directGain": 0.9642227,
           "directHF": 0.91294247,
           "dsp": true,
@@ -456,9 +464,9 @@
             -1.5
           ],
           "located": [
-            0.499938593812641,
-            -45.50076981455188,
-            0.5007233458192348
+            0.49993859390151807,
+            -45.50076981546684,
+            0.5007233466786296
           ],
           "loss": 0.08705753,
           "materialRoom": {
@@ -481,19 +489,19 @@
             }
           },
           "physical": 2.7448862326693733,
-          "position": 2026,
+          "position": 2022,
           "processedSpace": "HALL",
-          "radius": 2.744886232669375,
+          "radius": 2.7448862326693706,
           "reason": "",
           "reflections": 3,
           "returnGain": 0.75350827,
-          "returnHF": 0.55100113,
+          "returnHF": 0.47620526,
           "room": {
             "space": "HALL",
             "wet": 1.0,
-            "decaySec": 2.2974226,
+            "decaySec": 2.4031029,
             "cutoffHz": 3443.8718,
-            "toneHz": 4837.79,
+            "toneHz": 4181.082,
             "immersion": 0.08705753,
             "warmth": 0.19,
             "pattern": {
@@ -502,26 +510,26 @@
               "c": 93.62845,
               "d": 179.80261,
               "e": 1.0,
-              "pre": 104.27918,
+              "pre": 106.512596,
               "g1": 0.0,
-              "g2": 0.13554837,
-              "g3": -0.044182055,
-              "g4": 0.007004516,
+              "g2": 0.024864648,
+              "g3": -0.0046140356,
+              "g4": 0.00040098204,
               "g5": -0.0,
-              "tail": 0.57930064
+              "tail": 0.017978348
             },
             "directGain": 0.9642227,
             "directHz": 1511.4
           },
           "route": "REFLECTED",
-          "session": 170550718,
-          "sourceSample": 23731735,
+          "session": 1986746112,
+          "sourceSample": 11038761,
           "steer": 0.00048088026,
           "virtualX": 0.10838288994675815,
           "virtualY": -55.742800455129995,
           "virtualZ": -0.5606443727046491,
           "wallMetres": 0.04380138,
-          "window": 1573371408,
+          "window": 806326138,
           "x": 0.5,
           "y": -59.998,
           "z": -0.5693215337352905
@@ -530,7 +538,7 @@
     },
     "under": {
       "building": false,
-      "completed": 30,
+      "completed": 31,
       "ear": {
         "space": "HALL",
         "enclosure": 1.0,
@@ -550,16 +558,18 @@
           "north": 15.5
         }
       },
-      "earSample": 23734240,
+      "earSample": 11041102,
       "enabled": true,
-      "exhaustions": 44,
-      "lastNanos": 5825,
+      "exhaustions": 56,
+      "fieldOrder": 3,
+      "fieldRays": 24,
+      "lastNanos": 6004,
       "nativeAcceleration": true,
       "pathTracing": true,
-      "rays": 298,
+      "rays": 312,
       "reads": 0,
       "revision": 20,
-      "scans": 54,
+      "scans": 53,
       "server": true,
       "strength": 0.65,
       "submerged": false,
@@ -568,10 +578,10 @@
           "absorption": 0.0,
           "backend": "AVX2",
           "bitrate": 999000,
-          "bytes": 383936,
+          "bytes": 370224,
           "codec": "FLAC",
           "collector": true,
-          "cursor": 471554979,
+          "cursor": 771725761,
           "directGain": 1.0,
           "directHF": 1.0,
           "dsp": true,
@@ -612,7 +622,7 @@
             }
           },
           "physical": 12.880000114440918,
-          "position": 3903,
+          "position": 3848,
           "processedSpace": "HALL",
           "radius": 12.880000114440918,
           "reason": "",
@@ -621,8 +631,8 @@
           "returnHF": 0.54114157,
           "room": {
             "space": "HALL",
-            "wet": 0.28301772,
-            "decaySec": 2.3127074,
+            "wet": 0.26864964,
+            "decaySec": 2.588503,
             "cutoffHz": 3382.2473,
             "toneHz": 4751.223,
             "immersion": 0.0,
@@ -633,26 +643,26 @@
               "c": 44.4,
               "d": 56.5,
               "e": 71.1,
-              "pre": 33.0,
+              "pre": 36.96193,
               "g1": 0.43,
               "g2": 0.36,
               "g3": -0.27,
               "g4": 0.24,
               "g5": -0.19,
-              "tail": 2.9715304
+              "tail": 2.8859854
             },
             "directGain": 1.0,
             "directHz": 1650.0
           },
           "route": "DIRECT",
-          "session": 170550718,
-          "sourceSample": 23734074,
+          "session": 1986746112,
+          "sourceSample": 11041155,
           "steer": 0.0,
           "virtualX": 0.0,
           "virtualY": 0.0,
           "virtualZ": 0.0,
           "wallMetres": 0.0,
-          "window": 1573371408,
+          "window": 806326138,
           "x": 0.0,
           "y": 0.0,
           "z": 0.0
@@ -661,7 +671,7 @@
     },
     "shade": {
       "building": false,
-      "completed": 33,
+      "completed": 34,
       "ear": {
         "space": "CLIFF",
         "enclosure": 0.18,
@@ -681,15 +691,17 @@
           "north": 0.0
         }
       },
-      "earSample": 23736885,
+      "earSample": 11043881,
       "enabled": true,
-      "exhaustions": 44,
-      "lastNanos": 4907,
+      "exhaustions": 57,
+      "fieldOrder": 3,
+      "fieldRays": 24,
+      "lastNanos": 5181,
       "nativeAcceleration": true,
       "pathTracing": true,
-      "rays": 308,
+      "rays": 322,
       "reads": 0,
-      "revision": 150,
+      "revision": 118,
       "scans": 59,
       "server": true,
       "strength": 0.65,
@@ -699,10 +711,10 @@
           "absorption": 0.0,
           "backend": "AVX2",
           "bitrate": 999000,
-          "bytes": 644464,
+          "bytes": 630752,
           "codec": "FLAC",
           "collector": true,
-          "cursor": 471554979,
+          "cursor": 771725761,
           "directGain": 1.0,
           "directHF": 1.0,
           "dsp": true,
@@ -743,7 +755,7 @@
             }
           },
           "physical": 12.880000114440918,
-          "position": 6624,
+          "position": 6560,
           "processedSpace": "CLIFF",
           "radius": 12.880000114440918,
           "reason": "",
@@ -752,8 +764,8 @@
           "returnHF": 0.56529385,
           "room": {
             "space": "CLIFF",
-            "wet": 0.08684256,
-            "decaySec": 0.29333276,
+            "wet": 0.11573542,
+            "decaySec": 0.83393925,
             "cutoffHz": 3109.1162,
             "toneHz": 4838.9155,
             "immersion": 0.0,
@@ -764,26 +776,26 @@
               "c": 106.42889,
               "d": 179.91,
               "e": 198.54,
-              "pre": 73.15,
+              "pre": 52.410667,
               "g1": 0.44013548,
               "g2": 0.15585126,
               "g3": -0.124681,
               "g4": 0.004278279,
               "g5": -0.0029272435,
-              "tail": 0.07640051
+              "tail": 1.5651987
             },
             "directGain": 1.0,
             "directHz": 1650.0
           },
           "route": "DIRECT",
-          "session": 170550718,
-          "sourceSample": 23737100,
+          "session": 1986746112,
+          "sourceSample": 11043875,
           "steer": 0.0,
           "virtualX": 0.0,
           "virtualY": 0.0,
           "virtualZ": 0.0,
           "wallMetres": 0.0,
-          "window": 1573371408,
+          "window": 806326138,
           "x": 0.0,
           "y": 0.0,
           "z": 0.0
@@ -792,7 +804,7 @@
     },
     "open": {
       "building": false,
-      "completed": 35,
+      "completed": 36,
       "ear": {
         "space": "FIELD",
         "enclosure": 0.0,
@@ -812,15 +824,17 @@
           "north": 0.0
         }
       },
-      "earSample": 23738900,
+      "earSample": 11045803,
       "enabled": true,
-      "exhaustions": 44,
-      "lastNanos": 7578,
+      "exhaustions": 57,
+      "fieldOrder": 3,
+      "fieldRays": 24,
+      "lastNanos": 4113,
       "nativeAcceleration": true,
       "pathTracing": true,
-      "rays": 313,
+      "rays": 326,
       "reads": 0,
-      "revision": 178,
+      "revision": 143,
       "scans": 61,
       "server": true,
       "strength": 0.65,
@@ -830,10 +844,10 @@
           "absorption": 0.0,
           "backend": "AVX2",
           "bitrate": 999000,
-          "bytes": 822720,
+          "bytes": 809008,
           "codec": "FLAC",
           "collector": true,
-          "cursor": 471554979,
+          "cursor": 771725761,
           "directGain": 1.0,
           "directHF": 1.0,
           "dsp": true,
@@ -874,7 +888,7 @@
             }
           },
           "physical": 12.880000114440918,
-          "position": 8511,
+          "position": 8424,
           "processedSpace": "FIELD",
           "radius": 12.880000114440918,
           "reason": "",
@@ -883,8 +897,8 @@
           "returnHF": 0.60986096,
           "room": {
             "space": "FIELD",
-            "wet": 0.052128226,
-            "decaySec": 0.2194131,
+            "wet": 0.06000239,
+            "decaySec": 0.21619858,
             "cutoffHz": 3354.2354,
             "toneHz": 4859.372,
             "immersion": 0.0,
@@ -895,7 +909,7 @@
               "c": 160.93999,
               "d": 179.91,
               "e": 198.54,
-              "pre": 73.15,
+              "pre": 39.2599,
               "g1": 0.48800004,
               "g2": 0.0,
               "g3": -0.0,
@@ -907,14 +921,14 @@
             "directHz": 1650.0
           },
           "route": "DIRECT",
-          "session": 170550718,
-          "sourceSample": 23738700,
+          "session": 1986746112,
+          "sourceSample": 11045538,
           "steer": 0.0,
           "virtualX": 0.0,
           "virtualY": 0.0,
           "virtualZ": 0.0,
           "wallMetres": 0.0,
-          "window": 1573371408,
+          "window": 806326138,
           "x": 0.0,
           "y": 0.0,
           "z": 0.0
@@ -923,7 +937,7 @@
     },
     "room": {
       "building": false,
-      "completed": 37,
+      "completed": 38,
       "ear": {
         "space": "ROOM",
         "enclosure": 1.0,
@@ -943,15 +957,17 @@
           "north": 3.5
         }
       },
-      "earSample": 23740965,
+      "earSample": 11047830,
       "enabled": true,
-      "exhaustions": 44,
-      "lastNanos": 6405,
+      "exhaustions": 58,
+      "fieldOrder": 3,
+      "fieldRays": 24,
+      "lastNanos": 4487,
       "nativeAcceleration": true,
       "pathTracing": true,
-      "rays": 320,
+      "rays": 332,
       "reads": 0,
-      "revision": 288,
+      "revision": 254,
       "scans": 64,
       "server": true,
       "strength": 0.65,
@@ -961,10 +977,10 @@
           "absorption": 0.2,
           "backend": "AVX2",
           "bitrate": 999000,
-          "bytes": 1028400,
+          "bytes": 1014688,
           "codec": "FLAC",
           "collector": true,
-          "cursor": 471554979,
+          "cursor": 771725761,
           "directGain": 0.4352753,
           "directHF": 0.125,
           "dsp": true,
@@ -1005,7 +1021,7 @@
             }
           },
           "physical": 12.880000114440918,
-          "position": 10626,
+          "position": 10563,
           "processedSpace": "ROOM",
           "radius": 12.880000114440918,
           "reason": "",
@@ -1038,14 +1054,14 @@
             "directHz": 1511.4
           },
           "route": "TRANSMITTED",
-          "session": 170550718,
-          "sourceSample": 23741021,
+          "session": 1986746112,
+          "sourceSample": 11047890,
           "steer": 0.0,
           "virtualX": 0.0,
           "virtualY": 0.0,
           "virtualZ": 0.0,
           "wallMetres": 1.0,
-          "window": 1573371408,
+          "window": 806326138,
           "x": 0.0,
           "y": 0.0,
           "z": 0.0
@@ -1058,265 +1074,265 @@
       "readings": [
         {
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 356704,
-            "silence": 0,
-            "cursor": 96166452,
             "queued": 13712,
-            "offset": 2036
+            "cursor": 774056994,
+            "silence": 0,
+            "sample": 346320,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1528
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 356704,
-            "silence": 0,
-            "cursor": 494080922,
             "queued": 13712,
-            "offset": 1560
+            "cursor": 166785104,
+            "silence": 0,
+            "sample": 346320,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2740
           }
         },
         {
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 367456,
-            "silence": 0,
-            "cursor": 96166452,
             "queued": 13712,
-            "offset": 2504
+            "cursor": 774056994,
+            "silence": 0,
+            "sample": 351952,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 304
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 367456,
-            "silence": 0,
-            "cursor": 494080922,
             "queued": 13712,
-            "offset": 2028
+            "cursor": 166785104,
+            "silence": 0,
+            "sample": 351952,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1516
           }
         },
         {
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 378720,
-            "silence": 0,
-            "cursor": 96166452,
             "queued": 13712,
-            "offset": 56
+            "cursor": 774056994,
+            "silence": 0,
+            "sample": 362704,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 772
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 378720,
-            "silence": 0,
-            "cursor": 494080922,
             "queued": 13712,
-            "offset": 3008
+            "cursor": 166785104,
+            "silence": 0,
+            "sample": 362704,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1984
           }
         }
       ],
       "spreadMs": 0.0,
       "stereoLagMs": 0.0,
-      "correlation": 0.96358,
-      "frames": 65536
+      "correlation": 0.96891,
+      "frames": 67584
     },
     "seven": {
       "readings": [
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 503136,
+            "queued": 24000,
+            "cursor": 897676664,
             "silence": 0,
-            "cursor": 1021546742,
-            "queued": 13712,
-            "offset": 2228
+            "sample": 485584,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 508
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 503136,
-            "silence": 0,
-            "cursor": 1688029933,
             "queued": 13712,
+            "cursor": 1039150968,
+            "silence": 0,
+            "sample": 485584,
+            "state": 4114,
+            "rate": 48000,
             "offset": 2740
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 503136,
-            "silence": 0,
-            "cursor": 96166452,
             "queued": 13712,
-            "offset": 1064
+            "cursor": 774056994,
+            "silence": 0,
+            "sample": 485584,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 244
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 503136,
-            "silence": 0,
-            "cursor": 915465206,
             "queued": 13712,
+            "cursor": 1410757375,
+            "silence": 0,
+            "sample": 485584,
+            "state": 4114,
+            "rate": 48000,
             "offset": 2740
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 503136,
-            "silence": 0,
-            "cursor": 1914427725,
             "queued": 13712,
+            "cursor": 155651714,
+            "silence": 0,
+            "sample": 485584,
+            "state": 4114,
+            "rate": 48000,
             "offset": 2740
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 503136,
-            "silence": 0,
-            "cursor": 1390384088,
             "queued": 13712,
-            "offset": 2228
+            "cursor": 936611943,
+            "silence": 0,
+            "sample": 485584,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2740
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 503136,
-            "silence": 0,
-            "cursor": 494080922,
             "queued": 13712,
-            "offset": 588
+            "cursor": 166785104,
+            "silence": 0,
+            "sample": 485584,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1456
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 513888,
+            "queued": 24000,
+            "cursor": 897676664,
             "silence": 0,
-            "cursor": 1021546742,
-            "queued": 13712,
-            "offset": 2696
+            "sample": 491216,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 6140
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 513888,
-            "silence": 0,
-            "cursor": 1688029933,
             "queued": 13712,
-            "offset": 3208
+            "cursor": 1039150968,
+            "silence": 0,
+            "sample": 491216,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1516
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 513888,
-            "silence": 0,
-            "cursor": 96166452,
             "queued": 13712,
-            "offset": 1532
+            "cursor": 774056994,
+            "silence": 0,
+            "sample": 491216,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2448
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 513888,
-            "silence": 0,
-            "cursor": 915465206,
             "queued": 13712,
-            "offset": 3208
+            "cursor": 1410757375,
+            "silence": 0,
+            "sample": 491216,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1516
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 513888,
-            "silence": 0,
-            "cursor": 1914427725,
             "queued": 13712,
-            "offset": 3208
+            "cursor": 155651714,
+            "silence": 0,
+            "sample": 491216,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1516
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 513888,
-            "silence": 0,
-            "cursor": 1390384088,
             "queued": 13712,
-            "offset": 2696
+            "cursor": 936611943,
+            "silence": 0,
+            "sample": 491216,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1516
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 513888,
-            "silence": 0,
-            "cursor": 494080922,
             "queued": 13712,
-            "offset": 1056
+            "cursor": 166785104,
+            "silence": 0,
+            "sample": 491216,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3660
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 524640,
+            "queued": 24000,
+            "cursor": 897676664,
             "silence": 0,
-            "cursor": 1021546742,
-            "queued": 13712,
-            "offset": 3164
+            "sample": 499920,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2844
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 524640,
-            "silence": 0,
-            "cursor": 1688029933,
             "queued": 13712,
-            "offset": 248
+            "cursor": 1039150968,
+            "silence": 0,
+            "sample": 499920,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3364
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 524640,
-            "silence": 0,
-            "cursor": 96166452,
             "queued": 13712,
-            "offset": 2000
+            "cursor": 774056994,
+            "silence": 0,
+            "sample": 499920,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 868
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 524640,
-            "silence": 0,
-            "cursor": 915465206,
             "queued": 13712,
-            "offset": 248
+            "cursor": 1410757375,
+            "silence": 0,
+            "sample": 499920,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3364
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 524640,
-            "silence": 0,
-            "cursor": 1914427725,
             "queued": 13712,
-            "offset": 248
+            "cursor": 155651714,
+            "silence": 0,
+            "sample": 499920,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3364
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 524640,
-            "silence": 0,
-            "cursor": 1390384088,
             "queued": 13712,
-            "offset": 3164
+            "cursor": 936611943,
+            "silence": 0,
+            "sample": 499920,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3364
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 524640,
-            "silence": 0,
-            "cursor": 494080922,
             "queued": 13712,
-            "offset": 1524
+            "cursor": 166785104,
+            "silence": 0,
+            "sample": 499920,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2080
           }
         }
       ],
@@ -1326,170 +1342,170 @@
       "readings": [
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 727392,
+            "queued": 21428,
+            "cursor": 897676664,
             "silence": 0,
-            "cursor": 1021546742,
-            "queued": 24000,
-            "offset": 4516
+            "sample": 701136,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2648
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 727392,
+            "queued": 21428,
+            "cursor": 1039150968,
             "silence": 0,
-            "cursor": 1688029933,
-            "queued": 24000,
-            "offset": 5028
+            "sample": 701136,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4032
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 727392,
+            "queued": 21428,
+            "cursor": 1410757375,
             "silence": 0,
-            "cursor": 915465206,
-            "queued": 24000,
-            "offset": 5028
+            "sample": 701136,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4032
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 727392,
+            "queued": 21428,
+            "cursor": 155651714,
             "silence": 0,
-            "cursor": 1914427725,
-            "queued": 24000,
-            "offset": 5028
+            "sample": 701136,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4032
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 727392,
+            "queued": 21428,
+            "cursor": 936611943,
             "silence": 0,
-            "cursor": 1390384088,
-            "queued": 24000,
-            "offset": 4516
+            "sample": 701136,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4032
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 727392,
+            "queued": 21428,
+            "cursor": 166785104,
             "silence": 0,
-            "cursor": 494080922,
-            "queued": 24000,
-            "offset": 2876
+            "sample": 701136,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2748
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 736096,
+            "queued": 16284,
+            "cursor": 897676664,
             "silence": 0,
-            "cursor": 1021546742,
-            "queued": 24000,
-            "offset": 1220
+            "sample": 715472,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4984
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 736096,
+            "queued": 13712,
+            "cursor": 1039150968,
             "silence": 0,
-            "cursor": 1688029933,
-            "queued": 24000,
-            "offset": 1732
+            "sample": 715472,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 368
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 736096,
+            "queued": 13712,
+            "cursor": 1410757375,
             "silence": 0,
-            "cursor": 915465206,
-            "queued": 24000,
-            "offset": 1732
+            "sample": 715472,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 368
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 736096,
+            "queued": 13712,
+            "cursor": 155651714,
             "silence": 0,
-            "cursor": 1914427725,
-            "queued": 24000,
-            "offset": 1732
+            "sample": 715472,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 368
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 736096,
+            "queued": 13712,
+            "cursor": 936611943,
             "silence": 0,
-            "cursor": 1390384088,
-            "queued": 24000,
-            "offset": 1220
+            "sample": 715472,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 368
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 736096,
+            "queued": 16284,
+            "cursor": 166785104,
             "silence": 0,
-            "cursor": 494080922,
-            "queued": 24000,
-            "offset": 5580
+            "sample": 715472,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 5084
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 743264,
+            "queued": 13712,
+            "cursor": 897676664,
             "silence": 0,
-            "cursor": 1021546742,
-            "queued": 24000,
-            "offset": 2388
+            "sample": 722128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2212
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 743264,
+            "queued": 13712,
+            "cursor": 1039150968,
             "silence": 0,
-            "cursor": 1688029933,
-            "queued": 24000,
-            "offset": 2900
+            "sample": 722128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 168
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 743264,
+            "queued": 13712,
+            "cursor": 1410757375,
             "silence": 0,
-            "cursor": 915465206,
-            "queued": 24000,
-            "offset": 2900
+            "sample": 722128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 168
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 743264,
+            "queued": 13712,
+            "cursor": 155651714,
             "silence": 0,
-            "cursor": 1914427725,
-            "queued": 24000,
-            "offset": 2900
+            "sample": 722128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 168
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 743264,
+            "queued": 13712,
+            "cursor": 936611943,
             "silence": 0,
-            "cursor": 1390384088,
-            "queued": 24000,
-            "offset": 2388
+            "sample": 722128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 168
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 743264,
+            "queued": 13712,
+            "cursor": 166785104,
             "silence": 0,
-            "cursor": 494080922,
-            "queued": 24000,
-            "offset": 748
+            "sample": 722128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2312
           }
         }
       ],
@@ -1499,197 +1515,197 @@
       "readings": [
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 793440,
+            "queued": 16284,
+            "cursor": 897676664,
             "silence": 0,
-            "cursor": 1021546742,
-            "queued": 24000,
-            "offset": 4564
+            "sample": 776400,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1636
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 793440,
+            "queued": 13712,
+            "cursor": 1039150968,
             "silence": 0,
-            "cursor": 1688029933,
-            "queued": 24000,
-            "offset": 5076
+            "sample": 776400,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3020
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 793440,
+            "queued": 16284,
+            "cursor": 1568725007,
             "silence": 0,
-            "cursor": 1104726834,
-            "queued": 13712,
-            "offset": 24
+            "sample": 776400,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1360
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 793440,
+            "queued": 13712,
+            "cursor": 1410757375,
             "silence": 0,
-            "cursor": 915465206,
-            "queued": 24000,
-            "offset": 5076
+            "sample": 776400,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3020
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 793440,
+            "queued": 13712,
+            "cursor": 155651714,
             "silence": 0,
-            "cursor": 1914427725,
-            "queued": 24000,
-            "offset": 5076
+            "sample": 776400,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3020
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 793440,
+            "queued": 13712,
+            "cursor": 936611943,
             "silence": 0,
-            "cursor": 1390384088,
-            "queued": 24000,
-            "offset": 4564
+            "sample": 776400,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3020
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 793440,
+            "queued": 16284,
+            "cursor": 166785104,
             "silence": 0,
-            "cursor": 494080922,
-            "queued": 24000,
-            "offset": 2924
+            "sample": 776400,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1736
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 800096,
+            "queued": 24000,
+            "cursor": 897676664,
             "silence": 0,
-            "cursor": 1021546742,
-            "queued": 21428,
-            "offset": 5220
+            "sample": 786128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1080
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 800096,
-            "silence": 0,
-            "cursor": 1688029933,
             "queued": 21428,
-            "offset": 5732
+            "cursor": 1039150968,
+            "silence": 0,
+            "sample": 786128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2464
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 800096,
+            "queued": 24000,
+            "cursor": 1568725007,
             "silence": 0,
-            "cursor": 1104726834,
-            "queued": 13712,
-            "offset": 3252
+            "sample": 786128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 804
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 800096,
-            "silence": 0,
-            "cursor": 915465206,
             "queued": 21428,
-            "offset": 5732
+            "cursor": 1410757375,
+            "silence": 0,
+            "sample": 786128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2464
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 800096,
-            "silence": 0,
-            "cursor": 1914427725,
             "queued": 21428,
-            "offset": 5732
+            "cursor": 155651714,
+            "silence": 0,
+            "sample": 786128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2464
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 800096,
-            "silence": 0,
-            "cursor": 1390384088,
             "queued": 21428,
-            "offset": 5220
+            "cursor": 936611943,
+            "silence": 0,
+            "sample": 786128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2464
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 800096,
+            "queued": 24000,
+            "cursor": 166785104,
             "silence": 0,
-            "cursor": 494080922,
-            "queued": 21428,
-            "offset": 3580
+            "sample": 786128,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1180
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 807264,
+            "queued": 24000,
+            "cursor": 897676664,
             "silence": 0,
-            "cursor": 1021546742,
-            "queued": 16284,
-            "offset": 388
+            "sample": 797904,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 856
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 807264,
+            "queued": 24000,
+            "cursor": 1039150968,
             "silence": 0,
-            "cursor": 1688029933,
-            "queued": 16284,
-            "offset": 900
+            "sample": 797904,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4812
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 807264,
+            "queued": 24000,
+            "cursor": 1568725007,
             "silence": 0,
-            "cursor": 1104726834,
-            "queued": 13712,
-            "offset": 136
+            "sample": 797904,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 580
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 807264,
+            "queued": 24000,
+            "cursor": 1410757375,
             "silence": 0,
-            "cursor": 915465206,
-            "queued": 16284,
-            "offset": 900
+            "sample": 797904,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4812
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 807264,
+            "queued": 24000,
+            "cursor": 155651714,
             "silence": 0,
-            "cursor": 1914427725,
-            "queued": 16284,
-            "offset": 900
+            "sample": 797904,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4812
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 807264,
+            "queued": 24000,
+            "cursor": 936611943,
             "silence": 0,
-            "cursor": 1390384088,
-            "queued": 16284,
-            "offset": 388
+            "sample": 797904,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4812
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 807264,
+            "queued": 24000,
+            "cursor": 166785104,
             "silence": 0,
-            "cursor": 494080922,
-            "queued": 18856,
-            "offset": 4748
+            "sample": 797904,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 956
           }
         }
       ],
@@ -1699,197 +1715,197 @@
       "readings": [
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 862576,
+            "queued": 13712,
+            "cursor": 1856660536,
             "silence": 0,
-            "cursor": 39082118,
-            "queued": 24000,
-            "offset": 156
+            "sample": 853616,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3252
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 862576,
+            "queued": 13712,
+            "cursor": 639270396,
             "silence": 0,
-            "cursor": 1679655885,
-            "queued": 24000,
-            "offset": 1180
+            "sample": 853616,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2740
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 862576,
+            "queued": 13712,
+            "cursor": 1149344627,
             "silence": 0,
-            "cursor": 1507257700,
-            "queued": 24000,
-            "offset": 5644
+            "sample": 853616,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2740
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 862576,
+            "queued": 13712,
+            "cursor": 1727235673,
             "silence": 0,
-            "cursor": 2069244322,
-            "queued": 24000,
-            "offset": 1180
+            "sample": 853616,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 336
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 862576,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 24000,
-            "offset": 1180
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 853616,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 844
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 862576,
+            "queued": 13712,
+            "cursor": 784717314,
             "silence": 0,
-            "cursor": 1408056700,
-            "queued": 24000,
-            "offset": 5644
+            "sample": 853616,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2228
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 862576,
-            "silence": 0,
-            "cursor": 1027491752,
             "queued": 24000,
-            "offset": 1180
+            "cursor": 1725405866,
+            "silence": 0,
+            "sample": 853616,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 844
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 868720,
+            "queued": 13712,
+            "cursor": 1856660536,
             "silence": 0,
-            "cursor": 39082118,
-            "queued": 24000,
-            "offset": 6300
+            "sample": 859760,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2540
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 868720,
+            "queued": 13712,
+            "cursor": 639270396,
             "silence": 0,
-            "cursor": 1679655885,
-            "queued": 24000,
-            "offset": 1324
+            "sample": 859760,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2028
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 868720,
+            "queued": 13712,
+            "cursor": 1149344627,
             "silence": 0,
-            "cursor": 1507257700,
-            "queued": 24000,
-            "offset": 5788
+            "sample": 859760,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2028
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 868720,
+            "queued": 13712,
+            "cursor": 1727235673,
             "silence": 0,
-            "cursor": 2069244322,
-            "queued": 24000,
-            "offset": 1324
+            "sample": 859760,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3052
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 868720,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 24000,
-            "offset": 1324
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 859760,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 988
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 868720,
+            "queued": 13712,
+            "cursor": 784717314,
             "silence": 0,
-            "cursor": 1408056700,
-            "queued": 24000,
-            "offset": 5788
+            "sample": 859760,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1516
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 868720,
-            "silence": 0,
-            "cursor": 1027491752,
             "queued": 24000,
-            "offset": 1324
+            "cursor": 1725405866,
+            "silence": 0,
+            "sample": 859760,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 988
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 878960,
+            "queued": 13712,
+            "cursor": 1856660536,
             "silence": 0,
-            "cursor": 39082118,
-            "queued": 24000,
-            "offset": 4540
+            "sample": 870512,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3008
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 878960,
+            "queued": 13712,
+            "cursor": 639270396,
             "silence": 0,
-            "cursor": 1679655885,
-            "queued": 24000,
-            "offset": 5564
+            "sample": 870512,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2496
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 878960,
+            "queued": 13712,
+            "cursor": 1149344627,
             "silence": 0,
-            "cursor": 1507257700,
-            "queued": 24000,
-            "offset": 4028
+            "sample": 870512,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2496
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 878960,
+            "queued": 13712,
+            "cursor": 1727235673,
             "silence": 0,
-            "cursor": 2069244322,
-            "queued": 24000,
-            "offset": 5564
+            "sample": 870512,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 92
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 878960,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 24000,
-            "offset": 5564
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 870512,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 5740
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 878960,
+            "queued": 13712,
+            "cursor": 784717314,
             "silence": 0,
-            "cursor": 1408056700,
-            "queued": 24000,
-            "offset": 4028
+            "sample": 870512,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1984
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 878960,
-            "silence": 0,
-            "cursor": 1027491752,
             "queued": 24000,
-            "offset": 5564
+            "cursor": 1725405866,
+            "silence": 0,
+            "sample": 870512,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 5740
           }
         }
       ],
@@ -1899,197 +1915,197 @@
       "readings": [
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 956784,
-            "silence": 0,
-            "cursor": 39082118,
             "queued": 13712,
-            "offset": 940
+            "cursor": 1856660536,
+            "silence": 0,
+            "sample": 948848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2500
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 956784,
-            "silence": 0,
-            "cursor": 1679655885,
             "queued": 13712,
-            "offset": 1964
+            "cursor": 639270396,
+            "silence": 0,
+            "sample": 948848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1988
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 956784,
-            "silence": 0,
-            "cursor": 1507257700,
             "queued": 13712,
-            "offset": 3856
+            "cursor": 1149344627,
+            "silence": 0,
+            "sample": 948848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1988
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 956784,
-            "silence": 0,
-            "cursor": 2069244322,
             "queued": 13712,
-            "offset": 1964
+            "cursor": 1727235673,
+            "silence": 0,
+            "sample": 948848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3012
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 956784,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 13712,
-            "offset": 1964
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 948848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1796
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 956784,
-            "silence": 0,
-            "cursor": 1408056700,
             "queued": 13712,
-            "offset": 3856
+            "cursor": 784717314,
+            "silence": 0,
+            "sample": 948848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1476
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 956784,
-            "silence": 0,
-            "cursor": 547966290,
             "queued": 13712,
-            "offset": 2452
+            "cursor": 1786950678,
+            "silence": 0,
+            "sample": 948848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 404
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 967536,
-            "silence": 0,
-            "cursor": 39082118,
             "queued": 13712,
-            "offset": 1408
+            "cursor": 1856660536,
+            "silence": 0,
+            "sample": 955504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2300
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 967536,
-            "silence": 0,
-            "cursor": 1679655885,
             "queued": 13712,
-            "offset": 2432
+            "cursor": 639270396,
+            "silence": 0,
+            "sample": 955504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1788
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 967536,
-            "silence": 0,
-            "cursor": 1507257700,
             "queued": 13712,
-            "offset": 896
+            "cursor": 1149344627,
+            "silence": 0,
+            "sample": 955504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1788
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 967536,
-            "silence": 0,
-            "cursor": 2069244322,
             "queued": 13712,
-            "offset": 2432
+            "cursor": 1727235673,
+            "silence": 0,
+            "sample": 955504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2812
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 967536,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 13712,
-            "offset": 2432
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 955504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1596
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 967536,
-            "silence": 0,
-            "cursor": 1408056700,
             "queued": 13712,
-            "offset": 896
+            "cursor": 784717314,
+            "silence": 0,
+            "sample": 955504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1276
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 967536,
-            "silence": 0,
-            "cursor": 547966290,
             "queued": 13712,
-            "offset": 2920
+            "cursor": 1786950678,
+            "silence": 0,
+            "sample": 955504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 204
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 974192,
-            "silence": 0,
-            "cursor": 39082118,
             "queued": 13712,
-            "offset": 1208
+            "cursor": 1856660536,
+            "silence": 0,
+            "sample": 967280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 364
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 974192,
-            "silence": 0,
-            "cursor": 1679655885,
             "queued": 13712,
-            "offset": 2232
+            "cursor": 639270396,
+            "silence": 0,
+            "sample": 967280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3280
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 974192,
-            "silence": 0,
-            "cursor": 1507257700,
             "queued": 13712,
-            "offset": 696
+            "cursor": 1149344627,
+            "silence": 0,
+            "sample": 967280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3280
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 974192,
-            "silence": 0,
-            "cursor": 2069244322,
             "queued": 13712,
-            "offset": 2232
+            "cursor": 1727235673,
+            "silence": 0,
+            "sample": 967280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 876
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 974192,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 13712,
-            "offset": 2232
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 967280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3088
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 974192,
-            "silence": 0,
-            "cursor": 1408056700,
             "queued": 13712,
-            "offset": 696
+            "cursor": 784717314,
+            "silence": 0,
+            "sample": 967280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2768
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 974192,
-            "silence": 0,
-            "cursor": 547966290,
             "queued": 13712,
-            "offset": 2720
+            "cursor": 1786950678,
+            "silence": 0,
+            "sample": 967280,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1696
           }
         }
       ],
@@ -2099,197 +2115,197 @@
       "readings": [
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1124208,
-            "silence": 0,
-            "cursor": 39082118,
             "queued": 32000,
-            "offset": 2656
+            "cursor": 1856660536,
+            "silence": 0,
+            "sample": 1111664,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7896
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1124208,
-            "silence": 0,
-            "cursor": 1679655885,
             "queued": 32000,
-            "offset": 3680
+            "cursor": 639270396,
+            "silence": 0,
+            "sample": 1111664,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7384
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1124208,
-            "silence": 0,
-            "cursor": 1507257700,
             "queued": 32000,
-            "offset": 2144
+            "cursor": 1149344627,
+            "silence": 0,
+            "sample": 1111664,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7384
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1124208,
-            "silence": 0,
-            "cursor": 2069244322,
             "queued": 32000,
-            "offset": 3680
+            "cursor": 1727235673,
+            "silence": 0,
+            "sample": 1111664,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 8408
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1124208,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 32000,
-            "offset": 3680
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 1111664,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7192
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1124208,
-            "silence": 0,
-            "cursor": 1408056700,
             "queued": 32000,
-            "offset": 2144
+            "cursor": 784717314,
+            "silence": 0,
+            "sample": 1111664,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 6872
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1124208,
-            "silence": 0,
-            "cursor": 547966290,
             "queued": 32000,
-            "offset": 4168
+            "cursor": 1786950678,
+            "silence": 0,
+            "sample": 1111664,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3228
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1134448,
-            "silence": 0,
-            "cursor": 39082118,
             "queued": 32000,
-            "offset": 4896
+            "cursor": 1856660536,
+            "silence": 0,
+            "sample": 1119344,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7576
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1134448,
-            "silence": 0,
-            "cursor": 1679655885,
             "queued": 32000,
-            "offset": 5920
+            "cursor": 639270396,
+            "silence": 0,
+            "sample": 1119344,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7064
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1134448,
-            "silence": 0,
-            "cursor": 1507257700,
             "queued": 32000,
-            "offset": 4384
+            "cursor": 1149344627,
+            "silence": 0,
+            "sample": 1119344,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 7064
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1134448,
-            "silence": 0,
-            "cursor": 2069244322,
             "queued": 32000,
-            "offset": 5920
+            "cursor": 1727235673,
+            "silence": 0,
+            "sample": 1119344,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 8088
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1134448,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 32000,
-            "offset": 5920
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 1119344,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 6872
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1134448,
-            "silence": 0,
-            "cursor": 1408056700,
             "queued": 32000,
-            "offset": 4384
+            "cursor": 784717314,
+            "silence": 0,
+            "sample": 1119344,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 6552
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1134448,
-            "silence": 0,
-            "cursor": 547966290,
             "queued": 32000,
-            "offset": 6408
+            "cursor": 1786950678,
+            "silence": 0,
+            "sample": 1119344,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2908
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1145200,
-            "silence": 0,
-            "cursor": 39082118,
             "queued": 32000,
-            "offset": 7648
+            "cursor": 1856660536,
+            "silence": 0,
+            "sample": 1131120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3352
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1145200,
-            "silence": 0,
-            "cursor": 1679655885,
             "queued": 32000,
-            "offset": 672
+            "cursor": 639270396,
+            "silence": 0,
+            "sample": 1131120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2840
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1145200,
-            "silence": 0,
-            "cursor": 1507257700,
             "queued": 32000,
-            "offset": 7136
+            "cursor": 1149344627,
+            "silence": 0,
+            "sample": 1131120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2840
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1145200,
-            "silence": 0,
-            "cursor": 2069244322,
             "queued": 32000,
-            "offset": 672
+            "cursor": 1727235673,
+            "silence": 0,
+            "sample": 1131120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3864
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1145200,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 32000,
-            "offset": 672
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 1131120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2648
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1145200,
-            "silence": 0,
-            "cursor": 1408056700,
             "queued": 32000,
-            "offset": 7136
+            "cursor": 784717314,
+            "silence": 0,
+            "sample": 1131120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2328
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1145200,
-            "silence": 0,
-            "cursor": 547966290,
             "queued": 32000,
-            "offset": 1160
+            "cursor": 1786950678,
+            "silence": 0,
+            "sample": 1131120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 6684
           }
         }
       ],
@@ -2299,197 +2315,197 @@
       "readings": [
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1275248,
-            "silence": 0,
-            "cursor": 39082118,
             "queued": 24000,
-            "offset": 6268
+            "cursor": 1856660536,
+            "silence": 0,
+            "sample": 1268848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3652
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1275248,
-            "silence": 0,
-            "cursor": 1679655885,
             "queued": 24000,
-            "offset": 2720
+            "cursor": 639270396,
+            "silence": 0,
+            "sample": 1268848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3140
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1275248,
-            "silence": 0,
-            "cursor": 1507257700,
             "queued": 24000,
-            "offset": 1184
+            "cursor": 1149344627,
+            "silence": 0,
+            "sample": 1268848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3140
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1275248,
-            "silence": 0,
-            "cursor": 2069244322,
             "queued": 24000,
-            "offset": 2720
+            "cursor": 1727235673,
+            "silence": 0,
+            "sample": 1268848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4164
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1275248,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 24000,
-            "offset": 2720
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 1268848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2948
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1275248,
-            "silence": 0,
-            "cursor": 1408056700,
             "queued": 24000,
-            "offset": 1184
+            "cursor": 784717314,
+            "silence": 0,
+            "sample": 1268848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2628
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1275248,
-            "silence": 0,
-            "cursor": 547966290,
             "queued": 24000,
-            "offset": 3208
+            "cursor": 1786950678,
+            "silence": 0,
+            "sample": 1268848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4984
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1284976,
-            "silence": 0,
-            "cursor": 39082118,
             "queued": 24000,
-            "offset": 3996
+            "cursor": 1856660536,
+            "silence": 0,
+            "sample": 1275504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4308
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1284976,
-            "silence": 0,
-            "cursor": 1679655885,
             "queued": 24000,
-            "offset": 448
+            "cursor": 639270396,
+            "silence": 0,
+            "sample": 1275504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3796
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1284976,
-            "silence": 0,
-            "cursor": 1507257700,
             "queued": 24000,
-            "offset": 4912
+            "cursor": 1149344627,
+            "silence": 0,
+            "sample": 1275504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3796
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1284976,
-            "silence": 0,
-            "cursor": 2069244322,
             "queued": 24000,
-            "offset": 448
+            "cursor": 1727235673,
+            "silence": 0,
+            "sample": 1275504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4820
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1284976,
-            "silence": 0,
-            "cursor": 1541856806,
             "queued": 24000,
-            "offset": 448
+            "cursor": 1539683611,
+            "silence": 0,
+            "sample": 1275504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3604
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1284976,
-            "silence": 0,
-            "cursor": 1408056700,
             "queued": 24000,
-            "offset": 4912
+            "cursor": 784717314,
+            "silence": 0,
+            "sample": 1275504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3284
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1284976,
+            "queued": 24000,
+            "cursor": 1786950678,
             "silence": 0,
-            "cursor": 547966290,
-            "queued": 21428,
-            "offset": 936
+            "sample": 1275504,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 5640
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1294192,
+            "queued": 24000,
+            "cursor": 1856660536,
             "silence": 0,
-            "cursor": 39082118,
-            "queued": 18856,
-            "offset": 1212
+            "sample": 1287792,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4596
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1294192,
+            "queued": 24000,
+            "cursor": 639270396,
             "silence": 0,
-            "cursor": 1679655885,
-            "queued": 21428,
-            "offset": 3664
+            "sample": 1287792,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4084
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1294192,
-            "silence": 0,
-            "cursor": 1507257700,
             "queued": 24000,
-            "offset": 2128
+            "cursor": 1149344627,
+            "silence": 0,
+            "sample": 1287792,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4084
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1294192,
+            "queued": 24000,
+            "cursor": 1727235673,
             "silence": 0,
-            "cursor": 2069244322,
-            "queued": 21428,
-            "offset": 3664
+            "sample": 1287792,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 5108
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1294192,
+            "queued": 24000,
+            "cursor": 1539683611,
             "silence": 0,
-            "cursor": 1541856806,
-            "queued": 21428,
-            "offset": 3664
+            "sample": 1287792,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3892
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1294192,
-            "silence": 0,
-            "cursor": 1408056700,
             "queued": 24000,
-            "offset": 2128
+            "cursor": 784717314,
+            "silence": 0,
+            "sample": 1287792,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3572
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1294192,
+            "queued": 24000,
+            "cursor": 1786950678,
             "silence": 0,
-            "cursor": 547966290,
-            "queued": 18856,
-            "offset": 4152
+            "sample": 1287792,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 5928
           }
         }
       ],
@@ -2499,197 +2515,197 @@
       "readings": [
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1355328,
+            "queued": 13712,
+            "cursor": 1324779919,
             "silence": 0,
-            "cursor": 96472357,
-            "queued": 24000,
-            "offset": 5300
+            "sample": 1352368,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1004
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1355328,
+            "queued": 13712,
+            "cursor": 1783376191,
             "silence": 0,
-            "cursor": 560966379,
-            "queued": 24000,
-            "offset": 5300
+            "sample": 1352368,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1004
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1355328,
+            "queued": 13712,
+            "cursor": 1951554378,
             "silence": 0,
-            "cursor": 33358196,
-            "queued": 24000,
-            "offset": 4788
+            "sample": 1352368,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 492
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1355328,
+            "queued": 13712,
+            "cursor": 1378159371,
             "silence": 0,
-            "cursor": 2031207929,
-            "queued": 24000,
-            "offset": 5300
+            "sample": 1352368,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1004
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1355328,
+            "queued": 13712,
+            "cursor": 677730865,
             "silence": 0,
-            "cursor": 2092779227,
-            "queued": 24000,
-            "offset": 5300
+            "sample": 1352368,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1004
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1355328,
+            "queued": 13712,
+            "cursor": 602639315,
             "silence": 0,
-            "cursor": 542737237,
-            "queued": 24000,
-            "offset": 4788
+            "sample": 1352368,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3408
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1355328,
+            "queued": 13712,
+            "cursor": 1166351599,
             "silence": 0,
-            "cursor": 1237762187,
-            "queued": 24000,
-            "offset": 5300
+            "sample": 1352368,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1004
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1360960,
+            "queued": 13712,
+            "cursor": 1324779919,
             "silence": 0,
-            "cursor": 96472357,
-            "queued": 24000,
-            "offset": 4932
+            "sample": 1364656,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3008
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1360960,
+            "queued": 13712,
+            "cursor": 1783376191,
             "silence": 0,
-            "cursor": 560966379,
-            "queued": 24000,
-            "offset": 4932
+            "sample": 1364656,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3008
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1360960,
+            "queued": 13712,
+            "cursor": 1951554378,
             "silence": 0,
-            "cursor": 33358196,
-            "queued": 24000,
-            "offset": 4420
+            "sample": 1364656,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2496
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1360960,
+            "queued": 13712,
+            "cursor": 1378159371,
             "silence": 0,
-            "cursor": 2031207929,
-            "queued": 24000,
-            "offset": 4932
+            "sample": 1364656,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3008
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1360960,
+            "queued": 13712,
+            "cursor": 677730865,
             "silence": 0,
-            "cursor": 2092779227,
-            "queued": 24000,
-            "offset": 4932
+            "sample": 1364656,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3008
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1360960,
+            "queued": 13712,
+            "cursor": 602639315,
             "silence": 0,
-            "cursor": 542737237,
-            "queued": 24000,
-            "offset": 4420
+            "sample": 1364656,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1984
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1360960,
+            "queued": 13712,
+            "cursor": 1166351599,
             "silence": 0,
-            "cursor": 1237762187,
-            "queued": 24000,
-            "offset": 4932
+            "sample": 1364656,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3008
           }
         },
         {
           "-18": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1373760,
+            "queued": 13712,
+            "cursor": 1324779919,
             "silence": 0,
-            "cursor": 96472357,
-            "queued": 24000,
-            "offset": 5732
+            "sample": 1374384,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2452
           },
           "-11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1373760,
+            "queued": 13712,
+            "cursor": 1783376191,
             "silence": 0,
-            "cursor": 560966379,
-            "queued": 24000,
-            "offset": 5732
+            "sample": 1374384,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2452
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1373760,
+            "queued": 13712,
+            "cursor": 1951554378,
             "silence": 0,
-            "cursor": 33358196,
-            "queued": 24000,
-            "offset": 5220
+            "sample": 1374384,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1940
           },
           "6": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1373760,
+            "queued": 13712,
+            "cursor": 1378159371,
             "silence": 0,
-            "cursor": 2031207929,
-            "queued": 24000,
-            "offset": 5732
+            "sample": 1374384,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2452
           },
           "10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1373760,
+            "queued": 13712,
+            "cursor": 677730865,
             "silence": 0,
-            "cursor": 2092779227,
-            "queued": 24000,
-            "offset": 5732
+            "sample": 1374384,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2452
           },
           "15": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1373760,
+            "queued": 13712,
+            "cursor": 602639315,
             "silence": 0,
-            "cursor": 542737237,
-            "queued": 24000,
-            "offset": 5220
+            "sample": 1374384,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1428
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1373760,
+            "queued": 13712,
+            "cursor": 1166351599,
             "silence": 0,
-            "cursor": 1237762187,
-            "queued": 24000,
-            "offset": 5732
+            "sample": 1374384,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2452
           }
         }
       ],
@@ -2699,211 +2715,211 @@
       "readings": [
         {
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1465408,
-            "silence": 0,
-            "cursor": 33358196,
             "queued": 24000,
-            "offset": 16
+            "cursor": 1951554378,
+            "silence": 0,
+            "sample": 1485488,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 776
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1465408,
-            "silence": 0,
-            "cursor": 1144882623,
             "queued": 24000,
-            "offset": 336
+            "cursor": 1124006514,
+            "silence": 0,
+            "sample": 1485488,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 124
           }
         },
         {
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1472064,
-            "silence": 0,
-            "cursor": 33358196,
             "queued": 24000,
-            "offset": 672
+            "cursor": 1951554378,
+            "silence": 0,
+            "sample": 1499824,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3112
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1472064,
-            "silence": 0,
-            "cursor": 1144882623,
             "queued": 24000,
-            "offset": 992
+            "cursor": 1124006514,
+            "silence": 0,
+            "sample": 1499824,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2460
           }
         },
         {
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1479232,
-            "silence": 0,
-            "cursor": 33358196,
             "queued": 24000,
-            "offset": 1840
+            "cursor": 1951554378,
+            "silence": 0,
+            "sample": 1506992,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4280
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1479232,
-            "silence": 0,
-            "cursor": 1144882623,
             "queued": 24000,
-            "offset": 2160
+            "cursor": 1124006514,
+            "silence": 0,
+            "sample": 1506992,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3628
           }
         }
       ],
       "spreadMs": 0.0,
       "stereoLagMs": 0.0,
-      "correlation": 0.9614,
+      "correlation": 0.96806,
       "frames": 67584
     },
     "other": {
       "readings": [
         {
           "-10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 61024,
+            "queued": 16284,
+            "cursor": 148391166,
             "silence": 0,
-            "cursor": 916300427,
-            "queued": 13712,
-            "offset": 3008
+            "sample": 61776,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1984
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1664064,
+            "queued": 16284,
+            "cursor": 1951554378,
             "silence": 0,
-            "cursor": 33358196,
-            "queued": 13712,
+            "sample": 1692848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4136
+          },
+          "4": {
+            "queued": 16284,
+            "cursor": 339015539,
+            "silence": 0,
+            "sample": 107344,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 5580
+          },
+          "11": {
+            "queued": 16284,
+            "cursor": 209747480,
+            "silence": 0,
+            "sample": 107344,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1984
+          },
+          "19": {
+            "queued": 16284,
+            "cursor": 1124006514,
+            "silence": 0,
+            "sample": 1692848,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3484
+          }
+        },
+        {
+          "-10": {
+            "queued": 24000,
+            "cursor": 148391166,
+            "silence": 0,
+            "sample": 73552,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3476
+          },
+          "-5": {
+            "queued": 21428,
+            "cursor": 1951554378,
+            "silence": 0,
+            "sample": 1704624,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3056
+          },
+          "4": {
+            "queued": 24000,
+            "cursor": 339015539,
+            "silence": 0,
+            "sample": 119120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 1072
+          },
+          "11": {
+            "queued": 24000,
+            "cursor": 209747480,
+            "silence": 0,
+            "sample": 119120,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3476
+          },
+          "19": {
+            "queued": 21428,
+            "cursor": 1124006514,
+            "silence": 0,
+            "sample": 1704624,
+            "state": 4114,
+            "rate": 48000,
             "offset": 2404
-          },
-          "4": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 102368,
-            "silence": 0,
-            "cursor": 600433819,
-            "queued": 13712,
-            "offset": 1296
-          },
-          "11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 102368,
-            "silence": 0,
-            "cursor": 785989615,
-            "queued": 13712,
-            "offset": 3008
-          },
-          "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1664064,
-            "silence": 0,
-            "cursor": 1144882623,
-            "queued": 13712,
-            "offset": 2724
           }
         },
         {
           "-10": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 74336,
+            "queued": 24000,
+            "cursor": 148391166,
             "silence": 0,
-            "cursor": 916300427,
-            "queued": 13712,
-            "offset": 2608
+            "sample": 82768,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 692
           },
           "-5": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1677376,
+            "queued": 24000,
+            "cursor": 1951554378,
             "silence": 0,
-            "cursor": 33358196,
-            "queued": 13712,
-            "offset": 2004
+            "sample": 1713840,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 2844
           },
           "4": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 115680,
+            "queued": 24000,
+            "cursor": 339015539,
             "silence": 0,
-            "cursor": 600433819,
-            "queued": 13712,
-            "offset": 896
+            "sample": 128336,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4288
           },
           "11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 115680,
+            "queued": 24000,
+            "cursor": 209747480,
             "silence": 0,
-            "cursor": 785989615,
-            "queued": 13712,
-            "offset": 2608
+            "sample": 128336,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 692
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1677376,
+            "queued": 24000,
+            "cursor": 1124006514,
             "silence": 0,
-            "cursor": 1144882623,
-            "queued": 13712,
-            "offset": 2324
-          }
-        },
-        {
-          "-10": {
-            "rate": 48000,
+            "sample": 1713840,
             "state": 4114,
-            "sample": 79968,
-            "silence": 0,
-            "cursor": 916300427,
-            "queued": 13712,
-            "offset": 1384
-          },
-          "-5": {
             "rate": 48000,
-            "state": 4114,
-            "sample": 1683008,
-            "silence": 0,
-            "cursor": 33358196,
-            "queued": 13712,
-            "offset": 780
-          },
-          "4": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 121312,
-            "silence": 0,
-            "cursor": 600433819,
-            "queued": 13712,
-            "offset": 3100
-          },
-          "11": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 121312,
-            "silence": 0,
-            "cursor": 785989615,
-            "queued": 13712,
-            "offset": 1384
-          },
-          "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1683008,
-            "silence": 0,
-            "cursor": 1144882623,
-            "queued": 13712,
-            "offset": 1100
+            "offset": 2192
           }
         }
       ],
@@ -2913,205 +2929,205 @@
       "readings": [
         {
           "-5": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 1644576,
-            "silence": 0,
-            "cursor": 1511328490,
             "queued": 44100,
-            "offset": 587
+            "cursor": 2134849900,
+            "silence": 0,
+            "sample": 1659733,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 3616
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1790016,
-            "silence": 0,
-            "cursor": 1144882623,
             "queued": 24000,
-            "offset": 1828
+            "cursor": 1124006514,
+            "silence": 0,
+            "sample": 1806512,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4864
           }
         },
         {
           "-5": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 1649751,
-            "silence": 0,
-            "cursor": 1511328490,
             "queued": 44100,
-            "offset": 5762
+            "cursor": 2134849900,
+            "silence": 0,
+            "sample": 1670552,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 3410
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1795648,
-            "silence": 0,
-            "cursor": 1144882623,
             "queued": 24000,
-            "offset": 1460
+            "cursor": 1124006514,
+            "silence": 0,
+            "sample": 1818288,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 4640
           }
         },
         {
           "-5": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 1660100,
-            "silence": 0,
-            "cursor": 1511328490,
             "queued": 44100,
-            "offset": 5086
+            "cursor": 2134849900,
+            "silence": 0,
+            "sample": 1675256,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 8114
           },
           "19": {
-            "rate": 48000,
-            "state": 4114,
-            "sample": 1806912,
-            "silence": 0,
-            "cursor": 1144882623,
             "queued": 24000,
-            "offset": 724
+            "cursor": 1124006514,
+            "silence": 0,
+            "sample": 1823408,
+            "state": 4114,
+            "rate": 48000,
+            "offset": 3760
           }
         }
       ],
-      "spreadMs": 0.02721,
-      "stereoLagMs": -0.0208,
-      "correlation": 0.8707,
-      "frames": 65536
+      "spreadMs": 0.00227,
+      "stereoLagMs": 0.0,
+      "correlation": 0.89619,
+      "frames": 67584
     },
     "mixedMp3": {
       "readings": [
         {
           "-5": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 120583,
-            "silence": 0,
-            "cursor": 432200569,
             "queued": 44100,
-            "offset": 2175
+            "cursor": 1640829079,
+            "silence": 0,
+            "sample": 126609,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 4056
           },
           "19": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 120582,
-            "silence": 0,
-            "cursor": 2108755966,
             "queued": 12600,
-            "offset": 3309
+            "cursor": 1550770940,
+            "silence": 0,
+            "sample": 126609,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 2511
           }
         },
         {
           "-5": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 126228,
-            "silence": 0,
-            "cursor": 432200569,
             "queued": 44100,
-            "offset": 7820
+            "cursor": 1640829079,
+            "silence": 0,
+            "sample": 135547,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 1969
           },
           "19": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 126227,
-            "silence": 0,
-            "cursor": 2108755966,
             "queued": 12600,
-            "offset": 2654
+            "cursor": 1550770940,
+            "silence": 0,
+            "sample": 135546,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 1998
           }
         },
         {
           "-5": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 135635,
-            "silence": 0,
-            "cursor": 432200569,
             "queued": 44100,
-            "offset": 6202
+            "cursor": 1640829079,
+            "silence": 0,
+            "sample": 145425,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 822
           },
           "19": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 135635,
-            "silence": 0,
-            "cursor": 2108755966,
             "queued": 12600,
-            "offset": 2612
+            "cursor": 1550770940,
+            "silence": 0,
+            "sample": 145425,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 2427
           }
         }
       ],
       "spreadMs": 0.02268,
       "stereoLagMs": 0.0208,
-      "correlation": 0.8773,
+      "correlation": 0.88923,
       "frames": 67584
     },
     "mixedRecovery": {
       "readings": [
         {
           "-5": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 316561,
-            "silence": 0,
-            "cursor": 423826651,
             "queued": 44100,
+            "cursor": 732590498,
+            "silence": 0,
+            "sample": 309050,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 2115
+          },
+          "19": {
+            "queued": 12600,
+            "cursor": 1431002691,
+            "silence": 1714,
+            "sample": 309051,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 1926
+          }
+        },
+        {
+          "-5": {
+            "queued": 44100,
+            "cursor": 732590498,
+            "silence": 0,
+            "sample": 316106,
+            "state": 4114,
+            "rate": 44100,
             "offset": 9171
           },
           "19": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 316561,
-            "silence": 1624,
-            "cursor": 263107363,
             "queued": 12600,
-            "offset": 777
+            "cursor": 1431002691,
+            "silence": 1714,
+            "sample": 316106,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 2681
           }
         },
         {
           "-5": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 324558,
-            "silence": 0,
-            "cursor": 423826651,
             "queued": 44100,
-            "offset": 6143
+            "cursor": 732590498,
+            "silence": 0,
+            "sample": 323162,
+            "state": 4114,
+            "rate": 44100,
+            "offset": 5202
           },
           "19": {
-            "rate": 44100,
-            "state": 4114,
-            "sample": 324558,
-            "silence": 1624,
-            "cursor": 263107363,
             "queued": 12600,
-            "offset": 2474
-          }
-        },
-        {
-          "-5": {
-            "rate": 44100,
+            "cursor": 1431002691,
+            "silence": 1714,
+            "sample": 323162,
             "state": 4114,
-            "sample": 331614,
-            "silence": 0,
-            "cursor": 423826651,
-            "queued": 44100,
-            "offset": 2174
-          },
-          "19": {
             "rate": 44100,
-            "state": 4114,
-            "sample": 331614,
-            "silence": 1624,
-            "cursor": 263107363,
-            "queued": 12600,
-            "offset": 80
+            "offset": 287
           }
         }
       ],
-      "spreadMs": 0.0,
+      "spreadMs": 0.02268,
       "stereoLagMs": 0.0,
-      "correlation": 0.88381,
-      "frames": 67584
+      "correlation": 0.8926,
+      "frames": 65536
     }
   },
   "checks": [
@@ -3124,18 +3140,18 @@
     "open column canopy, suspended deck without roof and enclosed small room remain distinct"
   ],
   "cost": {
-    "ticks": 58,
-    "meanUs": 109.427,
-    "p95Us": 343.524,
-    "p99Us": 895.668,
-    "maxUs": 1500.189,
-    "idle": 32,
-    "maxReads": 1182,
-    "sumReads": 15824,
-    "deferred": 4,
-    "sources": 34,
+    "ticks": 57,
+    "meanUs": 124.262,
+    "p95Us": 360.389,
+    "p99Us": 909.132,
+    "maxUs": 1138.221,
+    "idle": 29,
+    "maxReads": 1028,
+    "sumReads": 15115,
+    "deferred": 2,
+    "sources": 33,
     "fields": 1,
-    "maxTickGapMs": 152
+    "maxTickGapMs": 171
   },
   "requests": {
     "/api/v3/song/detail": 1,

@@ -1,7 +1,7 @@
 {
-  "instance": "fcoresolo",
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
+  "instance": "r106solo",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
   "checks": [
     "only the preview has nonzero gain on the first client, even for the same song, with no effect on the second",
     "new native effect, existing loop and live category changes stay masked until pause, all three world pipes advance in place",
@@ -13,10 +13,10 @@
   "gains": {
     "before": {
       "AMBIENT": [
-        0.28
+        0.24000001
       ],
       "baseAMBIENT": [
-        0.7
+        0.6
       ],
       "world": [
         1.0,
@@ -29,7 +29,7 @@
         0.0
       ],
       "baseAMBIENT": [
-        0.7
+        0.6
       ],
       "preview": [
         0.65
@@ -55,10 +55,10 @@
         0.0
       ],
       "baseAMBIENT": [
-        0.7
+        0.6
       ],
       "baseWEATHER": [
-        0.65
+        0.6
       ],
       "preview": [
         0.325
@@ -71,16 +71,16 @@
     },
     "paused": {
       "AMBIENT": [
-        0.105000004
+        0.09
       ],
       "WEATHER": [
-        0.182
+        0.16800001
       ],
       "baseAMBIENT": [
-        0.7
+        0.6
       ],
       "baseWEATHER": [
-        0.65
+        0.6
       ],
       "world": [
         0.5,
@@ -96,10 +96,10 @@
         0.0
       ],
       "baseAMBIENT": [
-        0.7
+        0.6
       ],
       "baseWEATHER": [
-        0.65
+        0.6
       ],
       "preview": [
         0.325
@@ -112,16 +112,16 @@
     },
     "silentPreview": {
       "AMBIENT": [
-        0.105000004
+        0.09
       ],
       "WEATHER": [
-        0.182
+        0.16800001
       ],
       "baseAMBIENT": [
-        0.7
+        0.6
       ],
       "baseWEATHER": [
-        0.65
+        0.6
       ],
       "preview": [
         0.0
@@ -140,10 +140,10 @@
         0.0
       ],
       "baseAMBIENT": [
-        0.7
+        0.6
       ],
       "baseWEATHER": [
-        0.65
+        0.6
       ],
       "preview": [
         0.325
@@ -156,16 +156,16 @@
     },
     "stopped": {
       "AMBIENT": [
-        0.105000004
+        0.09
       ],
       "WEATHER": [
-        0.182
+        0.16800001
       ],
       "baseAMBIENT": [
-        0.7
+        0.6
       ],
       "baseWEATHER": [
-        0.65
+        0.6
       ],
       "world": [
         0.5,
@@ -194,9 +194,6 @@
       ]
     },
     "closed": {
-      "other": [
-        0.0
-      ],
       "world": [
         1.0,
         1.0,
@@ -500,96 +497,96 @@
   },
   "clocks": {
     "before": {
-      "1963113516": {
-        "id": 900001,
-        "pos": 3523,
-        "epoch": 1798560325304,
-        "bytes": 330750
-      },
-      "1306400387": {
+      "819385891": {
         "id": 900002,
-        "pos": 3523,
-        "epoch": 1798560325313,
-        "bytes": 330750
+        "pos": 2300,
+        "epoch": 1798783238528,
+        "bytes": 242550
       },
-      "488890786": {
+      "969297279": {
         "id": 900001,
-        "pos": 3529,
-        "epoch": 1798560325318,
-        "bytes": 291360
+        "pos": 2302,
+        "epoch": 1798783238530,
+        "bytes": 242550
+      },
+      "1689998903": {
+        "id": 900001,
+        "pos": 2303,
+        "epoch": 1798783238530,
+        "bytes": 198440
       }
     },
     "during": {
-      "1963113516": {
-        "id": 900001,
-        "pos": 15505,
-        "epoch": 1798560337286,
-        "bytes": 1389150
-      },
-      "1306400387": {
+      "819385891": {
         "id": 900002,
-        "pos": 15498,
-        "epoch": 1798560337287,
-        "bytes": 1389150
+        "pos": 13742,
+        "epoch": 1798783249969,
+        "bytes": 1234800
       },
-      "488890786": {
+      "969297279": {
         "id": 900001,
-        "pos": 15499,
-        "epoch": 1798560337288,
-        "bytes": 1393830
+        "pos": 13742,
+        "epoch": 1798783249969,
+        "bytes": 1234800
+      },
+      "1689998903": {
+        "id": 900001,
+        "pos": 13742,
+        "epoch": 1798783249970,
+        "bytes": 1245786
       }
     },
     "after": {
-      "1963113516": {
-        "id": 900001,
-        "pos": 20457,
-        "epoch": 1798560342238,
-        "bytes": 1830150
-      },
-      "1306400387": {
+      "819385891": {
         "id": 900002,
-        "pos": 20448,
-        "epoch": 1798560342238,
-        "bytes": 1830150
+        "pos": 18399,
+        "epoch": 1798783254627,
+        "bytes": 1653750
       },
-      "488890786": {
+      "969297279": {
         "id": 900001,
-        "pos": 20450,
-        "epoch": 1798560342239,
-        "bytes": 1790698
+        "pos": 18400,
+        "epoch": 1798783254627,
+        "bytes": 1653750
+      },
+      "1689998903": {
+        "id": 900001,
+        "pos": 18400,
+        "epoch": 1798783254627,
+        "bytes": 1620606
       }
     }
   },
   "output": {
     "before": {
-      "frames": 120832,
-      "rms": 460.1954,
+      "frames": 118784,
+      "rms": 360.6463,
       "stereo": [
-        460.6805,
-        459.7098
+        360.7107,
+        360.5818
       ],
-      "minSectionRms": 338.204,
-      "peak": 1972
+      "minSectionRms": 285.5529,
+      "peak": 1879
     },
     "solo": {
       "frames": 118784,
-      "rms": 26.0884,
+      "rms": 25.9539,
       "stereo": [
-        26.0884,
-        26.0884
+        25.9539,
+        25.9539
       ],
-      "minSectionRms": 24.9295,
+      "minSectionRms": 23.8353,
       "peak": 103
     },
     "restored": {
       "frames": 120832,
-      "rms": 253.6917,
+      "rms": 233.55,
       "stereo": [
-        253.8558,
-        253.5275
+        233.7061,
+        233.3939
       ],
-      "minSectionRms": 210.1929,
-      "peak": 1169
+      "minSectionRms": 205.9483,
+      "peak": 1182
     }
   },
   "result": "pass"

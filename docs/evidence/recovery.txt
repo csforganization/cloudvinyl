@@ -1,72 +1,71 @@
-[fcorerepairclient]
-	- dynamic_fps 3.11.11
-[00:10:41] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
-[00:10:41] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=23315938
-[00:10:41] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=23315939
-[00:10:41] [Render thread/INFO]: CV_TEST mix tracked=3 ready=0 channels=0 feeds=0 windows=0 pool=2 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3]
-[00:10:41] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23315964
-[00:10:41] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=23315967
-[00:10:41] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23316125
-[00:10:41] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=23316129
-[00:10:42] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
-[00:10:42] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
-[00:10:42] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
-[00:10:43] [Render thread/INFO]: CV_TEST clock id=900002 pos=1395 epoch=1798560642998 bytes=107100 pipe=1365060842 start=424 state=playing sample=1856
-[00:10:43] [Render thread/INFO]: CV_TEST clock id=900001 pos=1393 epoch=1798560643001 bytes=154350 pipe=1708269987 start=413 state=playing sample=10201
-[00:10:43] [Render thread/INFO]: CV_TEST clock id=900001 pos=1387 epoch=1798560643001 bytes=107100 pipe=2143387432 start=413 state=playing sample=2326
-[00:10:43] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=PauseScreen power=FOCUSED hovered=1
-[00:10:44] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=false screen=PauseScreen power=UNFOCUSED hovered=0
-[00:10:46] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
-[00:10:46] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
-[00:10:46] [Render thread/INFO]: CV_TEST clock id=900002 pos=4557 epoch=1798560646161 bytes=407900 pipe=1365060842 start=424 state=playing sample=612
-[00:10:46] [Render thread/INFO]: CV_TEST clock id=900001 pos=4553 epoch=1798560646161 bytes=441000 pipe=1708269987 start=413 state=playing sample=6114
-[00:10:46] [Render thread/INFO]: CV_TEST clock id=900001 pos=4548 epoch=1798560646162 bytes=407900 pipe=2143387432 start=413 state=playing sample=612
-[00:10:49] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=PauseScreen power=FOCUSED hovered=0
-[00:10:50] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
-[00:10:50] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
-[00:10:50] [Render thread/INFO]: CV_TEST clock id=900002 pos=9352 epoch=1798560650956 bytes=826812 pipe=1365060842 start=424 state=playing sample=2835
-[00:10:50] [Render thread/INFO]: CV_TEST clock id=900001 pos=9349 epoch=1798560650957 bytes=859950 pipe=1708269987 start=413 state=playing sample=8318
-[00:10:50] [Render thread/INFO]: CV_TEST clock id=900001 pos=9343 epoch=1798560650957 bytes=826812 pipe=2143387432 start=413 state=playing sample=2835
-[00:10:51] [Render thread/INFO]: CV_TEST stopped native voice 900001
-[00:10:52] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
-[00:10:52] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
-[00:10:52] [Render thread/INFO]: CV_TEST clock id=900002 pos=11297 epoch=1798560652900 bytes=987448 pipe=1365060842 start=424 state=playing sample=5768
-[00:10:52] [Render thread/INFO]: CV_TEST clock id=900001 pos=11292 epoch=1798560652901 bytes=198450 pipe=1482701677 start=9890 state=playing sample=6967
-[00:10:52] [Render thread/INFO]: CV_TEST clock id=900001 pos=11287 epoch=1798560652901 bytes=987448 pipe=2143387432 start=413 state=playing sample=5768
-[00:10:53] [Render thread/INFO]: CV_TEST stopped native voice 900001
-[00:10:54] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
-[00:10:54] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
-[00:10:54] [Render thread/INFO]: CV_TEST clock id=900002 pos=13016 epoch=1798560654620 bytes=1149660 pipe=1365060842 start=424 state=playing sample=2758
-[00:10:54] [Render thread/INFO]: CV_TEST clock id=900001 pos=13021 epoch=1798560654631 bytes=154350 pipe=2012189082 start=12097 state=playing sample=7849
-[00:10:54] [Render thread/INFO]: CV_TEST clock id=900001 pos=13021 epoch=1798560654635 bytes=1149660 pipe=2143387432 start=413 state=playing sample=3228
-[00:10:54] [Render thread/INFO]: CV_TEST stopped native voice 900001
-[00:10:56] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
-[00:10:56] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
-[00:10:56] [Render thread/INFO]: CV_TEST clock id=900002 pos=14718 epoch=1798560656321 bytes=1283528 pipe=1365060842 start=424 state=playing sample=1169
-[00:10:56] [Render thread/INFO]: CV_TEST clock id=900001 pos=14713 epoch=1798560656324 bytes=154350 pipe=801309238 start=13831 state=playing sample=5027
-[00:10:56] [Render thread/INFO]: CV_TEST clock id=900001 pos=14710 epoch=1798560656324 bytes=1283528 pipe=2143387432 start=413 state=playing sample=1640
-[00:10:58] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
-[00:10:58] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
-[00:10:58] [Render thread/INFO]: CV_TEST clock id=900002 pos=16522 epoch=1798560658127 bytes=163800 pipe=1623277492 start=14942 state=playing sample=318
-[00:10:58] [Render thread/INFO]: CV_TEST clock id=900001 pos=16515 epoch=1798560658127 bytes=110250 pipe=745497280 start=16125 state=playing sample=6379
-[00:10:58] [Render thread/INFO]: CV_TEST clock id=900001 pos=16512 epoch=1798560658127 bytes=163800 pipe=292549925 start=14932 state=playing sample=318
-[00:11:00] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[00:11:01] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23335527
-[00:11:01] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[4]
-[00:11:01] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23335627
-[00:11:01] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[4]
-[00:11:01] [Render thread/INFO]: CV_TEST stopped native voice 900001
-[00:11:02] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[00:11:02] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23336796
-[00:11:02] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[5]
-[00:11:02] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23336881
-[00:11:02] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[5]
-[00:11:03] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=1 voices=1
-[00:11:03] [Render thread/INFO]: CV_TEST clock id=900001 pos=681 epoch=1798560663152 bytes=132300 pipe=898703861 start=144 state=playing sample=1469
-[00:11:05] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[00:11:08] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
-[00:11:09] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=23344006
-[00:11:09] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=23344012
-[00:11:10] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false
-[00:11:11] [Render thread/INFO]: CV_TEST preview=声音意外停止，请重试 control=重试 volume=0.65 duration=165000 seek=false playing=false failed=true
-[00:11:12] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false
+[r106repairclient]
+[13:43:21] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=none power=FOCUSED hovered=1
+[13:43:21] [Render thread/INFO]: CV_TEST mix tracked=3 ready=0 channels=0 feeds=0 windows=0 pool=2 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[1, 2, 3]
+[13:43:21] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900001 at=10464037
+[13:43:21] [/INFO]: CV_TEST HTTP /api/v3/song/detail 200 id=900002 at=10464035
+[13:43:21] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900002 at=10464098
+[13:43:21] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=10464098
+[13:43:22] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=10464196
+[13:43:22] [/INFO]: CV_TEST HTTP /signal/900002 200 id=900002 at=10464208
+[13:43:22] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[13:43:23] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[13:43:23] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
+[13:43:23] [Render thread/INFO]: CV_TEST clock id=900001 pos=1562 epoch=1798782203269 bytes=176400 pipe=2060349515 start=473 state=playing sample=3880
+[13:43:23] [Render thread/INFO]: CV_TEST clock id=900002 pos=1564 epoch=1798782203271 bytes=113400 pipe=822719074 start=481 state=playing sample=3410
+[13:43:23] [Render thread/INFO]: CV_TEST clock id=900001 pos=1565 epoch=1798782203272 bytes=113400 pipe=257240386 start=480 state=playing sample=3410
+[13:43:23] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=PauseScreen power=FOCUSED hovered=1
+[13:43:24] [Render thread/INFO]: CV_TEST focused=false pauseOnLostFocus=true paused=false screen=PauseScreen power=UNFOCUSED hovered=0
+[13:43:26] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[13:43:26] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
+[13:43:26] [Render thread/INFO]: CV_TEST clock id=900001 pos=5065 epoch=1798782206772 bytes=485100 pipe=2060349515 start=473 state=playing sample=4291
+[13:43:26] [Render thread/INFO]: CV_TEST clock id=900002 pos=5065 epoch=1798782206772 bytes=447272 pipe=822719074 start=481 state=playing sample=683
+[13:43:26] [Render thread/INFO]: CV_TEST clock id=900001 pos=5067 epoch=1798782206773 bytes=447272 pipe=257240386 start=480 state=playing sample=683
+[13:43:29] [Render thread/INFO]: CV_TEST focused=true pauseOnLostFocus=true paused=false screen=PauseScreen power=FOCUSED hovered=0
+[13:43:31] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[13:43:31] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
+[13:43:31] [Render thread/INFO]: CV_TEST clock id=900001 pos=9634 epoch=1798782211342 bytes=882000 pipe=2060349515 start=473 state=playing sample=7172
+[13:43:31] [Render thread/INFO]: CV_TEST clock id=900002 pos=9636 epoch=1798782211343 bytes=844136 pipe=822719074 start=481 state=playing sample=3581
+[13:43:31] [Render thread/INFO]: CV_TEST clock id=900001 pos=9637 epoch=1798782211343 bytes=844136 pipe=257240386 start=480 state=playing sample=3581
+[13:43:31] [Render thread/INFO]: CV_TEST stopped native voice 900001
+[13:43:33] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[13:43:33] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
+[13:43:33] [Render thread/INFO]: CV_TEST clock id=900001 pos=11601 epoch=1798782213309 bytes=198450 pipe=408415934 start=10110 state=playing sample=10260
+[13:43:33] [Render thread/INFO]: CV_TEST clock id=900002 pos=11603 epoch=1798782213310 bytes=1011072 pipe=822719074 start=481 state=playing sample=1943
+[13:43:33] [Render thread/INFO]: CV_TEST clock id=900001 pos=11605 epoch=1798782213311 bytes=1011072 pipe=257240386 start=480 state=playing sample=1943
+[13:43:33] [Render thread/INFO]: CV_TEST stopped native voice 900001
+[13:43:34] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[13:43:34] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
+[13:43:34] [Render thread/INFO]: CV_TEST clock id=900001 pos=13194 epoch=1798782214902 bytes=176400 pipe=1055924544 start=12090 state=playing sample=4821
+[13:43:34] [Render thread/INFO]: CV_TEST clock id=900002 pos=13195 epoch=1798782214903 bytes=1143372 pipe=822719074 start=481 state=playing sample=1628
+[13:43:34] [Render thread/INFO]: CV_TEST clock id=900001 pos=13196 epoch=1798782214903 bytes=1143372 pipe=257240386 start=480 state=playing sample=1628
+[13:43:35] [Render thread/INFO]: CV_TEST stopped native voice 900001
+[13:43:36] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[13:43:36] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
+[13:43:36] [Render thread/INFO]: CV_TEST clock id=900001 pos=14841 epoch=1798782216549 bytes=154350 pipe=322662467 start=14080 state=playing sample=323
+[13:43:36] [Render thread/INFO]: CV_TEST clock id=900002 pos=14843 epoch=1798782216550 bytes=1288272 pipe=822719074 start=481 state=playing sample=1620
+[13:43:36] [Render thread/INFO]: CV_TEST clock id=900001 pos=14844 epoch=1798782216551 bytes=1288272 pipe=257240386 start=480 state=playing sample=1620
+[13:43:38] [Render thread/INFO]: CV_TEST mix tracked=3 ready=3 channels=3 feeds=2 windows=2 pool=2 failed=0 counts={900001=2, 900002=1} device=Sounds: 0/247 + 3/8 other=[] serials=[1, 2, 3]
+[13:43:38] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=3 voices=3
+[13:43:38] [Render thread/INFO]: CV_TEST clock id=900001 pos=16619 epoch=1798782218328 bytes=110250 pipe=701530863 start=16168 state=playing sample=8731
+[13:43:38] [Render thread/INFO]: CV_TEST clock id=900002 pos=16620 epoch=1798782218329 bytes=163800 pipe=534568366 start=14996 state=playing sample=2200
+[13:43:38] [Render thread/INFO]: CV_TEST clock id=900001 pos=16621 epoch=1798782218329 bytes=163800 pipe=1741320678 start=14997 state=playing sample=2200
+[13:43:41] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[13:43:41] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=10483544
+[13:43:41] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[4]
+[13:43:41] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=10483685
+[13:43:41] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[4]
+[13:43:42] [Render thread/INFO]: CV_TEST stopped native voice 900001
+[13:43:42] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[13:43:42] [Render thread/INFO]: CV_TEST mix tracked=1 ready=0 channels=0 feeds=0 windows=0 pool=1 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[5]
+[13:43:42] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=10485047
+[13:43:42] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=10485142
+[13:43:43] [Render thread/INFO]: CV_TEST mix tracked=1 ready=1 channels=1 feeds=1 windows=1 pool=1 failed=0 counts={900001=1} device=Sounds: 0/247 + 1/8 other=[] serials=[5]
+[13:43:43] [Render thread/INFO]: CV_TEST paused=false integrated=false frozen=false tracked=1 voices=1
+[13:43:43] [Render thread/INFO]: CV_TEST clock id=900001 pos=740 epoch=1798782223430 bytes=110250 pipe=772957354 start=384 state=playing sample=4498
+[13:43:46] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[13:43:49] [Render thread/INFO]: CV_TEST mix tracked=0 ready=0 channels=0 feeds=0 windows=0 pool=0 failed=0 counts={} device=Sounds: 0/247 + 0/8 other=[] serials=[]
+[13:43:50] [/INFO]: CV_TEST HTTP /api/song/enhance/player/url 200 id=900001 at=10492185
+[13:43:50] [/INFO]: CV_TEST HTTP /signal/900001 200 id=900001 at=10492187
+[13:43:50] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false
+[13:43:51] [Render thread/INFO]: CV_TEST preview=声音意外停止，请重试 control=重试 volume=0.65 duration=165000 seek=false playing=false failed=true
+[13:43:52] [Render thread/INFO]: CV_TEST preview=正在试听 control=暂停 volume=0.65 duration=165000 seek=true playing=true failed=false

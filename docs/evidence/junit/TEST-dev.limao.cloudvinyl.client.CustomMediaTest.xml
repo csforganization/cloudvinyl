@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="dev.limao.cloudvinyl.client.CustomMediaTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:26:54.458Z" time="4.745">
+<testsuite name="dev.limao.cloudvinyl.client.CustomMediaTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2027-01-01T05:30:07.157Z" time="4.767">
   <properties />
   <testcase name="onlyPublicAddressesAndBoundedLinks()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.01" />
-  <testcase name="boundedReadAheadReusesPausedTransferThenReleasesIt()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="2.139" />
-  <testcase name="exactRangeResumesAndNonRangeHostSkipsPrefixOnce()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.344" />
-  <testcase name="rejectsTruncatedAndHtmlBeforePublishing()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.096" />
-  <testcase name="verifiedRedirectChunkedAndInvalidResponses()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.005" />
-  <testcase name="disconnectStopsBlockedWriterAndRetiresSharedReaders()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.005" />
-  <testcase name="[1] " classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.275" />
-  <testcase name="[2] +default_base_moof+dash" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.21" />
-  <testcase name="[3] +default_base_moof+global_sidx" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.181" />
-  <testcase name="[1] mp3" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.139" />
-  <testcase name="[2] m4a" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.177" />
-  <testcase name="[3] ogg" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.28" />
-  <testcase name="[4] wav" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.082" />
-  <testcase name="[5] flac" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.092" />
-  <testcase name="fragmentedAacRejectsIncompleteAndInconsistentPages()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.212" />
-  <testcase name="sharedSnapshotRollsPcmPagesThenRewindsWithoutRefetch()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.362" />
-  <testcase name="onePublicFetchCoversValidationAndBothEditions()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.099" />
+  <testcase name="boundedReadAheadReusesPausedTransferThenReleasesIt()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="2.143" />
+  <testcase name="exactRangeResumesAndNonRangeHostSkipsPrefixOnce()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.342" />
+  <testcase name="rejectsTruncatedAndHtmlBeforePublishing()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.094" />
+  <testcase name="verifiedRedirectChunkedAndInvalidResponses()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.006" />
+  <testcase name="disconnectStopsBlockedWriterAndRetiresSharedReaders()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.007" />
+  <testcase name="[1] " classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.35" />
+  <testcase name="[2] +default_base_moof+dash" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.182" />
+  <testcase name="[3] +default_base_moof+global_sidx" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.169" />
+  <testcase name="[1] mp3" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.132" />
+  <testcase name="[2] m4a" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.183" />
+  <testcase name="[3] ogg" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.24" />
+  <testcase name="[4] wav" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.081" />
+  <testcase name="[5] flac" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.09" />
+  <testcase name="fragmentedAacRejectsIncompleteAndInconsistentPages()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.199" />
+  <testcase name="sharedSnapshotRollsPcmPagesThenRewindsWithoutRefetch()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.395" />
+  <testcase name="onePublicFetchCoversValidationAndBothEditions()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.113" />
   <testcase name="changedContentIsRejectedAndSuccessfulRetryIsShared()" classname="dev.limao.cloudvinyl.client.CustomMediaTest" time="0.006" />
   <system-out />
   <system-err />

@@ -93,16 +93,43 @@ def frame_count(key, raw):
     raise ValueError('Unknown graphics run ' + key)
 
 
+def check_settings(screen):
+    require(len(screen['checks']) == 8 and len(screen['cases']) == 8 and
+            {c['screen'] for c in screen['cases']} ==
+            {mode+'-'+size for mode in ('online','offline')
+             for size in ('640x480','427x320','427x300','320x240')}, 'Playback settings layouts')
+    require(len(screen['additional']) == 4 and {c['screen'] for c in screen['additional']} ==
+            {mode+'-'+size for mode in ('online','offline') for size in ('640x360','455x256')},
+            'Three-times GUI scale with and without a connection')
+    from acoustic_profiles import FROZEN_105, SECTIONS
+    for case in screen['cases'] + screen['additional']:
+        if screen['sha256'] != FROZEN_105:
+            for section,keys in SECTIONS.items():
+                controls = case['acoustics'] if section == 'BASIC' else case['sections'][section]
+                require({k[4:] for k in controls if k.startswith('bar.')} == set(keys),
+                        'All acoustic controls ' + case['screen'] + ' ' + section)
+        playback, stage, tracing = (case[k] for k in ('rects', 'stage', 'acoustics'))
+        require(playback['done'] == stage['done'] == tracing['done'] and
+                tracing['return'] == stage['return'] and tracing['stageSettings'] == playback['stageSettings']
+                and all('bar.'+k in tracing for k in ('rays','bounces','range','adaptation',
+                                                      'occlusion','diffraction','reflections','decay')),
+                'Acoustic settings and stable controls ' + case['screen'])
+
+
 def check(probe):
+    check_suite(probe, VERSION, digest(JAR), digest(SERVER_JAR))
+
+
+def check_suite(probe, version, client, server):
+    """Validate one complete, versioned set of graphics, native and interaction records."""
     from room_walk import validate
-    client, server = digest(JAR), digest(SERVER_JAR)
     files = {p.name: json.loads(p.read_text(encoding='utf8')) for p in EXTRA.glob('*.json')}
     names = {k + '.json' for k in CORE} | set(NATIVE) | {'roomwalk-hrtf.json', 'beat.json'} | set(RUNS)
     names.update(k + '.json' for runs in RUNS.values() for k in runs)
     require(names == set(files), 'Extra test files ' + str(names ^ set(files)))
     for name, r in files.items():
         if name in NATIVE:
-            require(r['version'] == VERSION and r['jarSha256'] == client and r['result'] == 'pass', name)
+            require(r['version'] == version and r['jarSha256'] == client and r['result'] == 'pass', name)
         else:
             require(r['sha256'] == client and r['serverSha256'] == server and
                     r.get('testSha256', r.get('probe')) == probe, 'Release test inputs ' + name)
@@ -116,21 +143,7 @@ def check(probe):
     unseal = files['unseal.json']
     require(len(unseal['checks']) == 4 and len(unseal['jobs']) == 3 and
             all(300 <= n <= 600 for n in unseal['jobs']), 'Unsealing times')
-    screen = files['settings.json']
-    require(len(screen['checks']) == 8 and len(screen['cases']) == 8 and
-            {c['screen'] for c in screen['cases']} ==
-            {mode+'-'+size for mode in ('online','offline')
-             for size in ('640x480','427x320','427x300','320x240')}, 'Playback settings layouts')
-    require(len(screen['additional']) == 4 and {c['screen'] for c in screen['additional']} ==
-            {mode+'-'+size for mode in ('online','offline') for size in ('640x360','455x256')},
-            'Three-times GUI scale with and without a connection')
-    for case in screen['cases'] + screen['additional']:
-        playback, stage, tracing = (case[k] for k in ('rects', 'stage', 'acoustics'))
-        require(playback['done'] == stage['done'] == tracing['done'] and
-                tracing['return'] == stage['return'] and tracing['stageSettings'] == playback['stageSettings']
-                and all('bar.'+k in tracing for k in ('rays','bounces','range','adaptation',
-                                                      'occlusion','diffraction','reflections','decay')),
-                'Acoustic settings and stable controls ' + case['screen'])
+    check_settings(files['settings.json'])
     for key, directional in (('roomwalk.json', False), ('roomwalk-hrtf.json', True)):
         r = files[key]
         require(r['directional'] is directional and not r['baseline'], key)
@@ -160,7 +173,7 @@ def check(probe):
     for name, expected in RUNS.items():
         summary = files[name]
         runs = summary['runs']
-        require(summary['version'] == VERSION and set(runs) == {k+'.json' for k in expected}, name)
+        require(summary['version'] == version and set(runs) == {k+'.json' for k in expected}, name)
         require(summary['result'] == 'pass' and sum(r['screenshots'] for r in runs.values())
                 == summary['totalScreenshots'], 'Frame count ' + name)
         for key, r in runs.items():

@@ -33,8 +33,11 @@ def sample(wave,start):
     ratio=band(data)
     stereo=np.sqrt((data**2).mean(axis=0))
     rms=np.sqrt(np.mean(data.reshape(-1)**2))
+    # A fully panned side path can have an exactly silent channel. Its dB
+    # ratio is undefined. Preserve the measured pair and write valid JSON.
+    pan=round(float(20*np.log10(stereo[1]/stereo[0])),2) if min(stereo)>0 else None
     return dict(frames=len(data),rms=round(float(rms),2),stereo=stereo.round(2).tolist(),
-        panDb=round(float(20*np.log10(stereo[1]/stereo[0])),2),
+        panDb=pan,
         highLowDb=round(float(np.median(ratio)),2),minRms=round(min(float(np.sqrt((a*a).mean())) for a in np.array_split(data,16)),2))
 
 def stats(c):

@@ -8,8 +8,8 @@ import java.nio.*;
 import java.util.*;
 
 /**
- * Switch profiles on one running DSP instance per rate. Include every combination
- * of min/max settings as well as the five shipped presets.
+ * Switch profiles on one running DSP instance per rate. Exhaust each section
+ * and exercise every pair of controls at all four joint limits across sections.
  */
 final class TuningSweep {
     static final Surface[] WORLDS = {
@@ -50,13 +50,32 @@ final class TuningSweep {
             for (int i = 0; i < WORLDS.length; i++) {
                 profiles.add(profile(WORLDS[i], AcousticSettings.DEFAULT.with(preset), .65f, i == 9));
             }
-        final int combinations = 1 << AcousticSettings.Parameter.values().length;
-        for (int mask = 0; mask < combinations; mask++) {
-            var cfg = AcousticSettings.DEFAULT;
-            for (var p : AcousticSettings.Parameter.values())
-                cfg = cfg.with(p, (mask & (1 << p.ordinal())) == 0 ? p.min : p.max);
+        List<AcousticSettings> extremes = new ArrayList<>();
+        for (var group : AcousticSettings.Section.values()) {
+            for (int mask = 0; mask < (1 << group.rows.length); mask++) {
+                var cfg = AcousticSettings.DEFAULT;
+                for (int j = 0; j < group.rows.length; j++) {
+                    var p = group.rows[j];
+                    cfg = cfg.with(p, (mask & (1 << j)) == 0 ? p.min : p.max);
+                }
+                extremes.add(cfg);
+            }
+        }
+        // Uniform extremes and complementary binary partitions of parameter
+        // indices cover each pair without enumerating 2^32 combinations.
+        var params = AcousticSettings.Parameter.values();
+        for (int bit = 0; bit < params.length; bit = bit == 0 ? 1 : bit * 2) {
+            for (boolean swap : new boolean[]{false, true}) {
+                var cfg = AcousticSettings.DEFAULT;
+                for (var p : params)
+                    cfg = cfg.with(p, ((p.ordinal() & bit) == 0) ^ swap ? p.min : p.max);
+                extremes.add(cfg);
+            }
+        }
+        int combinations = extremes.size();
+        for (int j = 0; j < combinations; j++) {
             for (int i = 0; i < WORLDS.length; i++)
-                profiles.add(profile(WORLDS[i], cfg, mask % 3 == 0 ? .3f : 1f, i == 9));
+                profiles.add(profile(WORLDS[i], extremes.get(j), j % 3 == 0 ? .3f : 1f, i == 9));
         }
         Collections.shuffle(profiles, random);
         NativeReverb.enable(true);

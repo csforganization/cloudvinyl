@@ -10,11 +10,14 @@ import static dev.limao.cloudvinyl.client.AcousticSettings.Parameter.*;
  */
 final class AcousticField {
     final int paths,order,reach;
+    private final int maxLength;
+    private final float scatter,airLoss;
     private final double[] dirX,dirY,dirZ;
     static final class Node {
         double x,y,z,distance;
-        float energy;
+        float energy,high;
     }
+    static double airHF(double metres,float loss) {return Math.pow(.99,metres*loss);}
     private final VoxelRay ray=new VoxelRay();
     final Node[] nodes;
     private int complete,valid,hits,continued,lateFaces,escapes;
@@ -28,6 +31,7 @@ final class AcousticField {
     AcousticField() {this(AcousticSettings.DEFAULT);}
     AcousticField(AcousticSettings settings) {
         paths=settings.get(RAYS);order=settings.get(BOUNCES);reach=settings.get(RANGE);
+        maxLength=settings.get(PATH_LENGTH);scatter=settings.factor(SCATTER);airLoss=settings.factor(AIR_ABSORPTION);
         dirX=new double[paths];dirY=new double[paths];dirZ=new double[paths];
         for (int i=0;i<paths;i++) {
             // Redistribute every resolution over both hemispheres. A prefix
@@ -62,13 +66,13 @@ final class AcousticField {
             double x=originX,y=originY,z=originZ;
             double vx=dirX[index],vy=dirY[index],vz=dirZ[index];
             double distance=0;
-            float energy=1;
+            float energy=1,spectrum=1;
             int steps=0,late=0;
             float sum=0,loss=0,diffusion=0,high=0,weights=0,journey=0,later=0;
             float retained=0,repeated=0;
             boolean unknown=false,escaped=false;
             for (int i=0;i<order;i++) {
-                double range=Math.min(reach,94-distance);
+                double range=Math.min(reach,maxLength-distance);
                 if (range<.05) break;
                 ray.boundaries=(index+i)%3!=0;
                 int hit=ray.cast(surface,x,y,z,x+vx*range,y+vy*range,z+vz*range,false);
@@ -87,7 +91,7 @@ final class AcousticField {
                 else if (axis==2) vy=-vy;
                 else vz=-vz;
                 var material=AcousticResponse.of(hit);
-                float r=material.roughness;
+                float r=Math.min(1,material.roughness*scatter);
                 // Deterministic cosine-like scattering in the outward hemisphere.
                 // Keep the lobe stable when a stationary room is resampled.
                 if (r>0) {
@@ -119,10 +123,11 @@ final class AcousticField {
                 float reflect=material.reflection*ray.mediumHF();
                 retained+=reflect;
                 energy*=reflect;
+                spectrum*=material.hfGain;
                 if (i>0) repeated+=energy;
                 sum+=energy;
                 var node=nodes[offset+i];
-                node.x=x;node.y=y;node.z=z;node.distance=distance;node.energy=energy;
+                node.x=x;node.y=y;node.z=z;node.distance=distance;node.energy=energy;node.high=spectrum;
                 steps++;
             }
             complete++;
@@ -148,7 +153,7 @@ final class AcousticField {
             flight=span/faces;
             absorption=absorbed/Math.max(.0001f,materialWeight);
             roughness=scattered/Math.max(.0001f,materialWeight);
-            hfGain=materialWeight==0?1:(float)Math.sqrt(Math.pow(.99,journeys/faces)*highs/materialWeight);
+            hfGain=materialWeight==0?1:(float)Math.sqrt(airHF(journeys/faces,airLoss)*highs/materialWeight);
             float capture=(hits+continued)/(2f*valid*order);
             lateGain=lateFaces==0?0:20*(float)Math.sqrt(lateWeight/lateFaces)*capture;
             // Estimate the free path between surfaces. The first segment

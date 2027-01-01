@@ -1,7 +1,7 @@
 {
-  "sha256": "2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2",
-  "serverSha256": "315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0",
-  "instance": "fcorerepair",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
+  "instance": "r106repair",
   "checks": [
     "multiplayer Esc and a real window switch keep all three positions advancing with Dynamic FPS",
     "three consecutive losses in one duplicate, only one voice replaced per loss and no additional audio requests",
@@ -14,24 +14,24 @@
     "first": {
       "rows": [
         {
+          "id": 900001,
+          "pos": 1562,
+          "epoch": 1798782203269,
+          "pipe": "2060349515",
+          "state": "playing"
+        },
+        {
           "id": 900002,
-          "pos": 1395,
-          "epoch": 1798560642998,
-          "pipe": "1365060842",
+          "pos": 1564,
+          "epoch": 1798782203271,
+          "pipe": "822719074",
           "state": "playing"
         },
         {
           "id": 900001,
-          "pos": 1393,
-          "epoch": 1798560643001,
-          "pipe": "1708269987",
-          "state": "playing"
-        },
-        {
-          "id": 900001,
-          "pos": 1387,
-          "epoch": 1798560643001,
-          "pipe": "2143387432",
+          "pos": 1565,
+          "epoch": 1798782203272,
+          "pipe": "257240386",
           "state": "playing"
         }
       ],
@@ -40,24 +40,24 @@
     "background": {
       "rows": [
         {
+          "id": 900001,
+          "pos": 5065,
+          "epoch": 1798782206772,
+          "pipe": "2060349515",
+          "state": "playing"
+        },
+        {
           "id": 900002,
-          "pos": 4557,
-          "epoch": 1798560646161,
-          "pipe": "1365060842",
+          "pos": 5065,
+          "epoch": 1798782206772,
+          "pipe": "822719074",
           "state": "playing"
         },
         {
           "id": 900001,
-          "pos": 4553,
-          "epoch": 1798560646161,
-          "pipe": "1708269987",
-          "state": "playing"
-        },
-        {
-          "id": 900001,
-          "pos": 4548,
-          "epoch": 1798560646162,
-          "pipe": "2143387432",
+          "pos": 5067,
+          "epoch": 1798782206773,
+          "pipe": "257240386",
           "state": "playing"
         }
       ],
@@ -66,24 +66,24 @@
     "foreground": {
       "rows": [
         {
+          "id": 900001,
+          "pos": 9634,
+          "epoch": 1798782211342,
+          "pipe": "2060349515",
+          "state": "playing"
+        },
+        {
           "id": 900002,
-          "pos": 9352,
-          "epoch": 1798560650956,
-          "pipe": "1365060842",
+          "pos": 9636,
+          "epoch": 1798782211343,
+          "pipe": "822719074",
           "state": "playing"
         },
         {
           "id": 900001,
-          "pos": 9349,
-          "epoch": 1798560650957,
-          "pipe": "1708269987",
-          "state": "playing"
-        },
-        {
-          "id": 900001,
-          "pos": 9343,
-          "epoch": 1798560650957,
-          "pipe": "2143387432",
+          "pos": 9637,
+          "epoch": 1798782211343,
+          "pipe": "257240386",
           "state": "playing"
         }
       ],
@@ -92,24 +92,24 @@
     "loss1": {
       "rows": [
         {
+          "id": 900001,
+          "pos": 11601,
+          "epoch": 1798782213309,
+          "pipe": "408415934",
+          "state": "playing"
+        },
+        {
           "id": 900002,
-          "pos": 11297,
-          "epoch": 1798560652900,
-          "pipe": "1365060842",
+          "pos": 11603,
+          "epoch": 1798782213310,
+          "pipe": "822719074",
           "state": "playing"
         },
         {
           "id": 900001,
-          "pos": 11292,
-          "epoch": 1798560652901,
-          "pipe": "1482701677",
-          "state": "playing"
-        },
-        {
-          "id": 900001,
-          "pos": 11287,
-          "epoch": 1798560652901,
-          "pipe": "2143387432",
+          "pos": 11605,
+          "epoch": 1798782213311,
+          "pipe": "257240386",
           "state": "playing"
         }
       ],
@@ -118,24 +118,24 @@
     "loss2": {
       "rows": [
         {
+          "id": 900001,
+          "pos": 13194,
+          "epoch": 1798782214902,
+          "pipe": "1055924544",
+          "state": "playing"
+        },
+        {
           "id": 900002,
-          "pos": 13016,
-          "epoch": 1798560654620,
-          "pipe": "1365060842",
+          "pos": 13195,
+          "epoch": 1798782214903,
+          "pipe": "822719074",
           "state": "playing"
         },
         {
           "id": 900001,
-          "pos": 13021,
-          "epoch": 1798560654631,
-          "pipe": "2012189082",
-          "state": "playing"
-        },
-        {
-          "id": 900001,
-          "pos": 13021,
-          "epoch": 1798560654635,
-          "pipe": "2143387432",
+          "pos": 13196,
+          "epoch": 1798782214903,
+          "pipe": "257240386",
           "state": "playing"
         }
       ],
@@ -144,24 +144,24 @@
     "loss3": {
       "rows": [
         {
+          "id": 900001,
+          "pos": 14841,
+          "epoch": 1798782216549,
+          "pipe": "322662467",
+          "state": "playing"
+        },
+        {
           "id": 900002,
-          "pos": 14718,
-          "epoch": 1798560656321,
-          "pipe": "1365060842",
+          "pos": 14843,
+          "epoch": 1798782216550,
+          "pipe": "822719074",
           "state": "playing"
         },
         {
           "id": 900001,
-          "pos": 14713,
-          "epoch": 1798560656324,
-          "pipe": "801309238",
-          "state": "playing"
-        },
-        {
-          "id": 900001,
-          "pos": 14710,
-          "epoch": 1798560656324,
-          "pipe": "2143387432",
+          "pos": 14844,
+          "epoch": 1798782216551,
+          "pipe": "257240386",
           "state": "playing"
         }
       ],
@@ -170,24 +170,24 @@
     "all": {
       "rows": [
         {
+          "id": 900001,
+          "pos": 16619,
+          "epoch": 1798782218328,
+          "pipe": "701530863",
+          "state": "playing"
+        },
+        {
           "id": 900002,
-          "pos": 16522,
-          "epoch": 1798560658127,
-          "pipe": "1623277492",
+          "pos": 16620,
+          "epoch": 1798782218329,
+          "pipe": "534568366",
           "state": "playing"
         },
         {
           "id": 900001,
-          "pos": 16515,
-          "epoch": 1798560658127,
-          "pipe": "745497280",
-          "state": "playing"
-        },
-        {
-          "id": 900001,
-          "pos": 16512,
-          "epoch": 1798560658127,
-          "pipe": "292549925",
+          "pos": 16621,
+          "epoch": 1798782218329,
+          "pipe": "1741320678",
           "state": "playing"
         }
       ],
@@ -197,9 +197,9 @@
       "rows": [
         {
           "id": 900001,
-          "pos": 681,
-          "epoch": 1798560663152,
-          "pipe": "898703861",
+          "pos": 740,
+          "epoch": 1798782223430,
+          "pipe": "772957354",
           "state": "playing"
         }
       ],
@@ -209,36 +209,36 @@
   "away": "focused=false pauseOnLostFocus=true paused=false screen=PauseScreen power=UNFOCUSED hovered=0",
   "backgroundWave": {
     "frames": 114688,
-    "rms": 14.0863,
+    "rms": 13.0128,
     "stereo": [
-      13.4596,
-      14.6863
+      13.0708,
+      12.9545
     ],
-    "minSectionRms": 11.7349,
-    "peak": 63
+    "minSectionRms": 10.8693,
+    "peak": 53
   },
   "recoveredWave": {
     "frames": 114688,
-    "rms": 49.0995,
+    "rms": 52.6822,
     "stereo": [
-      49.8819,
-      48.3045
+      52.892,
+      52.4715
     ],
-    "minSectionRms": 41.7039,
-    "peak": 225
+    "minSectionRms": 43.1928,
+    "peak": 228
   },
   "reinsertWave": {
     "frames": 116736,
-    "rms": 22.2802,
+    "rms": 22.3794,
     "stereo": [
-      22.2802,
-      22.2802
+      22.3794,
+      22.3794
     ],
-    "minSectionRms": 20.2499,
+    "minSectionRms": 21.1834,
     "peak": 87
   },
   "silence": {
-    "frames": 114688,
+    "frames": 116736,
     "rms": 0.0,
     "stereo": [
       0.0,
@@ -248,8 +248,8 @@
     "peak": 0
   },
   "previewRetry": {
-    "stopped": 1221,
-    "resumed": 1866,
+    "stopped": 1347,
+    "resumed": 1882,
     "requestsBefore": {
       "900001": 4,
       "900002": 1
@@ -261,13 +261,13 @@
   },
   "previewWave": {
     "frames": 114688,
-    "rms": 26.3985,
+    "rms": 26.332,
     "stereo": [
-      26.3985,
-      26.3985
+      26.332,
+      26.332
     ],
-    "minSectionRms": 24.4842,
-    "peak": 103
+    "minSectionRms": 23.5661,
+    "peak": 102
   },
   "requests": {
     "900001": 4,

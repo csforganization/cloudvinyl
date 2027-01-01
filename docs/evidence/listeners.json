@@ -1,7 +1,7 @@
 {
-  "sha256": "c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24",
-  "serverSha256": "97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787",
-  "instance": "fcorelisteners",
+  "sha256": "d2dc00985d1a274ff2f179449ef3fdeec1aa5a4c56a3bc37675023abae4812b2",
+  "serverSha256": "b99364e086adbb9a0ac09c3e9d5bcbffdf2f38a5afc2e80927a49de3eb456825",
+  "instance": "r106listeners",
   "checks": [
     "Both defaults follow their own doorway, including the simulated Android launcher",
     "Mobile listener can opt out without changing the desktop route",
@@ -14,107 +14,107 @@
   "scenes": {
     "defaults": {
       "desktop": {
-        "cursor": 420831980,
+        "cursor": 1623572295,
         "route": "EDGE",
         "backend": "AVX2",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
-        "radius": 7.089033766575834,
+        "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
           -4.5
         ],
         "located": [
-          3.537167841727293,
-          -59.45355119901942,
-          1.8148633646049896
+          3.5314026066256123,
+          -59.45181968166266,
+          1.8179269381274406
         ],
-        "position": 2738,
+        "position": 3446,
         "audio": {
           "frames": 67584,
-          "rms": 14.93,
+          "rms": 16.52,
           "stereo": [
-            15.62,
-            14.21
+            16.82,
+            16.22
           ],
-          "panDb": -0.82,
-          "highLowDb": -18.72,
-          "minRms": 12.53,
-          "lowPanDb": -0.48,
-          "midPanDb": -3.56,
+          "panDb": -0.32,
+          "highLowDb": -19.69,
+          "minRms": 13.06,
+          "lowPanDb": -0.61,
+          "midPanDb": -3.53,
           "treblePanDb": -7.07,
           "rightDelayFrames": 11
         }
       },
       "pojav": {
-        "cursor": 1616179719,
+        "cursor": 1184269077,
         "route": "EDGE",
         "backend": "Java",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
-        "radius": 7.089033766575834,
+        "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
           9.5
         ],
         "located": [
-          4.15509844550333,
-          -59.22352590417613,
-          3.4847594113466176
+          4.147101247409797,
+          -59.2220664561785,
+          3.479702954927645
         ],
-        "position": 2931,
+        "position": 3658,
         "audio": {
           "frames": 69632,
-          "rms": 18.12,
+          "rms": 19.69,
           "stereo": [
-            5.47,
-            25.04
+            5.96,
+            27.2
           ],
-          "panDb": 13.22,
-          "highLowDb": -15.7,
-          "minRms": 14.32
+          "panDb": 13.18,
+          "highLowDb": -15.79,
+          "minRms": 15.33
         }
       }
     },
     "phoneOff": {
       "desktop": {
-        "cursor": 420831980,
+        "cursor": 1623572295,
         "route": "EDGE",
         "backend": "AVX2",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
-        "radius": 7.0890337665758345,
+        "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
           -4.5
         ],
         "located": [
-          3.5371678417273063,
-          -59.45355119901942,
-          1.8148633646049834
+          3.5314026066256132,
+          -59.45181968166266,
+          1.8179269381274406
         ],
-        "position": 11093,
+        "position": 14029,
         "audio": {
           "frames": 67584,
-          "rms": 16.58,
+          "rms": 15.59,
           "stereo": [
-            16.85,
-            16.31
+            16.03,
+            15.14
           ],
-          "panDb": -0.28,
-          "highLowDb": -19.39,
-          "minRms": 11.81,
-          "lowPanDb": -0.62,
-          "midPanDb": -3.52,
-          "treblePanDb": -6.97,
+          "panDb": -0.5,
+          "highLowDb": -18.85,
+          "minRms": 11.2,
+          "lowPanDb": -0.61,
+          "midPanDb": -3.56,
+          "treblePanDb": -6.98,
           "rightDelayFrames": 11
         }
       },
       "pojav": {
-        "cursor": 1616179719,
+        "cursor": 1184269077,
         "route": null,
         "backend": "Java",
         "loss": null,
@@ -130,89 +130,89 @@
           -59.5,
           2.5
         ],
-        "position": 11306,
+        "position": 14178,
         "audio": {
           "frames": 67584,
-          "rms": 23.86,
+          "rms": 23.01,
           "stereo": [
-            23.86,
-            23.86
+            23.01,
+            23.01
           ],
           "panDb": 0.0,
-          "highLowDb": -11.89,
-          "minRms": 17.1
+          "highLowDb": -11.84,
+          "minRms": 17.5
         }
       }
     },
     "both": {
       "desktop": {
-        "cursor": 420831980,
+        "cursor": 1623572295,
         "route": "EDGE",
         "backend": "AVX2",
-        "loss": 0.7543695,
-        "physical": 7.089033766575834,
-        "radius": 7.0890337665758345,
-        "listener": [
-          0.5,
-          -58.38000011444092,
-          -4.5
-        ],
-        "located": [
-          3.5371678417273063,
-          -59.45355119901942,
-          1.8148633646049834
-        ],
-        "position": 15726,
-        "audio": {
-          "frames": 65536,
-          "rms": 15.09,
-          "stereo": [
-            15.74,
-            14.41
-          ],
-          "panDb": -0.76,
-          "highLowDb": -19.42,
-          "minRms": 12.11,
-          "lowPanDb": -0.51,
-          "midPanDb": -3.48,
-          "treblePanDb": -7.04,
-          "rightDelayFrames": 11
-        }
-      },
-      "pojav": {
-        "cursor": 1616179719,
-        "route": "EDGE",
-        "backend": "Java",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
         "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
+          -4.5
+        ],
+        "located": [
+          3.5314026066256132,
+          -59.45181968166266,
+          1.8179269381274406
+        ],
+        "position": 19024,
+        "audio": {
+          "frames": 67584,
+          "rms": 14.95,
+          "stereo": [
+            15.68,
+            14.19
+          ],
+          "panDb": -0.86,
+          "highLowDb": -18.97,
+          "minRms": 11.5,
+          "lowPanDb": -0.62,
+          "midPanDb": -3.57,
+          "treblePanDb": -6.94,
+          "rightDelayFrames": 11
+        }
+      },
+      "pojav": {
+        "cursor": 1184269077,
+        "route": "EDGE",
+        "backend": "Java",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.0890337665758345,
+        "listener": [
+          0.5,
+          -58.38000011444092,
           9.5
         ],
         "located": [
-          4.155098445501509,
-          -59.223525904176356,
-          3.4847594113455447
+          4.1471012474097915,
+          -59.2220664561785,
+          3.4797029549276397
         ],
-        "position": 15906,
+        "position": 19257,
         "audio": {
           "frames": 67584,
-          "rms": 17.92,
+          "rms": 17.61,
           "stereo": [
-            5.41,
-            24.76
+            5.34,
+            24.33
           ],
-          "panDb": 13.21,
-          "highLowDb": -15.83,
-          "minRms": 14.2
+          "panDb": 13.18,
+          "highLowDb": -15.73,
+          "minRms": 13.11
         }
       }
     },
     "oneClosed": {
       "desktop": {
-        "cursor": 420831980,
+        "cursor": 1623572295,
         "route": "TRANSMITTED",
         "backend": "AVX2",
         "loss": 0.7543695,
@@ -228,17 +228,17 @@
           -59.5,
           2.5
         ],
-        "position": 19127,
+        "position": 22975,
         "audio": {
-          "frames": 65536,
-          "rms": 7.52,
+          "frames": 67584,
+          "rms": 7.28,
           "stereo": [
-            7.52,
-            7.52
+            7.28,
+            7.28
           ],
           "panDb": 0.0,
-          "highLowDb": -27.83,
-          "minRms": 6.31,
+          "highLowDb": -27.53,
+          "minRms": 5.85,
           "lowPanDb": 0.0,
           "midPanDb": 0.0,
           "treblePanDb": 0.0,
@@ -246,237 +246,237 @@
         }
       },
       "pojav": {
-        "cursor": 1616179719,
+        "cursor": 1184269077,
         "route": "EDGE",
         "backend": "Java",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
-        "radius": 7.089033766575834,
+        "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
           9.5
         ],
         "located": [
-          4.155098445503333,
-          -59.22352590417613,
-          3.4847594113466194
+          4.147101247409797,
+          -59.2220664561785,
+          3.479702954927645
         ],
-        "position": 19306,
+        "position": 23189,
         "audio": {
           "frames": 67584,
-          "rms": 17.76,
+          "rms": 17.22,
           "stereo": [
-            5.36,
-            24.54
+            5.22,
+            23.78
           ],
-          "panDb": 13.22,
-          "highLowDb": -15.93,
-          "minRms": 13.92
+          "panDb": 13.18,
+          "highLowDb": -15.82,
+          "minRms": 13.56
         }
       }
     },
     "swapped": {
       "desktop": {
-        "cursor": 420831980,
+        "cursor": 1623572295,
         "route": "EDGE",
         "backend": "AVX2",
-        "loss": 0.7543695,
-        "physical": 7.089033766575834,
-        "radius": 7.0890337665758345,
-        "listener": [
-          0.5,
-          -58.38000011444092,
-          -4.5
-        ],
-        "located": [
-          -2.5371678417269723,
-          -59.453551199019444,
-          1.8148633646051406
-        ],
-        "position": 23534,
-        "audio": {
-          "frames": 67584,
-          "rms": 14.76,
-          "stereo": [
-            13.93,
-            15.55
-          ],
-          "panDb": 0.96,
-          "highLowDb": -18.65,
-          "minRms": 12.12,
-          "lowPanDb": 0.42,
-          "midPanDb": 3.62,
-          "treblePanDb": 6.95,
-          "rightDelayFrames": -11
-        }
-      },
-      "pojav": {
-        "cursor": 1616179719,
-        "route": "EDGE",
-        "backend": "Java",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
         "radius": 7.089033766575834,
         "listener": [
           0.5,
           -58.38000011444092,
+          -4.5
+        ],
+        "located": [
+          -2.5314026066255177,
+          -59.45181968166266,
+          1.8179269381274867
+        ],
+        "position": 27562,
+        "audio": {
+          "frames": 67584,
+          "rms": 15.17,
+          "stereo": [
+            14.52,
+            15.79
+          ],
+          "panDb": 0.73,
+          "highLowDb": -19.19,
+          "minRms": 12.65,
+          "lowPanDb": 0.46,
+          "midPanDb": 3.57,
+          "treblePanDb": 6.96,
+          "rightDelayFrames": -11
+        }
+      },
+      "pojav": {
+        "cursor": 1184269077,
+        "route": "EDGE",
+        "backend": "Java",
+        "loss": 0.7543695,
+        "physical": 7.089033766575834,
+        "radius": 7.089033766575835,
+        "listener": [
+          0.5,
+          -58.38000011444092,
           9.5
         ],
         "located": [
-          -3.15509844548121,
-          -59.223525904178864,
-          3.4847594113335605
+          -3.147101247407843,
+          -59.22206645617874,
+          3.479702954926492
         ],
-        "position": 23709,
+        "position": 27754,
         "audio": {
           "frames": 67584,
-          "rms": 17.56,
+          "rms": 17.96,
           "stereo": [
-            24.27,
-            5.3
+            24.81,
+            5.44
           ],
-          "panDb": -13.22,
-          "highLowDb": -15.62,
-          "minRms": 14.21
+          "panDb": -13.18,
+          "highLowDb": -15.75,
+          "minRms": 14.75
         }
       }
     },
     "rawWest": {
       "desktop": {
-        "cursor": 420831980,
+        "cursor": 1623572295,
         "route": "EDGE",
         "backend": "AVX2",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
-        "radius": 7.0890337665758345,
+        "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
           -4.5
         ],
         "located": [
-          -2.5371678417273063,
-          -59.45355119901942,
-          1.8148633646049834
+          -2.5314026066256132,
+          -59.45181968166266,
+          1.8179269381274406
         ],
-        "position": 28120,
+        "position": 33003,
         "audio": {
           "frames": 67584,
-          "rms": 9.77,
+          "rms": 9.34,
           "stereo": [
-            7.37,
-            11.68
+            6.84,
+            11.31
           ],
-          "panDb": 4.0,
-          "highLowDb": -18.56,
-          "minRms": 9.26,
-          "lowPanDb": 0.77,
-          "midPanDb": 3.63,
-          "treblePanDb": 7.03,
+          "panDb": 4.36,
+          "highLowDb": -17.96,
+          "minRms": 8.77,
+          "lowPanDb": 0.99,
+          "midPanDb": 3.73,
+          "treblePanDb": 6.97,
           "rightDelayFrames": -11
         }
       },
       "pojav": {
-        "cursor": 1616179719,
+        "cursor": 1184269077,
         "route": "EDGE",
         "backend": "Java",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
-        "radius": 7.089033766575834,
+        "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
           9.5
         ],
         "located": [
-          -3.1550984455033335,
-          -59.22352590417613,
-          3.4847594113466203
+          -3.1471012474097972,
+          -59.2220664561785,
+          3.479702954927645
         ],
-        "position": 28350,
+        "position": 33242,
         "audio": {
-          "frames": 67584,
-          "rms": 19.5,
+          "frames": 69632,
+          "rms": 16.45,
           "stereo": [
-            26.94,
-            5.88
+            22.73,
+            4.99
           ],
-          "panDb": -13.22,
-          "highLowDb": -15.63,
-          "minRms": 15.39
+          "panDb": -13.18,
+          "highLowDb": -15.56,
+          "minRms": 13.49
         }
       }
     },
     "rawEast": {
       "desktop": {
-        "cursor": 420831980,
+        "cursor": 1623572295,
         "route": "EDGE",
         "backend": "AVX2",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
-        "radius": 7.089033766575834,
+        "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
           -4.5
         ],
         "located": [
-          3.537167834351307,
-          -59.45355119944779,
-          1.8148633680796857
+          3.531402605482684,
+          -59.451819681729475,
+          1.8179269386644936
         ],
-        "position": 31793,
+        "position": 36834,
         "audio": {
           "frames": 65536,
-          "rms": 9.77,
+          "rms": 9.66,
           "stereo": [
-            11.73,
-            7.29
+            11.59,
+            7.22
           ],
-          "panDb": -4.13,
-          "highLowDb": -18.6,
-          "minRms": 8.9,
-          "lowPanDb": -0.99,
-          "midPanDb": -3.64,
-          "treblePanDb": -7.07,
+          "panDb": -4.11,
+          "highLowDb": -18.26,
+          "minRms": 8.98,
+          "lowPanDb": -0.95,
+          "midPanDb": -3.65,
+          "treblePanDb": -6.94,
           "rightDelayFrames": 11
         }
       },
       "pojav": {
-        "cursor": 1616179719,
+        "cursor": 1184269077,
         "route": "EDGE",
         "backend": "Java",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
-        "radius": 7.089033766575834,
+        "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
           9.5
         ],
         "located": [
-          -3.1550984455033335,
-          -59.22352590417613,
-          3.4847594113466203
+          -3.1471012474097972,
+          -59.2220664561785,
+          3.479702954927645
         ],
-        "position": 31993,
+        "position": 37040,
         "audio": {
           "frames": 67584,
-          "rms": 18.01,
+          "rms": 18.05,
           "stereo": [
-            24.89,
-            5.43
+            24.93,
+            5.47
           ],
-          "panDb": -13.22,
-          "highLowDb": -16.36,
-          "minRms": 12.61
+          "panDb": -13.18,
+          "highLowDb": -14.96,
+          "minRms": 13.76
         }
       }
     },
     "localOnly": {
       "desktop": {
-        "cursor": 420831980,
+        "cursor": 1623572295,
         "route": null,
         "backend": "AVX2",
         "loss": null,
@@ -492,17 +492,17 @@
           -59.5,
           2.5
         ],
-        "position": 37826,
+        "position": 43835,
         "audio": {
-          "frames": 65536,
-          "rms": 21.05,
+          "frames": 67584,
+          "rms": 21.4,
           "stereo": [
-            21.05,
-            21.05
+            21.4,
+            21.4
           ],
           "panDb": 0.0,
-          "highLowDb": -17.89,
-          "minRms": 18.58,
+          "highLowDb": -17.95,
+          "minRms": 19.04,
           "lowPanDb": 0.0,
           "midPanDb": 0.0,
           "treblePanDb": 0.0,
@@ -510,33 +510,33 @@
         }
       },
       "pojav": {
-        "cursor": 1616179719,
+        "cursor": 1184269077,
         "route": "EDGE",
         "backend": "Java",
         "loss": 0.7543695,
         "physical": 7.089033766575834,
-        "radius": 7.089033766575834,
+        "radius": 7.089033766575833,
         "listener": [
           0.5,
           -58.38000011444092,
           9.5
         ],
         "located": [
-          -3.1550984455033335,
-          -59.22352590417613,
-          3.4847594113466203
+          -3.1471012474097972,
+          -59.2220664561785,
+          3.479702954927645
         ],
-        "position": 37995,
+        "position": 44074,
         "audio": {
           "frames": 67584,
-          "rms": 17.04,
+          "rms": 17.39,
           "stereo": [
-            23.55,
-            5.14
+            24.02,
+            5.27
           ],
-          "panDb": -13.22,
-          "highLowDb": -15.77,
-          "minRms": 12.79
+          "panDb": -13.18,
+          "highLowDb": -15.5,
+          "minRms": 15.51
         }
       }
     }

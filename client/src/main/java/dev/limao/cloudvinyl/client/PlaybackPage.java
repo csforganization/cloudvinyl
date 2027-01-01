@@ -7,7 +7,7 @@ import static org.lwjgl.glfw.GLFW.*;
 abstract class PlaybackPage extends PixelScreen {
     enum Tab {
         PLAYBACK("return","播放设置",Icon.AUDIO,"试听音量、附近的唱片机和音效"),
-        ACOUSTICS("acousticSettings","声学追踪",Icon.GRID,"调整追踪预设和八项声学参数"),
+        ACOUSTICS("acousticSettings","声学追踪",Icon.GRID,"调整声学预设、绕行与转折、反射采样和混响细节"),
         STAGE("stageSettings","演出与音源",Icon.STAR,"射灯、角色动作、节拍校准和直链播放");
         final String key,label,tip;
         final Icon icon;

@@ -6,28 +6,28 @@
 <text x="25" y="62" font-size="15" fill="#6b5544">唱片机与玩家水平相距 8 格。左右声道按同一刻度绘制，数字为 16 位 PCM 的 RMS。</text>
 <rect x="24" y="82" width="330" height="185" fill="#efe4cc"/><text x="39" y="108" font-weight="bold">定向音频关闭</text><text x="39" y="154" font-size="15">转身前</text><text x="101" y="142" fill="#25695e" font-size="14">左</text>
 <rect x="123" y="129" width="141" height="14" fill="#dacfb6"/>
-<rect x="123" y="129" width="139.145" height="14" fill="#25695e"/>
-<text x="338" y="142" text-anchor="end" fill="#25695e" font-weight="bold">35.028</text><text x="101" y="165" fill="#9d612b" font-size="14">右</text>
+<rect x="123" y="129" width="141.000" height="14" fill="#25695e"/>
+<text x="338" y="142" text-anchor="end" fill="#25695e" font-weight="bold">36.570</text><text x="101" y="165" fill="#9d612b" font-size="14">右</text>
 <rect x="123" y="152" width="141" height="14" fill="#dacfb6"/>
-<rect x="123" y="152" width="0.230" height="14" fill="#9d612b"/>
-<text x="338" y="165" text-anchor="end" fill="#9d612b" font-weight="bold">0.058</text><text x="39" y="223" font-size="15">转身后</text><text x="101" y="211" fill="#25695e" font-size="14">左</text>
+<rect x="123" y="152" width="0.227" height="14" fill="#9d612b"/>
+<text x="338" y="165" text-anchor="end" fill="#9d612b" font-weight="bold">0.059</text><text x="39" y="223" font-size="15">转身后</text><text x="101" y="211" fill="#25695e" font-size="14">左</text>
 <rect x="123" y="198" width="141" height="14" fill="#dacfb6"/>
-<rect x="123" y="198" width="0.242" height="14" fill="#25695e"/>
-<text x="338" y="211" text-anchor="end" fill="#25695e" font-weight="bold">0.061</text><text x="101" y="234" fill="#9d612b" font-size="14">右</text>
+<rect x="123" y="198" width="0.258" height="14" fill="#25695e"/>
+<text x="338" y="211" text-anchor="end" fill="#25695e" font-weight="bold">0.067</text><text x="101" y="234" fill="#9d612b" font-size="14">右</text>
 <rect x="123" y="221" width="141" height="14" fill="#dacfb6"/>
-<rect x="123" y="221" width="141.000" height="14" fill="#9d612b"/>
-<text x="338" y="234" text-anchor="end" fill="#9d612b" font-weight="bold">35.495</text><rect x="374" y="82" width="330" height="185" fill="#efe4cc"/><text x="389" y="108" font-weight="bold">定向音频开启</text><text x="389" y="154" font-size="15">转身前</text><text x="451" y="142" fill="#25695e" font-size="14">左</text>
+<rect x="123" y="221" width="139.103" height="14" fill="#9d612b"/>
+<text x="338" y="234" text-anchor="end" fill="#9d612b" font-weight="bold">36.078</text><rect x="374" y="82" width="330" height="185" fill="#efe4cc"/><text x="389" y="108" font-weight="bold">定向音频开启</text><text x="389" y="154" font-size="15">转身前</text><text x="451" y="142" fill="#25695e" font-size="14">左</text>
 <rect x="473" y="129" width="141" height="14" fill="#dacfb6"/>
-<rect x="473" y="129" width="108.029" height="14" fill="#25695e"/>
-<text x="688" y="142" text-anchor="end" fill="#25695e" font-weight="bold">27.195</text><text x="451" y="165" fill="#9d612b" font-size="14">右</text>
+<rect x="473" y="129" width="103.720" height="14" fill="#25695e"/>
+<text x="688" y="142" text-anchor="end" fill="#25695e" font-weight="bold">26.901</text><text x="451" y="165" fill="#9d612b" font-size="14">右</text>
 <rect x="473" y="152" width="141" height="14" fill="#dacfb6"/>
-<rect x="473" y="152" width="64.921" height="14" fill="#9d612b"/>
-<text x="688" y="165" text-anchor="end" fill="#9d612b" font-weight="bold">16.343</text><text x="389" y="223" font-size="15">转身后</text><text x="451" y="211" fill="#25695e" font-size="14">左</text>
+<rect x="473" y="152" width="60.853" height="14" fill="#9d612b"/>
+<text x="688" y="165" text-anchor="end" fill="#9d612b" font-weight="bold">15.783</text><text x="389" y="223" font-size="15">转身后</text><text x="451" y="211" fill="#25695e" font-size="14">左</text>
 <rect x="473" y="198" width="141" height="14" fill="#dacfb6"/>
-<rect x="473" y="198" width="64.500" height="14" fill="#25695e"/>
-<text x="688" y="211" text-anchor="end" fill="#25695e" font-weight="bold">16.237</text><text x="451" y="234" fill="#9d612b" font-size="14">右</text>
+<rect x="473" y="198" width="62.839" height="14" fill="#25695e"/>
+<text x="688" y="211" text-anchor="end" fill="#25695e" font-weight="bold">16.298</text><text x="451" y="234" fill="#9d612b" font-size="14">右</text>
 <rect x="473" y="221" width="141" height="14" fill="#dacfb6"/>
-<rect x="473" y="221" width="107.533" height="14" fill="#9d612b"/>
-<text x="688" y="234" text-anchor="end" fill="#9d612b" font-weight="bold">27.070</text>
+<rect x="473" y="221" width="105.062" height="14" fill="#9d612b"/>
+<text x="688" y="234" text-anchor="end" fill="#9d612b" font-weight="bold">27.249</text>
 </g>
 </svg>

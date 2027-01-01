@@ -159,7 +159,7 @@ def main():
                     if name=='trial':
                         expected,checksum=LEGACY_JAR,trial['previous']
                     else:
-                        expected=f'CloudVinyl-{side.capitalize()}-1.0.4+mc26.2.jar'
+                        expected=f'CloudVinyl-{side.capitalize()}-1.0.5+mc26.2.jar'
                         checksum=PREVIOUS_RELEASE[side]
                 assert digest(folder/PROBE.name)==digest(PROBE)
                 assert actual==[folder/expected] and digest(actual[0])==checksum,folder

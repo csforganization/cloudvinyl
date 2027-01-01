@@ -2,6 +2,7 @@
 import json, math, os, platform, re, shutil, statistics, subprocess, time, wave
 from pathlib import Path
 import numpy as np
+from acoustic_profiles import PROFILES, expected
 from artifacts import PROBE, ROOT
 from multiplayer import options, profile
 from path_tracing import RATE, pcm, stats
@@ -140,7 +141,7 @@ def run(o):
         s.console('fill -7 -60 0 7 -56 0 air')
         s.console('tp VinylTest 0.5 -60 -4.5 0 0')
         shape('high',12)
-        profiles={'ECO':[12,1,24],'LOW':[12,2,36],'MEDIUM':[24,3,50],'HIGH':[36,3,56],'ULTRA':[48,4,64]}
+        profiles=PROFILES
         result['profiles']=profiles
         for n in (1,7):
             s.do('bank '+' '.join(f'{i}:1:c' for i in ([3] if n==1 else range(7))))
@@ -154,7 +155,7 @@ def run(o):
                     cfg=edit('tap quality.'+q)
                     assert cfg['preset']==q
                     reading=c.do('acoustics')
-                    assert 'auto=false quality='+q+' values='+str(profiles[q]+[65,100,100,100,100]) in reading,reading
+                    assert 'auto=false quality='+q+' values='+str(list(expected(q).values())) in reading,reading
                     time.sleep(.6)
                     c.do('traceBegin')
                     for i in range(1,13):

@@ -6,11 +6,17 @@ from tempfile import NamedTemporaryFile
 from zipfile import ZipFile
 ROOT=Path(__file__).resolve().parents[1]
 VERSION=next(v.split('=',1)[1] for v in (ROOT/'gradle.properties').read_text().splitlines() if v.startswith('version='))
-# Pinned inputs for the 1.0.4 to 1.0.5 rolling-upgrade test.
-PREVIOUS_RELEASE = {
+# Pin both the pre-presets benchmark and each supported rolling upgrade.
+PRESETS_BASELINE = {
     'client': '2b814d006a161c7e87e7158651a0e36dee22f48eab6b8641da9e877c699fe9b2',
     'server': '315d150550ad10a2c82705562126f6f14deb5dd4a2c78004ad223f6b0d7716a0',
 }
+
+PREVIOUS_RELEASE = {
+    'client': 'c2727875b0dcd93a394a6a61e228c34ae27710808b89dbd1a968bdf309a58c24',
+    'server': '97796876e1461ed6c53bf8f62c77200d9ab1c11a30ef81dda55393de81308787',
+}
+ROLLING_RELEASES = {'1.0.4': PRESETS_BASELINE, '1.0.5': PREVIOUS_RELEASE}
 
 
 def artifact(side):

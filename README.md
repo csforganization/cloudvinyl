@@ -1,18 +1,18 @@
 # CloudVinyl · 云胶唱片
 
 <!-- github:start -->
-[![CloudVinyl 1.0.5](docs/badges/release.svg)](https://github.com/csforganization/cloudvinyl/releases/tag/v1.0.5%2Bmc26.2) ![Minecraft Java 26.2](docs/badges/minecraft.svg) ![Fabric Loader 0.19.3+](docs/badges/loader.svg) ![Java 25+](docs/badges/java.svg) [![License MIT](docs/badges/license.svg)](LICENSE)
+[![CloudVinyl 1.0.6](docs/badges/release.svg)](https://github.com/csforganization/cloudvinyl/releases/tag/v1.0.6%2Bmc26.2) ![Minecraft Java 26.2](docs/badges/minecraft.svg) ![Fabric Loader 0.19.3+](docs/badges/loader.svg) ![Java 25+](docs/badges/java.svg) [![License MIT](docs/badges/license.svg)](LICENSE)
 <!-- github:end -->
 
 把喜欢的音乐刻成唱片，放进 Minecraft 的原版唱片机。朋友走进店里，能从当前进度加入收听。想把大厅变成舞池，可以用一张主控唱片带动多台唱片机、射灯和角色动作。
 
 <!-- github:start -->
-**正式版 1.0.5**　[下载客户端](https://github.com/csforganization/cloudvinyl/releases/download/v1.0.5%2Bmc26.2/CloudVinyl-Client-1.0.5%2Bmc26.2.jar)　·　[下载专用服务端](https://github.com/csforganization/cloudvinyl/releases/download/v1.0.5%2Bmc26.2/CloudVinyl-Server-1.0.5%2Bmc26.2.jar)　·　[双端安装包与离线手册](https://github.com/csforganization/cloudvinyl/releases/download/v1.0.5%2Bmc26.2/CloudVinyl-1.0.5%2Bmc26.2-install.zip)
+**正式版 1.0.6**　[下载客户端](https://github.com/csforganization/cloudvinyl/releases/download/v1.0.6%2Bmc26.2/CloudVinyl-Client-1.0.6%2Bmc26.2.jar)　·　[下载专用服务端](https://github.com/csforganization/cloudvinyl/releases/download/v1.0.6%2Bmc26.2/CloudVinyl-Server-1.0.6%2Bmc26.2.jar)　·　[双端安装包与离线手册](https://github.com/csforganization/cloudvinyl/releases/download/v1.0.6%2Bmc26.2/CloudVinyl-1.0.6%2Bmc26.2-install.zip)
 <!-- github:end -->
 
 ![两台原版唱片机正在播放，中央是云胶唱片的刻录机](docs/images/record-shop.png)
 
-**1.0.5 新变化**　同一张典藏唱片，在低墙小院、石巷和雨棚下会留下不同的回声。打开「播放设置 → 声学追踪」就能边听边调。曲库把选歌和试听分开，浏览下一首时，正在播放的歌始终留在底栏。
+**1.0.6 新变化**　修复服务器卡顿时唱片反复播放刚才几秒的问题。典藏唱片的声音可以绕过楼板边缘，沿楼梯井传到楼下。「播放设置 → 声学追踪」提供 32 项参数，反射次数和绕行转折数都能单独调到 8。
 
 ## 我该装哪一份？
 
@@ -20,10 +20,10 @@
 
 | 使用场景 | 放进 `mods/` 的文件 |
 | --- | --- |
-| 单人游戏、局域网房主、加入服务器的每位玩家 | `CloudVinyl-Client-1.0.5+mc26.2.jar` |
-| 独立运行的多人服务器 | `CloudVinyl-Server-1.0.5+mc26.2.jar` |
+| 单人游戏、局域网房主、加入服务器的每位玩家 | `CloudVinyl-Client-1.0.6+mc26.2.jar` |
+| 独立运行的多人服务器 | `CloudVinyl-Server-1.0.6+mc26.2.jar` |
 
-**从 1.0.4 升级**　只更新客户端即可使用本版新功能，1.0.4 服务器无需停服换包。使用 1.0.5 预览版的玩家请移除旧包，再放入正式版。
+**从 1.0.4 或 1.0.5 升级**　玩家只需更新客户端，服务器可等下次维护时再更新。用过 1.0.6 测试版的玩家请先移除测试包。已关闭的声学追踪会保持关闭，旧自定义值会保留，新增参数按中档补齐。
 
 **从 1.0.3 或更早版本升级**　请同时更新客户端和服务器。先保存停服、退出游戏，备份存档、配置和任务文件。添加过自定义音乐的服主还要备份整个 `config/cloudvinyl/audio/` 目录，里面有上传的文件和直链地址。用表中的新版替换旧包，原来的唱片和配置可以保留。
 
@@ -39,7 +39,7 @@
 2. 关掉面板，手持一张空白唱片右键刻录机。唱盘会转动 **5–15 秒**。
 3. 绿灯亮起后再右键一次，从机顶拾取标准版唱片。机器会记住这首歌，下一张可以直接刻。
 
-![1.0.5 曲库在 1920 × 1080、3× 界面缩放下可见七首歌](docs/gui/library.png)
+![1.0.6 曲库在 1920 × 1080、3× 界面缩放下可见七首歌](docs/gui/library.png)
 
 试听只有自己听见，其他游戏声音会暂时静音。收藏和历史按账号保存在本机，刻录机和 OP 面板都能打开。网易云歌曲由每位玩家的客户端独立获取音频，无需自建音乐服务，能否完整播放取决于各自的网络和平台授权。
 
@@ -63,11 +63,11 @@
 
 服主可分别开放标准版铭刻、调谐和解印，三项默认关闭。空白调谐默认开启。每台唱片机覆盖 **64 格**，单个客户端最多同时播放 **7 个**世界唱片机声源。
 
-典藏版会根据墙体、门洞、水面和房间大小改变听感。按 **F3 + 8** 可[查看声音的传播路径](docs/screenshots/tuned-hall.png)。需要降低开销时，关闭「声学路径追踪」可保留轻量混响。定向音频、隐藏式字幕和唱片音量沿用游戏设置。
+典藏版会根据墙体、门洞、水面和房间大小改变听感。按 **F3 + 8** 可[查看声音的传播路径](docs/gui/tuned-hall.png)。需要降低开销时，关闭「声学路径追踪」可保留轻量混响。定向音频、隐藏式字幕和唱片音量沿用游戏设置。
 
 手机和电脑都默认开启声学路径追踪。旧配置已保存为关闭时，升级会保留这一设置。可在「播放设置」单独开启，恢复默认时也会开启。
 
-**声学参数**　打开「播放设置」，点顶部「声学追踪」。默认按设备自动选择**节能、低、中、高、极致**之一。手调任一参数会转为「自定义」，试过其他档位后可以一键找回。围墙加高、屋顶开洞、换掉墙面材料都能影响反射和尾音。[查看参数范围和调节示例](docs/安装与管理.md#调整声学参数) · [试听庭院、街巷和雨棚](docs/声学对比试听.html)
+**声学参数**　打开「播放设置」，点顶部「声学追踪」。默认按设备自动选择**节能、低、中、高、极致**之一。手调任一参数会转为「自定义」，试过其他档位后可以一键找回。想同时用 8 次反射和 8 次转折，直接选「极致」。楼下有声音但偏闷时，可先查看楼梯口是否畅通，或按 F3 + 8 查看声路。[查看参数范围和调节示例](docs/安装与管理.md#调整声学参数) · [离线调参](docs/声学调参.html) · [对比楼下听感](docs/楼下声路对比试听.html) · [试听庭院、街巷和雨棚](docs/声学对比试听.html)
 
 **选歌与试听**　曲库固定搜索区和播放条，滚动选歌时也能控制试听。搜索框按 ↓ 进入结果，Shift+F10 打开歌曲菜单。个人设置共用一个居中窗口，顶部切换播放、声学和演出。按 Esc 或点「完成」直接回到之前的入口，曲库会保留输入和浏览位置。[查看快捷键](docs/安装与管理.md#键盘和鼠标)
 
@@ -108,10 +108,10 @@
 - [调谐、取盘与拆机实测](docs/调谐验收.md) · [接收盘权限与掉落原始记录](docs/tuning/receiver-locks.json)
 - [安装、配方与排错](docs/安装与管理.md) · [服务端默认配置](docs/examples/server.defaults.json) · [客户端默认配置](docs/examples/client.defaults.json)
 - [FTB Quests 奖励教程](docs/FTB任务奖励.md) · [奖励示例](docs/examples/ftb-collector.json5)
-- [实机截图](docs/实机截图.md) · [1.0.5 发布验证](docs/发布验证.md) · [完整测试报告](docs/测试报告.md) · [构建、测试和资源来源](docs/开发与测试.md)
+- [实机截图](docs/实机截图.md) · [1.0.6 发布验证](docs/发布验证.md) · [完整测试报告](docs/测试报告.md) · [构建、测试和资源来源](docs/开发与测试.md)
 
 <!-- github:start -->
-完整解压安装包，用浏览器打开 `docs/index.html`，可以离线看图文手册、试听庭院、街巷、不同房间和墙体的效果。
+完整解压安装包，用浏览器打开 `docs/index.html`，可离线浏览手册、试听不同建筑里的效果，在「声学参数」下预览自动选档并生成自定义配置。
 <!-- github:end -->
 
 试听样本使用合成信号，发行包不含歌曲录音。

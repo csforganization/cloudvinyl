@@ -5,6 +5,8 @@ import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.EnumSet;
+import java.util.HashSet;
 import java.util.Random;
 import static dev.limao.cloudvinyl.Catalog.JSON;
 import static dev.limao.cloudvinyl.client.AcousticSettings.*;
@@ -31,15 +33,17 @@ class AcousticSettingsTest {
         var base=Profile.between(ear,measure(world,0,0,2,false),Math.hypot(4,1.12),false,.65f);
         return new AcousticPaths(settings).trace(world,field(world,settings),ear,base,.65f,.5,1.62,-1.5,0,0,2);
     }
-    @Test void everyCombinationOfParameterLimitsProducesStableAudioDuringLiveChanges() {
+    @Test void everySectionAtAllExtremesProducesStableAudioDuringLiveChanges() {
         Surface[] scenes={ROOM,yard(12),(x,y,z)->y<0?STONE.code:0,
             (x,y,z)->z==0 && x!=2?STONE.code:ROOM.at(x,y,z),
             (x,y,z)->y<0 || z==0?STONE.code:y<3?WATER.code:0};
-        var parameters=Parameter.values();
         var profiles=new ArrayList<Profile>();
-        for (int mask=0;mask<(1<<parameters.length);mask++) {
+        for (var section:Section.values()) for (int mask=0;mask<256;mask++) {
             var config=DEFAULT;
-            for (var p:parameters) config=config.with(p,(mask&(1<<p.ordinal()))==0?p.min:p.max);
+            for (int j=0;j<section.rows.length;j++) {
+                var p=section.rows[j];
+                config=config.with(p,(mask&(1<<j))==0?p.min:p.max);
+            }
             for (var scene:scenes) {
                 var target=trace(scene,config).profile();
                 assertTrue(target.decaySec()>=.08f && target.decaySec()<=4);
@@ -78,7 +82,7 @@ class AcousticSettingsTest {
             {"rays":100000000000,"bounces":-6,"range":37,"adaptation":null,
              "occlusion":false,"diffraction":0,"reflections":"invalid","decay":200}
             """,AcousticSettings.class);
-        assertEquals(48,mixed.get(RAYS));assertEquals(1,mixed.get(BOUNCES));assertEquals(38,mixed.get(RANGE));
+        assertEquals(48,mixed.get(RAYS));assertEquals(1,mixed.get(BOUNCES));assertEquals(37,mixed.get(RANGE));
         assertEquals(65,mixed.get(ADAPTATION));assertEquals(100,mixed.get(OCCLUSION));
         assertEquals(0,mixed.get(DIFFRACTION));assertEquals(100,mixed.get(REFLECTIONS));
         assertEquals(150,mixed.get(DECAY));
@@ -97,7 +101,12 @@ class AcousticSettingsTest {
         assertEquals(Quality.LOW,Quality.recommend(true,4,2304));
         assertEquals(Quality.MEDIUM,Quality.recommend(false,4,2304));
         assertEquals(Quality.MEDIUM,Quality.recommend(true,16,8192));
-        assertEquals(Quality.HIGH,Quality.recommend(false,8,4096));
+        assertEquals(Quality.MEDIUM,Quality.recommend(false,8,4096));
+        assertEquals(Quality.HIGH,Quality.recommend(false,10,4096));
+        assertEquals(Quality.LOW,Quality.recommend(true,7,4096));
+        assertEquals(Quality.LOW,Quality.recommend(true,8,3071));
+        assertEquals(Quality.MEDIUM,Quality.recommend(true,8,3072));
+        assertEquals(Quality.ECO,Quality.recommend(true,6,1535));
         assertEquals(Quality.HIGH,Quality.recommend(false,16,6144));
         assertEquals(Quality.ULTRA,Quality.recommend(false,16,8192));
         assertSame(AUTO,JSON.fromJson(JSON.toJson(AUTO),AcousticSettings.class));
@@ -106,9 +115,88 @@ class AcousticSettingsTest {
         assertSame(AUTO,AUTO.with(RAYS,AUTO.get(RAYS)));
         assertFalse(AUTO.hasCustom());
     }
+    @Test void autoUsesTheWholeRecommendedProfileAndNeverRaisesItOnAResourceCut() {
+        int[] threads={1,2,3,4,7,8,9,10,15,16,24};
+        int[] heaps={768,1023,1024,1535,1536,2047,2048,3071,3072,4095,4096,8191,8192,16384};
+        // Minimum JVM limits for each consecutive tier, desktop then Android.
+        for (boolean phone:new boolean[]{false,true}) for (int cores:threads) for (int heap:heaps) {
+            var minimum=phone?new int[][]{{3,1536},{8,3072}}:
+                new int[][]{{3,1024},{4,2048},{10,4096},{16,8192}};
+            int expected=0;
+            for (var row:minimum) if (cores>=row[0] && heap>=row[1]) expected++;
+            assertEquals(Quality.values()[expected],Quality.recommend(phone,cores,heap),
+                "phone="+phone+" threads="+cores+" heap="+heap);
+        }
+        int[][] values={{12,1,24,2,48,1,3},{18,2,36,3,70,2,5},{24,3,50,4,94,3,8},
+                        {36,5,56,6,110,5,12},{48,8,64,8,128,8,16}};
+        for (var q:Quality.values()) {
+            var selected=DEFAULT.with(q);
+            int[] row=values[q.ordinal()];
+            for (var p:Parameter.values()) {
+                int expected=switch (p) {
+                    case RAYS -> row[0];
+                    case BOUNCES -> row[1];
+                    case RANGE -> row[2];
+                    case BENDS,RIM_ATTEMPTS,OPENING_CHECKS -> row[3];
+                    case PATH_LENGTH -> row[4];
+                    case CONNECTIONS -> row[5];
+                    case BLOCKED_CONNECTIONS -> row[6];
+                    default -> p.normal;
+                };
+                assertEquals(expected,selected.get(p),q+" "+p);
+                if (q==RECOMMENDED) assertEquals(expected,AUTO.get(p));
+            }
+        }
+    }
+    @Test void allControlsAreReachableAndOnlySharedFieldInputsInvalidateTheGrid() {
+        var keys=new HashSet<String>();
+        var rows=EnumSet.noneOf(Parameter.class);
+        var inputs=EnumSet.of(RAYS,BOUNCES,RANGE,PATH_LENGTH,SCATTER,AIR_ABSORPTION);
+        for (var section:Section.values()) {
+            assertEquals(8,section.rows.length);
+            for (var p:section.rows) {
+                assertTrue(rows.add(p));assertTrue(keys.add(p.key));
+                assertEquals(p==RAYS?2:1,p.step);
+                for (int i=p.min;i<=p.max;i+=p.step) {
+                    var edited=DEFAULT.with(p,i);
+                    assertEquals(i,edited.get(p));
+                    assertEquals(i==p.normal || !inputs.contains(p),edited.sameSampling(DEFAULT),p.key);
+                    assertEquals(i,JSON.fromJson(JSON.toJson(edited),AcousticSettings.class).get(p));
+                }
+            }
+        }
+        assertEquals(32,rows.size());assertEquals(EnumSet.allOf(Parameter.class),rows);
+    }
+    @Test void olderEightValueFilesAndSavedCustomSlotsHaveDeviceIndependentDefaults() {
+        String old="""
+            {"rays":36,"bounces":4,"range":60,"adaptation":0,"occlusion":85,
+             "diffraction":70,"reflections":65,"decay":95}
+            """.trim();
+        var legacy=JSON.fromJson(old,AcousticSettings.class);
+        var selected=JSON.fromJson("{\"preset\":\"CUSTOM\","+old.substring(1),AcousticSettings.class);
+        var slot=JSON.fromJson("{\"preset\":\"ULTRA\",\"custom\":"+old+"}",AcousticSettings.class);
+        assertEquals("ULTRA",slot.preset());
+        assertEquals(8,slot.get(BENDS));assertEquals(8,slot.get(BOUNCES));
+        var saved=JSON.fromJson(JSON.toJson(slot.followDevice()),AcousticSettings.class);
+        assertTrue(saved.automatic);
+        for (var entry:new AcousticSettings[]{legacy,selected,slot.recall(),saved.recall()}) {
+            assertEquals("CUSTOM",entry.preset());
+            assertEquals(JSON.toJson(legacy),JSON.toJson(entry));
+            for (var p:Parameter.values()) if (p.ordinal()>DECAY.ordinal()) assertEquals(p.normal,entry.get(p));
+            assertEquals(36,entry.get(RAYS));assertEquals(4,entry.get(BOUNCES));assertEquals(60,entry.get(RANGE));
+            assertEquals(0,entry.get(ADAPTATION));assertEquals(85,entry.get(OCCLUSION));
+            assertEquals(70,entry.get(DIFFRACTION));assertEquals(65,entry.get(REFLECTIONS));assertEquals(95,entry.get(DECAY));
+        }
+        var partial=JSON.fromJson("""
+            {"preset":"HIGH","bends":9,"rays":15,"tailTone":103,"preDelay":-4,"connections":null}
+            """,AcousticSettings.class);
+        assertEquals("CUSTOM",partial.preset());assertEquals(16,partial.get(RAYS));
+        assertEquals(8,partial.get(BENDS));assertEquals(5,partial.get(BOUNCES));assertEquals(5,partial.get(CONNECTIONS));
+        assertEquals(103,partial.get(TAIL_TONE));assertEquals(0,partial.get(PRE_DELAY));
+    }
     @Test void editingAnythingIsCustomUntilAPresetIsExplicitlyChosen() {
         for (var p:Parameter.values()) {
-            var custom=DEFAULT.with(p,p.max);
+            var custom=DEFAULT.with(p,p.normal==p.max?p.min:p.max);
             assertEquals("CUSTOM",custom.preset());
             assertEquals("CUSTOM",custom.with(p,p.normal).preset());
             assertEquals("CUSTOM",JSON.fromJson(JSON.toJson(custom),AcousticSettings.class).preset());
@@ -132,17 +220,35 @@ class AcousticSettingsTest {
         assertEquals("CUSTOM",flat.preset());
         assertTrue(flat.sameSampling(DEFAULT));
     }
+    @Test void customBounceLimitSurvivesReloadAndPresetChanges() {
+        assertEquals(3,DEFAULT.get(BOUNCES));
+        assertEquals(8,Quality.ULTRA.bounces);
+        for (int depth:new int[]{1,4,5,8,9}) {
+            int expected=Math.min(depth,8);
+            var settings=JSON.fromJson("{\"bounces\":"+depth+"}",AcousticSettings.class);
+            assertEquals(expected,settings.get(BOUNCES));
+            assertEquals("CUSTOM",settings.preset());
+            assertEquals(expected,JSON.fromJson(JSON.toJson(settings),AcousticSettings.class).get(BOUNCES));
+            var selected=JSON.fromJson(JSON.toJson(settings.with(Quality.ULTRA)),AcousticSettings.class);
+            assertEquals(8,selected.get(BOUNCES));
+            assertEquals(expected,selected.recall().get(BOUNCES));
+        }
+    }
     @Test void everyDepthFitsTheDebugPath() {
-        for (int count=12;count<=48;count+=12) for (int depth=1;depth<=4;depth++) {
+        // Even eight room diagonals fit within the 94 m path budget.
+        Surface room=(x,y,z)->y<0 || y>=4 || Math.abs(x)>3 || Math.abs(z)>3?TIMBER.code:0;
+        for (int count=12;count<=48;count+=2) for (int depth=1;depth<=BOUNCES.max;depth++) {
             var settings=DEFAULT.with(RAYS,count).with(BOUNCES,depth);
-            var f=field(ROOM,settings);
+            var f=field(room,settings);
             assertTrue(f.ready);assertEquals(1,f.closure);assertEquals(count*depth,f.nodes.length);
+            for (int i=0;i<count;i++)
+                assertEquals(Math.pow(.8,depth),f.nodes[(i+1)*depth-1].energy,1e-6);
             double expected=0;
             for (int i=1;i<=depth;i++) expected+=Math.pow(.8,i);
             assertEquals(expected/depth,f.returnEnergy,1e-6);
             var sketch=new AcousticSketch();
-            var ear=measure(ROOM,0,1,-2,true);
-            var a=new AcousticPaths(settings).trace(ROOM,f,ear,Profile.between(ear,ear,4,false,.65f),
+            var ear=measure(room,0,1,-2,true);
+            var a=new AcousticPaths(settings).trace(room,f,ear,Profile.between(ear,ear,4,false,.65f),
                 .65f,.5,1.62,-1.5,0,0,2,sketch);
             assertEquals(DIRECT,a.route());assertTrue(a.profile().active());
             assertTrue(sketch.count>0 && sketch.count<=6);
@@ -159,6 +265,93 @@ class AcousticSettingsTest {
         Surface farWall=(x,y,z)->z==44?STONE.code:0;
         var path=new AcousticPaths(DEFAULT.with(RANGE,12)).firstPage(farWall,Profile.DRY,.65f,.5,.5,.5,0,0,60);
         assertEquals(TRANSMITTED,path.route());assertEquals(1,path.wallMetres(),1e-5);
+    }
+    @Test void totalLengthAndDirectionalScatterAffectTheFieldButAirChangesOnlyItsColour() {
+        var cfg=DEFAULT.with(Quality.ULTRA).with(SCATTER,0);
+        var shortPath=field(ROOM,cfg.with(PATH_LENGTH,12));
+        var longPath=field(ROOM,cfg);
+        var diffuse=field(ROOM,cfg.with(SCATTER,125));
+        var air=field(ROOM,cfg.with(AIR_ABSORPTION,200));
+        assertEquals(0,longPath.roughness);assertTrue(diffuse.roughness>0);
+        assertNotEquals(longPath.nodes[1].x,diffuse.nodes[1].x);
+        assertTrue(longPath.returnEnergy>shortPath.returnEnergy);
+        assertTrue(air.hfGain<longPath.hfGain);
+        for (int i=0;i<air.nodes.length;i++) {
+            var node=shortPath.nodes[i];
+            if (node.energy>0) assertTrue(node.distance<=12.00001);
+            assertEquals(longPath.nodes[i].distance,air.nodes[i].distance);
+            assertEquals(longPath.nodes[i].energy,air.nodes[i].energy);
+        }
+    }
+    @Test void normalConnectionsRequireEnoughEnergyAndDoNotUseTheObstructedBudget() {
+        // Supply known two-bounce contacts. No image sources in this fixture.
+        for (int count:new int[]{14,18,28,42,48}) {
+            var cfg=DEFAULT.with(RAYS,count).with(BOUNCES,2).with(BLOCKED_CONNECTIONS,0);
+            var f=field(ROOM,cfg);
+            for (int i=0;i<count;i++) {
+                var node=f.nodes[2*i+1];
+                node.energy=.40f;
+                node.distance=8+i;
+                node.x=.5;node.y=2;node.z=0;
+            }
+            var pass=cfg.with(CONNECTIONS,4).with(MIN_ENERGY,39);
+            for (var s:new AcousticSettings[]{pass,pass.with(CONNECTIONS,0),pass.with(MIN_ENERGY,41),
+                    pass.with(EARLY_PATHS,1),pass.with(EXTRA_DISTANCE,1)}) {
+                var result=new AcousticPaths(s).trace(ROOM,f,Room.OPEN,Profile.DRY,.65f,.5,1.62,-1.5,0,0,2);
+                int expected=s==pass?4:s.get(EARLY_PATHS)==1?1:0;
+                assertEquals(expected,result.reflections(),"rays="+count);
+                assertEquals(1,result.directGain());
+            }
+        }
+    }
+    @Test void theLastRayCanBeReachedAtEveryEvenResolution() {
+        for (int rays=12;rays<=48;rays+=2) {
+            var settings=DEFAULT.with(RAYS,rays).with(BOUNCES,2);
+            var f=field(ROOM,settings);
+            var tracer=new AcousticPaths(settings);
+            for (var node:f.nodes) node.energy=0;
+            for (int i=1;i<f.nodes.length;i+=2) {
+                f.nodes[i].energy=.6f;
+                var result=tracer.trace(ROOM,f,Room.OPEN,Profile.DRY,.65f,.5,1.62,-1.5,0,0,2);
+                assertEquals(1,result.reflections(),"rays="+rays+" index="+i);
+                f.nodes[i].energy=0;
+            }
+        }
+    }
+    @Test void earlyAndLateGainColourAndPredelayAreIndependent() {
+        var base=trace(ROOM,DEFAULT).profile();
+        var first=trace(ROOM,DEFAULT.with(EARLY_GAIN,0).with(EARLY_TONE,50)).profile();
+        var late=trace(ROOM,DEFAULT.with(TAIL_GAIN,0).with(TAIL_TONE,50).with(PRE_DELAY,150)).profile();
+        assertTrue(base.pattern().g1()>0 && base.pattern().tail()>0);
+        assertEquals(0,Math.abs(first.pattern().g1())+Math.abs(first.pattern().g2())+Math.abs(first.pattern().g3())+
+            Math.abs(first.pattern().g4())+Math.abs(first.pattern().g5()));
+        assertEquals(base.pattern().tail(),first.pattern().tail());
+        assertEquals(base.toneHz()/2,first.toneHz());assertEquals(base.cutoffHz(),first.cutoffHz());
+        assertEquals(0,late.pattern().tail());assertEquals(base.pattern().g1(),late.pattern().g1());
+        assertEquals(base.toneHz(),late.toneHz());assertEquals(base.cutoffHz()/2,late.cutoffHz());
+        assertEquals(base.pattern().pre()*1.5f,late.pattern().pre(),1e-5);
+        assertEquals(base.directGain(),first.directGain());assertEquals(base.directGain(),late.directGain());
+        Surface hall=(x,y,z)->y<0 || y>=14 || Math.abs(x)>=12 || Math.abs(z)>=22?TIMBER.code:0;
+        var earlier=trace(hall,DEFAULT.with(LATE_START,10)).profile();
+        var later=trace(hall,DEFAULT.with(LATE_START,100)).profile();
+        assertEquals(Space.HALL,earlier.space());
+        assertTrue(earlier.pattern().tail()>later.pattern().tail());
+        assertEquals(earlier.pattern().pre(),later.pattern().pre());
+    }
+    @Test void anOffAxisWindowIncludesTheExactHorizontalAndVerticalLimits() {
+        Surface map=(x,y,z)->z==0 && (x!=6 || y!=3)?STONE.code:0;
+        var cfg=DEFAULT.with(REFLECTIONS,0).with(OPENING_RANGE,6).with(OPENING_HEIGHT,2);
+        var aperture=trace(map,cfg);
+        assertEquals(EDGE,aperture.route());assertEquals(6.5,aperture.x());assertEquals(3.5,aperture.y());
+        assertEquals(TRANSMITTED,trace(map,cfg.with(OPENING_RANGE,5)).route());
+        assertEquals(TRANSMITTED,trace(map,cfg.with(OPENING_HEIGHT,1)).route());
+        assertEquals(TRANSMITTED,trace(map,cfg.with(OPENING_CHECKS,0)).route());
+        var dark=trace(map,cfg.with(EDGE_TONE,50));
+        assertEquals(aperture.profile().toneHz()/2,dark.profile().toneHz());
+        assertEquals(aperture.directHF(),dark.directHF());
+        var wall=trace(map,cfg.with(WALL_HIGH,0));
+        assertEquals(1,wall.directHF());assertEquals(aperture.directGain(),wall.directGain());
+        assertEquals(aperture.profile().toneHz(),wall.profile().toneHz());
     }
     @Test void aRaisedWindowAndAnOffsetStairwellNeedThreeClearSegments() {
         Surface window=(x,y,z)->z==0 && (x!=2 || y!=2)?STONE.code:ROOM.at(x,y,z);
@@ -269,7 +462,7 @@ class AcousticSettingsTest {
         // First contact lies between 35 and 62 m. Every subsequent segment
         // is shortened by the 94 m total cap, even if it misses the far wall.
         Surface chamber=(x,y,z)->Math.max(Math.max(Math.abs(x),Math.abs(y-1)),Math.abs(z+2))>=36?TIMBER.code:0;
-        var f=field(chamber,DEFAULT.with(Quality.ULTRA));
+        var f=field(chamber,DEFAULT.with(Quality.ULTRA).with(PATH_LENGTH,94));
         assertTrue(f.ready);
         assertEquals(1,f.confidence);
         assertTrue(f.closure<1);
@@ -334,6 +527,7 @@ class AcousticSettingsTest {
             if (tick==40) assertEquals(12,scene.visibleField().paths);
             if (tick>=58) for (var s:sources) assertTrue(tick*50L-s.lastTrace<=200);
         }
-        assertEquals(48,scene.visibleField().paths);assertTrue(scene.completed>=5);
+        assertEquals(48,scene.visibleField().paths);assertEquals(8,scene.visibleField().order);
+        assertTrue(scene.completed>=5);
     }
 }
